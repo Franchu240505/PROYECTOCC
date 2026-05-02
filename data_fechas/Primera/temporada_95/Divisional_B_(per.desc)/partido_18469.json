@@ -1,0 +1,260 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional B (per.desc)",
+  "fecha": "7",
+  "partido_id": "18469",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2008-11-15 19:05:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "UNIVERSITARIO VERONES",
+    "GV": "1",
+    "ID": "18469"
+  },
+  "detalles": {
+    "nro_partido": "1460",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional B (per.desc)",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2008-11-15 21:00:00",
+    "Fecha_fin": "2008-11-15 21:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "UNIVERSITARIO VERONES",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27608",
+        "Nombre": "SEBASTIAN BONDA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26862",
+        "Nombre": "JUAN ANDRES GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16880",
+        "Nombre": "JUAN PABLO FORTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22653",
+        "Nombre": "SEBASTIAN GARCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16139",
+        "Nombre": "LUIS MARIO VILLANO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "26715",
+        "Nombre": "ENZO FRANCISCO FRECCERO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19369",
+        "Nombre": "LUIS IGNACIO FORTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "28495",
+        "Nombre": "NICOLAS ANDRES PEREIRA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "29845",
+        "Nombre": "HORACIO DAMIAN CASANOVA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "14816",
+        "Nombre": "JORGE FERNANDO BENTANCOR",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21518",
+        "Nombre": "RAUL MAXIMILIANO QUINTANA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26715",
+        "Jug_Sale": "ENZO FRANCISCO FRECCERO",
+        "CarneEntra": "16867",
+        "Jug_Entra": "PABLO CORREA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19369",
+        "Jug_Sale": "LUIS IGNACIO FORTE",
+        "CarneEntra": "17985",
+        "Jug_Entra": "GASTON ALEXIS DUARTE",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22653",
+        "Nombre": "SEBASTIAN GARCIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS ANDRES PEREIRA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

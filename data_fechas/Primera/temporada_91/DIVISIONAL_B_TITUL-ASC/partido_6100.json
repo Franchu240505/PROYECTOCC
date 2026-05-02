@@ -1,0 +1,265 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL B \" TITUL-ASC\"",
+  "fecha": "7",
+  "partido_id": "6100",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2004-11-21 10:00:00",
+    "Cancha": "HARAS CUC",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "6100"
+  },
+  "detalles": {
+    "nro_partido": "1376",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL B \" TITUL-ASC\"",
+    "Cancha": "HARAS CUC",
+    "Fecha_Inicio": "2004-11-21 11:52:00",
+    "Fecha_fin": "2004-11-21 11:52:00",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18084",
+        "Nombre": "GERMAN ALFREDO MOROSOLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22363",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "17964",
+        "Nombre": "MARTIN ACOSTA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "13351",
+        "Nombre": "JULIO HERRERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "14297",
+        "Nombre": "MILTON ARIEL MENDIETA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "14329",
+        "Nombre": "RAFAEL EDUARDO VALEK",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "10887",
+        "Nombre": "HECTOR ALEJANDRO DEUS",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "14681",
+        "Nombre": "DIEGO ROBINO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21479",
+        "Nombre": "CHRISTIAN FAVIO NUÑEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21695",
+        "Nombre": "DIEGO IGNACIO BORBA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18909",
+        "Nombre": "HECTOR DANIEL EROSA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14329",
+        "Jug_Sale": "RAFAEL EDUARDO VALEK",
+        "CarneEntra": "14681",
+        "Jug_Entra": "DIEGO ROBINO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21479",
+        "Jug_Sale": "CHRISTIAN FAVIO NUÑEZ",
+        "CarneEntra": "14329",
+        "Jug_Entra": "RAFAEL EDUARDO VALEK",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18909",
+        "Jug_Sale": "HECTOR DANIEL EROSA",
+        "CarneEntra": "11369",
+        "Jug_Entra": "GONZALO EDUARDO GIBELLI",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14681",
+        "Jug_Sale": "DIEGO ROBINO",
+        "CarneEntra": "17919",
+        "Jug_Entra": "PEDRO MUSLERA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14329",
+        "Jug_Sale": "RAFAEL EDUARDO VALEK",
+        "CarneEntra": "12954",
+        "Jug_Entra": "IGNACIO ZUASNABAR",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14329",
+        "Nombre": "RAFAEL EDUARDO VALEK",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22363",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "83",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "13864",
+        "Nombre": "JUAN PABLO JUTGLA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

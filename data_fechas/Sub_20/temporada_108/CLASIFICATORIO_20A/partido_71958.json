@@ -1,0 +1,305 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "9",
+  "partido_id": "71958",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2021-09-04 15:30:00",
+    "Cancha": "COMPLEJO DUARTE",
+    "Locatario": "SAN PABLO UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "71958"
+  },
+  "detalles": {
+    "nro_partido": "69",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMPLEJO DUARTE",
+    "Fecha_Inicio": "2021-09-04 17:25:00",
+    "Fecha_fin": "2021-09-04 17:25:00",
+    "Locatario": "SAN PABLO UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55172",
+        "Nombre": "RODRIGO SCAFFIDI",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "51080",
+        "Nombre": "AUGUSTO SECCO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "51857",
+        "Nombre": "FACUNDO MEDINA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "50478",
+        "Nombre": "IGNACIO PARODI",
+        "camiseta": "45",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "48971",
+        "Nombre": "AGUSTIN SILVA",
+        "camiseta": "72",
+        "Capitan": ""
+      },
+      {
+        "carne": "51330",
+        "Nombre": "BRUNO NAHUEL GONZALEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "52512",
+        "Nombre": "AGUSTIN DA LUZ",
+        "camiseta": "69",
+        "Capitan": ""
+      },
+      {
+        "carne": "51334",
+        "Nombre": "FRANCISCO ENRIQUE TRIAY",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "47121",
+        "Nombre": "FACUNDO PORTELA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "49707",
+        "Nombre": "FACUNDO DIAZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51332",
+        "Nombre": "RENZO ROVEGNO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47121",
+        "Jug_Sale": "FACUNDO PORTELA",
+        "CarneEntra": "51069",
+        "Jug_Entra": "MATEO SARAVIA",
+        "camiseta": "14",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "49707",
+        "Jug_Sale": "FACUNDO DIAZ",
+        "CarneEntra": "51329",
+        "Jug_Entra": "MARTIN CHAVES",
+        "camiseta": "42",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "51857",
+        "Jug_Sale": "FACUNDO MEDINA",
+        "CarneEntra": "49708",
+        "Jug_Entra": "GUZMAN ROVIRA",
+        "camiseta": "20",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "51334",
+        "Jug_Sale": "FRANCISCO ENRIQUE TRIAY",
+        "CarneEntra": "47121",
+        "Jug_Entra": "FACUNDO PORTELA",
+        "camiseta": "32",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51330",
+        "Nombre": "BRUNO NAHUEL GONZALEZ",
+        "minutos": "50",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51334",
+        "Nombre": "FRANCISCO ENRIQUE TRIAY",
+        "minutos": "40",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51857",
+        "Nombre": "FACUNDO MEDINA",
+        "minutos": "20",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "51222",
+        "Nombre": "FRANCISCO JAVIER ARMAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "46845",
+        "Nombre": "BAUTISTA VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49018",
+        "Nombre": "IGNACIO GARCIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51222",
+        "Jug_Sale": "FRANCISCO JAVIER ARMAS",
+        "CarneEntra": "50842",
+        "Jug_Entra": "NICOLAS ARROSPIDE",
+        "camiseta": "6",
+        "minutos": "23"
+      },
+      {
+        "CarneSale": "46842",
+        "Jug_Sale": "JUAN MANUEL HERMIDA",
+        "CarneEntra": "46366",
+        "Jug_Entra": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "46844",
+        "Jug_Sale": "JOSE ANTONIO GONZALEZ BERRO",
+        "CarneEntra": "51736",
+        "Jug_Entra": "PEDRO HINSCH",
+        "camiseta": "32",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "46845",
+        "Jug_Sale": "BAUTISTA VINCENT",
+        "CarneEntra": "50316",
+        "Jug_Entra": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "54878",
+        "Jug_Sale": "SANTIAGO MOREIRA",
+        "CarneEntra": "51219",
+        "Jug_Entra": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49018",
+        "Jug_Sale": "IGNACIO GARCIA",
+        "CarneEntra": "51219",
+        "Jug_Entra": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "47",
+        "EnContra": "1"
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "65",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN MANUEL HERMIDA"
+      }
+    ],
+    "expulsados": []
+  }
+}

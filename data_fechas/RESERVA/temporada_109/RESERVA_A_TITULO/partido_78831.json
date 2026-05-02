@@ -1,0 +1,268 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "2",
+  "partido_id": "78831",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2022-09-03 09:00:00",
+    "Cancha": "ESCUELA NAVAL",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "78831"
+  },
+  "detalles": {
+    "nro_partido": "427",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "ESCUELA NAVAL",
+    "Fecha_Inicio": "2022-09-03 11:00:00",
+    "Fecha_fin": "2022-09-03 11:00:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42829",
+        "Nombre": "CARLOS ANDRES FERREIRA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "40720",
+        "Nombre": "RAMIRO JOSE MARTINEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "50727",
+        "Nombre": "RAFAEL MENDY",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32437",
+        "Nombre": "EMILIANO MARQUES",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46910",
+        "Nombre": "FELIPE VERDUN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "40693",
+        "Nombre": "DIEGO ADRIAN ROMERO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "43899",
+        "Nombre": "MATIAS KOHN",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "34879",
+        "Nombre": "MARTIN DIEGO RAMOS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "46942",
+        "Nombre": "IGNACIO REGUEIRO",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "45732",
+        "Nombre": "JUAN PABLO AMILIVIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52052",
+        "Nombre": "FEDERICO DUTRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52052",
+        "Jug_Sale": "FEDERICO DUTRA",
+        "CarneEntra": "37926",
+        "Jug_Entra": "FRANCO NICOLAS CORROCHANO",
+        "camiseta": "7",
+        "minutos": "51"
+      },
+      {
+        "CarneSale": "40693",
+        "Jug_Sale": "DIEGO ADRIAN ROMERO",
+        "CarneEntra": "58507",
+        "Jug_Entra": "VALENTINO MUYANO",
+        "camiseta": "27",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "46910",
+        "Jug_Sale": "FELIPE VERDUN",
+        "CarneEntra": "40695",
+        "Jug_Entra": "MARTIN SCHMIDT",
+        "camiseta": "8",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "46942",
+        "Jug_Sale": "IGNACIO REGUEIRO",
+        "CarneEntra": "51420",
+        "Jug_Entra": "LORENZO FODERE",
+        "camiseta": "12",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "40720",
+        "Jug_Sale": "RAMIRO JOSE MARTINEZ",
+        "CarneEntra": "51371",
+        "Jug_Entra": "JUAN LUCAS PIASTRI",
+        "camiseta": "4",
+        "minutos": "77"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "99",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "99",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "98",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "minutos": "75",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

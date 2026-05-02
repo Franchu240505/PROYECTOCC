@@ -1,0 +1,247 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "15",
+  "partido_id": "10947",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2006-09-13 20:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "DEPORTIVO MORON",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "10947"
+  },
+  "detalles": {
+    "nro_partido": "320",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-09-13 22:30:00",
+    "Fecha_fin": "2006-09-13 22:30:00",
+    "Locatario": "DEPORTIVO MORON",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25271",
+        "Nombre": "PABLO ANDRES RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "23743",
+        "Nombre": "FEDERICO BOIX",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23780",
+        "Nombre": "JAIME EDMUNDO FERRES",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22624",
+        "Nombre": "SEBASTIAN GUICHON",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26517",
+        "Nombre": "MARTIN ANDRES ARAUJO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "26520",
+        "Nombre": "MATIAS TECHERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24180",
+        "Nombre": "FRANCISCO JOSE ERRAZQUIN",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24830",
+        "Nombre": "GONZALO NIN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "24234",
+        "Nombre": "FEDERICO BRUM",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25363",
+        "Nombre": "GUILLERMO KASDORF",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23958",
+        "Nombre": "SEBASTIAN FEDERICO BRUZZESE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24830",
+        "Jug_Sale": "GONZALO NIN",
+        "CarneEntra": "24666",
+        "Jug_Entra": "MARTIN OSVALDO AZAMBUJA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25363",
+        "Jug_Sale": "GUILLERMO KASDORF",
+        "CarneEntra": "27882",
+        "Jug_Entra": "JUAN PABLO FERRIN",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23958",
+        "Nombre": "SEBASTIAN FEDERICO BRUZZESE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24830",
+        "Nombre": "GONZALO NIN",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23981",
+        "Jug_Sale": "NICOLAS NAYA",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

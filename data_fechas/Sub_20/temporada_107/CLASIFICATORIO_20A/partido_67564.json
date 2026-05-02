@@ -1,0 +1,281 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "5",
+  "partido_id": "67564",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2020-08-22 15:30:00",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "67564"
+  },
+  "detalles": {
+    "nro_partido": "34",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Fecha_Inicio": "2020-08-22 17:20:00",
+    "Fecha_fin": "2020-08-22 17:20:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Se expulsa al Sr. Franco Crisci y Sebastián Mera por protestas reiteradas.  "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44894",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47413",
+        "Nombre": "LUCAS MARTIN VILLARONGA",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "42816",
+        "Nombre": "ANDRES BUERO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "49792",
+        "Nombre": "JOAQUIN GOMEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42839",
+        "Nombre": "GERVASIO DE POSADAS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42812",
+        "Nombre": "AGUSTIN WELTERS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42815",
+        "Nombre": "ALFONSO JOSE MARTINELLI",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "45980",
+        "Nombre": "ZENON CAPELLI",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "47505",
+        "Nombre": "NICOLAS MARTIN DECKER",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "43471",
+        "Nombre": "GERONIMO IRULEGUY",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "43472",
+        "Nombre": "JUAN PEDRO VARGAS",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49792",
+        "Jug_Sale": "JOAQUIN GOMEZ",
+        "CarneEntra": "47515",
+        "Jug_Entra": "JUAN MARIA SEIZER",
+        "camiseta": "55",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42816",
+        "Jug_Sale": "ANDRES BUERO",
+        "CarneEntra": "49786",
+        "Jug_Entra": "JUAN IGNACIO HARDOY",
+        "camiseta": "40",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43472",
+        "Jug_Sale": "JUAN PEDRO VARGAS",
+        "CarneEntra": "43004",
+        "Jug_Entra": "LUCAS GIMENEZ",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42839",
+        "Jug_Sale": "GERVASIO DE POSADAS",
+        "CarneEntra": "47513",
+        "Jug_Entra": "MAXIMO VARGAS",
+        "camiseta": "37",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45980",
+        "Jug_Sale": "ZENON CAPELLI",
+        "CarneEntra": "45119",
+        "Jug_Entra": "MATEO BANDIRALI",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43472",
+        "Nombre": "JUAN PEDRO VARGAS",
+        "minutos": "23",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43472",
+        "Nombre": "JUAN PEDRO VARGAS",
+        "minutos": "63",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ANDRES BUERO"
+      },
+      {
+        "Nombre": "GERVASIO DE POSADAS"
+      },
+      {
+        "Nombre": "JOAQUIN GOMEZ"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47790",
+        "Nombre": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46922",
+        "Nombre": "FRANCO NICOLA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43890",
+        "Nombre": "EMILIANO ROSS",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "42911",
+        "Jug_Entra": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50316",
+        "Jug_Sale": "MANUEL IRULEGUY",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "92",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FRANCO NICOLA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

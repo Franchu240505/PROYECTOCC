@@ -1,0 +1,281 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "12",
+  "partido_id": "24229",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2010-09-19 11:00:00",
+    "Cancha": "COLEGIO PIO",
+    "Locatario": "CENTRO CRISTOBAL COLON",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "24229"
+  },
+  "detalles": {
+    "nro_partido": "822",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "COLEGIO PIO",
+    "Fecha_Inicio": "2010-09-19 12:45:00",
+    "Fecha_fin": "2010-09-19 12:45:00",
+    "Locatario": "CENTRO CRISTOBAL COLON",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26491",
+        "Nombre": "MARTIN HUMBERTO GUIGOU",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23845",
+        "Nombre": "NICOLAS FERNANDO MOIZO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32696",
+        "Nombre": "SANTIAGO JAVIER DUDOK",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24898",
+        "Nombre": "MATIAS SENTANARO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21271",
+        "Nombre": "DIEGO MARCOS QUINTERO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30479",
+        "Nombre": "HORACIO MATIAS MENDEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28443",
+        "Nombre": "VICENTE FAVIO GIUDICE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "34312",
+        "Nombre": "GERARDO ANDRES MOREIRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20532",
+        "Nombre": "DIEGO LIBER GONZALEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "27238",
+        "Nombre": "MAURICIO ACOSTA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "26463",
+        "Nombre": "JESUS LEONARDO BRUNETTO",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26463",
+        "Jug_Sale": "JESUS LEONARDO BRUNETTO",
+        "CarneEntra": "19945",
+        "Jug_Entra": "MARCELO CID DE LA PAZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27238",
+        "Jug_Sale": "MAURICIO ACOSTA",
+        "CarneEntra": "28196",
+        "Jug_Entra": "WALTER GUILLERMO RIVERO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28443",
+        "Jug_Sale": "VICENTE FAVIO GIUDICE",
+        "CarneEntra": "31424",
+        "Jug_Entra": "DIEGO ALBERTO LOPEZ",
+        "camiseta": "71",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20532",
+        "Jug_Sale": "DIEGO LIBER GONZALEZ",
+        "CarneEntra": "28478",
+        "Jug_Entra": "MATIAS LOVESIO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21271",
+        "Jug_Sale": "DIEGO MARCOS QUINTERO",
+        "CarneEntra": "19073",
+        "Jug_Entra": "MARTIN DEFFES",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26491",
+        "Nombre": "MARTIN HUMBERTO GUIGOU",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS SENTANARO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

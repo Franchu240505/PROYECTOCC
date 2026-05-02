@@ -1,0 +1,288 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "1",
+  "partido_id": "38371",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2014-04-27 11:00:00",
+    "Cancha": "COLEGIO PIO",
+    "Locatario": "CENTRO CRISTOBAL COLON",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "38371"
+  },
+  "detalles": {
+    "nro_partido": "15",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "COLEGIO PIO",
+    "Fecha_Inicio": "2014-04-27 12:49:00",
+    "Fecha_fin": "2014-04-27 12:49:00",
+    "Locatario": "CENTRO CRISTOBAL COLON",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29107",
+        "Nombre": "FABRIZIO DANIEL BORSANI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "31583",
+        "Nombre": "ADRIAN MAYOR",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "24898",
+        "Nombre": "MATIAS SENTANARO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26491",
+        "Nombre": "MARTIN HUMBERTO GUIGOU",
+        "camiseta": "24",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30071",
+        "Nombre": "SANTIAGO SCATTONE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30068",
+        "Nombre": "MAURIZIO ADRIAN BORSANI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28478",
+        "Nombre": "MATIAS LOVESIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "36351",
+        "Nombre": "DANIEL ALEJANDRO TUCUNA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "28196",
+        "Nombre": "WALTER GUILLERMO RIVERO",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "31424",
+        "Nombre": "DIEGO ALBERTO LOPEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "32325",
+        "Nombre": "DIEGO NICOLAS GUIGOU",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30068",
+        "Jug_Sale": "MAURIZIO ADRIAN BORSANI",
+        "CarneEntra": "27238",
+        "Jug_Entra": "MAURICIO ACOSTA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32325",
+        "Jug_Sale": "DIEGO NICOLAS GUIGOU",
+        "CarneEntra": "40038",
+        "Jug_Entra": "EMILIANO DARIO WUNSCH",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30071",
+        "Jug_Sale": "SANTIAGO SCATTONE",
+        "CarneEntra": "32962",
+        "Jug_Entra": "ANDRES MARTIN PAYSSE",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36351",
+        "Jug_Sale": "DANIEL ALEJANDRO TUCUNA",
+        "CarneEntra": "31423",
+        "Jug_Entra": "GERMAN RODRIGUEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31583",
+        "Jug_Sale": "ADRIAN MAYOR",
+        "CarneEntra": "31521",
+        "Jug_Entra": "MATEO RODRÌGUEZ",
+        "camiseta": "28",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28478",
+        "Nombre": "MATIAS LOVESIO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36351",
+        "Nombre": "DANIEL ALEJANDRO TUCUNA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36351",
+        "Nombre": "DANIEL ALEJANDRO TUCUNA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "45",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "22099",
+        "Jug_Entra": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "81",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. Y DES",
+  "fecha": "6",
+  "partido_id": "25682",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2010-11-26 21:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "25682"
+  },
+  "detalles": {
+    "nro_partido": "1484",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. Y DES",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-11-26 23:10:00",
+    "Fecha_fin": "2010-11-26 23:10:00",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25562",
+        "Nombre": "MARTIN JESUS BOLLA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "17505",
+        "Nombre": "JUAN PABLO PIGNATARO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15321",
+        "Nombre": "SANTIAGO JOSE CABALLERO",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20389",
+        "Nombre": "ANDRES ALEJANDRO CLARA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24315",
+        "Nombre": "GABRIEL REBELLATO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "27001",
+        "Nombre": "RODRIGO GERMAN GARCIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "25620",
+        "Nombre": "PAOLO PINOTTI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "15747",
+        "Nombre": "JORGE PABLO DOMINGUEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "17005",
+        "Nombre": "RAFAEL STARICCO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "29772",
+        "Nombre": "ESTEBAN EDUARDO GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "27656",
+        "Nombre": "NICOLAS ALEJANDRO MEYER",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24315",
+        "Jug_Sale": "GABRIEL REBELLATO",
+        "CarneEntra": "18605",
+        "Jug_Entra": "PABLO ANDRES BANACORE",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27656",
+        "Jug_Sale": "NICOLAS ALEJANDRO MEYER",
+        "CarneEntra": "28050",
+        "Jug_Entra": "GONZALO SEBASTIAN MACIAS",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27001",
+        "Jug_Sale": "RODRIGO GERMAN GARCIA",
+        "CarneEntra": "24653",
+        "Jug_Entra": "DIEGO NICOLAS BANACORE",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17005",
+        "Jug_Sale": "RAFAEL STARICCO",
+        "CarneEntra": "28031",
+        "Jug_Entra": "FEDERICO MAKOWSKI",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

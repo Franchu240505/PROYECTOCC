@@ -1,0 +1,265 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "3",
+  "partido_id": "36173",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2013-08-11 10:00:00",
+    "Cancha": "SAN ISIDRO LOMAS",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "36173"
+  },
+  "detalles": {
+    "nro_partido": "170",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "SAN ISIDRO LOMAS",
+    "Fecha_Inicio": "2013-08-11 12:00:00",
+    "Fecha_fin": "2013-08-11 12:00:00",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "32644",
+        "Nombre": "JOSE IGNACIO STRATTA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "33102",
+        "Nombre": "NICOLAS EMILIO LASSERRA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "33775",
+        "Nombre": "BRUNO FRANCO PASTORINO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17747",
+        "Nombre": "SEBASTIAN CHRISTIAN SEGREDO",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33056",
+        "Nombre": "PABLO PANTIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33057",
+        "Nombre": "RUBEN LUIS BALERON",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "30934",
+        "Nombre": "NICOLAS MAXIMILIANO HERRERA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "33101",
+        "Nombre": "LEONARDO SEBASTIAN VIDALIN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "38777",
+        "Nombre": "LADARIO MARCELO DA ROSA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23624",
+        "Nombre": "GABRIEL HUGO BEARES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "15400",
+        "Nombre": "MAURO ENRIQUE GONZALEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23624",
+        "Jug_Sale": "GABRIEL HUGO BEARES",
+        "CarneEntra": "32225",
+        "Jug_Entra": "IGNACIO CHIAZZO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33056",
+        "Jug_Sale": "PABLO PANTIN",
+        "CarneEntra": "26075",
+        "Jug_Entra": "GERMAN ALEXIS DA SILVA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30934",
+        "Jug_Sale": "NICOLAS MAXIMILIANO HERRERA",
+        "CarneEntra": "38776",
+        "Jug_Entra": "RODRIGO GERMAN VARELA",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33057",
+        "Nombre": "RUBEN LUIS BALERON",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "26433",
+        "Jug_Entra": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "38015",
+        "Jug_Entra": "ALFONSO BARRAGAN",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

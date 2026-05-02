@@ -1,0 +1,306 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "COPA DE PLATA",
+  "fecha": "6",
+  "partido_id": "69881",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2020-11-19 22:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "GV": "2",
+    "ID": "69881"
+  },
+  "detalles": {
+    "nro_partido": "202",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "COPA DE PLATA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-11-19 00:00:00",
+    "Fecha_fin": "2020-11-19 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "17323",
+        "Nombre": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17323",
+        "Jug_Sale": "PAUL NICHOLAS ELLIS",
+        "CarneEntra": "37171",
+        "Jug_Entra": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "42070",
+        "Jug_Entra": "FRANCISCO GUADALUPE",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "43111",
+        "Nombre": "JULIAN LEPRA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "33252",
+        "Nombre": "GASTON SANCHEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "43526",
+        "Nombre": "IGNACIO GABRIEL REYES",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39128",
+        "Nombre": "FEDERICO FURQUE",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "41365",
+        "Nombre": "FRANCO INVERNIZZI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "39897",
+        "Nombre": "GASTON ANDRES SAMANDU",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "35829",
+        "Nombre": "FEDERICO MARTIN LAITANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "38967",
+        "Nombre": "EMILIANO DAMIAN BEIROA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45134",
+        "Nombre": "FEDERICO MARTIN CABRERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44612",
+        "Nombre": "FABRICIO MARMOL",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "43747",
+        "Nombre": "FACUNDO BALLESTA",
+        "camiseta": "0",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39128",
+        "Jug_Sale": "FEDERICO FURQUE",
+        "CarneEntra": "39222",
+        "Jug_Entra": "BRUNO CABRERA",
+        "camiseta": "71",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39897",
+        "Jug_Sale": "GASTON ANDRES SAMANDU",
+        "CarneEntra": "34448",
+        "Jug_Entra": "CHRISTIAN GABRIEL BELLINI",
+        "camiseta": "44",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44612",
+        "Jug_Sale": "FABRICIO MARMOL",
+        "CarneEntra": "42736",
+        "Jug_Entra": "SANTIAGO SOCA",
+        "camiseta": "53",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33252",
+        "Jug_Sale": "GASTON SANCHEZ",
+        "CarneEntra": "52411",
+        "Jug_Entra": "CHRISTIAN NICOLAS DONALEY",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39222",
+        "Jug_Sale": "BRUNO CABRERA",
+        "CarneEntra": "43752",
+        "Jug_Entra": "SANTIAGO GUTUCHE",
+        "camiseta": "38",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35829",
+        "Jug_Sale": "FEDERICO MARTIN LAITANO",
+        "CarneEntra": "43112",
+        "Jug_Entra": "MATHIAS CABRERA",
+        "camiseta": "50",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43526",
+        "Jug_Sale": "IGNACIO GABRIEL REYES",
+        "CarneEntra": "43123",
+        "Jug_Entra": "FRANCISCO JAVIER LEZAMA",
+        "camiseta": "80",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39222",
+        "Nombre": "BRUNO CABRERA",
+        "minutos": "69",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42736",
+        "Nombre": "SANTIAGO SOCA",
+        "minutos": "85",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

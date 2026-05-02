@@ -1,0 +1,270 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. Y DES",
+  "fecha": "7",
+  "partido_id": "25773",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2010-12-05 10:05:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "RANGERS",
+    "GV": "2",
+    "ID": "25773"
+  },
+  "detalles": {
+    "nro_partido": "1557",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. Y DES",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-12-05 11:49:00",
+    "Fecha_fin": "2010-12-05 11:49:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "RANGERS",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "33",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FACUNDO MARQUEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "33323",
+        "Nombre": "RICARDO NICOLAS FACAL",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18823",
+        "Nombre": "SANTIAGO ADOLFO DIAZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20386",
+        "Nombre": "MATIAS BELLO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "29589",
+        "Nombre": "FLAVIO JUNIOR PRICOLI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22559",
+        "Nombre": "MARTIN RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18229",
+        "Nombre": "GERMAN ANDRES CRAPUCHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22730",
+        "Nombre": "MAURICIO DANIEL FLOCKEN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19732",
+        "Nombre": "HECTOR ALBURQUERQUE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33861",
+        "Nombre": "RODRIGO ACOSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21494",
+        "Nombre": "PABLO DANIEL LAMELA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "34481",
+        "Nombre": "CESAR NICOLAS SOSA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22730",
+        "Jug_Sale": "MAURICIO DANIEL FLOCKEN",
+        "CarneEntra": "19015",
+        "Jug_Entra": "PABLO ANDRES ALDAYA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22559",
+        "Jug_Sale": "MARTIN RODRIGUEZ",
+        "CarneEntra": "32734",
+        "Jug_Entra": "CHRISTIAN ADAN ARRIOLA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34481",
+        "Jug_Sale": "CESAR NICOLAS SOSA",
+        "CarneEntra": "28654",
+        "Jug_Entra": "FEDERICO ISLAS",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21494",
+        "Jug_Sale": "PABLO DANIEL LAMELA",
+        "CarneEntra": "18847",
+        "Jug_Entra": "SEBASTIAN ALEJANDRO GARBORA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18823",
+        "Jug_Sale": "SANTIAGO ADOLFO DIAZ",
+        "CarneEntra": "24828",
+        "Jug_Entra": "FABIAN SOSA",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21494",
+        "Nombre": "PABLO DANIEL LAMELA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22559",
+        "Nombre": "MARTIN RODRIGUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

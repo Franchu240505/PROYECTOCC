@@ -1,0 +1,260 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "92216",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2025-04-05 13:30:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "92216"
+  },
+  "detalles": {
+    "nro_partido": "13",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2025-04-05 17:10:00",
+    "Fecha_fin": "2025-04-05 17:10:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "56171",
+        "Nombre": "MARIANO DANIEL OTTONELLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "54596",
+        "Nombre": "HERNAN FERNANDEZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "52628",
+        "Nombre": "JOAQUIN NUÑEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52444",
+        "Nombre": "SEBASTIAN CARBAJAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "52634",
+        "Nombre": "JUAN IGNACIO QUINTANA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "58654",
+        "Nombre": "MATIAS NICOLAS BARRIOS",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "54831",
+        "Nombre": "JOAQUÌN GOLDARACENA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "52625",
+        "Nombre": "MATEO GONZALEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "52640",
+        "Nombre": "VALENTIN COLOMINAS",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "52413",
+        "Nombre": "SANTIAGO MATEU",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52633",
+        "Nombre": "BENICIO BERTIN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "58654",
+        "Jug_Sale": "MATIAS NICOLAS BARRIOS",
+        "CarneEntra": "52632",
+        "Jug_Entra": "AGUSTIN FIRPO",
+        "camiseta": "10",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "52640",
+        "Jug_Sale": "VALENTIN COLOMINAS",
+        "CarneEntra": "52629",
+        "Jug_Entra": "SEBASTIAN PIRRI",
+        "camiseta": "25",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "52633",
+        "Jug_Sale": "BENICIO BERTIN",
+        "CarneEntra": "56175",
+        "Jug_Entra": "FRANCISCO PASSEGGI",
+        "camiseta": "13",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "52444",
+        "Jug_Sale": "SEBASTIAN CARBAJAL",
+        "CarneEntra": "60339",
+        "Jug_Entra": "MATEO LACO",
+        "camiseta": "2",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "52634",
+        "Jug_Sale": "JUAN IGNACIO QUINTANA",
+        "CarneEntra": "54594",
+        "Jug_Entra": "JUAN DIEGO ZORRILLA DE SAN M",
+        "camiseta": "6",
+        "minutos": "84"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "56856",
+        "Nombre": "JOAQUIN FLEURQUIN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "56863",
+        "Nombre": "JUAN PEDRO TORRES",
+        "camiseta": "54",
+        "Capitan": ""
+      },
+      {
+        "carne": "52622",
+        "Nombre": "NICOLAS CLEMENTE",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "52607",
+        "Nombre": "GUZMAN ARECHAVALETA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "56317",
+        "Nombre": "PABLO EZEQUIEL BARRETO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "55609",
+        "Nombre": "THEO CORTABARRIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "55216",
+        "Nombre": "GASPAR HUGHES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "52688",
+        "Nombre": "FRANCO RAUL CORREA",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56317",
+        "Jug_Sale": "PABLO EZEQUIEL BARRETO",
+        "CarneEntra": "64835",
+        "Jug_Entra": "FACUNDO MARQUEZ",
+        "camiseta": "23",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "55216",
+        "Jug_Sale": "GASPAR HUGHES",
+        "CarneEntra": "55214",
+        "Jug_Entra": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "55609",
+        "Jug_Sale": "THEO CORTABARRIA",
+        "CarneEntra": "64683",
+        "Jug_Entra": "ALBERTO FELIPE ROSSO",
+        "camiseta": "62",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55609",
+        "Nombre": "THEO CORTABARRIA",
+        "minutos": "19",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

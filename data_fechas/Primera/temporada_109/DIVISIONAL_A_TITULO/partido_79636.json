@@ -1,0 +1,276 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "5",
+  "partido_id": "79636",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2022-10-02 11:15:00",
+    "Cancha": "CAM. DEP. ASOC. HEBRAICA Y MAC",
+    "Locatario": "HEBRAICA UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "79636"
+  },
+  "detalles": {
+    "nro_partido": "1037",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "CAM. DEP. ASOC. HEBRAICA Y MAC",
+    "Fecha_Inicio": "2022-10-02 13:10:00",
+    "Fecha_fin": "2022-10-02 13:10:00",
+    "Locatario": "HEBRAICA UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35658",
+        "Nombre": "JOAQUIN ZEINAL",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37385",
+        "Nombre": "FEDERICO BRENER",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "29775",
+        "Nombre": "DIEGO MARTINEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "39124",
+        "Nombre": "DARIO SZTERMAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35085",
+        "Nombre": "IONATAN ISZAKOVITS",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "44310",
+        "Nombre": "LUCAS ARON NAHMIAS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "35104",
+        "Nombre": "MARTIN OPPENHEIMER",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28319",
+        "Nombre": "MIKAEL LIJTENSTEIN",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30179",
+        "Nombre": "ALEJANDRO JAVIER DULCINI",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "35092",
+        "Nombre": "NICOLAS POZIOMEK",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39122",
+        "Nombre": "MARTIN FRIEDMANN",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39122",
+        "Jug_Sale": "MARTIN FRIEDMANN",
+        "CarneEntra": "39120",
+        "Jug_Entra": "NURIEL LEWIN",
+        "camiseta": "31",
+        "minutos": "30"
+      },
+      {
+        "CarneSale": "44310",
+        "Jug_Sale": "LUCAS ARON NAHMIAS",
+        "CarneEntra": "30100",
+        "Jug_Entra": "MATHIAS ALEJANDRO FRUTOS",
+        "camiseta": "21",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "35085",
+        "Jug_Sale": "IONATAN ISZAKOVITS",
+        "CarneEntra": "23924",
+        "Jug_Entra": "MARTIN SCHINDLER",
+        "camiseta": "5",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "30179",
+        "Jug_Sale": "ALEJANDRO JAVIER DULCINI",
+        "CarneEntra": "23925",
+        "Jug_Entra": "KEVIN LUBINSKI",
+        "camiseta": "37",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "35092",
+        "Jug_Sale": "NICOLAS POZIOMEK",
+        "CarneEntra": "39852",
+        "Jug_Entra": "MATHIAS EZEQUIEL MARTINEZ",
+        "camiseta": "48",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35092",
+        "Nombre": "NICOLAS POZIOMEK",
+        "minutos": "11",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "99",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "86"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

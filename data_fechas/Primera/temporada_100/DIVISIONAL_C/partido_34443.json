@@ -1,0 +1,275 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "5",
+  "partido_id": "34443",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2013-05-19 10:00:00",
+    "Cancha": "CARRASCO POLO",
+    "Locatario": "CARRASCO POLO CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "34443"
+  },
+  "detalles": {
+    "nro_partido": "318",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "CARRASCO POLO",
+    "Fecha_Inicio": "2013-05-19 11:48:00",
+    "Fecha_fin": "2013-05-19 11:48:00",
+    "Locatario": "CARRASCO POLO CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "El juez expulso al jugador Nº24 de Old Christian por juego brusco, pero en el formulario no aparece ningun jugador con dicho número de camiseta."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "11943",
+        "Nombre": "FEDERICO JAVIER WILLIAMS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26387",
+        "Nombre": "BERNARDO ALARCON",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "14973",
+        "Nombre": "MARTIN LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "29697",
+        "Nombre": "DIEGO LACURCIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20839",
+        "Nombre": "GABRIEL BUSCHIAZZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24978",
+        "Nombre": "ALEJANDRO BRUSONI",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23526",
+        "Nombre": "WALTER ANDRES JISDONIAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "14905",
+        "Nombre": "CLAUDIO JOSE GONZALEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "31564",
+        "Nombre": "DIEGO MARTIN GONZALEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26392",
+        "Nombre": "BRUNO PABLO BRIOZZO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "19888",
+        "Nombre": "MATIAS DANIEL BRIOZZO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23526",
+        "Jug_Sale": "WALTER ANDRES JISDONIAN",
+        "CarneEntra": "25200",
+        "Jug_Entra": "SANTIAGO TORRES",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14905",
+        "Jug_Sale": "CLAUDIO JOSE GONZALEZ",
+        "CarneEntra": "18578",
+        "Jug_Entra": "MARTIN SEBASTIAN VIDAL",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19888",
+        "Jug_Sale": "MATIAS DANIEL BRIOZZO",
+        "CarneEntra": "38767",
+        "Jug_Entra": "PAUL MARCEL BERRIEL",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "BERNARDO ALARCON",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "DIEGO MARTIN GONZALEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "77",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26639",
+        "Jug_Sale": "ANDRES TOMAS ALVAREZ",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "81",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38867",
+        "Jug_Sale": "MATEO PALLARES",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIV.\"C\" CAMP.y ASC.",
+  "fecha": "9",
+  "partido_id": "33511",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2012-11-03 17:00:00",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Locatario": "COLEGIO Y LICEO INGLES",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "33511"
+  },
+  "detalles": {
+    "nro_partido": "397",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" CAMP.y ASC.",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Fecha_Inicio": "2012-11-03 19:00:00",
+    "Fecha_fin": "2012-11-03 19:00:00",
+    "Locatario": "COLEGIO Y LICEO INGLES",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35012",
+        "Nombre": "FELIPE BRUSCO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37315",
+        "Nombre": "MATEO QUEIROLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35784",
+        "Nombre": "MARTIN HECTOR BAZZANO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "35437",
+        "Nombre": "GASTON DE BAEREMAECKER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "37576",
+        "Nombre": "AGUSTIN ROGNONI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "30192",
+        "Nombre": "JUAN IGNACIO SCHMIDT",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "30034",
+        "Nombre": "FEDERICO SANZONE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "31409",
+        "Nombre": "MARTIN BRUSCO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "30885",
+        "Nombre": "AGUSTIN IGLESIAS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30238",
+        "Nombre": "SANTIAGO FERRARI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "30835",
+        "Nombre": "RODRIGO LUIS PASTOR",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30835",
+        "Jug_Sale": "RODRIGO LUIS PASTOR",
+        "CarneEntra": "35774",
+        "Jug_Entra": "FRANCISCOA RENZO PASTOR",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30238",
+        "Jug_Sale": "SANTIAGO FERRARI",
+        "CarneEntra": "36144",
+        "Jug_Entra": "MAURICIO SPERANZA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30192",
+        "Jug_Sale": "JUAN IGNACIO SCHMIDT",
+        "CarneEntra": "30770",
+        "Jug_Entra": "GUILLERMO LUIS GALAIN",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37315",
+        "Jug_Sale": "MATEO QUEIROLO",
+        "CarneEntra": "30834",
+        "Jug_Entra": "FACUNDO LEZAMA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37576",
+        "Jug_Sale": "AGUSTIN ROGNONI",
+        "CarneEntra": "36390",
+        "Jug_Entra": "FELIPE BESOZZI",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "32041",
+        "Nombre": "ALEJANDRO UBILLA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "84",
+        "Capitan": ""
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "38414",
+        "Nombre": "ALEJO APARICIO DURAN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32041",
+        "Jug_Sale": "ALEJANDRO UBILLA",
+        "CarneEntra": "33874",
+        "Jug_Entra": "RAFAEL DABEZIES",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32278",
+        "Jug_Sale": "JAVIER LUSSICH",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "44",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33881",
+        "Jug_Sale": "JUAN URIA",
+        "CarneEntra": "30216",
+        "Jug_Entra": "JOAQUIN MARQUES",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

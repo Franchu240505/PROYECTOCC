@@ -1,0 +1,53 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "10",
+  "partido_id": "73569",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2021-10-23 16:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "ELBIO FERNANDEZ",
+    "GV": "0",
+    "ID": "73569"
+  },
+  "detalles": {
+    "nro_partido": "76",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-10-23 16:00:00",
+    "Fecha_fin": "2021-10-23 16:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "ELBIO FERNANDEZ",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "1",
+    "observaciones": " Gana Old Christians por W.O. ausente."
+  },
+  "locatario": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

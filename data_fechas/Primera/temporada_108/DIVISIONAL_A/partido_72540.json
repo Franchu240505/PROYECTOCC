@@ -1,0 +1,233 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "72540",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2021-09-26 09:00:00",
+    "Cancha": "COM. DEP. CLUB TROUVILLE",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "72540"
+  },
+  "detalles": {
+    "nro_partido": "95",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COM. DEP. CLUB TROUVILLE",
+    "Fecha_Inicio": "2021-09-26 10:53:00",
+    "Fecha_fin": "2021-09-26 10:53:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51129",
+        "Nombre": "DYOHAN JOEL CABRERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42913",
+        "Nombre": "MARTIN MASLLORENS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "40521",
+        "Nombre": "CHRISTIAN EDUARDO FERRET",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24919",
+        "Nombre": "GUILLERMO EMILIO GARELLA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "28307",
+        "Nombre": "ALEJANDRO DA CUNHA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "35011",
+        "Nombre": "FEDERICO MANUEL ALFARO",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45341",
+        "Nombre": "JERONIMO LIMA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "36051",
+        "Nombre": "GONZALO PEREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42381",
+        "Nombre": "CRISTIAN JOEL VIERA",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "44968",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "33018",
+        "Nombre": "ALEJANDRO ANDRES VIVAS",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42381",
+        "Jug_Sale": "CRISTIAN JOEL VIERA",
+        "CarneEntra": "33218",
+        "Jug_Entra": "FACUNDO MARQUES",
+        "camiseta": "5",
+        "minutos": "41"
+      },
+      {
+        "CarneSale": "45341",
+        "Jug_Sale": "JERONIMO LIMA",
+        "CarneEntra": "31284",
+        "Jug_Entra": "FELIPE MARIA CALZA",
+        "camiseta": "14",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "33018",
+        "Jug_Sale": "ALEJANDRO ANDRES VIVAS",
+        "CarneEntra": "54305",
+        "Jug_Entra": "SANTIAGO PRUNELL",
+        "camiseta": "20",
+        "minutos": "77"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "90"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FRANCO MASCIA"
+      }
+    ],
+    "expulsados": []
+  }
+}

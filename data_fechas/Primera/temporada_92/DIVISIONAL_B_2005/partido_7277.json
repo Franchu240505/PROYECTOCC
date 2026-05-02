@@ -1,0 +1,269 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "8",
+  "partido_id": "7277",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2005-08-14 21:00:00",
+    "Cancha": "PARQUE ELLIS (SALESIANOS)",
+    "Locatario": "SALESIANOS DE LAS PIEDRAS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "7277"
+  },
+  "detalles": {
+    "nro_partido": "464",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "PARQUE ELLIS (SALESIANOS)",
+    "Fecha_Inicio": "2005-08-14 23:00:00",
+    "Fecha_fin": "2005-08-14 23:00:00",
+    "Locatario": "SALESIANOS DE LAS PIEDRAS",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25910",
+        "Nombre": "MAXIMILIANO VAZQUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18105",
+        "Nombre": "MARCELO ARIEL FRANCO",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22387",
+        "Nombre": "DANILO MARTIN FREGOSSI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "23644",
+        "Nombre": "MIGUEL ANTONIO MARTINEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18446",
+        "Nombre": "CARLOS ALBERTO MUSSINI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "16808",
+        "Nombre": "RAUL CESAR VARELA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18953",
+        "Nombre": "AUGUSTO MARCELO AVERO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21677",
+        "Nombre": "ANDRES DANIEL SPARANO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "18111",
+        "Nombre": "ANDRES HUGALDE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17114",
+        "Nombre": "FERNANDO DANIEL GAIERO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18960",
+        "Nombre": "JOAQUIN TOSCANINI",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23644",
+        "Jug_Sale": "MIGUEL ANTONIO MARTINEZ",
+        "CarneEntra": "16808",
+        "Jug_Entra": "RAUL CESAR VARELA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16808",
+        "Jug_Sale": "RAUL CESAR VARELA",
+        "CarneEntra": "21007",
+        "Jug_Entra": "ANDRES GATTI",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16808",
+        "Jug_Sale": "RAUL CESAR VARELA",
+        "CarneEntra": "17819",
+        "Jug_Entra": "CARLOS ALFONSO VIOTTI",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17114",
+        "Jug_Sale": "FERNANDO DANIEL GAIERO",
+        "CarneEntra": "13567",
+        "Jug_Entra": "RAMIRO JUAN LEMOS",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18953",
+        "Nombre": "AUGUSTO MARCELO AVERO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "CARLOS ALBERTO MUSSINI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "14059",
+        "Jug_Entra": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "16597",
+        "Jug_Entra": "JUAN IGNACIO RACHETTI",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

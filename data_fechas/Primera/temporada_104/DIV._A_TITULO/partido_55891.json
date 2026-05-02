@@ -1,0 +1,267 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "55891",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2017-10-22 11:15:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "55891"
+  },
+  "detalles": {
+    "nro_partido": "1063",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"A\" TITULO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2017-10-22 13:10:00",
+    "Fecha_fin": "2017-10-22 13:10:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "30832",
+        "Nombre": "IGNACIO ODRIOZOLA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "31053",
+        "Nombre": "MARTIN NICOLAS BINCE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23904",
+        "Nombre": "GASTON ANDRES SUAREZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "34110",
+        "Nombre": "RODRIGO CARSIN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37081",
+        "Nombre": "SANTIAGO LAGO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23869",
+        "Nombre": "SANTIAGO ESTEVEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "34528",
+        "Nombre": "JOAQUIN ANDRES AMOEDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "34818",
+        "Nombre": "JUAN MANUEL FRANZOSI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "38349",
+        "Nombre": "JUAN PABLO ECHEVERRIARZA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "25286",
+        "Nombre": "MATIAS SOSA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37081",
+        "Jug_Sale": "SANTIAGO LAGO",
+        "CarneEntra": "30998",
+        "Jug_Entra": "NICOLAS OYENARD",
+        "camiseta": "14",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "34818",
+        "Jug_Sale": "JUAN MANUEL FRANZOSI",
+        "CarneEntra": "23905",
+        "Jug_Entra": "IGNACIO RAFAEL D AVILA",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "25286",
+        "Jug_Sale": "MATIAS SOSA",
+        "CarneEntra": "30969",
+        "Jug_Entra": "PABLO ODRIOZOLA",
+        "camiseta": "18",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "15",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "16336",
+        "Jug_Entra": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "23",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "9",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "minutos": "90",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

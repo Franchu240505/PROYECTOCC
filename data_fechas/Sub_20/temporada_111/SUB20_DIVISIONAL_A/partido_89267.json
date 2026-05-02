@@ -1,0 +1,277 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "10",
+  "partido_id": "89267",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2024-09-07 13:30:00",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Locatario": "E.L.F.",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "89267"
+  },
+  "detalles": {
+    "nro_partido": "79",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Fecha_Inicio": "2024-09-07 15:45:00",
+    "Fecha_fin": "2024-09-07 15:45:00",
+    "Locatario": "E.L.F.",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "Expulsado parcial de E.L.F."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "56750",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48958",
+        "Nombre": "MARCOS TUZMAN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "57205",
+        "Nombre": "DIAGO COSTA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "56280",
+        "Nombre": "SEBASTIAN MACHIN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "54929",
+        "Nombre": "MARTIN TALMON",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "54658",
+        "Nombre": "JUAN MANUEL DUPUY",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "55866",
+        "Nombre": "FEDERICO BUHL",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "62703",
+        "Nombre": "MATIAS AGUSTIN RIPOLL",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "59826",
+        "Nombre": "ALFONSO BADANO",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "59828",
+        "Nombre": "IGNACIO RAMO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "56279",
+        "Nombre": "DIEGO FERNANDO BALDASSARI",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56279",
+        "Jug_Sale": "DIEGO FERNANDO BALDASSARI",
+        "CarneEntra": "55104",
+        "Jug_Entra": "SEBASTIAN CASTRO",
+        "camiseta": "13",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "54929",
+        "Jug_Sale": "MARTIN TALMON",
+        "CarneEntra": "56266",
+        "Jug_Entra": "JUAN FRANCISCO CASTELLANOS",
+        "camiseta": "2",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "48958",
+        "Nombre": "MARCOS TUZMAN",
+        "minutos": "73",
+        "EnContra": "0"
+      },
+      {
+        "carne": "59826",
+        "Nombre": "ALFONSO BADANO",
+        "minutos": "35",
+        "EnContra": "0"
+      },
+      {
+        "carne": "59826",
+        "Nombre": "ALFONSO BADANO",
+        "minutos": "63",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DIAGO COSTA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52623",
+        "Nombre": "ALEJO PARODI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "54053",
+        "Jug_Entra": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "52623",
+        "Jug_Sale": "ALEJO PARODI",
+        "CarneEntra": "55214",
+        "Jug_Entra": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "55216",
+        "Jug_Entra": "GASPAR HUGHES",
+        "camiseta": "33",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "minutos": "96",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "37",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "60",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

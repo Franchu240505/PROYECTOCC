@@ -1,0 +1,308 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "7",
+  "partido_id": "81589",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2023-06-03 15:30:00",
+    "Cancha": "SANTA RITA",
+    "Locatario": "SAN AGUSTIN",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "5",
+    "ID": "81589"
+  },
+  "detalles": {
+    "nro_partido": "49",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "SANTA RITA",
+    "Fecha_Inicio": "2023-06-03 17:15:00",
+    "Fecha_fin": "2023-06-03 17:15:00",
+    "Locatario": "SAN AGUSTIN",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "58158",
+        "Nombre": "FELIPE PECHIAR",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "54182",
+        "Nombre": "SANTIAGO MARTIN GATTI",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "48999",
+        "Nombre": "FEDERICO CHOCHO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "51339",
+        "Nombre": "FACUNDO VACZY",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "51343",
+        "Nombre": "SANTIAGO NICOLAS APOLARO",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "59151",
+        "Nombre": "DARIO SEBASTIAN LEAL",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "48900",
+        "Nombre": "AGUSTIN DECIA",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "58038",
+        "Nombre": "MATIAS PARODI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "48903",
+        "Nombre": "FEDERICO BICA",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "54167",
+        "Nombre": "JOAQUIN DECIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "51336",
+        "Nombre": "SEBASTIAN ROCHA",
+        "camiseta": "33",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48903",
+        "Jug_Sale": "FEDERICO BICA",
+        "CarneEntra": "58352",
+        "Jug_Entra": "FEDERICO LOPEZ",
+        "camiseta": "90",
+        "minutos": "32"
+      },
+      {
+        "CarneSale": "59151",
+        "Jug_Sale": "DARIO SEBASTIAN LEAL",
+        "CarneEntra": "59509",
+        "Jug_Entra": "MATIAS URTARAN",
+        "camiseta": "77",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "58038",
+        "Jug_Sale": "MATIAS PARODI",
+        "CarneEntra": "53758",
+        "Jug_Entra": "MATEO CARDOZO",
+        "camiseta": "34",
+        "minutos": "21"
+      },
+      {
+        "CarneSale": "51343",
+        "Jug_Sale": "SANTIAGO NICOLAS APOLARO",
+        "CarneEntra": "57209",
+        "Jug_Entra": "EMIL SILVA",
+        "camiseta": "24",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "54182",
+        "Jug_Sale": "SANTIAGO MARTIN GATTI",
+        "CarneEntra": "55267",
+        "Jug_Entra": "SANTIAGO SAPRIZA",
+        "camiseta": "99",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "51339",
+        "Jug_Sale": "FACUNDO VACZY",
+        "CarneEntra": "54128",
+        "Jug_Entra": "FELIPE CABRAL",
+        "camiseta": "47",
+        "minutos": "83"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "76",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "59283",
+        "Nombre": "MANUEL MOREIRA",
+        "camiseta": "92",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56908",
+        "Jug_Sale": "GUILLERMO HOUNIE",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "52820",
+        "Jug_Sale": "SEBASTIAN CLEMENTE",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "59281",
+        "Jug_Entra": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "52331",
+        "Jug_Entra": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "59283",
+        "Jug_Sale": "MANUEL MOREIRA",
+        "CarneEntra": "52605",
+        "Jug_Entra": "FELIPE ARECHAVALETA",
+        "camiseta": "21",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "minutos": "80",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "17",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "23",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "55",
+        "EnContra": "1"
+      },
+      {
+        "carne": "59283",
+        "Nombre": "MANUEL MOREIRA",
+        "minutos": "47",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

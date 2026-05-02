@@ -1,0 +1,280 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" TIT Y ASC",
+  "fecha": "5",
+  "partido_id": "22033",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2009-12-17 22:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "LA 12 UNIVERSITARIA",
+    "GV": "1",
+    "ID": "22033"
+  },
+  "detalles": {
+    "nro_partido": "1369",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" TIT Y ASC",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-12-17 23:58:00",
+    "Fecha_fin": "2009-12-17 23:58:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "LA 12 UNIVERSITARIA",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "19554",
+        "Nombre": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "11987",
+        "Jug_Sale": "JUAN MANUEL ARROSPIDE",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19554",
+        "Jug_Sale": "EZEQUIEL ALEJANDRO GOMEZ",
+        "CarneEntra": "18307",
+        "Jug_Entra": "FACUNDO MARIA PALADINO",
+        "camiseta": "71",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "31912",
+        "Nombre": "NELSON FERNANDO COSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21208",
+        "Nombre": "ARTURO KEUSHKERIAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "13587",
+        "Nombre": "CARLOS ANDRES TRONCOSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "17557",
+        "Nombre": "IGNACIO CALVELO",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23104",
+        "Nombre": "SEBASTIAN SANGENIS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "17568",
+        "Nombre": "GONZALO PAMOUKAGHLIAN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26224",
+        "Nombre": "FEDERICO MARTIN MARROCHE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "30374",
+        "Nombre": "SANTIAGO ERNESTO ROMERO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "19573",
+        "Nombre": "MARCELO GERMAN MARROCHE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23868",
+        "Nombre": "GONZALO ANDRES GUTIERREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "17592",
+        "Nombre": "CARLOS KEUSHKERIAN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17592",
+        "Jug_Sale": "CARLOS KEUSHKERIAN",
+        "CarneEntra": "25321",
+        "Jug_Entra": "GUSTAVO ADRIAN PEREZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23868",
+        "Jug_Sale": "GONZALO ANDRES GUTIERREZ",
+        "CarneEntra": "11921",
+        "Jug_Entra": "ALVARO FIGUEIRA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17568",
+        "Jug_Sale": "GONZALO PAMOUKAGHLIAN",
+        "CarneEntra": "32042",
+        "Jug_Entra": "RODRIGO ERNESTO CAPRARIO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23104",
+        "Jug_Sale": "SEBASTIAN SANGENIS",
+        "CarneEntra": "30618",
+        "Jug_Entra": "PEDRO FERNANDO ARES",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "30374",
+        "Nombre": "SANTIAGO ERNESTO ROMERO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ARTURO KEUSHKERIAN",
+        "observaciones": ""
+      }
+    ]
+  }
+}

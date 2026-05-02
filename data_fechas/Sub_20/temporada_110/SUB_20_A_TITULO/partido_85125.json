@@ -1,0 +1,284 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "6",
+  "partido_id": "85125",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2023-10-21 13:30:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "85125"
+  },
+  "detalles": {
+    "nro_partido": "392",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2023-10-21 15:18:00",
+    "Fecha_fin": "2023-10-21 15:18:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52627",
+        "Nombre": "JOAQUIN BERRO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50899",
+        "Nombre": "EMILIANO CABRERA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "48657",
+        "Nombre": "BRUNO CABRERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49651",
+        "Nombre": "FRANCISCO MUÑOZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "48654",
+        "Nombre": "JUAN PABLO LOCATELLI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "57997",
+        "Nombre": "LAUTARO SEBASTIAN PEREZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49646",
+        "Nombre": "APARICIO MUÑOZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50666",
+        "Nombre": "FACUNDO LAGO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "48870",
+        "Nombre": "RENZO FORTI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52631",
+        "Nombre": "SANTIAGO DANILO TARDEO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "48796",
+        "Nombre": "MARTIN JAVIER DIAZ",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "57997",
+        "Jug_Sale": "LAUTARO SEBASTIAN PEREZ",
+        "CarneEntra": "50893",
+        "Jug_Entra": "TOMAS STAVROS MOYAL",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50666",
+        "Jug_Sale": "FACUNDO LAGO",
+        "CarneEntra": "48656",
+        "Jug_Entra": "LEANDRO GABRIEL TABEIRA",
+        "camiseta": "11",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "49651",
+        "Jug_Sale": "FRANCISCO MUÑOZ",
+        "CarneEntra": "49087",
+        "Jug_Entra": "JUAN MANUEL COLOMINAS",
+        "camiseta": "6",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "48870",
+        "Jug_Sale": "RENZO FORTI",
+        "CarneEntra": "52625",
+        "Jug_Entra": "MATEO GONZALEZ",
+        "camiseta": "16",
+        "minutos": "93"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49646",
+        "Nombre": "APARICIO MUÑOZ",
+        "minutos": "92",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "55122",
+        "Jug_Entra": "NICOLAS POL",
+        "camiseta": "77",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "52819",
+        "Jug_Sale": "IÑAKI LARRAECHEA",
+        "CarneEntra": "51135",
+        "Jug_Entra": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "52605",
+        "Jug_Entra": "FELIPE ARECHAVALETA",
+        "camiseta": "21",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "53218",
+        "Jug_Entra": "JUAN HINSCH",
+        "camiseta": "3",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "53341",
+        "Jug_Entra": "MANUEL AÑON",
+        "camiseta": "99",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "51502",
+        "Jug_Entra": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52820",
+        "Jug_Sale": "SEBASTIAN CLEMENTE",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

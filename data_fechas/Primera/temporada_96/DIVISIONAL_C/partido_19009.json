@@ -1,0 +1,282 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "3",
+  "partido_id": "19009",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2009-05-24 10:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "PRE.UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "19009"
+  },
+  "detalles": {
+    "nro_partido": "162",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2009-05-24 11:55:00",
+    "Fecha_fin": "2009-05-24 11:55:00",
+    "Locatario": "PRE.UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26647",
+        "Nombre": "MAURO REYMUNDO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20367",
+        "Nombre": "NICOLAS ORDOQUI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21018",
+        "Nombre": "MARTIN ALFONSO VARELA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "12862",
+        "Nombre": "FABIAN BRISSET",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21282",
+        "Nombre": "RODRIGO DIAZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "18761",
+        "Nombre": "JUAN MARCELO DUPONT",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "14039",
+        "Nombre": "SANTIAGO ANDRES MULLIN",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20099",
+        "Nombre": "CARLOS MARTIN VANRELL",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "17919",
+        "Nombre": "PEDRO MUSLERA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "31673",
+        "Nombre": "MARCELO DANIEL ARREJURIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21688",
+        "Nombre": "SEBASTIAN LEANDRO GOÑI",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "12862",
+        "Jug_Sale": "FABIAN BRISSET",
+        "CarneEntra": "18685",
+        "Jug_Entra": "MAXIMILIANO TARALLO",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21688",
+        "Jug_Sale": "SEBASTIAN LEANDRO GOÑI",
+        "CarneEntra": "29527",
+        "Jug_Entra": "NICOLAS SANSONE",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21688",
+        "Jug_Sale": "SEBASTIAN LEANDRO GOÑI",
+        "CarneEntra": "31792",
+        "Jug_Entra": "MARTIN GUERRA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31673",
+        "Jug_Sale": "MARCELO DANIEL ARREJURIA",
+        "CarneEntra": "28609",
+        "Jug_Entra": "GUILLERMO DRAPER",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26647",
+        "Nombre": "MAURO REYMUNDO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN MARCELO DUPONT",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "59",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "19554",
+        "Jug_Entra": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "GONZALO TELLERIA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

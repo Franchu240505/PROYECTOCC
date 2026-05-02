@@ -1,0 +1,330 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "12",
+  "partido_id": "68742",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2020-10-11 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "LIVERPOOL UNIVERSITARIO",
+    "GV": "3",
+    "ID": "68742"
+  },
+  "detalles": {
+    "nro_partido": "91",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-10-11 11:15:00",
+    "Fecha_fin": "2020-10-11 11:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "LIVERPOOL UNIVERSITARIO",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "20",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "16",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "21",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "19",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "51504",
+        "Jug_Sale": "JUAN PEDRO TITO",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "18",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "73",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "36",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "3",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "49",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "55",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "67",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25937",
+        "Nombre": "GABRIEL ANDRES MARTINEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38423",
+        "Nombre": "OCTAVIO OSVALDO CAZZOLA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45486",
+        "Nombre": "AGUSTIN MORELLO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "53260",
+        "Nombre": "MAICOL PERALTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42288",
+        "Nombre": "MATIAS EMANUEL BERNAT",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52848",
+        "Nombre": "CAMILO ROSSO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "42429",
+        "Nombre": "DELIO AGUSTIN YAUZA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "36587",
+        "Nombre": "GUILLERMO CASANOVA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "42668",
+        "Nombre": "MARCIO PEREZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "40586",
+        "Nombre": "BIAGIO MONZILLO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31838",
+        "Nombre": "BAYROL MARTIN ALMADA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42668",
+        "Jug_Sale": "MARCIO PEREZ",
+        "CarneEntra": "30966",
+        "Jug_Entra": "MARTIN ALEXIS RIPOLL",
+        "camiseta": "13",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "31838",
+        "Jug_Sale": "BAYROL MARTIN ALMADA",
+        "CarneEntra": "46516",
+        "Jug_Entra": "HUGO ALEJANDRO CASTRO",
+        "camiseta": "28",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "42429",
+        "Jug_Sale": "DELIO AGUSTIN YAUZA",
+        "CarneEntra": "31175",
+        "Jug_Entra": "MATHIAS VIERA",
+        "camiseta": "23",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "38423",
+        "Jug_Sale": "OCTAVIO OSVALDO CAZZOLA",
+        "CarneEntra": "33231",
+        "Jug_Entra": "SANTIAGO ANTUNEZ",
+        "camiseta": "37",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "52848",
+        "Jug_Sale": "CAMILO ROSSO",
+        "CarneEntra": "53653",
+        "Jug_Entra": "EZEQUIEL VIERA",
+        "camiseta": "55",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31838",
+        "Nombre": "BAYROL MARTIN ALMADA",
+        "minutos": "19",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40586",
+        "Nombre": "BIAGIO MONZILLO",
+        "minutos": "53",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42668",
+        "Nombre": "MARCIO PEREZ",
+        "minutos": "33",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS EMANUEL BERNAT",
+        "observaciones": ""
+      }
+    ]
+  }
+}

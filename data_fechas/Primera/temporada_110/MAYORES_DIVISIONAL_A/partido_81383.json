@@ -1,0 +1,295 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "MAYORES DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "81383",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2023-05-21 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "3",
+    "ID": "81383"
+  },
+  "detalles": {
+    "nro_partido": "35",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "MAYORES DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-05-21 13:30:00",
+    "Fecha_fin": "2023-05-21 13:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "41",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "28",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50503",
+        "Nombre": "AGUSTIN NADAL",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "44034",
+        "Nombre": "HORACIO RODRIGUEZ",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "35552",
+        "Nombre": "JORGE MATIAS AMATO",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "39168",
+        "Nombre": "PIETRO BENITEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "53095",
+        "Nombre": "MARTIN PEZZATTI",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "42626",
+        "Nombre": "FRANCISCO DOS SANTOS ALVEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46217",
+        "Nombre": "SIMON RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51150",
+        "Nombre": "IGNACIO ARTIGAS FERREIRA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "60709",
+        "Nombre": "LAUTARO DIAZ",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "48525",
+        "Nombre": "DIEGO DANIEL SALABERRY",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "24833",
+        "Nombre": "PABLO SASIAIN",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39168",
+        "Jug_Sale": "PIETRO BENITEZ",
+        "CarneEntra": "42893",
+        "Jug_Entra": "GABRIEL PEREYRA",
+        "camiseta": "43",
+        "minutos": "28"
+      },
+      {
+        "CarneSale": "51150",
+        "Jug_Sale": "IGNACIO ARTIGAS FERREIRA",
+        "CarneEntra": "51201",
+        "Jug_Entra": "SANTIAGO ANTUNEZ",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "24833",
+        "Jug_Sale": "PABLO SASIAIN",
+        "CarneEntra": "33714",
+        "Jug_Entra": "NATHAN PERLA",
+        "camiseta": "17",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "60709",
+        "Jug_Sale": "LAUTARO DIAZ",
+        "CarneEntra": "43774",
+        "Jug_Entra": "FELIPE HEIN",
+        "camiseta": "5",
+        "minutos": "94"
+      },
+      {
+        "CarneSale": "46217",
+        "Jug_Sale": "SIMON RODRIGUEZ",
+        "CarneEntra": "49285",
+        "Jug_Entra": "EMILIANO MARSILI",
+        "camiseta": "29",
+        "minutos": "97"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24833",
+        "Nombre": "PABLO SASIAIN",
+        "minutos": "81",
+        "EnContra": "1"
+      },
+      {
+        "carne": "48525",
+        "Nombre": "DIEGO DANIEL SALABERRY",
+        "minutos": "53",
+        "EnContra": "1"
+      },
+      {
+        "carne": "51201",
+        "Nombre": "SANTIAGO ANTUNEZ",
+        "minutos": "60",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "4",
+  "partido_id": "40301",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2014-08-17 13:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "3",
+    "ID": "40301"
+  },
+  "detalles": {
+    "nro_partido": "234",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2014-08-17 15:00:00",
+    "Fecha_fin": "2014-08-17 15:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32809",
+        "Jug_Sale": "NICOLAS PENA",
+        "CarneEntra": "30140",
+        "Jug_Entra": "GUZMAN JOSE ALFONSO",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "36035",
+        "Nombre": "IGNACIO DE ARRUABARRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26689",
+        "Nombre": "MATIAS PEREIRO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25020",
+        "Nombre": "GASTON MARCOS BIANCHI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26688",
+        "Nombre": "MATEO PEREIRO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18076",
+        "Nombre": "CRISTIAN ELISEO RIVERO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "40378",
+        "Nombre": "MATEO POPPOLO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "21350",
+        "Nombre": "VALERIO NICOLAS RIVERO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37774",
+        "Nombre": "RICHARD FERNANDO BARBOZA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22414",
+        "Nombre": "RODRIGO OLAVE",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "29435",
+        "Nombre": "MAURO POPPOLO",
+        "camiseta": "50",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39109",
+        "Nombre": "RODRIGO BORJA FERREIRA",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29435",
+        "Jug_Sale": "MAURO POPPOLO",
+        "CarneEntra": "42415",
+        "Jug_Entra": "MAURICIO MENDIONDO",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21350",
+        "Jug_Sale": "VALERIO NICOLAS RIVERO",
+        "CarneEntra": "22524",
+        "Jug_Entra": "FABRICIO UDAQUIOLA",
+        "camiseta": "81",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39109",
+        "Jug_Sale": "RODRIGO BORJA FERREIRA",
+        "CarneEntra": "35841",
+        "Jug_Entra": "ADOLFO SAEZ",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40378",
+        "Jug_Sale": "MATEO POPPOLO",
+        "CarneEntra": "30288",
+        "Jug_Entra": "MATHIAS FEDERICO BETANCUR",
+        "camiseta": "98",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37774",
+        "Jug_Sale": "RICHARD FERNANDO BARBOZA",
+        "CarneEntra": "41961",
+        "Jug_Entra": "JUAN RAFAEL PERI",
+        "camiseta": "88",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21350",
+        "Nombre": "VALERIO NICOLAS RIVERO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "29435",
+        "Nombre": "MAURO POPPOLO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "29435",
+        "Nombre": "MAURO POPPOLO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

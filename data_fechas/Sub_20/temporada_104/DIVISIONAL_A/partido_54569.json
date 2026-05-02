@@ -1,0 +1,290 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "4",
+  "partido_id": "54569",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2017-08-10 22:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "GV": "2",
+    "ID": "54569"
+  },
+  "detalles": {
+    "nro_partido": "73",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-08-10 00:18:00",
+    "Fecha_fin": "2017-08-10 00:18:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "48346",
+        "Nombre": "LUCIANO BERNINI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42262",
+        "Nombre": "FELIPE LOPEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "11",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "44029",
+        "Jug_Entra": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "6",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "39526",
+        "Jug_Entra": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "9",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "40577",
+        "Jug_Sale": "JOAQUIN ARTAGAVEYTIA",
+        "CarneEntra": "37180",
+        "Jug_Entra": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "21",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "42263",
+        "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+        "CarneEntra": "37178",
+        "Jug_Entra": "FELIPE BUYSAN",
+        "camiseta": "5",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "minutos": "87",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO NICOLAS NOGUERA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40708",
+        "Nombre": "MARTIN GABRIEL COURTOISIE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40629",
+        "Nombre": "GASTON WEIGEL",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "45492",
+        "Nombre": "AGUSTIN ECHEVERRIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42681",
+        "Nombre": "SEBASTIAN ANTONIO CURA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "47852",
+        "Nombre": "JANNES CLEMEN",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "39842",
+        "Nombre": "JUAN MARTIN ALENTORN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40624",
+        "Nombre": "HERNAN JAVIER CABRERA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40625",
+        "Nombre": "AGUSTIN ANDRES CIGANDA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43335",
+        "Nombre": "AGUSTIN MATIAS VALDES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42872",
+        "Nombre": "GUILLERMO AYALA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "39089",
+        "Nombre": "GONZALO PASQUET",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40624",
+        "Jug_Sale": "HERNAN JAVIER CABRERA",
+        "CarneEntra": "42860",
+        "Jug_Entra": "SEBASTIAN JOSE ZARRILLO",
+        "camiseta": "19",
+        "minutos": "26"
+      },
+      {
+        "CarneSale": "42872",
+        "Jug_Sale": "GUILLERMO AYALA",
+        "CarneEntra": "47557",
+        "Jug_Entra": "NIKOLAS REMLINGER",
+        "camiseta": "17",
+        "minutos": "47"
+      },
+      {
+        "CarneSale": "39842",
+        "Jug_Sale": "JUAN MARTIN ALENTORN",
+        "CarneEntra": "43219",
+        "Jug_Entra": "GUZMAN LORENZO",
+        "camiseta": "26",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "43335",
+        "Jug_Sale": "AGUSTIN MATIAS VALDES",
+        "CarneEntra": "46853",
+        "Jug_Entra": "RAFAEL KUNZE",
+        "camiseta": "4",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40629",
+        "Nombre": "GASTON WEIGEL",
+        "minutos": "34",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42872",
+        "Nombre": "GUILLERMO AYALA",
+        "minutos": "39",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SEBASTIAN ANTONIO CURA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"B\" PERMANENCIA",
+  "fecha": "6",
+  "partido_id": "42712",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2014-12-07 10:20:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "UNIVERSITARIO VERONES",
+    "GV": "1",
+    "ID": "42712"
+  },
+  "detalles": {
+    "nro_partido": "1538",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"B\" PERMANENCIA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2014-12-07 12:05:00",
+    "Fecha_fin": "2014-12-07 12:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "UNIVERSITARIO VERONES",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "El arbitro expulsó al DT de Universitario Verones Sr. Marcos Villano"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "28298",
+        "Jug_Entra": "IGNACIO FEDERICO TORRES",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20136",
+        "Nombre": "GONZALO NICOLAS CERRI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16880",
+        "Nombre": "JUAN PABLO FORTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "28265",
+        "Nombre": "SANTIAGO GASTON GIUFFRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38407",
+        "Nombre": "VITERBO XAVIER GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19369",
+        "Nombre": "LUIS IGNACIO FORTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "34955",
+        "Nombre": "MATHIAS ARTURO SANCHEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "31340",
+        "Nombre": "ADRIAN CRHISTIAN DELEON",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "29845",
+        "Nombre": "HORACIO DAMIAN CASANOVA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "14816",
+        "Nombre": "JORGE FERNANDO BENTANCOR",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42323",
+        "Nombre": "FEDERICO MOREIRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "17615",
+        "Nombre": "LUIS IGNACIO ILLARRAMENDI",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28265",
+        "Jug_Sale": "SANTIAGO GASTON GIUFFRA",
+        "CarneEntra": "33413",
+        "Jug_Entra": "ERNESTO BEN",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42323",
+        "Jug_Sale": "FEDERICO MOREIRA",
+        "CarneEntra": "30104",
+        "Jug_Entra": "GONZALO DIBARBOURE",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19369",
+        "Jug_Sale": "LUIS IGNACIO FORTE",
+        "CarneEntra": "21436",
+        "Jug_Entra": "HERNAN DE LEON",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14816",
+        "Jug_Sale": "JORGE FERNANDO BENTANCOR",
+        "CarneEntra": "31885",
+        "Jug_Entra": "PEDRO MAURO GONZALEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31885",
+        "Jug_Sale": "PEDRO MAURO GONZALEZ",
+        "CarneEntra": "41926",
+        "Jug_Entra": "ALEJO FACUNDO RAMIREZ",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17615",
+        "Nombre": "LUIS IGNACIO ILLARRAMENDI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATHIAS ARTURO SANCHEZ",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "VITERBO XAVIER GARCIA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

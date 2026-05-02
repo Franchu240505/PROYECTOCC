@@ -1,0 +1,247 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \"B\" Tit. y Asc",
+  "fecha": "3",
+  "partido_id": "11548",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2006-10-22 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CRANDON UNIVERSITARIO",
+    "GV": "0",
+    "ID": "11548"
+  },
+  "detalles": {
+    "nro_partido": "2010",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional \"B\" Tit. y Asc",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-10-22 11:50:00",
+    "Fecha_fin": "2006-10-22 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CRANDON UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "91",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "91",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "6950",
+        "Nombre": "ANIBAL MANUEL PAZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21388",
+        "Nombre": "MAURICIO LEOPOLDO GALAN",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21565",
+        "Nombre": "GUSTAVO TOMAS MUÑOZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "12546",
+        "Nombre": "FERNANDO NICOLAS POGGIO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "14132",
+        "Nombre": "GONZALO CHOCHO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "11221",
+        "Nombre": "MARIO SERGIO BADANO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20022",
+        "Nombre": "ALFONSO PRADERIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20024",
+        "Nombre": "RODRIGO YAVARONE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16179",
+        "Nombre": "MARTIN BARRENECHEA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21440",
+        "Nombre": "GONZALO RIENZI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "12575",
+        "Nombre": "SERGIO JAVIER FARAVELLI",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "12575",
+        "Jug_Sale": "SERGIO JAVIER FARAVELLI",
+        "CarneEntra": "21898",
+        "Jug_Entra": "CARLOS GABRIEL GARCIA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12546",
+        "Jug_Sale": "FERNANDO NICOLAS POGGIO",
+        "CarneEntra": "6949",
+        "Jug_Entra": "PABLO JAVIER EIROA",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MARTIN BARRENECHEA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

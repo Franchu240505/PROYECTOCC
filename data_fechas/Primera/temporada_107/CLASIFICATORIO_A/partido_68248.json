@@ -1,0 +1,253 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "10",
+  "partido_id": "68248",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2020-09-20 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "0",
+    "ID": "68248"
+  },
+  "detalles": {
+    "nro_partido": "76",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-09-20 13:00:00",
+    "Fecha_fin": "2020-09-20 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "85"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "MATEO LONG"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24481",
+        "Nombre": "AGUSTIN LISORIO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41113",
+        "Nombre": "FACUNDO CANEPA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "25020",
+        "Nombre": "GASTON MARCOS BIANCHI",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "35041",
+        "Nombre": "JOAQUIN GUERRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40378",
+        "Nombre": "MATEO POPPOLO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33646",
+        "Nombre": "DIEGO MARTIN DEFEO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35841",
+        "Nombre": "ADOLFO SAEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35602",
+        "Nombre": "GIANFRANCO PONZIO",
+        "camiseta": "41",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38540",
+        "Nombre": "JOAQUIN SAEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39337",
+        "Nombre": "RAFAEL CYRO TORRE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "29435",
+        "Nombre": "MAURO POPPOLO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29435",
+        "Jug_Sale": "MAURO POPPOLO",
+        "CarneEntra": "49709",
+        "Jug_Entra": "FELIPE CABRERA",
+        "camiseta": "62",
+        "minutos": "7"
+      },
+      {
+        "CarneSale": "35041",
+        "Jug_Sale": "JOAQUIN GUERRA",
+        "CarneEntra": "37108",
+        "Jug_Entra": "RODRIGO GUERRA",
+        "camiseta": "18",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "39337",
+        "Jug_Sale": "RAFAEL CYRO TORRE",
+        "CarneEntra": "45433",
+        "Jug_Entra": "FELIPE BENZANO",
+        "camiseta": "23",
+        "minutos": "79"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FACUNDO CANEPA"
+      }
+    ],
+    "expulsados": []
+  }
+}

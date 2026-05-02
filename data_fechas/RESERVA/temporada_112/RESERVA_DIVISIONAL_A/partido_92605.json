@@ -1,0 +1,275 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "4",
+  "partido_id": "92605",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2025-05-03 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "1",
+    "ID": "92605"
+  },
+  "detalles": {
+    "nro_partido": "25",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-05-03 13:05:00",
+    "Fecha_fin": "2025-05-03 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "94",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "5",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "7",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "11",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "52602",
+        "Jug_Sale": "JUAN DIEGO DE CASTRO",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "minutos": "91"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "14",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "49084",
+        "Nombre": "GIULIANO CARDOZO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48826",
+        "Nombre": "JOAQUIN PODESTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "41007",
+        "Nombre": "GERARDO SACCO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "48465",
+        "Nombre": "NICOLAS KRUCHINSKI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39933",
+        "Nombre": "TOMAS KLEIST",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "31878",
+        "Nombre": "MAXIMILIANO SALA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "28144",
+        "Nombre": "ANDRES ANTONIO BESIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "47761",
+        "Nombre": "JUAN IGNACIO POTRIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47275",
+        "Nombre": "FELIPE JORCIN",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "48915",
+        "Nombre": "FACUNDO CURT GEISINGER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "41534",
+        "Nombre": "DIEGO NICOLAS CHIJANE",
+        "camiseta": "75",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48465",
+        "Jug_Sale": "NICOLAS KRUCHINSKI",
+        "CarneEntra": "50485",
+        "Jug_Entra": "MATEO BARTESAGHI",
+        "camiseta": "37",
+        "minutos": "18"
+      },
+      {
+        "CarneSale": "28144",
+        "Jug_Sale": "ANDRES ANTONIO BESIO",
+        "CarneEntra": "49620",
+        "Jug_Entra": "ALEJO ZEFFERINO",
+        "camiseta": "17",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "39933",
+        "Jug_Sale": "TOMAS KLEIST",
+        "CarneEntra": "44809",
+        "Jug_Entra": "TOMAS JOSE SANZ",
+        "camiseta": "83",
+        "minutos": "74"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "48915",
+        "Nombre": "FACUNDO CURT GEISINGER",
+        "minutos": "30",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

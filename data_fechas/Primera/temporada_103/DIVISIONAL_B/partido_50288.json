@@ -1,0 +1,294 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "9",
+  "partido_id": "50288",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2016-09-04 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "GV": "2",
+    "ID": "50288"
+  },
+  "detalles": {
+    "nro_partido": "575",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-09-04 13:15:00",
+    "Fecha_fin": "2016-09-04 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "14693",
+        "Nombre": "DIEGO JALMA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "66",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "76",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "26731",
+        "Jug_Entra": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30350",
+        "Nombre": "ANDRES BOTTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "30006",
+        "Nombre": "ARIEL MADERA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "23925",
+        "Nombre": "KEVIN LUBINSKI",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29775",
+        "Nombre": "DIEGO MARTINEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26099",
+        "Nombre": "JOSE PABLO RODRIGUEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "32001",
+        "Nombre": "GIOVANNI ZEOLI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28319",
+        "Nombre": "MIKAEL LIJTENSTEIN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35104",
+        "Nombre": "MARTIN OPPENHEIMER",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "30253",
+        "Nombre": "SANTIAGO SAUL",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "28079",
+        "Nombre": "NICOLAS MENDELSHON",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35101",
+        "Nombre": "FEDERICO LOPEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29775",
+        "Jug_Sale": "DIEGO MARTINEZ",
+        "CarneEntra": "39124",
+        "Jug_Entra": "DARIO SZTERMAN",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26099",
+        "Jug_Sale": "JOSE PABLO RODRIGUEZ",
+        "CarneEntra": "37385",
+        "Jug_Entra": "FEDERICO BRENER",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35101",
+        "Jug_Sale": "FEDERICO LOPEZ",
+        "CarneEntra": "23290",
+        "Jug_Entra": "DIEGO ISRAEL POZIOMEK",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28079",
+        "Jug_Sale": "NICOLAS MENDELSHON",
+        "CarneEntra": "18212",
+        "Jug_Entra": "ANDRES SEGAL",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32001",
+        "Jug_Sale": "GIOVANNI ZEOLI",
+        "CarneEntra": "35085",
+        "Jug_Entra": "IONATAN ISZAKOVITS",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32001",
+        "Nombre": "GIOVANNI ZEOLI",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "35101",
+        "Nombre": "FEDERICO LOPEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MIKAEL LIJTENSTEIN",
+        "observaciones": ""
+      }
+    ]
+  }
+}

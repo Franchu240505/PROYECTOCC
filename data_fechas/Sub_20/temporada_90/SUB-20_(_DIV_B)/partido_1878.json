@@ -1,0 +1,263 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "6",
+  "partido_id": "1878",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2003-07-12 15:48:00",
+    "Cancha": "ALBION",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "C.A.L.I.",
+    "GV": "2",
+    "ID": "1878"
+  },
+  "detalles": {
+    "nro_partido": "102",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "ALBION",
+    "Fecha_Inicio": "2003-07-12 17:38:00",
+    "Fecha_fin": "2003-07-12 17:38:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "C.A.L.I.",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22124",
+        "Nombre": "DOMINGO ZAFFARONI",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22437",
+        "Nombre": "EUGENIO BAVASTRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22093",
+        "Nombre": "LUIS ALBERTO CAVIGLIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "17769",
+        "Nombre": "SEBASTIAN MARTURET",
+        "camiseta": "69",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17769",
+        "Jug_Sale": "SEBASTIAN MARTURET",
+        "CarneEntra": "23044",
+        "Jug_Entra": "FERNANDO DOMINGO JAUME",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "21355",
+        "Jug_Entra": "GUILLERMO CHRISTIAN LOCKHART",
+        "camiseta": "50",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "27",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19676",
+        "Nombre": "IGNACIO CARLOS CROCE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21400",
+        "Nombre": "JUAN CARLOS MARTINEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20916",
+        "Nombre": "MAXIMILIANO ANDRES VIERA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21397",
+        "Nombre": "ALVARO GABRIEL BANCHERO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20256",
+        "Nombre": "GERONIMO CAMILO GONZALEZ",
+        "camiseta": "69",
+        "Capitan": ""
+      },
+      {
+        "carne": "21403",
+        "Nombre": "JUAN MARTIN DOGLIOTTI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18922",
+        "Nombre": "FELIPE ZELMAR GONZALEZ",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23123",
+        "Nombre": "JOSE ENRIQUE LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20432",
+        "Nombre": "DIEGO ARMANDO BUSTAMANTE",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "19755",
+        "Nombre": "FEDERICO GABRIEL PORTO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22667",
+        "Nombre": "JUAN IGNACIO BARRIOS",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20432",
+        "Jug_Sale": "DIEGO ARMANDO BUSTAMANTE",
+        "CarneEntra": "21666",
+        "Jug_Entra": "DANIEL ALEJANDRO DELOR",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21397",
+        "Jug_Sale": "ALVARO GABRIEL BANCHERO",
+        "CarneEntra": "20252",
+        "Jug_Entra": "MARTIN AMOROSO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21403",
+        "Jug_Sale": "JUAN MARTIN DOGLIOTTI",
+        "CarneEntra": "21397",
+        "Jug_Entra": "ALVARO GABRIEL BANCHERO",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19755",
+        "Nombre": "FEDERICO GABRIEL PORTO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19755",
+        "Nombre": "FEDERICO GABRIEL PORTO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

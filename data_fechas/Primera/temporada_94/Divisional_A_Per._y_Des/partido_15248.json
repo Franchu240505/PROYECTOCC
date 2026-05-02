@@ -1,0 +1,236 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \"A\" Per. y Des",
+  "fecha": "7",
+  "partido_id": "15248",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2007-11-25 10:00:00",
+    "Cancha": "PARTIDO POSTERGADO",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "2",
+    "ID": "15248"
+  },
+  "detalles": {
+    "nro_partido": "1436",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional \"A\" Per. y Des",
+    "Cancha": "PARTIDO POSTERGADO",
+    "Fecha_Inicio": "2007-11-25 12:00:00",
+    "Fecha_fin": "2007-11-25 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "33",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19756",
+        "Nombre": "MATIAS CROSA",
+        "camiseta": "56",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "4699",
+        "Jug_Entra": "EDUARDO JORGE FAVARO",
+        "camiseta": "33",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "7971",
+        "Nombre": "ALEJANDRO SILBERSTEIN",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16172",
+        "Nombre": "MARTIN MAGNONE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "8032",
+        "Nombre": "DIEGO ANDRES DUPUY",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "14666",
+        "Nombre": "CARLOS EDUARDO RAINERI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23904",
+        "Nombre": "GASTON ANDRES SUAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22174",
+        "Nombre": "FEDERICO MONTANS MONTANS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "17928",
+        "Nombre": "AGUSTIN MAGNONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "15432",
+        "Nombre": "TOMAS PARODI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23905",
+        "Nombre": "IGNACIO RAFAEL D AVILA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "15264",
+        "Nombre": "FEDERICO SCHOL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20550",
+        "Nombre": "HERNAN ANDY WILKINS",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20550",
+        "Jug_Sale": "HERNAN ANDY WILKINS",
+        "CarneEntra": "17194",
+        "Jug_Entra": "JUAN PABLO CASTRO",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22174",
+        "Nombre": "FEDERICO MONTANS MONTANS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23905",
+        "Nombre": "IGNACIO RAFAEL D AVILA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MARTIN MAGNONE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

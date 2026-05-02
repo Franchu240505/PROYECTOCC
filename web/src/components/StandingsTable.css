@@ -1,0 +1,84 @@
+.standings {
+  background: var(--surface-1);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.standings__head, .standings__row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 2fr) repeat(7, 48px);
+  gap: 0.5rem;
+  padding: 0.7rem 1rem;
+  align-items: center;
+}
+
+.standings__head {
+  background: rgba(255, 255, 255, 0.03);
+  border-bottom: 1px solid var(--stroke);
+  font-size: 0.66rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+.standings__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.standings__row {
+  border-bottom: 1px solid var(--stroke-soft);
+  transition: background var(--t-fast) var(--ease-out-expo);
+  font-size: 0.92rem;
+  color: var(--text-1);
+  position: relative;
+}
+.standings__row:last-child { border-bottom: 0; }
+.standings__row:hover { background: rgba(255, 255, 255, 0.02); }
+
+.standings__pos {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text-3);
+  letter-spacing: -0.01em;
+}
+
+.standings__team {
+  font-weight: 500;
+  color: var(--text-0);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.standings__pts {
+  font-weight: 700;
+  color: var(--text-0);
+  font-size: 1.05rem;
+}
+
+.standings__row.is-us {
+  background: linear-gradient(90deg, rgba(202, 255, 51, 0.05), transparent 80%);
+}
+
+.standings__row.is-us::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--accent-lime);
+  box-shadow: 0 0 18px rgba(202, 255, 51, 0.35);
+}
+
+.standings__row.is-us .standings__team { color: var(--accent-lime); font-weight: 700; }
+.standings__row.is-us .standings__pos { color: var(--accent-lime); }
+.standings__row.is-us .standings__pts { color: var(--accent-lime); }
+
+@media (max-width: 760px) {
+  .standings__head, .standings__row { grid-template-columns: 36px minmax(0, 1.5fr) repeat(7, 32px); padding: 0.6rem 0.75rem; gap: 0.3rem; font-size: 0.85rem; }
+}

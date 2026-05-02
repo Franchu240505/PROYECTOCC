@@ -1,0 +1,283 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "3",
+  "partido_id": "80823",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2023-05-06 15:30:00",
+    "Cancha": "LA CIMA",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CLUB SEMINARIO",
+    "GV": "1",
+    "ID": "80823"
+  },
+  "detalles": {
+    "nro_partido": "19",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "LA CIMA",
+    "Fecha_Inicio": "2023-05-06 17:20:00",
+    "Fecha_fin": "2023-05-06 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CLUB SEMINARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "76",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "59283",
+        "Jug_Entra": "MANUEL MOREIRA",
+        "camiseta": "10",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "52331",
+        "Jug_Entra": "JOSE PEDRO PARODI",
+        "camiseta": "4",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "3",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "55125",
+        "Jug_Entra": "JUAN GURMENDEZ",
+        "camiseta": "17",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "59281",
+        "Jug_Sale": "PABLO JOAQUIN ILAHARREGUY",
+        "CarneEntra": "52820",
+        "Jug_Entra": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52819",
+        "Jug_Sale": "IÑAKI LARRAECHEA",
+        "CarneEntra": "52602",
+        "Jug_Entra": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50843",
+        "Jug_Sale": "FELIPE PATRICIO HAM",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "7",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "minutos": "59",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52755",
+        "Nombre": "JOAQUIN MIRANDA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "47676",
+        "Nombre": "MARCOS URIOSTE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "52918",
+        "Nombre": "RAFAEL SANCHEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "56212",
+        "Nombre": "JUAN LUIS FERNANDEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "50801",
+        "Nombre": "JUAN MANUEL DÌAZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49271",
+        "Nombre": "SANTIAGO MEIRELLES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "47800",
+        "Nombre": "MATIAS GARRIDO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "59084",
+        "Nombre": "JUAN CRUZ ALVAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "53659",
+        "Nombre": "ANDRES HERRERA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "52457",
+        "Nombre": "SANTIAGO RAUL MAY",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52843",
+        "Nombre": "JUAN ANDRES RAMIREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53659",
+        "Jug_Sale": "ANDRES HERRERA",
+        "CarneEntra": "57157",
+        "Jug_Entra": "FACUNDO PIRIS",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52843",
+        "Jug_Sale": "JUAN ANDRES RAMIREZ",
+        "CarneEntra": "52746",
+        "Jug_Entra": "IMANOL JIMENEZ DE ARECHAGA",
+        "camiseta": "9",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "50801",
+        "Jug_Sale": "JUAN MANUEL DÌAZ",
+        "CarneEntra": "50787",
+        "Jug_Entra": "JUAN PEDRO ABELLA",
+        "camiseta": "18",
+        "minutos": "76"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52457",
+        "Nombre": "SANTIAGO RAUL MAY",
+        "minutos": "57",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

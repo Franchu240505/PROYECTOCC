@@ -1,0 +1,213 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "11",
+  "partido_id": "2294",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2003-08-24 00:00:00",
+    "Cancha": "ALBION",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD SANCA",
+    "GV": "0",
+    "ID": "2294"
+  },
+  "detalles": {
+    "nro_partido": "629",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "ALBION",
+    "Fecha_Inicio": "2003-08-24 00:00:00",
+    "Fecha_fin": "2003-08-24 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD SANCA",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18661",
+        "Nombre": "GUZMAN BARREIRO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "5728",
+        "Nombre": "LUCAS RODRIGUEZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "13864",
+        "Nombre": "JUAN PABLO JUTGLA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "5728",
+        "Jug_Sale": "LUCAS RODRIGUEZ",
+        "CarneEntra": "18687",
+        "Jug_Entra": "DIEGO ANDRES SZILAGYI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16113",
+        "Nombre": "DIEGO ANDRES ACOSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16114",
+        "Nombre": "NICOLAS SERGIO LEONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16120",
+        "Nombre": "MATIAS EDUARDO DE ESCARZA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19693",
+        "Nombre": "FELIPE REBOLLO",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15440",
+        "Nombre": "SANTIAGO PABLO REY",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "15546",
+        "Nombre": "FEDERICO PARRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18673",
+        "Nombre": "IGNACIO VAGO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16128",
+        "Nombre": "SANTIAGO GRAJALES",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16123",
+        "Nombre": "CAMILO PREVE",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "19330",
+        "Nombre": "MATIAS PREVE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "17127",
+        "Nombre": "JUAN ACHE",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16123",
+        "Jug_Sale": "CAMILO PREVE",
+        "CarneEntra": "18674",
+        "Jug_Entra": "MATIAS GRAETZ",
+        "camiseta": "27",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

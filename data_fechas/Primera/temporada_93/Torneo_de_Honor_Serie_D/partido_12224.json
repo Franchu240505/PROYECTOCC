@@ -1,0 +1,245 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Torneo de Honor Serie \"D\"",
+  "fecha": "2",
+  "partido_id": "12224",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2007-03-14 20:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "5",
+    "Visitante": "CENTRO GALLEGO",
+    "GV": "2",
+    "ID": "12224"
+  },
+  "detalles": {
+    "nro_partido": "2360",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "5",
+    "Divisional": "Torneo de Honor Serie \"D\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2007-03-14 22:30:00",
+    "Fecha_fin": "2007-03-14 22:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "CENTRO GALLEGO",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "17124",
+        "Nombre": "FELIPE AMORIM",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9980",
+        "Nombre": "ALBERTO OSVALDO ROJAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23095",
+        "Nombre": "EMILIANO SOLOMITA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20334",
+        "Nombre": "MARTIN JOSE LARRAURI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "27156",
+        "Nombre": "CARLOS ROBERTO ENRIQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19645",
+        "Nombre": "MARTIN NICOLAS ALBERTI",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "19453",
+        "Nombre": "AGUSTIN SENATORE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21127",
+        "Nombre": "JOSE AGUSTIN ALVAREZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "25255",
+        "Nombre": "BRUNNO GABRIEL ZUPPARDI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24338",
+        "Nombre": "JUAN PABLO MAESTRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22828",
+        "Nombre": "BRUNO IGNACIO FIORENTINO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22827",
+        "Nombre": "XAN ISMAEL GONZALEZ",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "21127",
+        "Nombre": "JOSE AGUSTIN ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22827",
+        "Nombre": "XAN ISMAEL GONZALEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN PABLO MAESTRO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

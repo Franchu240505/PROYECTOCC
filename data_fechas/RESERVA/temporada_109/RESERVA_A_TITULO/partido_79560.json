@@ -1,0 +1,345 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "6",
+  "partido_id": "79560",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2022-10-01 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "4",
+    "ID": "79560"
+  },
+  "detalles": {
+    "nro_partido": "444",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-10-01 13:10:00",
+    "Fecha_fin": "2022-10-01 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "1",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "4",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "51502",
+        "Jug_Entra": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "99",
+        "minutos": "90"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "46842",
+        "Jug_Entra": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "minutos": "90"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "minutos": "25",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "41",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "minutos": "84",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "30",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41178",
+        "Nombre": "FEDERICO ANDRES PRADO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33714",
+        "Nombre": "NATHAN PERLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "46441",
+        "Nombre": "MARTIN PABLO RIVAS",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "39168",
+        "Nombre": "PIETRO BENITEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "43314",
+        "Nombre": "CONRADO GAMBETTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "43774",
+        "Nombre": "FELIPE HEIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46217",
+        "Nombre": "SIMON RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41598",
+        "Nombre": "AGUSTIN TESTA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53972",
+        "Nombre": "GASTON IGNACIO FERNANDEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33634",
+        "Nombre": "SEBASTIAN SOSA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43314",
+        "Jug_Sale": "CONRADO GAMBETTA",
+        "CarneEntra": "29888",
+        "Jug_Entra": "ANDRES RAPETTI",
+        "camiseta": "8",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "53972",
+        "Jug_Sale": "GASTON IGNACIO FERNANDEZ",
+        "CarneEntra": "46105",
+        "Jug_Entra": "PAULO BENITEZ",
+        "camiseta": "20",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "46974",
+        "Jug_Sale": "FACUNDO TEJERA",
+        "CarneEntra": "50034",
+        "Jug_Entra": "RODRIGO LUCAS RODRIGUEZ",
+        "camiseta": "33",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "46441",
+        "Jug_Sale": "MARTIN PABLO RIVAS",
+        "CarneEntra": "58574",
+        "Jug_Entra": "ALEXANDER ENRIQUE",
+        "camiseta": "4",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "43774",
+        "Jug_Sale": "FELIPE HEIN",
+        "CarneEntra": "55409",
+        "Jug_Entra": "JUAN BRUNO YANNUZZI",
+        "camiseta": "21",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "33714",
+        "Jug_Sale": "NATHAN PERLA",
+        "CarneEntra": "44034",
+        "Jug_Entra": "HORACIO RODRIGUEZ",
+        "camiseta": "87",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "41598",
+        "Jug_Sale": "AGUSTIN TESTA",
+        "CarneEntra": "48525",
+        "Jug_Entra": "DIEGO DANIEL SALABERRY",
+        "camiseta": "70",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33634",
+        "Nombre": "SEBASTIAN SOSA",
+        "minutos": "4",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33634",
+        "Nombre": "SEBASTIAN SOSA",
+        "minutos": "5",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "minutos": "61",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "minutos": "65",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

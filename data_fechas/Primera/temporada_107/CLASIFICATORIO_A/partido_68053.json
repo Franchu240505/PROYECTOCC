@@ -1,0 +1,279 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "9",
+  "partido_id": "68053",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2020-09-13 11:15:00",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Locatario": "A.E.B.U",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "68053"
+  },
+  "detalles": {
+    "nro_partido": "69",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Fecha_Inicio": "2020-09-13 13:05:00",
+    "Fecha_fin": "2020-09-13 13:05:00",
+    "Locatario": "A.E.B.U",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44959",
+        "Nombre": "FEDERICO NICOLAS COLMAN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28272",
+        "Nombre": "SERGIO IGNACIO VICO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37147",
+        "Nombre": "SANTIAGO GOMEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21516",
+        "Nombre": "BRUNO REYES",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "39206",
+        "Nombre": "JUAN MANUEL ITURRIAGA",
+        "camiseta": "43",
+        "Capitan": ""
+      },
+      {
+        "carne": "31386",
+        "Nombre": "IGNACIO MORATORIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26539",
+        "Nombre": "JUAN IGNACIO RAMOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28388",
+        "Nombre": "JOAQUIN LIPSKIND",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "26107",
+        "Nombre": "ISMAEL RODRIGUEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "26213",
+        "Nombre": "IVAN BOUISSA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "47563",
+        "Nombre": "EMILIANO MESONES",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31386",
+        "Jug_Sale": "IGNACIO MORATORIO",
+        "CarneEntra": "32792",
+        "Jug_Entra": "RODRIGO RISSOTTO",
+        "camiseta": "37",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "21516",
+        "Jug_Sale": "BRUNO REYES",
+        "CarneEntra": "28706",
+        "Jug_Entra": "GONZALO DE PENA",
+        "camiseta": "30",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "47563",
+        "Jug_Sale": "EMILIANO MESONES",
+        "CarneEntra": "21064",
+        "Jug_Entra": "DIEGO GABRIEL ERRAZOLA",
+        "camiseta": "40",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "28388",
+        "Jug_Sale": "JOAQUIN LIPSKIND",
+        "CarneEntra": "41725",
+        "Jug_Entra": "GABRIEL IGNACIO QUIROGA",
+        "camiseta": "32",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26213",
+        "Nombre": "IVAN BOUISSA",
+        "minutos": "7",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "24",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "19",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "7",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "81",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "45",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "25",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "91157",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2024-11-02 09:10:00",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "91157"
+  },
+  "detalles": {
+    "nro_partido": "505",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Fecha_Inicio": "2024-11-02 11:07:00",
+    "Fecha_fin": "2024-11-02 11:07:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Expulsado delegado de Náutico. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26743",
+        "Nombre": "MARTIN OCAMPO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49711",
+        "Nombre": "SANTIAGO CABRERA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "37108",
+        "Nombre": "RODRIGO GUERRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "49011",
+        "Nombre": "SANTIAGO GALLO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "42290",
+        "Nombre": "PABLO JOAQUIN PARADO",
+        "camiseta": "34",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53595",
+        "Nombre": "CARLOS GONZALO DANERS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "37685",
+        "Nombre": "MATIAS LUIS IZQUIERDO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "49112",
+        "Nombre": "LUCAS BARCOS",
+        "camiseta": "49",
+        "Capitan": ""
+      },
+      {
+        "carne": "48838",
+        "Nombre": "BRUNO GRAJALES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45727",
+        "Nombre": "FRANCO SENRA",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53595",
+        "Jug_Sale": "CARLOS GONZALO DANERS",
+        "CarneEntra": "40716",
+        "Jug_Entra": "JOAQUIN NICOLAS LESSA",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49112",
+        "Jug_Sale": "LUCAS BARCOS",
+        "CarneEntra": "45408",
+        "Jug_Entra": "IGNACIO CANEPA",
+        "camiseta": "26",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "48838",
+        "Jug_Sale": "BRUNO GRAJALES",
+        "CarneEntra": "48094",
+        "Jug_Entra": "ANDRES AMEXEIRAS",
+        "camiseta": "49",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "48094",
+        "Jug_Sale": "ANDRES AMEXEIRAS",
+        "CarneEntra": "43856",
+        "Jug_Entra": "AGUSTIN NOVELLI",
+        "camiseta": "70",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "42290",
+        "Jug_Sale": "PABLO JOAQUIN PARADO",
+        "CarneEntra": "51151",
+        "Jug_Entra": "SANTIAGO MOREIRA",
+        "camiseta": "28",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "45727",
+        "Jug_Sale": "FRANCO SENRA",
+        "CarneEntra": "51510",
+        "Jug_Entra": "MARTIN GUZMAN PUENTES",
+        "camiseta": "88",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "37108",
+        "Jug_Sale": "RODRIGO GUERRA",
+        "CarneEntra": "47736",
+        "Jug_Entra": "TOMAS CONDE",
+        "camiseta": "16",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49011",
+        "Nombre": "SANTIAGO GALLO",
+        "minutos": "90",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS LUIS IZQUIERDO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "83",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "27",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "31",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "26727",
+        "Jug_Entra": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "94",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "14",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "4",
+        "EnContra": "1"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "2",
+        "EnContra": "1"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "79",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

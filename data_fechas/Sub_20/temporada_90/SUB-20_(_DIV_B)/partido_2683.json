@@ -1,0 +1,249 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "18",
+  "partido_id": "2683",
+  "resumen": {
+    "Fecha": "18",
+    "Fecha_Hora": "2003-05-03 16:05:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "DEFENSOR SPORTING",
+    "GV": "1",
+    "ID": "2683"
+  },
+  "detalles": {
+    "nro_partido": "276",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2003-05-03 17:55:00",
+    "Fecha_fin": "2003-05-03 17:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "DEFENSOR SPORTING",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22212",
+        "Nombre": "IGNACIO ALEJANDRO ALGORTA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17771",
+        "Nombre": "AGUSTIN ARDOINO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22093",
+        "Nombre": "LUIS ALBERTO CAVIGLIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "17769",
+        "Nombre": "SEBASTIAN MARTURET",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18376",
+        "Jug_Sale": "JUAN MARTIN RUBIO",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "22652",
+        "Jug_Entra": "JUAN CARLOS PEREZ",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18060",
+        "Jug_Entra": "NICOLAS ANDRES CASTIGLIONI",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17769",
+        "Jug_Sale": "SEBASTIAN MARTURET",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22704",
+        "Nombre": "DIEGO MARTIN CORRALES",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20660",
+        "Nombre": "GREGORIO ADRIAN RAMIREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "17588",
+        "Nombre": "PABLO DANIEL FIGOLI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21275",
+        "Nombre": "GERMAN CAPDEHOURAT",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21922",
+        "Nombre": "NERY EDUARDO MORAES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21959",
+        "Nombre": "PABLO GERMAN SILVA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18817",
+        "Nombre": "MATEO ENRIQUE ALONSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "19967",
+        "Nombre": "RODRIGO MANUEL ALONSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20259",
+        "Nombre": "FELIPE CASTILLO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "22224",
+        "Nombre": "DIEGO MARTOY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21923",
+        "Nombre": "RAFAEL MONZON",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22224",
+        "Jug_Sale": "DIEGO MARTOY",
+        "CarneEntra": "22092",
+        "Jug_Entra": "NICOLAS OLIVERA",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20259",
+        "Nombre": "FELIPE CASTILLO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

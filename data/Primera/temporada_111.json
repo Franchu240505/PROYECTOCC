@@ -1,0 +1,168 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "15",
+      "PG": "12",
+      "PE": "2",
+      "PP": "1",
+      "GF": "34",
+      "GC": "13",
+      "Puntos": "38"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "10",
+      "PE": "3",
+      "PP": "2",
+      "GF": "25",
+      "GC": "9",
+      "Puntos": "33"
+    },
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "15",
+      "PG": "10",
+      "PE": "3",
+      "PP": "2",
+      "GF": "33",
+      "GC": "14",
+      "Puntos": "33"
+    },
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "5",
+      "PP": "1",
+      "GF": "20",
+      "GC": "10",
+      "Puntos": "32"
+    },
+    {
+      "Institucion": "CITY PARK",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "2",
+      "PP": "6",
+      "GF": "24",
+      "GC": "23",
+      "Puntos": "23"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "2",
+      "PP": "6",
+      "GF": "24",
+      "GC": "19",
+      "Puntos": "23"
+    },
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "15",
+      "PG": "5",
+      "PE": "6",
+      "PP": "4",
+      "GF": "22",
+      "GC": "20",
+      "Puntos": "21"
+    },
+    {
+      "Institucion": "INDEPENDIENTE",
+      "PJ": "15",
+      "PG": "6",
+      "PE": "1",
+      "PP": "8",
+      "GF": "26",
+      "GC": "29",
+      "Puntos": "19"
+    },
+    {
+      "Institucion": "HEBRAICA UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "4",
+      "PE": "5",
+      "PP": "6",
+      "GF": "12",
+      "GC": "17",
+      "Puntos": "17"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "15",
+      "PG": "4",
+      "PE": "5",
+      "PP": "6",
+      "GF": "17",
+      "GC": "18",
+      "Puntos": "17"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "5",
+      "PP": "7",
+      "GF": "20",
+      "GC": "29",
+      "Puntos": "14"
+    },
+    {
+      "Institucion": "SAN JUAN BAUTISTA",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "5",
+      "PP": "7",
+      "GF": "15",
+      "GC": "28",
+      "Puntos": "14"
+    },
+    {
+      "Institucion": "URUNDAY UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "2",
+      "PE": "8",
+      "PP": "5",
+      "GF": "16",
+      "GC": "23",
+      "Puntos": "14"
+    },
+    {
+      "Institucion": "CARRASCO POLO CLUB",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "3",
+      "PP": "9",
+      "GF": "22",
+      "GC": "29",
+      "Puntos": "12"
+    },
+    {
+      "Institucion": "TAPE",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "3",
+      "PP": "9",
+      "GF": "22",
+      "GC": "26",
+      "Puntos": "12"
+    },
+    {
+      "Institucion": "CENTRO CRISTOBAL COLON",
+      "PJ": "15",
+      "PG": "2",
+      "PE": "2",
+      "PP": "11",
+      "GF": "14",
+      "GC": "39",
+      "Puntos": "8"
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "86073",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2024-04-20 13:30:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "86073"
+  },
+  "detalles": {
+    "nro_partido": "11",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2024-04-20 15:30:00",
+    "Fecha_fin": "2024-04-20 15:30:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "56171",
+        "Nombre": "MARIANO DANIEL OTTONELLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50899",
+        "Nombre": "EMILIANO CABRERA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "52444",
+        "Nombre": "SEBASTIAN CARBAJAL",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "50893",
+        "Nombre": "TOMAS STAVROS MOYAL",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52628",
+        "Nombre": "JOAQUIN NUÑEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52640",
+        "Nombre": "VALENTIN COLOMINAS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52634",
+        "Nombre": "JUAN IGNACIO QUINTANA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "50663",
+        "Nombre": "AGUSTIN LAGO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52642",
+        "Nombre": "TOMAS MARTINEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50666",
+        "Nombre": "FACUNDO LAGO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52413",
+        "Nombre": "SANTIAGO MATEU",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50663",
+        "Jug_Sale": "AGUSTIN LAGO",
+        "CarneEntra": "52629",
+        "Jug_Entra": "SEBASTIAN PIRRI",
+        "camiseta": "21",
+        "minutos": "40"
+      },
+      {
+        "CarneSale": "50893",
+        "Jug_Sale": "TOMAS STAVROS MOYAL",
+        "CarneEntra": "50897",
+        "Jug_Entra": "LUCAS  ALEJANDRO FERNANDEZ",
+        "camiseta": "18",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "52640",
+        "Jug_Sale": "VALENTIN COLOMINAS",
+        "CarneEntra": "49397",
+        "Jug_Entra": "JOAQUIN CHAVEZ",
+        "camiseta": "15",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "52634",
+        "Jug_Sale": "JUAN IGNACIO QUINTANA",
+        "CarneEntra": "52625",
+        "Jug_Entra": "MATEO GONZALEZ",
+        "camiseta": "14",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "52628",
+        "Jug_Sale": "JOAQUIN NUÑEZ",
+        "CarneEntra": "53357",
+        "Jug_Entra": "JUAN MANUEL TRUJILLO",
+        "camiseta": "5",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "52413",
+        "Jug_Sale": "SANTIAGO MATEU",
+        "CarneEntra": "57997",
+        "Jug_Entra": "LAUTARO SEBASTIAN PEREZ",
+        "camiseta": "30",
+        "minutos": "92"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52623",
+        "Nombre": "ALEJO PARODI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "51134",
+        "Jug_Entra": "TOMAS LAFFITTE",
+        "camiseta": "21",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "52623",
+        "Jug_Sale": "ALEJO PARODI",
+        "CarneEntra": "52966",
+        "Jug_Entra": "LUCAS FRANCISCO PRESSO",
+        "camiseta": "11",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "52331",
+        "Jug_Sale": "JOSE PEDRO PARODI",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "32",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "38",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

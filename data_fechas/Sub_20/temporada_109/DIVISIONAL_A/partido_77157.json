@@ -1,0 +1,260 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "10",
+  "partido_id": "77157",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2022-06-18 15:30:00",
+    "Cancha": "SAGRADA FAMILIA",
+    "Locatario": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "77157"
+  },
+  "detalles": {
+    "nro_partido": "79",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "SAGRADA FAMILIA",
+    "Fecha_Inicio": "2022-06-18 17:30:00",
+    "Fecha_fin": "2022-06-18 17:30:00",
+    "Locatario": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "56349",
+        "Nombre": "FRANCO CARLOS BARBA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45854",
+        "Nombre": "JULIAN VELAZQUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "54783",
+        "Nombre": "MARTIN SEBASTIAN GONZALEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "53497",
+        "Nombre": "JUAN MANUEL VIANA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "54162",
+        "Nombre": "FACUNDO ENRIQUE RAMIREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50950",
+        "Nombre": "ISMAEL VILLANUEVA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55634",
+        "Nombre": "SANTIAGO EMANUEL OJEDA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "55636",
+        "Nombre": "IGNACIO IRISARRI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "54663",
+        "Nombre": "ESTEBAN SANTIAGO LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "54043",
+        "Nombre": "RODRIGO VALENTIN CASTILLO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "53070",
+        "Nombre": "JUAN IGNACIO MAGRINI",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "54043",
+        "Jug_Sale": "RODRIGO VALENTIN CASTILLO",
+        "CarneEntra": "53130",
+        "Jug_Entra": "JUAN IGNACIO AISCAR",
+        "camiseta": "33",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "50950",
+        "Jug_Sale": "ISMAEL VILLANUEVA",
+        "CarneEntra": "53922",
+        "Jug_Entra": "IGNACIO FERNANDEZ",
+        "camiseta": "16",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "53070",
+        "Jug_Sale": "JUAN IGNACIO MAGRINI",
+        "CarneEntra": "48803",
+        "Jug_Entra": "MATIAS REVELLO",
+        "camiseta": "17",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "55634",
+        "Jug_Sale": "SANTIAGO EMANUEL OJEDA",
+        "CarneEntra": "53430",
+        "Jug_Entra": "MARTIN MAZZEO",
+        "camiseta": "21",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "54783",
+        "Jug_Sale": "MARTIN SEBASTIAN GONZALEZ",
+        "CarneEntra": "51002",
+        "Jug_Entra": "JUAN MANUEL PEREZ",
+        "camiseta": "24",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53070",
+        "Nombre": "JUAN IGNACIO MAGRINI",
+        "minutos": "27",
+        "EnContra": "0"
+      },
+      {
+        "carne": "54663",
+        "Nombre": "ESTEBAN SANTIAGO LOPEZ",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "51886",
+        "Jug_Entra": "LUCAS ALONSO",
+        "camiseta": "15",
+        "minutos": "38"
+      },
+      {
+        "CarneSale": "53219",
+        "Jug_Sale": "JOAQUIN LARRAECHA",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "7",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "56976",
+        "Jug_Sale": "JUAN MANUEL STRAUCH",
+        "CarneEntra": "46842",
+        "Jug_Entra": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

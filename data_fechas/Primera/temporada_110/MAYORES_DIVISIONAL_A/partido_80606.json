@@ -1,0 +1,253 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "MAYORES DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "80606",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2023-04-23 09:00:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "80606"
+  },
+  "detalles": {
+    "nro_partido": "13",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "MAYORES DIVISIONAL \"A\"",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2023-04-23 11:00:00",
+    "Fecha_fin": "2023-04-23 11:00:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44894",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "37275",
+        "Nombre": "JOSE MARIA MAÑE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29671",
+        "Nombre": "MARTIN GUSTAVO GUERRA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42812",
+        "Nombre": "AGUSTIN WELTERS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "42071",
+        "Nombre": "SANTIAGO ALGORTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42815",
+        "Nombre": "ALFONSO JOSE MARTINELLI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42816",
+        "Nombre": "ANDRES BUERO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "37276",
+        "Nombre": "BERCH RUPENIAN",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45241",
+        "Nombre": "JUAN FERMIN REMEDI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "45769",
+        "Nombre": "JUAN MARIA ANSELMI",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42812",
+        "Jug_Sale": "AGUSTIN WELTERS",
+        "CarneEntra": "39045",
+        "Jug_Entra": "SANTIAGO ASTIGARRAGA",
+        "camiseta": "44",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "45769",
+        "Jug_Sale": "JUAN MARIA ANSELMI",
+        "CarneEntra": "47515",
+        "Jug_Entra": "JUAN MARIA SEIZER",
+        "camiseta": "10",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "29955",
+        "Jug_Sale": "NICOLAS CASAROTTI",
+        "CarneEntra": "41575",
+        "Jug_Entra": "MANUEL TERRA",
+        "camiseta": "30",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "42816",
+        "Jug_Sale": "ANDRES BUERO",
+        "CarneEntra": "47503",
+        "Jug_Entra": "FRANCO CHIAPPARA",
+        "camiseta": "74",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "42071",
+        "Jug_Sale": "SANTIAGO ALGORTA",
+        "CarneEntra": "34990",
+        "Jug_Entra": "MARTIN SORONDO",
+        "camiseta": "18",
+        "minutos": "84"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "22",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "91"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

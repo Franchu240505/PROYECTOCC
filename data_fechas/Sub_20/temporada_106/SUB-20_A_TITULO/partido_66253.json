@@ -1,0 +1,271 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "66253",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2019-11-09 16:30:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "CLUB SEMINARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "66253"
+  },
+  "detalles": {
+    "nro_partido": "410",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB-20 \"A\" TITULO",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2019-11-09 18:19:00",
+    "Fecha_fin": "2019-11-09 18:19:00",
+    "Locatario": "CLUB SEMINARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43692",
+        "Nombre": "JUAN IGNACIO ABOU-NIGM",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45441",
+        "Nombre": "GONZALO CERISOLA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "50061",
+        "Nombre": "FACUNDO VIERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "41822",
+        "Nombre": "PEDRO ADOLFO O`NEILL",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "44206",
+        "Nombre": "JOSE PEDRO GIL",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "48995",
+        "Nombre": "JUAN DIEGO VALDEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "41171",
+        "Nombre": "MATIAS JUAN BASSAIZTEGUY",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44910",
+        "Nombre": "SANTIAGO RAPPA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "47678",
+        "Nombre": "PEDRO MACKINNON",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47816",
+        "Nombre": "NICOLAS CESAR MAUTONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43688",
+        "Nombre": "LUIS ALVAREZ",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47816",
+        "Jug_Sale": "NICOLAS CESAR MAUTONE",
+        "CarneEntra": "41177",
+        "Jug_Entra": "GONZALO MUÑOZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43688",
+        "Jug_Sale": "LUIS ALVAREZ",
+        "CarneEntra": "38993",
+        "Jug_Entra": "EMILIO ECHAGÜE",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41822",
+        "Jug_Sale": "PEDRO ADOLFO O`NEILL",
+        "CarneEntra": "45690",
+        "Jug_Entra": "JUAN IGNACIO MEDINA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41171",
+        "Jug_Sale": "MATIAS JUAN BASSAIZTEGUY",
+        "CarneEntra": "43688",
+        "Jug_Entra": "LUIS ALVAREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "38993",
+        "Nombre": "EMILIO ECHAGÜE",
+        "minutos": "74",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATIAS JUAN BASSAIZTEGUY"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40992",
+        "Nombre": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "46223",
+        "Nombre": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46223",
+        "Jug_Sale": "JUAN IGNACIO FRAGA",
+        "CarneEntra": "51236",
+        "Jug_Entra": "MIGUEL URIARTE",
+        "camiseta": "87",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40992",
+        "Jug_Sale": "JUAN PEDRO URRESTARAZU",
+        "CarneEntra": "51234",
+        "Jug_Entra": "JUAN ANDRES BERTRAND",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "minutos": "55",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

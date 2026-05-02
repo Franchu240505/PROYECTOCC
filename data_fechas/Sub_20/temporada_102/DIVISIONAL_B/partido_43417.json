@@ -1,0 +1,247 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "5",
+  "partido_id": "43417",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2015-05-16 15:30:00",
+    "Cancha": "COMPLEJO COLEGIO JESÚS MARÍA",
+    "Locatario": "CLUB JESUS MARIA",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "43417"
+  },
+  "detalles": {
+    "nro_partido": "97",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "COMPLEJO COLEGIO JESÚS MARÍA",
+    "Fecha_Inicio": "2015-05-16 17:30:00",
+    "Fecha_fin": "2015-05-16 17:30:00",
+    "Locatario": "CLUB JESUS MARIA",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33893",
+        "Nombre": "MATEO MOSCONE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "32435",
+        "Nombre": "ALEJANDRO SANTONI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "35266",
+        "Nombre": "ALAIN ELISSALDE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33924",
+        "Nombre": "ISMAEL SILVA",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35549",
+        "Nombre": "NICOLAS ARTOLA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35727",
+        "Nombre": "JUAN MANUEL GALLICCHIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33543",
+        "Nombre": "FEDERICO DARIO CANCELA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33614",
+        "Nombre": "GUZMAN VIRSAUSKAS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33333",
+        "Nombre": "DIEGO MARTIN CASTIÑEIRAS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42264",
+        "Nombre": "SEBASTIAN BARRETO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35550",
+        "Nombre": "JOSE IGNACIO RINALDI",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32435",
+        "Jug_Sale": "ALEJANDRO SANTONI",
+        "CarneEntra": "36195",
+        "Jug_Entra": "LUCAS QUINTANA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42264",
+        "Jug_Sale": "SEBASTIAN BARRETO",
+        "CarneEntra": "37493",
+        "Jug_Entra": "MARTIN BORRAZAS",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33614",
+        "Nombre": "GUZMAN VIRSAUSKAS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33924",
+        "Nombre": "ISMAEL SILVA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37493",
+        "Nombre": "MARTIN BORRAZAS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "43348",
+        "Nombre": "MATIAS INCIARTE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "37326",
+        "Jug_Entra": "JUAN INCIARTE",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "41446",
+        "Jug_Entra": "FELIPE SANTIAGO LORENZO",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

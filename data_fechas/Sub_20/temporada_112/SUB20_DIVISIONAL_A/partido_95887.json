@@ -1,0 +1,309 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "95887",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2025-09-13 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "E.L.F.",
+    "GV": "0",
+    "ID": "95887"
+  },
+  "detalles": {
+    "nro_partido": "95",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-09-13 17:35:00",
+    "Fecha_fin": "2025-09-13 17:35:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "E.L.F.",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "El arbitro denuncia inconvenientes luego de finalizado el partido"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52622",
+        "Nombre": "NICOLAS CLEMENTE",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55223",
+        "Nombre": "SANTINO LAVENTURE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52697",
+        "Nombre": "JOAQUIN DAVID LEAO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "55250",
+        "Nombre": "TOMAS PEREYRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52607",
+        "Nombre": "GUZMAN ARECHAVALETA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "64835",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "52688",
+        "Nombre": "FRANCO RAUL CORREA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "55609",
+        "Nombre": "THEO CORTABARRIA",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55250",
+        "Jug_Sale": "TOMAS PEREYRA",
+        "CarneEntra": "53249",
+        "Jug_Entra": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "minutos": "38"
+      },
+      {
+        "CarneSale": "52697",
+        "Jug_Sale": "JOAQUIN DAVID LEAO",
+        "CarneEntra": "54053",
+        "Jug_Entra": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "52622",
+        "Jug_Sale": "NICOLAS CLEMENTE",
+        "CarneEntra": "56856",
+        "Jug_Entra": "JOAQUIN FLEURQUIN",
+        "camiseta": "6",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "55223",
+        "Jug_Sale": "SANTINO LAVENTURE",
+        "CarneEntra": "65948",
+        "Jug_Entra": "BALTASAR DELBENE",
+        "camiseta": "47",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "52688",
+        "Jug_Sale": "FRANCO RAUL CORREA",
+        "CarneEntra": "55219",
+        "Jug_Entra": "AGUSTIN REBAGLIATTI",
+        "camiseta": "11",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "55609",
+        "Jug_Sale": "THEO CORTABARRIA",
+        "CarneEntra": "64683",
+        "Jug_Entra": "ALBERTO FELIPE ROSSO",
+        "camiseta": "62",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "64835",
+        "Jug_Sale": "FACUNDO MARQUEZ",
+        "CarneEntra": "55211",
+        "Jug_Entra": "SANTIAGO BOUTMY",
+        "camiseta": "8",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "minutos": "48",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO MARCELO MACHADO"
+      },
+      {
+        "Nombre": "SANTINO LAVENTURE"
+      },
+      {
+        "Nombre": "JOAQUIN DAVID LEAO"
+      },
+      {
+        "Nombre": "TOMAS PEREYRA"
+      },
+      {
+        "Nombre": "THEO CORTABARRIA"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "56750",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "56280",
+        "Nombre": "SEBASTIAN MACHIN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "57687",
+        "Nombre": "RAMIRO MENDEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "56762",
+        "Nombre": "MATIAS YOVINE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "56753",
+        "Nombre": "JUAN MARTIN BENQUET",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "59824",
+        "Nombre": "ALFONSO JOSE BECOÑA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "56768",
+        "Nombre": "MATIAS DUPUY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "62703",
+        "Nombre": "MATIAS AGUSTIN RIPOLL",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "59826",
+        "Nombre": "ALFONSO BADANO",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54658",
+        "Nombre": "JUAN MANUEL DUPUY",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "56764",
+        "Nombre": "IGNACIO VERANO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56753",
+        "Jug_Sale": "JUAN MARTIN BENQUET",
+        "CarneEntra": "56266",
+        "Jug_Entra": "JUAN FRANCISCO CASTELLANOS",
+        "camiseta": "15",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "54658",
+        "Jug_Sale": "JUAN MANUEL DUPUY",
+        "CarneEntra": "56361",
+        "Jug_Entra": "TIAGO CURUTCHAGUE",
+        "camiseta": "27",
+        "minutos": "52"
+      },
+      {
+        "CarneSale": "57687",
+        "Jug_Sale": "RAMIRO MENDEZ",
+        "CarneEntra": "64813",
+        "Jug_Entra": "BRUNO ALDAY",
+        "camiseta": "7",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "56768",
+        "Jug_Sale": "MATIAS DUPUY",
+        "CarneEntra": "57955",
+        "Jug_Entra": "MATIAS VIÑAR",
+        "camiseta": "11",
+        "minutos": "88"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "MATIAS DUPUY"
+      }
+    ],
+    "expulsados": []
+  }
+}

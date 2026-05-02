@@ -1,0 +1,260 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. DESC.",
+  "fecha": "2",
+  "partido_id": "29084",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2011-10-30 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "LA PALOMA",
+    "GV": "0",
+    "ID": "29084"
+  },
+  "detalles": {
+    "nro_partido": "1273",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. DESC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-10-30 11:50:00",
+    "Fecha_fin": "2011-10-30 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "LA PALOMA",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "13571",
+        "Nombre": "ALBERTO JAVIER LOPEZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "29799",
+        "Nombre": "LUCIANO FEDERICO GONZALEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "13582",
+        "Nombre": "LUIS ANDRES CHAHNAZAROFF",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "29923",
+        "Nombre": "JULIO ANDRES GASTELUMENDI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22201",
+        "Nombre": "ALEJANDRO CASABO",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31337",
+        "Nombre": "JOSE EMILIO OSTA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33395",
+        "Nombre": "JUAN NICOLAS DELGADO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "14185",
+        "Nombre": "NICOLAS ANDRES LOPEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "25490",
+        "Nombre": "MARTIN CELLI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20063",
+        "Nombre": "MARCOS ANDRES GIANARELLI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20973",
+        "Nombre": "GONZALO MORALES",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33395",
+        "Jug_Sale": "JUAN NICOLAS DELGADO",
+        "CarneEntra": "17553",
+        "Jug_Entra": "MARCOS ADRIAN SARAVIA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13582",
+        "Jug_Sale": "LUIS ANDRES CHAHNAZAROFF",
+        "CarneEntra": "33395",
+        "Jug_Entra": "JUAN NICOLAS DELGADO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25490",
+        "Jug_Sale": "MARTIN CELLI",
+        "CarneEntra": "13582",
+        "Jug_Entra": "LUIS ANDRES CHAHNAZAROFF",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17553",
+        "Jug_Sale": "MARCOS ADRIAN SARAVIA",
+        "CarneEntra": "25490",
+        "Jug_Entra": "MARTIN CELLI",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

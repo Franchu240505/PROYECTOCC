@@ -1,0 +1,251 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "12",
+  "partido_id": "31472",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2012-07-15 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "GV": "1",
+    "ID": "31472"
+  },
+  "detalles": {
+    "nro_partido": "847",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-07-15 12:00:00",
+    "Fecha_fin": "2012-07-15 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "26433",
+        "Jug_Entra": "FEDERICO DE LEON",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "35280",
+        "Jug_Entra": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24058",
+        "Nombre": "LUIS ALBERTO RODRIGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26678",
+        "Nombre": "ALDO MAURICIO FERRE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16308",
+        "Nombre": "JAVIER JORGE FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "29802",
+        "Nombre": "PABLO ANDRES VOITURET",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "23331",
+        "Nombre": "JUAN MANUEL MEDEROS",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21351",
+        "Nombre": "EMILIANO GENTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26425",
+        "Nombre": "RODRIGO VERDES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21354",
+        "Nombre": "EDUARDO ADALBERTO BORGES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "23885",
+        "Nombre": "MAURICIO DANIEL HERNANDEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "14737",
+        "Nombre": "JOSE MARIA GALLINAL",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23331",
+        "Jug_Sale": "JUAN MANUEL MEDEROS",
+        "CarneEntra": "30147",
+        "Jug_Entra": "SANTIAGO SORAVILLA",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26425",
+        "Jug_Sale": "RODRIGO VERDES",
+        "CarneEntra": "34252",
+        "Jug_Entra": "MARCELO DANIEL SASSO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23885",
+        "Jug_Sale": "MAURICIO DANIEL HERNANDEZ",
+        "CarneEntra": "23840",
+        "Jug_Entra": "RODRIGO AÑON",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21351",
+        "Nombre": "EMILIANO GENTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

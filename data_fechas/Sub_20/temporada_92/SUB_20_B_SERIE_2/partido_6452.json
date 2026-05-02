@@ -1,0 +1,295 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "3",
+  "partido_id": "6452",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2005-05-07 15:33:00",
+    "Cancha": "SANDY FUTBOL",
+    "Locatario": "EL BOSQUE",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "8",
+    "ID": "6452"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24760",
+        "Nombre": "PABLO MARTIN GOMEZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21526",
+        "Nombre": "BERNARDO COLAFRANCESCHI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "19144",
+        "Nombre": "LEONARDO DUBINI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21571",
+        "Nombre": "GABRIEL SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21486",
+        "Nombre": "MATIAS CARLOS CUNEO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21528",
+        "Nombre": "MARCELO COLAFRANCESCHI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19146",
+        "Nombre": "PABLO MARTIN CASARAVILLA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19812",
+        "Nombre": "DANIEL NICOLAS MIÑON",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21485",
+        "Nombre": "MARTIN DANIEL INGLES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22680",
+        "Nombre": "LUIS MIGUEL RIVA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19448",
+        "Nombre": "JUAN CARLOS PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19448",
+        "Jug_Sale": "JUAN CARLOS PINTOS",
+        "CarneEntra": "20460",
+        "Jug_Entra": "SEBASTIAN ADHEMAR CORREA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21485",
+        "Jug_Sale": "MARTIN DANIEL INGLES",
+        "CarneEntra": "21895",
+        "Jug_Entra": "CAMILO HORNOS",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22680",
+        "Jug_Sale": "LUIS MIGUEL RIVA",
+        "CarneEntra": "19448",
+        "Jug_Entra": "JUAN CARLOS PINTOS",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21526",
+        "Nombre": "BERNARDO COLAFRANCESCHI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN CARLOS PINTOS",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "24051",
+        "Nombre": "MARTIN DE FERRARI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "18376",
+        "Jug_Entra": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21862",
+        "Jug_Entra": "JUAN PABLO TERNANDE",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24051",
+        "Jug_Sale": "MARTIN DE FERRARI",
+        "CarneEntra": "21628",
+        "Jug_Entra": "RODRIGO JUAN TRAIBEL",
+        "camiseta": "87",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21862",
+        "Nombre": "JUAN PABLO TERNANDE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

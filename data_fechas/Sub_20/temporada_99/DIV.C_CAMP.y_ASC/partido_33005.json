@@ -1,0 +1,293 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIV.\"C\" CAMP.y ASC.",
+  "fecha": "1",
+  "partido_id": "33005",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2012-10-17 20:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "LATINO FUTBOL CLUB",
+    "GV": "2",
+    "ID": "33005"
+  },
+  "detalles": {
+    "nro_partido": "307",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" CAMP.y ASC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-10-17 21:50:00",
+    "Fecha_fin": "2012-10-17 21:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "LATINO FUTBOL CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Fue expulsado el delegado de Latino por protestas reiteradas. En el entretiempo esta misma persona insultó a jugadores del equipo rival. Al finalizar el encuentro el DT de Latino insultó a la terna, y también insultó a jugadores y técnicos rivales. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38414",
+        "Nombre": "ALEJO APARICIO DURAN",
+        "camiseta": "48",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "37",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30216",
+        "Jug_Sale": "JOAQUIN MARQUES",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33837",
+        "Jug_Sale": "MARTIN GUIDOBONO",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "33182",
+        "Jug_Entra": "EDUARDO BLENGIO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32278",
+        "Jug_Sale": "JAVIER LUSSICH",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38414",
+        "Jug_Sale": "ALEJO APARICIO DURAN",
+        "CarneEntra": "32041",
+        "Jug_Entra": "ALEJANDRO UBILLA",
+        "camiseta": "89",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30171",
+        "Nombre": "MAURO GIACCOBASSO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34909",
+        "Nombre": "MAURICIO GOYETCHE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "30975",
+        "Nombre": "ALEXIS RODRIGO CAL",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "34916",
+        "Nombre": "MARCOS ALEJO SANCHEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33080",
+        "Nombre": "NICOLAS CERISOLA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "35612",
+        "Nombre": "ANDRES DARIO CONSENTINO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37755",
+        "Nombre": "ANDRES EMILANO MAILLOT",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33691",
+        "Nombre": "GONZALO SUCAZES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33410",
+        "Nombre": "JOSE ARAUJO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "34914",
+        "Nombre": "SANTIAGO FERNANDEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "31035",
+        "Nombre": "GIANFRANCO AMADO POSE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30171",
+        "Jug_Sale": "MAURO GIACCOBASSO",
+        "CarneEntra": "37640",
+        "Jug_Entra": "MATHIAS OLBEY LOPEZ",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33410",
+        "Jug_Sale": "JOSE ARAUJO",
+        "CarneEntra": "30823",
+        "Jug_Entra": "FRANCO RILLA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34916",
+        "Jug_Sale": "MARCOS ALEJO SANCHEZ",
+        "CarneEntra": "33744",
+        "Jug_Entra": "NICOLAS MOREIRA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35612",
+        "Jug_Sale": "ANDRES DARIO CONSENTINO",
+        "CarneEntra": "37028",
+        "Jug_Entra": "LUCIANO MORA",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34914",
+        "Nombre": "SANTIAGO FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "35612",
+        "Nombre": "ANDRES DARIO CONSENTINO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

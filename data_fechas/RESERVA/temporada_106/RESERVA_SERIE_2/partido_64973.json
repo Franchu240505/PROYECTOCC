@@ -1,0 +1,291 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "11",
+  "partido_id": "64973",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2019-09-07 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "J.M.L.M",
+    "GV": "3",
+    "ID": "64973"
+  },
+  "detalles": {
+    "nro_partido": "207",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-09-07 13:00:00",
+    "Fecha_fin": "2019-09-07 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "34230",
+        "Nombre": "ENRIQUE BELO",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34230",
+        "Jug_Sale": "ENRIQUE BELO",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "6",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "41003",
+        "Jug_Sale": "FEDERICO BARRIOS",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "38310",
+        "Jug_Sale": "FEDERICO PONTE",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "48580",
+        "Jug_Entra": "JUAN PABLO FERNANDEZ",
+        "camiseta": "15",
+        "minutos": "69"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "51",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "89",
+        "EnContra": "0"
+      },
+      {
+        "carne": "34230",
+        "Nombre": "ENRIQUE BELO",
+        "minutos": "25",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO MARAFFI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41531",
+        "Nombre": "JOAQUIN BELTRAN",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "35073",
+        "Nombre": "DIEGO VERDIER",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46861",
+        "Nombre": "AGUSTIN MARIA SAAVEDRA",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "34880",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "39051",
+        "Nombre": "CARLOS GANDULIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "30754",
+        "Nombre": "FELIPE BELTRAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33275",
+        "Nombre": "MATIAS ERNESTO RANIERI",
+        "camiseta": "81",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34933",
+        "Nombre": "DANIEL NICOLAS COZZO",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "41952",
+        "Nombre": "JUAN IGNACIO SENATORE",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "33984",
+        "Nombre": "GIOVANNI FIORDELMONDO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "46705",
+        "Nombre": "JUAN PABLO GONZALEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33984",
+        "Jug_Sale": "GIOVANNI FIORDELMONDO",
+        "CarneEntra": "31624",
+        "Jug_Entra": "JUAN MANUEL VIQUE",
+        "camiseta": "47",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "39051",
+        "Jug_Sale": "CARLOS GANDULIA",
+        "CarneEntra": "39649",
+        "Jug_Entra": "AGUSTIN VARELA",
+        "camiseta": "35",
+        "minutos": "81"
+      },
+      {
+        "CarneSale": "30754",
+        "Jug_Sale": "FELIPE BELTRAN",
+        "CarneEntra": "41135",
+        "Jug_Entra": "DIEGO FRANCISCO GONZALEZ",
+        "camiseta": "26",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41952",
+        "Nombre": "JUAN IGNACIO SENATORE",
+        "minutos": "52",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46705",
+        "Nombre": "JUAN PABLO GONZALEZ",
+        "minutos": "50",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46861",
+        "Nombre": "AGUSTIN MARIA SAAVEDRA",
+        "minutos": "15",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JOAQUIN BELTRAN"
+      }
+    ],
+    "expulsados": []
+  }
+}

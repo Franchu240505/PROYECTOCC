@@ -1,0 +1,263 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "12",
+  "partido_id": "44895",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2015-07-19 11:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "GV": "0",
+    "ID": "44895"
+  },
+  "detalles": {
+    "nro_partido": "797",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-07-19 12:55:00",
+    "Fecha_fin": "2015-07-19 12:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "28298",
+        "Nombre": "IGNACIO FEDERICO TORRES",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "25636",
+        "Nombre": "MATEO DANIEL GARCIA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "0",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25636",
+        "Jug_Sale": "MATEO DANIEL GARCIA",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19616",
+        "Nombre": "BRUNO CARLOS VOLONTERIO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31343",
+        "Nombre": "JUAN FRANCISCO INSA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23529",
+        "Nombre": "SANTIAGO MARIA PUIG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42075",
+        "Nombre": "NICOLAS RIANI",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "25371",
+        "Nombre": "SANTIAGO RAMIS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22428",
+        "Nombre": "FELIPE JORGE FAJARDO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "41550",
+        "Nombre": "SEBASTIAN EIRALDI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "16353",
+        "Nombre": "JUAN PABLO ZARAGOZA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37683",
+        "Nombre": "PABLO GASTON OLIVERA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "31447",
+        "Nombre": "DAVID PEREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19603",
+        "Nombre": "JUAN MANUEL GONZALEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25371",
+        "Jug_Sale": "SANTIAGO RAMIS",
+        "CarneEntra": "25129",
+        "Jug_Entra": "ALEJANDRO AGUSTIN LEMOS",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16353",
+        "Jug_Sale": "JUAN PABLO ZARAGOZA",
+        "CarneEntra": "43596",
+        "Jug_Entra": "GASTON DIEGO CALENGO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41550",
+        "Jug_Sale": "SEBASTIAN EIRALDI",
+        "CarneEntra": "19567",
+        "Jug_Entra": "SANTIAGO DURAN",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19603",
+        "Jug_Sale": "JUAN MANUEL GONZALEZ",
+        "CarneEntra": "25185",
+        "Jug_Entra": "MATIAS IGNACIO OBELAR",
+        "camiseta": "77",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42075",
+        "Jug_Sale": "NICOLAS RIANI",
+        "CarneEntra": "16232",
+        "Jug_Entra": "ALEJANDRO LOMBIDE",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO MARIA PUIG",
+        "observaciones": ""
+      }
+    ]
+  }
+}

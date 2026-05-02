@@ -1,0 +1,273 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "1",
+  "partido_id": "43121",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2015-04-26 11:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "1",
+    "ID": "43121"
+  },
+  "detalles": {
+    "nro_partido": "14",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-04-26 13:00:00",
+    "Fecha_fin": "2015-04-26 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "34",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25307",
+        "Jug_Sale": "RAFAEL MARASCIO",
+        "CarneEntra": "25636",
+        "Jug_Entra": "MATEO DANIEL GARCIA",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22548",
+        "Nombre": "FRANCISCO MARIA BOSCH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20192",
+        "Nombre": "MARTIN RAFAEL CARDOSO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "19652",
+        "Nombre": "NICOLAS VILASECA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "22762",
+        "Nombre": "SEBASTIAN CERSOSIMO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "36101",
+        "Nombre": "SANTIAGO AGUSTIN GARAT",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "26395",
+        "Nombre": "SANTIAGO JOSE DE HAEDO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22169",
+        "Nombre": "CARLOS ALBERTO RAMELA",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "26849",
+        "Nombre": "SANTIAGO JAVIER HERBON",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26972",
+        "Nombre": "JUAN MANUEL MUSETTI",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "21640",
+        "Nombre": "FEDERICO VILASECA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22169",
+        "Jug_Sale": "CARLOS ALBERTO RAMELA",
+        "CarneEntra": "28896",
+        "Jug_Entra": "JOAQUIN PENA",
+        "camiseta": "38",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29955",
+        "Jug_Sale": "NICOLAS CASAROTTI",
+        "CarneEntra": "16225",
+        "Jug_Entra": "NICOLAS JUAN BRAUSE",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22762",
+        "Jug_Sale": "SEBASTIAN CERSOSIMO",
+        "CarneEntra": "28946",
+        "Jug_Entra": "GUSTAVO JUAN HEBER",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28896",
+        "Nombre": "JOAQUIN PENA",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

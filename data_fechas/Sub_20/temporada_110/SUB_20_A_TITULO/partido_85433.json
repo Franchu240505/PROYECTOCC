@@ -1,0 +1,289 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "85433",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2023-10-26 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GV": "1",
+    "ID": "85433"
+  },
+  "detalles": {
+    "nro_partido": "395",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-10-26 11:55:00",
+    "Fecha_fin": "2023-10-26 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53218",
+        "Nombre": "JUAN HINSCH",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "55122",
+        "Nombre": "NICOLAS POL",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "51502",
+        "Nombre": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "52605",
+        "Nombre": "FELIPE ARECHAVALETA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "53341",
+        "Nombre": "MANUEL AÑON",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "58578",
+        "Nombre": "AGUSTIN GOSSWEILLER",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "51134",
+        "Jug_Entra": "TOMAS LAFFITTE",
+        "camiseta": "95",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "52820",
+        "Jug_Entra": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53219",
+        "Jug_Sale": "JOAQUIN LARRAECHA",
+        "CarneEntra": "52819",
+        "Jug_Entra": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "55122",
+        "Jug_Sale": "NICOLAS POL",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "58578",
+        "Jug_Sale": "AGUSTIN GOSSWEILLER",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "51502",
+        "Jug_Sale": "DIEGO VIGORITO",
+        "CarneEntra": "51886",
+        "Jug_Entra": "LUCAS ALONSO",
+        "camiseta": "15",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "52605",
+        "Jug_Sale": "FELIPE ARECHAVALETA",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "51",
+        "minutos": "68"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "minutos": "30",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "minutos": "45",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "55634",
+        "Nombre": "SANTIAGO EMANUEL OJEDA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53922",
+        "Nombre": "IGNACIO FERNANDEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "45854",
+        "Nombre": "JULIAN VELAZQUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "51002",
+        "Nombre": "JUAN MANUEL PEREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "53497",
+        "Nombre": "JUAN MANUEL VIANA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "55786",
+        "Nombre": "GABRIEL RODRIGUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "53430",
+        "Nombre": "MARTIN MAZZEO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "52899",
+        "Nombre": "JOAQUIN ZEBALLOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "58693",
+        "Nombre": "NICOLAS SANTIAGO ALVAREZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "54175",
+        "Nombre": "TIZIANO VALDES",
+        "camiseta": "79",
+        "Capitan": ""
+      },
+      {
+        "carne": "56296",
+        "Nombre": "NICOLAS FRANCO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52899",
+        "Jug_Sale": "JOAQUIN ZEBALLOS",
+        "CarneEntra": "55309",
+        "Jug_Entra": "IGNACIO GONZALO RAMIREZ",
+        "camiseta": "20",
+        "minutos": "38"
+      },
+      {
+        "CarneSale": "56296",
+        "Jug_Sale": "NICOLAS FRANCO",
+        "CarneEntra": "52899",
+        "Jug_Entra": "JOAQUIN ZEBALLOS",
+        "camiseta": "22",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "58693",
+        "Jug_Sale": "NICOLAS SANTIAGO ALVAREZ",
+        "CarneEntra": "56296",
+        "Jug_Entra": "NICOLAS FRANCO",
+        "camiseta": "9",
+        "minutos": "76"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53922",
+        "Nombre": "IGNACIO FERNANDEZ",
+        "minutos": "88",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

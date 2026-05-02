@@ -1,0 +1,265 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "5",
+  "partido_id": "16154",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2008-06-15 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "UNIVERSITARIO VERONES",
+    "GV": "2",
+    "ID": "16154"
+  },
+  "detalles": {
+    "nro_partido": "285",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2008-06-15 12:00:00",
+    "Fecha_fin": "2008-06-15 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "UNIVERSITARIO VERONES",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30236",
+        "Nombre": "FERNADO QUINTANA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26862",
+        "Nombre": "JUAN ANDRES GARCIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21518",
+        "Nombre": "RAUL MAXIMILIANO QUINTANA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "13670",
+        "Nombre": "LEONARDO GABRIEL SELVA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16880",
+        "Nombre": "JUAN PABLO FORTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "29845",
+        "Nombre": "HORACIO DAMIAN CASANOVA",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "22457",
+        "Nombre": "SEBASTIAN DERGAM",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16867",
+        "Nombre": "PABLO CORREA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "14816",
+        "Nombre": "JORGE FERNANDO BENTANCOR",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28495",
+        "Nombre": "NICOLAS ANDRES PEREIRA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "19369",
+        "Nombre": "LUIS IGNACIO FORTE",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22457",
+        "Jug_Sale": "SEBASTIAN DERGAM",
+        "CarneEntra": "30933",
+        "Jug_Entra": "JORGE MARTIN CORREA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28495",
+        "Jug_Sale": "NICOLAS ANDRES PEREIRA",
+        "CarneEntra": "22653",
+        "Jug_Entra": "SEBASTIAN GARCIA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13670",
+        "Jug_Sale": "LEONARDO GABRIEL SELVA",
+        "CarneEntra": "23382",
+        "Jug_Entra": "MAURICIO DERGAM",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22457",
+        "Nombre": "SEBASTIAN DERGAM",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22457",
+        "Nombre": "SEBASTIAN DERGAM",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

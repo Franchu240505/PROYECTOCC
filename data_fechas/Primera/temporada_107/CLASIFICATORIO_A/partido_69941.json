@@ -1,0 +1,298 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "2",
+  "partido_id": "69941",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2020-11-22 11:26:00",
+    "Cancha": "ESCUELA NAVAL",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD IVY",
+    "GV": "2",
+    "ID": "69941"
+  },
+  "detalles": {
+    "nro_partido": "16",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "ESCUELA NAVAL",
+    "Fecha_Inicio": "2020-11-22 13:28:00",
+    "Fecha_fin": "2020-11-22 13:28:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD IVY",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40060",
+        "Jug_Sale": "MATEO LONG",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "11"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "46003",
+        "Jug_Entra": "MARTIN VIGORITO",
+        "camiseta": "71",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JUAN IGNACIO GORBARAN"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24571",
+        "Nombre": "IGNACIO DIEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "43742",
+        "Nombre": "ENRICO DE NICOLA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "44625",
+        "Nombre": "CARLOS DANIEL SANTUCHO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18671",
+        "Nombre": "SANTIAGO COTELO",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46456",
+        "Nombre": "AGUSTIN FLORES",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "27079",
+        "Nombre": "JUAN MATEO BAGNULO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35857",
+        "Nombre": "JOSE MANUEL BRIT",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "27612",
+        "Nombre": "JUAN CARLOS GOMEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47833",
+        "Nombre": "SANTIAGO ANGENSCHEDIT",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35865",
+        "Nombre": "SEBASTIAN MENGOT",
+        "camiseta": "70",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35865",
+        "Jug_Sale": "SEBASTIAN MENGOT",
+        "CarneEntra": "22426",
+        "Jug_Entra": "GUZMAN VIDAL",
+        "camiseta": "11",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "18671",
+        "Jug_Sale": "SANTIAGO COTELO",
+        "CarneEntra": "26626",
+        "Jug_Entra": "JUAN MARTIN GALLINAL",
+        "camiseta": "16",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "47833",
+        "Jug_Sale": "SANTIAGO ANGENSCHEDIT",
+        "CarneEntra": "53134",
+        "Jug_Entra": "JUAN PEDRO RIVA",
+        "camiseta": "13",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "27612",
+        "Jug_Sale": "JUAN CARLOS GOMEZ",
+        "CarneEntra": "25290",
+        "Jug_Entra": "ALEJANDRO LECUEDER",
+        "camiseta": "71",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "21269",
+        "Jug_Sale": "ALFONSO LUIS VIDAL",
+        "CarneEntra": "26100",
+        "Jug_Entra": "ERIK WIEDEMANN",
+        "camiseta": "9",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "minutos": "36",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26100",
+        "Nombre": "ERIK WIEDEMANN",
+        "minutos": "93",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN MATEO BAGNULO"
+      }
+    ],
+    "expulsados": []
+  }
+}

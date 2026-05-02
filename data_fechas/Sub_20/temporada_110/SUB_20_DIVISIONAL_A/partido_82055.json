@@ -1,0 +1,265 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "82055",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2023-06-17 15:30:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "MATURANA UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "82055"
+  },
+  "detalles": {
+    "nro_partido": "66",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2023-06-17 17:20:00",
+    "Fecha_fin": "2023-06-17 17:20:00",
+    "Locatario": "MATURANA UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "59289",
+        "Nombre": "VALENTIN HARETCHE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "52599",
+        "Nombre": "FACUNDO MARTIN VAZQUEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51157",
+        "Nombre": "LUIS IGNACIO PEREZ",
+        "camiseta": "96",
+        "Capitan": ""
+      },
+      {
+        "carne": "59297",
+        "Nombre": "LEANDRO AREVALO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "54634",
+        "Nombre": "SANTIAGO PORLEY",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "54695",
+        "Nombre": "MARTIN ALONSO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51300",
+        "Nombre": "MANUEL DU PRE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52971",
+        "Nombre": "JUAN PABLO FERRARI",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "54807",
+        "Nombre": "BRUNO ZARZAY",
+        "camiseta": "28",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54208",
+        "Nombre": "SEBASTIAN ANTUNEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "52893",
+        "Nombre": "EZEQUIEL FRANCO",
+        "camiseta": "99",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52971",
+        "Jug_Sale": "JUAN PABLO FERRARI",
+        "CarneEntra": "52985",
+        "Jug_Entra": "FACUNDO AGUSTIN MARTINEZ",
+        "camiseta": "32",
+        "minutos": "44"
+      },
+      {
+        "CarneSale": "54695",
+        "Jug_Sale": "MARTIN ALONSO",
+        "CarneEntra": "56633",
+        "Jug_Entra": "GONZALO PINTADO",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "54208",
+        "Jug_Sale": "SEBASTIAN ANTUNEZ",
+        "CarneEntra": "57576",
+        "Jug_Entra": "IGNACIO LOPEZ",
+        "camiseta": "19",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LEANDRO AREVALO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "76",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50843",
+        "Jug_Sale": "FELIPE PATRICIO HAM",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "91",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "55122",
+        "Jug_Entra": "NICOLAS POL",
+        "camiseta": "77",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "51502",
+        "Jug_Entra": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "53218",
+        "Jug_Entra": "JUAN HINSCH",
+        "camiseta": "3",
+        "minutos": "92"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "10",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

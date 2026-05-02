@@ -1,0 +1,120 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" TIT Y ASC",
+  "fecha": "7",
+  "partido_id": "22050",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2009-12-20 00:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "DEPORTIVO DURBAN",
+    "GV": "0",
+    "ID": "22050"
+  },
+  "detalles": {
+    "nro_partido": "1508",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" TIT Y ASC",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-12-20 00:00:00",
+    "Fecha_fin": "2009-12-20 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "DEPORTIVO DURBAN",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "1",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19554",
+        "Nombre": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

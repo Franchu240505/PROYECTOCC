@@ -1,0 +1,268 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "COPA DE PLATA",
+  "fecha": "7",
+  "partido_id": "70101",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2020-12-01 21:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CARRASCO POLO CLUB",
+    "GV": "1",
+    "ID": "70101"
+  },
+  "detalles": {
+    "nro_partido": "209",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "COPA DE PLATA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-12-01 23:00:00",
+    "Fecha_fin": "2020-12-01 23:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "CARRASCO POLO CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "42262",
+        "Jug_Entra": "FELIPE LOPEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "17323",
+        "Jug_Entra": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "42070",
+        "Jug_Entra": "FRANCISCO GUADALUPE",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40866",
+        "Nombre": "FACUNDO ROMANELLI",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41892",
+        "Nombre": "JOAQUIN DIAZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40864",
+        "Nombre": "EZEQUIEL CAPOTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33960",
+        "Nombre": "JOAQUIN VIRSAUSKAS",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "44511",
+        "Nombre": "ERNESTO EMILIANO PEREYRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "42512",
+        "Nombre": "NICOLAS BOLGER",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35208",
+        "Nombre": "JUAN SEGUNDO MASPOLI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39509",
+        "Nombre": "FRANCISCO NAHUEL GUERRERO",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "53005",
+        "Nombre": "JOAQUIN FERRARI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44668",
+        "Nombre": "GONZALO COMPANY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43050",
+        "Nombre": "JOAQUIN COMPANY",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41892",
+        "Jug_Sale": "JOAQUIN DIAZ",
+        "CarneEntra": "31890",
+        "Jug_Entra": "GASTON SAINT-HUBERT",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39509",
+        "Jug_Sale": "FRANCISCO NAHUEL GUERRERO",
+        "CarneEntra": "47522",
+        "Jug_Entra": "JUAN IGNACIO BELLO",
+        "camiseta": "41",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "53005",
+        "Jug_Sale": "JOAQUIN FERRARI",
+        "CarneEntra": "43051",
+        "Jug_Entra": "TOMAS CARLOS APOLO",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44668",
+        "Nombre": "GONZALO COMPANY",
+        "minutos": "44",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

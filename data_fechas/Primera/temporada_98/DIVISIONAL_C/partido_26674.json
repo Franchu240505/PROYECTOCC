@@ -1,0 +1,300 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "4",
+  "partido_id": "26674",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2011-05-29 10:00:00",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Locatario": "LA 12 UNIVERSITARIA",
+    "GL": "5",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "26674"
+  },
+  "detalles": {
+    "nro_partido": "242",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Fecha_Inicio": "2011-05-29 12:00:00",
+    "Fecha_fin": "2011-05-29 12:00:00",
+    "Locatario": "LA 12 UNIVERSITARIA",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34491",
+        "Nombre": "STTEFANO ABANONI",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25321",
+        "Nombre": "GUSTAVO ADRIAN PEREZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "13587",
+        "Nombre": "CARLOS ANDRES TRONCOSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18646",
+        "Nombre": "PABLO ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "17704",
+        "Nombre": "MARTIN FEDERICO RODRIGUEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "26224",
+        "Nombre": "FEDERICO MARTIN MARROCHE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23827",
+        "Nombre": "IGNACIO DANIEL PEREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23868",
+        "Nombre": "GONZALO ANDRES GUTIERREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "19573",
+        "Nombre": "MARCELO GERMAN MARROCHE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "30618",
+        "Nombre": "PEDRO FERNANDO ARES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "17592",
+        "Nombre": "CARLOS KEUSHKERIAN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25321",
+        "Jug_Sale": "GUSTAVO ADRIAN PEREZ",
+        "CarneEntra": "32042",
+        "Jug_Entra": "RODRIGO ERNESTO CAPRARIO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17592",
+        "Jug_Sale": "CARLOS KEUSHKERIAN",
+        "CarneEntra": "35131",
+        "Jug_Entra": "JUAN PABLO CABELLA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30618",
+        "Jug_Sale": "PEDRO FERNANDO ARES",
+        "CarneEntra": "33703",
+        "Jug_Entra": "MATHIAS ISMAEL CAZET",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17704",
+        "Jug_Sale": "MARTIN FEDERICO RODRIGUEZ",
+        "CarneEntra": "21208",
+        "Jug_Entra": "ARTURO KEUSHKERIAN",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13587",
+        "Jug_Sale": "CARLOS ANDRES TRONCOSO",
+        "CarneEntra": "36105",
+        "Jug_Entra": "MATIAS SEBASTIAN DE LEON",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19573",
+        "Nombre": "MARCELO GERMAN MARROCHE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "19573",
+        "Nombre": "MARCELO GERMAN MARROCHE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23827",
+        "Nombre": "IGNACIO DANIEL PEREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "30618",
+        "Nombre": "PEDRO FERNANDO ARES",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35131",
+        "Nombre": "JUAN PABLO CABELLA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28045",
+        "Nombre": "FELIPE TOCHETTI",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28045",
+        "Jug_Sale": "FELIPE TOCHETTI",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

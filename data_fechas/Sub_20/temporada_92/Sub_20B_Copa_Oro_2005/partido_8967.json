@@ -1,0 +1,206 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "11",
+  "partido_id": "8967",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2005-11-19 17:30:00",
+    "Cancha": "ADEC",
+    "Locatario": "CRANDON UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "8967"
+  },
+  "detalles": {
+    "nro_partido": "353",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "ADEC",
+    "Fecha_Inicio": "2005-11-19 18:15:00",
+    "Fecha_fin": "2005-11-19 18:15:00",
+    "Locatario": "CRANDON UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20022",
+        "Nombre": "ALFONSO PRADERIO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20281",
+        "Nombre": "RENZO NUZZACHI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19902",
+        "Nombre": "SEBASTIAN MOTTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20024",
+        "Nombre": "RODRIGO YAVARONE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21462",
+        "Nombre": "MATIAS BARRENECHEA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21396",
+        "Nombre": "SANTIAGO STEFFANO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "25304",
+        "Nombre": "GUILLERMO DANIEL EZEIZA",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23048",
+        "Nombre": "GONZALO ANDRES MAQUIEIRA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "21396",
+        "Nombre": "SANTIAGO STEFFANO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25425",
+        "Nombre": "FACUNDO RICARDO SILVEIRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "69",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22018",
+        "Jug_Sale": "JERONIMO GINZO",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

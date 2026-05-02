@@ -1,0 +1,276 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "12",
+  "partido_id": "2392",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2003-08-28 20:00:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "MOSSENS",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "2392"
+  },
+  "detalles": {
+    "nro_partido": "691",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2003-08-28 21:49:00",
+    "Fecha_fin": "2003-08-28 21:49:00",
+    "Locatario": "MOSSENS",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22749",
+        "Nombre": "JUAN MARCELINO VIGNA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "22135",
+        "Nombre": "TABARE ROCCA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18934",
+        "Nombre": "LUIS EDUARDO BONDELAS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "15057",
+        "Nombre": "NELSON DANIEL MAIDANA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "15860",
+        "Nombre": "RODRIGO JUANICO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "15857",
+        "Nombre": "JERONIMO GRAVINA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "15056",
+        "Nombre": "DIEGO ANGEL DE LA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17917",
+        "Nombre": "MARTIN ANDRES CALDEIRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15242",
+        "Nombre": "EMILIANO GUILLERMO VIGNA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16869",
+        "Nombre": "ALVARO JOSE DELLEPERE",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11111",
+        "Nombre": "OSIRIS YAMANDU GONZALEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "15242",
+        "Jug_Sale": "EMILIANO GUILLERMO VIGNA",
+        "CarneEntra": "22381",
+        "Jug_Entra": "GERARDO DOMENIGUINI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17917",
+        "Jug_Sale": "MARTIN ANDRES CALDEIRO",
+        "CarneEntra": "17591",
+        "Jug_Entra": "JUAN PELUFFO",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "11111",
+        "Nombre": "OSIRIS YAMANDU GONZALEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "15056",
+        "Nombre": "DIEGO ANGEL DE LA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16869",
+        "Nombre": "ALVARO JOSE DELLEPERE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "OSIRIS YAMANDU GONZALEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9066",
+        "Nombre": "FELIPE EDUARDO STIRLING",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "13969",
+        "Nombre": "NICOLAS CERVIÑO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "13864",
+        "Nombre": "JUAN PABLO JUTGLA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "7555",
+        "Jug_Entra": "PABLO LEONARDO BAGOT",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13864",
+        "Jug_Sale": "JUAN PABLO JUTGLA",
+        "CarneEntra": "18687",
+        "Jug_Entra": "DIEGO ANDRES SZILAGYI",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "5728",
+        "Jug_Entra": "LUCAS RODRIGUEZ",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "5728",
+        "Jug_Sale": "LUCAS RODRIGUEZ",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "40",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

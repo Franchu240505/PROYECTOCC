@@ -1,0 +1,290 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "11",
+  "partido_id": "53889",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2017-07-02 11:15:00",
+    "Cancha": "ALTOS DEL ESPINILLO",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "53889"
+  },
+  "detalles": {
+    "nro_partido": "691",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "ALTOS DEL ESPINILLO",
+    "Fecha_Inicio": "2017-07-02 13:05:00",
+    "Fecha_fin": "2017-07-02 13:05:00",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34479",
+        "Nombre": "CHRISTIAN IGNACIO PEREZ",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "30893",
+        "Nombre": "RODRIGO RUBEN LAITANO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "27637",
+        "Nombre": "SANTIAGO MARTINEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "26559",
+        "Nombre": "ALEJANDRO JAVIER GONZALEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "25737",
+        "Nombre": "SEBASTIAN ANTONIO CASTRO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22496",
+        "Nombre": "DIEGO SEBASTIAN PENELA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "25642",
+        "Nombre": "RODRIGO SEPEE PEREIRA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "30395",
+        "Nombre": "DANIEL LIBER CASTRO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24451",
+        "Nombre": "JAVIER CASAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "32128",
+        "Nombre": "FELIPE TORRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21795",
+        "Nombre": "MAXIMILIANO PEREZ",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22496",
+        "Jug_Sale": "DIEGO SEBASTIAN PENELA",
+        "CarneEntra": "20902",
+        "Jug_Entra": "WALTER JAVIER PEREZ",
+        "camiseta": "25",
+        "minutos": "44"
+      },
+      {
+        "CarneSale": "26559",
+        "Jug_Sale": "ALEJANDRO JAVIER GONZALEZ",
+        "CarneEntra": "31037",
+        "Jug_Entra": "JOHN CHRISTOPHER AYALA",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32128",
+        "Jug_Sale": "FELIPE TORRES",
+        "CarneEntra": "26987",
+        "Jug_Entra": "LUIS EDUARDO CABRERA",
+        "camiseta": "7",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "25737",
+        "Jug_Sale": "SEBASTIAN ANTONIO CASTRO",
+        "CarneEntra": "31694",
+        "Jug_Entra": "JOHAN ALEXANDER DI CIOCCO",
+        "camiseta": "11",
+        "minutos": "68"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24451",
+        "Nombre": "JAVIER CASAL",
+        "minutos": "18",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "CHRISTIAN IGNACIO PEREZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "78",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "66",
+        "minutos": "13"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "88",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "30",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "22",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "20",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "minutos": "8",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "13",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "THOMAS SCHIMDT"
+      }
+    ],
+    "expulsados": []
+  }
+}

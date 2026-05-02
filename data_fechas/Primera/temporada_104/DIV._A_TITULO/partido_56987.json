@@ -1,0 +1,286 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "56987",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2017-12-03 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "2",
+    "ID": "56987"
+  },
+  "detalles": {
+    "nro_partido": "1441",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-12-03 00:00:00",
+    "Fecha_fin": "2017-12-03 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "19",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "minutos": "17",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22548",
+        "Nombre": "FRANCISCO MARIA BOSCH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35851",
+        "Nombre": "FRANSCISCO SOTO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "26389",
+        "Nombre": "MARTIN JOSE DONAGARAY",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "26390",
+        "Nombre": "ROBERTO MATIAS GIMENEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "36101",
+        "Nombre": "SANTIAGO AGUSTIN GARAT",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21640",
+        "Nombre": "FEDERICO VILASECA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26849",
+        "Nombre": "SANTIAGO JAVIER HERBON",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28896",
+        "Nombre": "JOAQUIN PENA",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26395",
+        "Nombre": "SANTIAGO JOSE DE HAEDO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "45241",
+        "Nombre": "JUAN FERMIN REMEDI",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26395",
+        "Jug_Sale": "SANTIAGO JOSE DE HAEDO",
+        "CarneEntra": "32038",
+        "Jug_Entra": "LUCAS MARIA GARCIA",
+        "camiseta": "17",
+        "minutos": "31"
+      },
+      {
+        "CarneSale": "29955",
+        "Jug_Sale": "NICOLAS CASAROTTI",
+        "CarneEntra": "26972",
+        "Jug_Entra": "JUAN MANUEL MUSETTI",
+        "camiseta": "9",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "21640",
+        "Jug_Sale": "FEDERICO VILASECA",
+        "CarneEntra": "22169",
+        "Jug_Entra": "CARLOS ALBERTO RAMELA",
+        "camiseta": "30",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "45241",
+        "Jug_Sale": "JUAN FERMIN REMEDI",
+        "CarneEntra": "31896",
+        "Jug_Entra": "ALFONSO GUZMAN GALLO",
+        "camiseta": "18",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21640",
+        "Nombre": "FEDERICO VILASECA",
+        "minutos": "74",
+        "EnContra": "1"
+      },
+      {
+        "carne": "45241",
+        "Nombre": "JUAN FERMIN REMEDI",
+        "minutos": "61",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FRANSCISCO SOTO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

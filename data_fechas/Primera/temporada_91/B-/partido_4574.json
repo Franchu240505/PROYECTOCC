@@ -1,0 +1,227 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "9",
+  "partido_id": "4574",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2004-07-11 10:00:00",
+    "Cancha": "PARQUE ELLIS (SALESIANOS)",
+    "Locatario": "SALESIANOS DE LAS PIEDRAS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "4574"
+  },
+  "detalles": {
+    "nro_partido": "536",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "PARQUE ELLIS (SALESIANOS)",
+    "Fecha_Inicio": "2004-07-11 11:55:00",
+    "Fecha_fin": "2004-07-11 11:55:00",
+    "Locatario": "SALESIANOS DE LAS PIEDRAS",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24450",
+        "Nombre": "BRUNO EDUARDO POGGIO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "18105",
+        "Nombre": "MARCELO ARIEL FRANCO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23644",
+        "Nombre": "MIGUEL ANTONIO MARTINEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20678",
+        "Nombre": "FEDERICO ANDRES COORE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18953",
+        "Nombre": "AUGUSTO MARCELO AVERO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16808",
+        "Nombre": "RAUL CESAR VARELA",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18446",
+        "Nombre": "CARLOS ALBERTO MUSSINI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18854",
+        "Nombre": "HUGO ALBERTO MATTEI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18111",
+        "Nombre": "ANDRES HUGALDE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20850",
+        "Nombre": "SEBASTIAN SANTERO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20798",
+        "Nombre": "ESTEBAN ALBERTO BRITO",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "20850",
+        "Nombre": "SEBASTIAN SANTERO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23964",
+        "Nombre": "RAFAEL RIVERA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "14315",
+        "Jug_Entra": "GUILLERMO DIEGO HUGHES",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18920",
+        "Jug_Sale": "MARCELO FILIPPINI",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

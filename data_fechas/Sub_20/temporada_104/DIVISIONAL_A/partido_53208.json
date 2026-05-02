@@ -1,0 +1,306 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "7",
+  "partido_id": "53208",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2017-06-03 13:30:00",
+    "Cancha": "COMPLEJO COLEGIO JESÚS MARÍA",
+    "Locatario": "CLUB JESUS MARIA",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "53208"
+  },
+  "detalles": {
+    "nro_partido": "145",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO COLEGIO JESÚS MARÍA",
+    "Fecha_Inicio": "2017-06-03 15:21:00",
+    "Fecha_fin": "2017-06-03 15:21:00",
+    "Locatario": "CLUB JESUS MARIA",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45494",
+        "Nombre": "RODRIGO CARLOS BARLA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37247",
+        "Nombre": "TOMAS GONZALEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "45936",
+        "Nombre": "JOAQUIN URRISA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39522",
+        "Nombre": "JUAN MANUEL COLLAZO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "40247",
+        "Nombre": "ALEJANDRO VALLCORBA",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41309",
+        "Nombre": "SANTIAGO CHEKER",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "41305",
+        "Nombre": "JOAQUIN JUAN VILLA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39941",
+        "Nombre": "MATIAS ALBERTINI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "41823",
+        "Nombre": "RICARDO ANDRES ERCOLI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42109",
+        "Nombre": "NICOLAS URRISA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39086",
+        "Nombre": "MATHIAS GASTON CASTIÑEIRA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39086",
+        "Jug_Sale": "MATHIAS GASTON CASTIÑEIRA",
+        "CarneEntra": "39108",
+        "Jug_Entra": "SEBASTIAN REA",
+        "camiseta": "6",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "39086",
+        "Jug_Sale": "MATHIAS GASTON CASTIÑEIRA",
+        "CarneEntra": "40248",
+        "Jug_Entra": "ANDRES SAN MARTIN",
+        "camiseta": "14",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41305",
+        "Nombre": "JOAQUIN JUAN VILLA",
+        "minutos": "11",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41305",
+        "Nombre": "JOAQUIN JUAN VILLA",
+        "minutos": "49",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41823",
+        "Nombre": "RICARDO ANDRES ERCOLI",
+        "minutos": "56",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JOAQUIN URRISA"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JUAN MANUEL COLLAZO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JOAQUIN JUAN VILLA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "46235",
+        "Nombre": "JACINTO SANTANNA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37180",
+        "Jug_Sale": "ROBERTO SEBASTIAN RAVASCHIO",
+        "CarneEntra": "40577",
+        "Jug_Entra": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "39",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44033",
+        "Jug_Sale": "FACUNDO ALONSO",
+        "CarneEntra": "45068",
+        "Jug_Entra": "JUAN JOSE POL",
+        "camiseta": "0",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44029",
+        "Jug_Sale": "TOMAS SANTIAGO SLINGER",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "61",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "46235",
+        "Jug_Sale": "JACINTO SANTANNA",
+        "CarneEntra": "42262",
+        "Jug_Entra": "FELIPE LOPEZ",
+        "camiseta": "51",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "42263",
+        "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+        "CarneEntra": "45416",
+        "Jug_Entra": "HERNAN SOLARI",
+        "camiseta": "71",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "minutos": "26",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "minutos": "82",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46235",
+        "Nombre": "JACINTO SANTANNA",
+        "minutos": "49",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FRANCO CRISCI"
+      },
+      {
+        "Nombre": "FACUNDO ALONSO"
+      },
+      {
+        "Nombre": "JACINTO SANTANNA"
+      }
+    ],
+    "expulsados": []
+  }
+}

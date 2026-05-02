@@ -1,0 +1,285 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\" PER.DESC.",
+  "fecha": "1",
+  "partido_id": "28987",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2011-10-22 17:30:00",
+    "Cancha": "ST PATRICKS",
+    "Locatario": "OLD SAMPA CLUB",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "28987"
+  },
+  "detalles": {
+    "nro_partido": "360",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" PER.DESC.",
+    "Cancha": "ST PATRICKS",
+    "Fecha_Inicio": "2011-10-22 19:20:00",
+    "Fecha_fin": "2011-10-22 19:20:00",
+    "Locatario": "OLD SAMPA CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "36104",
+        "Nombre": "SANTIAGO JAUME",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "27599",
+        "Nombre": "SANTIAGO AGUSTIN CAMEJO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "26439",
+        "Nombre": "TOMAS SOLER",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "27087",
+        "Nombre": "JUAN AGUSTIN TISCORNIA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26571",
+        "Nombre": "FELIPE HORTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31278",
+        "Nombre": "RODRIGO MANUEL GONZALEZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "30391",
+        "Nombre": "JUAN MIGUEL JAUME",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26569",
+        "Nombre": "FRANCISCO REYES",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28641",
+        "Nombre": "JUAN MANUEL IRULEGUY",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "28179",
+        "Nombre": "JUAN MARTIN MEDOC",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "36263",
+        "Nombre": "SANTIAGO JAVIER GONZALEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27599",
+        "Jug_Sale": "SANTIAGO AGUSTIN CAMEJO",
+        "CarneEntra": "31295",
+        "Jug_Entra": "FRANCISCO GALLINAL",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27087",
+        "Jug_Sale": "JUAN AGUSTIN TISCORNIA",
+        "CarneEntra": "36102",
+        "Jug_Entra": "AGUSTIN VANRELL",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36263",
+        "Jug_Sale": "SANTIAGO JAVIER GONZALEZ",
+        "CarneEntra": "28983",
+        "Jug_Entra": "SEBASTIAN MARIO MARTINEZ",
+        "camiseta": "83",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26439",
+        "Nombre": "TOMAS SOLER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26439",
+        "Nombre": "TOMAS SOLER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "28240",
+        "Nombre": "ALBERTO JUAN BOCKING",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28240",
+        "Jug_Sale": "ALBERTO JUAN BOCKING",
+        "CarneEntra": "33261",
+        "Jug_Entra": "JOAQUIN PONCE DE LEON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32417",
+        "Jug_Sale": "ALBERTO ANDRES LECUEDER",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33881",
+        "Jug_Sale": "JUAN URIA",
+        "CarneEntra": "35525",
+        "Jug_Entra": "JORGE SANTIAGO PACHECO",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "32831",
+        "Jug_Entra": "IGNACIO ANDRES PONTE",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33261",
+        "Nombre": "JOAQUIN PONCE DE LEON",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

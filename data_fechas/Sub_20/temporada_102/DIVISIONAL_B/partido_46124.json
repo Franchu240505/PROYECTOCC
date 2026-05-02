@@ -1,0 +1,265 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "10",
+  "partido_id": "46124",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2015-09-19 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "BODY FACTORY",
+    "GV": "1",
+    "ID": "46124"
+  },
+  "detalles": {
+    "nro_partido": "211",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-09-19 15:20:00",
+    "Fecha_fin": "2015-09-19 15:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "BODY FACTORY",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41900",
+        "Nombre": "TOMAS RODRIGUEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41900",
+        "Jug_Sale": "TOMAS RODRIGUEZ",
+        "CarneEntra": "39424",
+        "Jug_Entra": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41910",
+        "Nombre": "JOAQUIN OLIVARES",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "41758",
+        "Nombre": "GASTON NICOLAS BEMUDEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "44708",
+        "Nombre": "NICOLAS MARTELLI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "42170",
+        "Nombre": "FELIPE MARTIN DEMARCO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43238",
+        "Nombre": "DIEGO NICOLAS NOVAS",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "43237",
+        "Nombre": "CHRISTOPHER LEONEL CACERES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44508",
+        "Nombre": "NAHUEL BEGUE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44640",
+        "Nombre": "LUCAS GRAÑA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "43511",
+        "Nombre": "FABIAN AUGUSTO SUAREZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43508",
+        "Nombre": "JHOJAN JLEANDRO OMAÑA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "43234",
+        "Nombre": "NICOLAS HOHBERG",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43234",
+        "Jug_Sale": "NICOLAS HOHBERG",
+        "CarneEntra": "44542",
+        "Jug_Entra": "EUGENIO ALEXANDER RODRIGUEZ",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43511",
+        "Jug_Sale": "FABIAN AUGUSTO SUAREZ",
+        "CarneEntra": "44707",
+        "Jug_Entra": "MAXIMILIANO RODRIGUEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43237",
+        "Jug_Sale": "CHRISTOPHER LEONEL CACERES",
+        "CarneEntra": "43234",
+        "Jug_Entra": "NICOLAS HOHBERG",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43508",
+        "Jug_Sale": "JHOJAN JLEANDRO OMAÑA",
+        "CarneEntra": "43511",
+        "Jug_Entra": "FABIAN AUGUSTO SUAREZ",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43511",
+        "Nombre": "FABIAN AUGUSTO SUAREZ",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

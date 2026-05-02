@@ -1,0 +1,257 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "8",
+  "partido_id": "27341",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2011-07-09 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CENTRO CRISTOBAL COLON",
+    "GV": "1",
+    "ID": "27341"
+  },
+  "detalles": {
+    "nro_partido": "179",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-07-09 17:19:00",
+    "Fecha_fin": "2011-07-09 17:19:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CENTRO CRISTOBAL COLON",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26731",
+        "Nombre": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "30140",
+        "Nombre": "GUZMAN JOSE ALFONSO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26727",
+        "Nombre": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28996",
+        "Jug_Sale": "FRANCISCO INCIARTE",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "32831",
+        "Jug_Entra": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26731",
+        "Jug_Sale": "JOSE PEDRO ARAMENDIA",
+        "CarneEntra": "28421",
+        "Jug_Entra": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "33261",
+        "Jug_Entra": "JOAQUIN PONCE DE LEON",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35675",
+        "Nombre": "JHON XAVIER BAEZ",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34403",
+        "Nombre": "PABLO DANIEL RIVERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35667",
+        "Nombre": "MARCELO AGUSTIN PELLEGRINO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "30068",
+        "Nombre": "MAURIZIO ADRIAN BORSANI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35663",
+        "Nombre": "SANTIAGO MARIANO VIERA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "36056",
+        "Nombre": "EZEQUIEL FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35664",
+        "Nombre": "JUAN IGNACIO CALASSO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "34452",
+        "Nombre": "BRUNO SANTIAGO MARITATO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30985",
+        "Nombre": "NICOLAS LARRE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35940",
+        "Nombre": "FERNANDO GABRIEL GRAÑA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35668",
+        "Nombre": "MATTIAS JOAN ALVEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35940",
+        "Jug_Sale": "FERNANDO GABRIEL GRAÑA",
+        "CarneEntra": "35661",
+        "Jug_Entra": "IGNACIO GERMAN ARTIGAS",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35663",
+        "Jug_Sale": "SANTIAGO MARIANO VIERA",
+        "CarneEntra": "36055",
+        "Jug_Entra": "JOSE IGNACIO MANDIONI",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "36056",
+        "Nombre": "EZEQUIEL FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

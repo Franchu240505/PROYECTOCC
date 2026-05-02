@@ -1,0 +1,322 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "82032",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2023-06-17 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "A.E.B.U",
+    "GV": "0",
+    "ID": "82032"
+  },
+  "detalles": {
+    "nro_partido": "66",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-06-17 13:00:00",
+    "Fecha_fin": "2023-06-17 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "A.E.B.U",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26806",
+        "Nombre": "JULIO MANUEL LESTIDO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "46003",
+        "Jug_Entra": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "41",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "26806",
+        "Jug_Sale": "JULIO MANUEL LESTIDO",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "51",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "99",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "46070",
+        "Jug_Entra": "DANIEL GONZALO PEREZ",
+        "camiseta": "14",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "9",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "55",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "75",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "44",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "58",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "60722",
+        "Nombre": "MATHIAS RICHNAVSKY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59845",
+        "Nombre": "IGNACIOB SOSA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35508",
+        "Nombre": "AGUSTIN CORNU",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "48538",
+        "Nombre": "GONZALO CARRERA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41958",
+        "Nombre": "FACUNDO ALEJANDRO FEIJO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "59844",
+        "Nombre": "SANTIAGO TELLECHEA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40928",
+        "Nombre": "SANTIAGO SARACHU",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "37292",
+        "Nombre": "RODRIGO SANTOS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "31386",
+        "Nombre": "IGNACIO MORATORIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "37147",
+        "Nombre": "SANTIAGO GOMEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "52980",
+        "Nombre": "TOMAS RODRIGUEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "59844",
+        "Jug_Sale": "SANTIAGO TELLECHEA",
+        "CarneEntra": "38570",
+        "Jug_Entra": "JAVIER NICOLAS CLERICI",
+        "camiseta": "11",
+        "minutos": "51"
+      },
+      {
+        "CarneSale": "41958",
+        "Jug_Sale": "FACUNDO ALEJANDRO FEIJO",
+        "CarneEntra": "52213",
+        "Jug_Entra": "NICOLAS JAVIER PRATES",
+        "camiseta": "12",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "37292",
+        "Jug_Sale": "RODRIGO SANTOS",
+        "CarneEntra": "33465",
+        "Jug_Entra": "PEDRO ISIDORO ROJA",
+        "camiseta": "2",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "31386",
+        "Jug_Sale": "IGNACIO MORATORIO",
+        "CarneEntra": "43521",
+        "Jug_Entra": "PABLO JOAQUIN COLINET",
+        "camiseta": "8",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "35508",
+        "Jug_Sale": "AGUSTIN CORNU",
+        "CarneEntra": "28173",
+        "Jug_Entra": "SEBASTIAN GOTTA",
+        "camiseta": "16",
+        "minutos": "73"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

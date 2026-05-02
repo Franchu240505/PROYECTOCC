@@ -1,0 +1,306 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "MAYORES DIVISIONAL \"A\"",
+  "fecha": "4",
+  "partido_id": "81100",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2023-05-14 11:15:00",
+    "Cancha": "COLEGIO PIO",
+    "Locatario": "CENTRO CRISTOBAL COLON",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "81100"
+  },
+  "detalles": {
+    "nro_partido": "30",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "MAYORES DIVISIONAL \"A\"",
+    "Cancha": "COLEGIO PIO",
+    "Fecha_Inicio": "2023-05-14 13:05:00",
+    "Fecha_fin": "2023-05-14 13:05:00",
+    "Locatario": "CENTRO CRISTOBAL COLON",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29107",
+        "Nombre": "FABRIZIO DANIEL BORSANI",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39457",
+        "Nombre": "GONZALO ARIEL VISCARDI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "28196",
+        "Nombre": "WALTER GUILLERMO RIVERO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "45345",
+        "Nombre": "JOAQUIN EASTMAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52482",
+        "Nombre": "JUAN AGUSTIN CARBONE",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "30068",
+        "Nombre": "MAURIZIO ADRIAN BORSANI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "59519",
+        "Nombre": "THOMAS EZEQUIEL MENDIBERRE",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "28478",
+        "Nombre": "MATIAS LOVESIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50099",
+        "Nombre": "ISMAEL LUZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53704",
+        "Nombre": "TOMAS VIÑOLY",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "34188",
+        "Nombre": "SERGIO DAMIAN MORALES",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "59519",
+        "Jug_Sale": "THOMAS EZEQUIEL MENDIBERRE",
+        "CarneEntra": "34423",
+        "Jug_Entra": "NICOLAS DAMIAN MARTINEZ",
+        "camiseta": "11",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "28478",
+        "Jug_Sale": "MATIAS LOVESIO",
+        "CarneEntra": "36351",
+        "Jug_Entra": "DANIEL ALEJANDRO TUCUNA",
+        "camiseta": "9",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "30068",
+        "Jug_Sale": "MAURIZIO ADRIAN BORSANI",
+        "CarneEntra": "44705",
+        "Jug_Entra": "CAMILO INTHAMOUSSU",
+        "camiseta": "20",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "34188",
+        "Jug_Sale": "SERGIO DAMIAN MORALES",
+        "CarneEntra": "46154",
+        "Jug_Entra": "RODRIGO LUZ",
+        "camiseta": "14",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "53704",
+        "Jug_Sale": "TOMAS VIÑOLY",
+        "CarneEntra": "59789",
+        "Jug_Entra": "DANIEL LUZ",
+        "camiseta": "45",
+        "minutos": "66"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "59519",
+        "Nombre": "THOMAS EZEQUIEL MENDIBERRE",
+        "minutos": "54",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ISMAEL LUZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "41",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "minutos": "95",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "94",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "78",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "82",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "TITULO \"A\"",
+  "fecha": "4",
+  "partido_id": "61228",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2018-11-14 20:00:00",
+    "Cancha": "MVCC",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "4",
+    "ID": "61228"
+  },
+  "detalles": {
+    "nro_partido": "344",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "TITULO \"A\"",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2018-11-14 21:50:00",
+    "Fecha_fin": "2018-11-14 21:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Expulsado un parcial de Old Boys por protestas hacia el árbitro, a los 83 minutos expulsado DT del mismo equipo por protestas durante el partido.\r\nA los 87 minutos se tiene que volver a expulsar al DT por ingresar a dirigir nuevamente."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49023",
+        "Nombre": "MAURICIO MENDEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "46266",
+        "Jug_Sale": "FRANCISCO MUSSIO",
+        "CarneEntra": "44042",
+        "Jug_Entra": "NICOLAS ARMAND UGON",
+        "camiseta": "27",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "44033",
+        "Jug_Sale": "FACUNDO ALONSO",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "24",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "44894",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "41576",
+        "Nombre": "MARTIN JOSE IMHOF",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39048",
+        "Nombre": "JUAN FRANCISCO DE HAEDO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42685",
+        "Nombre": "FRANCISCO DECURNEX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42071",
+        "Nombre": "SANTIAGO ALGORTA",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "49792",
+        "Nombre": "JOAQUIN GOMEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "41575",
+        "Nombre": "MANUEL TERRA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "41581",
+        "Nombre": "ALFONSO SIMETO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "44133",
+        "Nombre": "TOMAS ALVARES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "48369",
+        "Nombre": "LUCA BERTINI",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48369",
+        "Jug_Sale": "LUCA BERTINI",
+        "CarneEntra": "41063",
+        "Jug_Entra": "PHILLIP TATTON",
+        "camiseta": "21",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "39048",
+        "Jug_Sale": "JUAN FRANCISCO DE HAEDO",
+        "CarneEntra": "39220",
+        "Jug_Entra": "RAFAEL JULIO MAILHOS",
+        "camiseta": "6",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "44133",
+        "Jug_Sale": "TOMAS ALVARES",
+        "CarneEntra": "44915",
+        "Jug_Entra": "JOAQUIN RUIZ",
+        "camiseta": "68",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "41575",
+        "Jug_Sale": "MANUEL TERRA",
+        "CarneEntra": "41060",
+        "Jug_Entra": "BAUTISTA SAPELLI",
+        "camiseta": "16",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "minutos": "68",
+        "EnContra": "1"
+      },
+      {
+        "carne": "41575",
+        "Nombre": "MANUEL TERRA",
+        "minutos": "85",
+        "EnContra": "1"
+      },
+      {
+        "carne": "41581",
+        "Nombre": "ALFONSO SIMETO",
+        "minutos": "23",
+        "EnContra": "1"
+      },
+      {
+        "carne": "41581",
+        "Nombre": "ALFONSO SIMETO",
+        "minutos": "89",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

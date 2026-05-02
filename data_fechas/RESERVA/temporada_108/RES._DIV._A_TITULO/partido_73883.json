@@ -1,0 +1,252 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RES. DIV. \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "73883",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2021-11-06 11:15:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "73883"
+  },
+  "detalles": {
+    "nro_partido": "400",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RES. DIV. \"A\" TITULO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2021-11-06 13:05:00",
+    "Fecha_fin": "2021-11-06 13:05:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43193",
+        "Nombre": "MATHIAS ADINOLFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "42809",
+        "Nombre": "EMILIANO WALTER FERREYRA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "34814",
+        "Nombre": "IGNACIO CARSIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40530",
+        "Nombre": "IGNACIO DEGENER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39002",
+        "Nombre": "FEDERICO LOURTET",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45228",
+        "Nombre": "SEBASTIAN PACHECO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45505",
+        "Nombre": "SANTIAGO DANIEL TORRES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "39700",
+        "Nombre": "IGNACIO JORGE PEREIRA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "47872",
+        "Nombre": "HERNAN LORENZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "38029",
+        "Nombre": "NICOLAS AMOEDO",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40530",
+        "Jug_Sale": "IGNACIO DEGENER",
+        "CarneEntra": "36992",
+        "Jug_Entra": "AGUSTIN RAMOS",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "38029",
+        "Jug_Sale": "NICOLAS AMOEDO",
+        "CarneEntra": "39169",
+        "Jug_Entra": "GONZALO FEDERICO PRADA",
+        "camiseta": "8",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42809",
+        "Nombre": "EMILIANO WALTER FERREYRA",
+        "minutos": "61",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "HERNAN LORENZO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "91",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "32400",
+        "Jug_Sale": "MATIAS DANIEL RIOS",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "99",
+        "minutos": "76"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "minutos": "23",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATIAS DANIEL RIOS"
+      }
+    ],
+    "expulsados": []
+  }
+}

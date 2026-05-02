@@ -1,0 +1,200 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "76607",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2022-06-04 11:15:00",
+    "Cancha": "LA MENNAIS",
+    "Locatario": "J.M.L.M",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "76607"
+  },
+  "detalles": {
+    "nro_partido": "57",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "LA MENNAIS",
+    "Fecha_Inicio": "2022-06-04 13:15:00",
+    "Fecha_fin": "2022-06-04 13:15:00",
+    "Locatario": "J.M.L.M",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "41531",
+        "Nombre": "JOAQUIN BELTRAN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46352",
+        "Nombre": "JUAN PABLO COZZO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35093",
+        "Nombre": "JUAN MARTIN PALACIOS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "45775",
+        "Nombre": "FRANCO GIOSA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39051",
+        "Nombre": "CARLOS GANDULIA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "48293",
+        "Nombre": "RODRIGO VIDAL",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "35346",
+        "Nombre": "MATIAS BERACOCHEA",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "51077",
+        "Nombre": "GASTON KLEIMAN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42933",
+        "Nombre": "RODRIGO GONZALO SICA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46326",
+        "Nombre": "LUCAS PARDO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49895",
+        "Nombre": "AGUSTIN GONZALEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "45775",
+        "Nombre": "FRANCO GIOSA",
+        "minutos": "48",
+        "EnContra": "0"
+      },
+      {
+        "carne": "48293",
+        "Nombre": "RODRIGO VIDAL",
+        "minutos": "89",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOAQUIN BELTRAN",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "minutos": "12",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "minutos": "88",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "82840",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2023-07-08 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "0",
+    "ID": "82840"
+  },
+  "detalles": {
+    "nro_partido": "96",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-07-08 13:00:00",
+    "Fecha_fin": "2023-07-08 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "99",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "20",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "33",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "98",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "51",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "32",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "46814",
+        "Nombre": "FELIPE BONILLA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "31298",
+        "Nombre": "SANTIAGO OMAR TORIJA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "46923",
+        "Nombre": "MATEO PARPAL",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46942",
+        "Nombre": "IGNACIO REGUEIRO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40698",
+        "Nombre": "MARTIN GONZALEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "31286",
+        "Nombre": "GONZALO CASANOVA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "56672",
+        "Nombre": "MATIAS RUBEN OLIVERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42913",
+        "Nombre": "MARTIN MASLLORENS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "48062",
+        "Nombre": "MATEO MIGUEL MANCINI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "36099",
+        "Nombre": "EZEQUIEL ROJAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "60940",
+        "Nombre": "MIGUEL FACUNDO SALVAT",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATEO MIGUEL MANCINI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

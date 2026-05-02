@@ -1,0 +1,244 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "9",
+  "partido_id": "7208",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2005-08-06 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "EL REJUNTE",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "7208"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24537",
+        "Nombre": "JUAN FRANCISCO CAMPOMAR",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21933",
+        "Nombre": "PEDRO YOUNG",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24699",
+        "Nombre": "FEDERICO ERLING SHAW",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "25421",
+        "Nombre": "SANTIAGO ZUBIRI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23026",
+        "Nombre": "JOSE ELORZA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23359",
+        "Nombre": "JUAN ANDRES GOYENOLA",
+        "camiseta": "78",
+        "Capitan": ""
+      },
+      {
+        "carne": "23968",
+        "Nombre": "SEBASTIAN JOSE BERCHESI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23712",
+        "Nombre": "DANIEL MATIAS GARAT",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22446",
+        "Nombre": "ALEJANDRO MARIA PITTALUGA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "19661",
+        "Nombre": "ARTURO HECTOR CARDOSO",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "19549",
+        "Nombre": "HECTOR ALBERTO DEL CAMPO",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25421",
+        "Jug_Sale": "SANTIAGO ZUBIRI",
+        "CarneEntra": "24781",
+        "Jug_Entra": "ANDRES NICOLAS CARVALLO",
+        "camiseta": "40",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24781",
+        "Jug_Sale": "ANDRES NICOLAS CARVALLO",
+        "CarneEntra": "25285",
+        "Jug_Entra": "SANTIAGO DOLDAN",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DANIEL MATIAS GARAT",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25425",
+        "Nombre": "FACUNDO RICARDO SILVEIRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21862",
+        "Nombre": "JUAN PABLO TERNANDE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "18031",
+        "Jug_Entra": "GASTON DANIEL GONZALEZ",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21862",
+        "Jug_Sale": "JUAN PABLO TERNANDE",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18376",
+        "Jug_Sale": "JUAN MARTIN RUBIO",
+        "CarneEntra": "22436",
+        "Jug_Entra": "FELIPE PELZEL",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "51",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21862",
+        "Nombre": "JUAN PABLO TERNANDE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

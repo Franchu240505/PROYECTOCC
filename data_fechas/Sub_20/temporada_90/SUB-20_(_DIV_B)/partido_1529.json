@@ -1,0 +1,234 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "3",
+  "partido_id": "1529",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2003-05-31 15:35:00",
+    "Cancha": "ALBION",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CLUB SEMINARIO",
+    "GV": "0",
+    "ID": "1529"
+  },
+  "detalles": {
+    "nro_partido": "43",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "ALBION",
+    "Fecha_Inicio": "2003-05-31 17:23:00",
+    "Fecha_fin": "2003-05-31 17:23:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CLUB SEMINARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "17772",
+        "Nombre": "GONZALO MARTIN MENAFRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21410",
+        "Nombre": "LUIS ALBERTO LUSSICH",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21355",
+        "Nombre": "GUILLERMO CHRISTIAN LOCKHART",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "22921",
+        "Nombre": "NICOLAS PABLO VERDIER",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22093",
+        "Nombre": "LUIS ALBERTO CAVIGLIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22124",
+        "Nombre": "DOMINGO ZAFFARONI",
+        "camiseta": "99",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22921",
+        "Jug_Sale": "NICOLAS PABLO VERDIER",
+        "CarneEntra": "22622",
+        "Jug_Entra": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "22436",
+        "Jug_Entra": "FELIPE PELZEL",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21355",
+        "Jug_Sale": "GUILLERMO CHRISTIAN LOCKHART",
+        "CarneEntra": "18311",
+        "Jug_Entra": "DANIEL NICOLAS RUBIO",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22865",
+        "Nombre": "FEDERICO MARTIN JUSTITZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19409",
+        "Nombre": "SANTIGO AGUSTIN IRAZOQUI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22618",
+        "Nombre": "FRANCISCO NAVARRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20238",
+        "Nombre": "FEDERICO ANDRES BELLENDA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22615",
+        "Nombre": "DIEGO ALFONSO RAMOS",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19554",
+        "Nombre": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21956",
+        "Nombre": "AGUSTIN DE FREITAS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22609",
+        "Nombre": "FRANCISCO STRIEWE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20471",
+        "Nombre": "SANTIAGO DANIEL LOPEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19411",
+        "Nombre": "DAMIAN PEREIRO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21943",
+        "Nombre": "IGNACIO LUIS CONTATORE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19411",
+        "Jug_Sale": "DAMIAN PEREIRO",
+        "CarneEntra": "22845",
+        "Jug_Entra": "GABRIEL ANDRES GONZALEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

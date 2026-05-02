@@ -1,0 +1,278 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "4",
+  "partido_id": "59087",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2018-08-18 09:00:00",
+    "Cancha": "SANTA RITA",
+    "Locatario": "SAN AGUSTIN",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "59087"
+  },
+  "detalles": {
+    "nro_partido": "88",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "SANTA RITA",
+    "Fecha_Inicio": "2018-08-18 10:55:00",
+    "Fecha_fin": "2018-08-18 10:55:00",
+    "Locatario": "SAN AGUSTIN",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "El segundo asistente avisó que iba a llegar tarde (30 minutos)"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43942",
+        "Nombre": "PABLO MONES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "27389",
+        "Nombre": "JOAQUIN PONS",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41128",
+        "Nombre": "NICOLAS QUEIROLO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "40069",
+        "Nombre": "BERNARDO LIZASOAIN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "43857",
+        "Nombre": "JOAQUIN CARRAU",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "49119",
+        "Nombre": "TOMAS CALDERAZZO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "41699",
+        "Nombre": "FEDERICO AGUSTIN CORES",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47646",
+        "Nombre": "JUAN ANDRES NERVI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "44250",
+        "Nombre": "EDUARDO JUBIN",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47315",
+        "Nombre": "FRANCO BOTTERO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "42009",
+        "Nombre": "JUAN ANDRES PONS",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47315",
+        "Jug_Sale": "FRANCO BOTTERO",
+        "CarneEntra": "33237",
+        "Jug_Entra": "CARLOS LUIS MUSSO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27389",
+        "Jug_Sale": "JOAQUIN PONS",
+        "CarneEntra": "47315",
+        "Jug_Entra": "FRANCO BOTTERO",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "BERNARDO LIZASOAIN"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28240",
+        "Nombre": "ALBERTO JUAN BOCKING",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32417",
+        "Jug_Sale": "ALBERTO ANDRES LECUEDER",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35673",
+        "Jug_Sale": "ALBERTO JERONIMO NOGUERA",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "37180",
+        "Jug_Entra": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "minutos": "62",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "minutos": "6",
+        "EnContra": "1"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "minutos": "80",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "minutos": "4",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO MARAFFI"
+      }
+    ],
+    "expulsados": []
+  }
+}

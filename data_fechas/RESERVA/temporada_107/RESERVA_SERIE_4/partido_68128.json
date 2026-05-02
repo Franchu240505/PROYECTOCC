@@ -1,0 +1,308 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 4\"",
+  "fecha": "9",
+  "partido_id": "68128",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2020-09-17 22:00:00",
+    "Cancha": "LOS HORNEROS",
+    "Locatario": "UT SERVIAM",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "68128"
+  },
+  "detalles": {
+    "nro_partido": "151",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 4\"",
+    "Cancha": "LOS HORNEROS",
+    "Fecha_Inicio": "2020-09-17 00:00:00",
+    "Fecha_fin": "2020-09-17 00:00:00",
+    "Locatario": "UT SERVIAM",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47688",
+        "Nombre": "AUGUSTO MOREIRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40056",
+        "Nombre": "MARTIN ENRIQUE FERNANDEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39586",
+        "Nombre": "NICOLAS BENEDETTI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35677",
+        "Nombre": "MIGUEL MARCOS PUGLIESE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42325",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30219",
+        "Nombre": "SEBASTIAN FERRANDO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "30114",
+        "Nombre": "GONZALO FELIPE IRRAZABAL",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "36862",
+        "Nombre": "ANDRES EDUARDO CAMPON",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "36427",
+        "Nombre": "JOAQUIN SOLARI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "36852",
+        "Nombre": "JUAN ANDRES BERTELLI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52976",
+        "Nombre": "JOAQUIN ASTRAMSKAS",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52976",
+        "Jug_Sale": "JOAQUIN ASTRAMSKAS",
+        "CarneEntra": "40335",
+        "Jug_Entra": "IÑAKI OSPITALETCHE",
+        "camiseta": "9",
+        "minutos": "19"
+      },
+      {
+        "CarneSale": "30114",
+        "Jug_Sale": "GONZALO FELIPE IRRAZABAL",
+        "CarneEntra": "39806",
+        "Jug_Entra": "TEOFILO SANGUINETTI",
+        "camiseta": "37",
+        "minutos": "33"
+      },
+      {
+        "CarneSale": "42325",
+        "Jug_Sale": "NICOLAS RODRIGUEZ",
+        "CarneEntra": "37224",
+        "Jug_Entra": "AGUSTIN VIDAL",
+        "camiseta": "20",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "35677",
+        "Jug_Sale": "MIGUEL MARCOS PUGLIESE",
+        "CarneEntra": "31636",
+        "Jug_Entra": "GABRIEL JOSE OLIVERA",
+        "camiseta": "16",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "36862",
+        "Jug_Sale": "ANDRES EDUARDO CAMPON",
+        "CarneEntra": "36244",
+        "Jug_Entra": "LUIS IGNACIO CAMPON",
+        "camiseta": "34",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "36852",
+        "Nombre": "JUAN ANDRES BERTELLI",
+        "minutos": "46",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36852",
+        "Nombre": "JUAN ANDRES BERTELLI",
+        "minutos": "50",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40335",
+        "Nombre": "IÑAKI OSPITALETCHE",
+        "minutos": "94",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SEBASTIAN FERRANDO"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JUAN ANDRES BERTELLI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "23",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "17323",
+        "Jug_Entra": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "minutos": "69"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "minutos": "76",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO NICOLAS NOGUERA"
+      },
+      {
+        "Nombre": "MATEO VINCENT"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "ALFONSO MARQUES",
+        "observaciones": ""
+      }
+    ]
+  }
+}

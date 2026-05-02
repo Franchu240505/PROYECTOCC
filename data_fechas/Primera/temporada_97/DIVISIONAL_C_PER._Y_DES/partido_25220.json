@@ -1,0 +1,275 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. Y DES",
+  "fecha": "3",
+  "partido_id": "25220",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2010-11-07 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "MARISCAL NASAZZI",
+    "GV": "1",
+    "ID": "25220"
+  },
+  "detalles": {
+    "nro_partido": "1265",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. Y DES",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-11-07 11:49:00",
+    "Fecha_fin": "2010-11-07 11:49:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "MARISCAL NASAZZI",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16774",
+        "Nombre": "PABLO IGNACIO SANTAMARINA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "17358",
+        "Nombre": "MATIAS DE FREITAS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24493",
+        "Nombre": "JUAN PABLO PRESTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27533",
+        "Nombre": "ANDRES SOMMER",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "25301",
+        "Nombre": "GERONIMO METHOL",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "16782",
+        "Nombre": "JUAN MARTIN HUGHES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "28133",
+        "Nombre": "JORGE ANDRES BONINO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "27753",
+        "Nombre": "PABLO HUGHES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22428",
+        "Nombre": "FELIPE JORGE FAJARDO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "17509",
+        "Nombre": "ANDRES AMORIN",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22358",
+        "Nombre": "RODRIGO OTEGUI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27753",
+        "Jug_Sale": "PABLO HUGHES",
+        "CarneEntra": "15330",
+        "Jug_Entra": "MATIAS RAFAEL PLADA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24493",
+        "Jug_Sale": "JUAN PABLO PRESTE",
+        "CarneEntra": "26525",
+        "Jug_Entra": "JOAQUIN ROSSI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27533",
+        "Jug_Sale": "ANDRES SOMMER",
+        "CarneEntra": "28541",
+        "Jug_Entra": "IGNACIO BONINO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22358",
+        "Jug_Sale": "RODRIGO OTEGUI",
+        "CarneEntra": "30256",
+        "Jug_Entra": "SANTIAGO BALESTIE",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26525",
+        "Nombre": "JOAQUIN ROSSI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "10",
+  "partido_id": "73163",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2021-10-16 11:15:00",
+    "Cancha": "CAMPUS DEL OESTE",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "73163"
+  },
+  "detalles": {
+    "nro_partido": "76",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "CAMPUS DEL OESTE",
+    "Fecha_Inicio": "2021-10-16 13:06:00",
+    "Fecha_fin": "2021-10-16 13:06:00",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "49439",
+        "Nombre": "JOAQUIN VOELKER",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44851",
+        "Nombre": "RODRIGO ADRIAN CORBO",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "37344",
+        "Nombre": "LEANDRO ALCIDES LEDESMA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "45391",
+        "Nombre": "FELIPE MOROSOFF",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "53781",
+        "Nombre": "MARTIN SEBASTIAN SALVA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "41537",
+        "Nombre": "GASTON RODRIGO GARCIA",
+        "camiseta": "43",
+        "Capitan": ""
+      },
+      {
+        "carne": "49615",
+        "Nombre": "EMILIANO SALDAÑA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "43634",
+        "Nombre": "ALFONSO HERNANDEZ",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "46367",
+        "Nombre": "CHRISTIAN CHABAY",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "48462",
+        "Nombre": "JUAN MIGUEL NOCETTI",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "49436",
+        "Nombre": "FRANCISCO LEGORBURU",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43634",
+        "Jug_Sale": "ALFONSO HERNANDEZ",
+        "CarneEntra": "55842",
+        "Jug_Entra": "VALENTIN CASSARINO",
+        "camiseta": "41",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "49436",
+        "Jug_Sale": "FRANCISCO LEGORBURU",
+        "CarneEntra": "50765",
+        "Jug_Entra": "IGNACIO KEMPLER",
+        "camiseta": "10",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "48462",
+        "Jug_Sale": "JUAN MIGUEL NOCETTI",
+        "CarneEntra": "43634",
+        "Jug_Entra": "ALFONSO HERNANDEZ",
+        "camiseta": "32",
+        "minutos": "92"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "48462",
+        "Nombre": "JUAN MIGUEL NOCETTI",
+        "minutos": "7",
+        "EnContra": "0"
+      },
+      {
+        "carne": "48462",
+        "Nombre": "JUAN MIGUEL NOCETTI",
+        "minutos": "40",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53781",
+        "Nombre": "MARTIN SEBASTIAN SALVA",
+        "minutos": "14",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JOAQUIN VOELKER"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37322",
+        "Nombre": "ANDRES ENRIQUE URIOSTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "98",
+        "minutos": "71"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "minutos": "63",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

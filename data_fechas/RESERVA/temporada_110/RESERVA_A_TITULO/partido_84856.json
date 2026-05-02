@@ -1,0 +1,283 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "5",
+  "partido_id": "84856",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2023-10-07 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "1",
+    "ID": "84856"
+  },
+  "detalles": {
+    "nro_partido": "435",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-10-07 13:25:00",
+    "Fecha_fin": "2023-10-07 13:25:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26806",
+        "Nombre": "JULIO MANUEL LESTIDO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "17",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41913",
+        "Nombre": "PABLO ADRIAN LEMA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "46709",
+        "Nombre": "AGUSTIN MONTERO",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "46325",
+        "Nombre": "FRANCO SUBIRAN",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "40381",
+        "Nombre": "GONZALO MATEU",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "41007",
+        "Nombre": "GERARDO SACCO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "44809",
+        "Nombre": "TOMAS JOSE SANZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "36474",
+        "Nombre": "FEDERICO ILAN ISRAEL",
+        "camiseta": "57",
+        "Capitan": ""
+      },
+      {
+        "carne": "27444",
+        "Nombre": "FERNANDO RUBEN MATO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "52186",
+        "Nombre": "BRUNO MATIAS BIGNOLI",
+        "camiseta": "72",
+        "Capitan": ""
+      },
+      {
+        "carne": "39933",
+        "Nombre": "TOMAS KLEIST",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "57067",
+        "Nombre": "JUAN BAUTISTA ALGORTA",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52186",
+        "Jug_Sale": "BRUNO MATIAS BIGNOLI",
+        "CarneEntra": "35444",
+        "Jug_Entra": "AXEL APRAHAMIAN",
+        "camiseta": "23",
+        "minutos": "35"
+      },
+      {
+        "CarneSale": "57067",
+        "Jug_Sale": "JUAN BAUTISTA ALGORTA",
+        "CarneEntra": "28298",
+        "Jug_Entra": "IGNACIO FEDERICO TORRES",
+        "camiseta": "26",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39933",
+        "Jug_Sale": "TOMAS KLEIST",
+        "CarneEntra": "49606",
+        "Jug_Entra": "ALEJO MONTERROSO",
+        "camiseta": "42",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "46325",
+        "Jug_Sale": "FRANCO SUBIRAN",
+        "CarneEntra": "39903",
+        "Jug_Entra": "MANUEL FERNANDEZ",
+        "camiseta": "27",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "36474",
+        "Jug_Sale": "FEDERICO ILAN ISRAEL",
+        "CarneEntra": "46325",
+        "Jug_Entra": "FRANCO SUBIRAN",
+        "camiseta": "61",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "44809",
+        "Jug_Sale": "TOMAS JOSE SANZ",
+        "CarneEntra": "48826",
+        "Jug_Entra": "JOAQUIN PODESTA",
+        "camiseta": "8",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44809",
+        "Nombre": "TOMAS JOSE SANZ",
+        "minutos": "19",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

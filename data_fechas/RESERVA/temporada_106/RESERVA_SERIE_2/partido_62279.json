@@ -1,0 +1,290 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "1",
+  "partido_id": "62279",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2019-03-30 11:15:00",
+    "Cancha": "LOS HORNEROS",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "62279"
+  },
+  "detalles": {
+    "nro_partido": "125",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "LOS HORNEROS",
+    "Fecha_Inicio": "2019-03-30 13:06:00",
+    "Fecha_fin": "2019-03-30 13:06:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "31265",
+        "Nombre": "AGUSTIN STANHAM",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26851",
+        "Nombre": "SANTIAGO STORACE",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33448",
+        "Nombre": "IGNACIO ELORZA",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "33722",
+        "Nombre": "JUAN IGNACIO MOLINARO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "37275",
+        "Nombre": "JOSE MARIA MAÑE",
+        "camiseta": "53",
+        "Capitan": ""
+      },
+      {
+        "carne": "26852",
+        "Nombre": "ANDRES JOSE MERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "34983",
+        "Nombre": "JEAN DANIEL ARMAND UGON",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "31896",
+        "Nombre": "ALFONSO GUZMAN GALLO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44982",
+        "Nombre": "FEDERICO RUIZ",
+        "camiseta": "48",
+        "Capitan": ""
+      },
+      {
+        "carne": "38391",
+        "Nombre": "NICOLAS MARIA RODRIGUEZ",
+        "camiseta": "57",
+        "Capitan": ""
+      },
+      {
+        "carne": "37258",
+        "Nombre": "LUIS PEDRO LENGUAS",
+        "camiseta": "45",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37258",
+        "Jug_Sale": "LUIS PEDRO LENGUAS",
+        "CarneEntra": "34990",
+        "Jug_Entra": "MARTIN SORONDO",
+        "camiseta": "18",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33722",
+        "Jug_Sale": "JUAN IGNACIO MOLINARO",
+        "CarneEntra": "27314",
+        "Jug_Entra": "ALEJO MORALES",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "31896",
+        "Jug_Sale": "ALFONSO GUZMAN GALLO",
+        "CarneEntra": "34613",
+        "Jug_Entra": "DIEGO MARIA CROSA",
+        "camiseta": "15",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "26852",
+        "Jug_Sale": "ANDRES JOSE MERA",
+        "CarneEntra": "34803",
+        "Jug_Entra": "DIEGO PICARELLI",
+        "camiseta": "95",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "44982",
+        "Jug_Sale": "FEDERICO RUIZ",
+        "CarneEntra": "24569",
+        "Jug_Entra": "JOAQUIN OLIVERA",
+        "camiseta": "20",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33448",
+        "Nombre": "IGNACIO ELORZA",
+        "minutos": "66",
+        "EnContra": "0"
+      },
+      {
+        "carne": "34990",
+        "Nombre": "MARTIN SORONDO",
+        "minutos": "92",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO STORACE"
+      },
+      {
+        "Nombre": "ANDRES JOSE MERA"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "ALFONSO GUZMAN GALLO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34230",
+        "Nombre": "ENRIQUE BELO",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "40",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "34230",
+        "Jug_Sale": "ENRIQUE BELO",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "41003",
+        "Jug_Entra": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "minutos": "91"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "LUIS IGNACIO CRISCI"
+      }
+    ],
+    "expulsados": []
+  }
+}

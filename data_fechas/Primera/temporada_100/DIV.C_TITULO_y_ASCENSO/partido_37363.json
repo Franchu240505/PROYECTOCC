@@ -1,0 +1,274 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"C\" TITULO y ASCENSO",
+  "fecha": "2",
+  "partido_id": "37363",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2013-10-13 10:00:00",
+    "Cancha": "SAN EUGENIO",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "37363"
+  },
+  "detalles": {
+    "nro_partido": "1265",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" TITULO y ASCENSO",
+    "Cancha": "SAN EUGENIO",
+    "Fecha_Inicio": "2013-10-13 11:50:00",
+    "Fecha_fin": "2013-10-13 11:50:00",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Faltó el segundo asistente (Adrian De Angelis)"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18192",
+        "Nombre": "JUAN PABLO TORTAJADA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "36484",
+        "Nombre": "SEBASTIAN GIORDANO BASSI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "28265",
+        "Nombre": "SANTIAGO GASTON GIUFFRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34955",
+        "Nombre": "MATHIAS ARTURO SANCHEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33519",
+        "Nombre": "PABLO BERMUDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "38407",
+        "Nombre": "VITERBO XAVIER GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19369",
+        "Nombre": "LUIS IGNACIO FORTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "16880",
+        "Nombre": "JUAN PABLO FORTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "29845",
+        "Nombre": "HORACIO DAMIAN CASANOVA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "14816",
+        "Nombre": "JORGE FERNANDO BENTANCOR",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30104",
+        "Nombre": "GONZALO DIBARBOURE",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19369",
+        "Jug_Sale": "LUIS IGNACIO FORTE",
+        "CarneEntra": "33390",
+        "Jug_Entra": "MAURIZIO ADINOLFI",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33519",
+        "Jug_Sale": "PABLO BERMUDEZ",
+        "CarneEntra": "24678",
+        "Jug_Entra": "DAMIAN IGNACIO RODRIGUEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14816",
+        "Jug_Sale": "JORGE FERNANDO BENTANCOR",
+        "CarneEntra": "35285",
+        "Jug_Entra": "JULIO BRAYAN MELLO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38407",
+        "Jug_Sale": "VITERBO XAVIER GARCIA",
+        "CarneEntra": "38761",
+        "Jug_Entra": "CHRISTIANS ADRIAN QUIMBO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30104",
+        "Jug_Sale": "GONZALO DIBARBOURE",
+        "CarneEntra": "21436",
+        "Jug_Entra": "HERNAN DE LEON",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26433",
+        "Jug_Sale": "FEDERICO DE LEON",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

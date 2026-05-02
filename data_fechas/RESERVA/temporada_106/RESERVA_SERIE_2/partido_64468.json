@@ -1,0 +1,295 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "10",
+  "partido_id": "64468",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2019-08-03 11:15:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "CLUB SEMINARIO",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "64468"
+  },
+  "detalles": {
+    "nro_partido": "194",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2019-08-03 13:07:00",
+    "Fecha_fin": "2019-08-03 13:07:00",
+    "Locatario": "CLUB SEMINARIO",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43692",
+        "Nombre": "JUAN IGNACIO ABOU-NIGM",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33198",
+        "Nombre": "JUAN IGNACIO MARIA PASTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18209",
+        "Nombre": "MARTIN GUILLERMO IRAZOQUI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16315",
+        "Nombre": "MATIAS FERMIN IRAZABAL",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28501",
+        "Nombre": "FELIPE GUZMAN COULLET",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39993",
+        "Nombre": "MAURICIO VALLES",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25030",
+        "Nombre": "JUAN MANUEL ROVELLA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "25876",
+        "Nombre": "SANTIAGO ANDRES ARROYO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23563",
+        "Nombre": "JOSE LUIS OLIVERA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "28502",
+        "Nombre": "MARTIN PRESNO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "41492",
+        "Nombre": "TOMAS ALEJO SCHMID",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23563",
+        "Jug_Sale": "JOSE LUIS OLIVERA",
+        "CarneEntra": "41478",
+        "Jug_Entra": "AGUSTIN ROSATI",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "25876",
+        "Jug_Sale": "SANTIAGO ANDRES ARROYO",
+        "CarneEntra": "46976",
+        "Jug_Entra": "FELIPE BARERA",
+        "camiseta": "21",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "28502",
+        "Jug_Sale": "MARTIN PRESNO",
+        "CarneEntra": "41488",
+        "Jug_Entra": "JUAN FRANCISCO PITTAMIGLIO",
+        "camiseta": "5",
+        "minutos": "71"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "25876",
+        "Nombre": "SANTIAGO ANDRES ARROYO",
+        "minutos": "53",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41478",
+        "Nombre": "AGUSTIN ROSATI",
+        "minutos": "57",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41492",
+        "Nombre": "TOMAS ALEJO SCHMID",
+        "minutos": "21",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41492",
+        "Nombre": "TOMAS ALEJO SCHMID",
+        "minutos": "33",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO ANDRES ARROYO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50846",
+        "Nombre": "AGUSTIN GUGELMEIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "55",
+        "minutos": "51"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "48580",
+        "Jug_Entra": "JUAN PABLO FERNANDEZ",
+        "camiseta": "15",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "39526",
+        "Jug_Entra": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "13",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "77",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "38310",
+        "Jug_Entra": "FEDERICO PONTE",
+        "camiseta": "17",
+        "minutos": "71"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "17",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "minutos": "26",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

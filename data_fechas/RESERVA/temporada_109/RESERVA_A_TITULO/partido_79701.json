@@ -1,0 +1,311 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "79701",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2022-10-06 21:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "CITY PARK",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "79701"
+  },
+  "detalles": {
+    "nro_partido": "446",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-10-06 22:51:00",
+    "Fecha_fin": "2022-10-06 22:51:00",
+    "Locatario": "CITY PARK",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39513",
+        "Nombre": "AGUSTIN BETANCOR",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "45539",
+        "Nombre": "NICOLAS GOLPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "45008",
+        "Nombre": "GASTON ANTUNEZ",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "55443",
+        "Nombre": "AGUSTIN NICOLAS DE LOS SANTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33967",
+        "Nombre": "ANDRES YAFFE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "49901",
+        "Nombre": "LEANDRO JAVIER PEREZ",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44229",
+        "Nombre": "MAURO DIDIER BORGES",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "45544",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "42702",
+        "Nombre": "JONATHAN NERY MARTINEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51543",
+        "Nombre": "CAIO SEQUEIRA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "41877",
+        "Nombre": "MAURO SEBASTIAN DE SOUZA LEAL",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51543",
+        "Jug_Sale": "CAIO SEQUEIRA",
+        "CarneEntra": "57308",
+        "Jug_Entra": "GASTON MAUTONE",
+        "camiseta": "5",
+        "minutos": "41"
+      },
+      {
+        "CarneSale": "45544",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "49480",
+        "Jug_Entra": "AGUSTIN CAMELO",
+        "camiseta": "23",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "49901",
+        "Jug_Sale": "LEANDRO JAVIER PEREZ",
+        "CarneEntra": "42749",
+        "Jug_Entra": "LUCAS BAEZ",
+        "camiseta": "32",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "45008",
+        "Jug_Sale": "GASTON ANTUNEZ",
+        "CarneEntra": "44208",
+        "Jug_Entra": "MANUEL AGUSTIN TRAVERSO",
+        "camiseta": "24",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "33967",
+        "Jug_Sale": "ANDRES YAFFE",
+        "CarneEntra": "58097",
+        "Jug_Entra": "ELIAS MOLLA",
+        "camiseta": "18",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "41877",
+        "Jug_Sale": "MAURO SEBASTIAN DE SOUZA LEAL",
+        "CarneEntra": "30486",
+        "Jug_Entra": "SANTIAGO IVAN DE FREITAS",
+        "camiseta": "70",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "45539",
+        "Jug_Sale": "NICOLAS GOLPE",
+        "CarneEntra": "58447",
+        "Jug_Entra": "PABLO ALEJANDRO QUEIROS",
+        "camiseta": "21",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "45008",
+        "Nombre": "GASTON ANTUNEZ",
+        "minutos": "47",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45544",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "42",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "minutos": "27",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "minutos": "64",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

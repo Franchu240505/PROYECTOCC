@@ -1,0 +1,295 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "12",
+  "partido_id": "64101",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2019-07-06 15:40:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "J.M.L.M",
+    "GV": "3",
+    "ID": "64101"
+  },
+  "detalles": {
+    "nro_partido": "95",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-07-06 17:40:00",
+    "Fecha_fin": "2019-07-06 17:40:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "49487",
+        "Jug_Entra": "FACUNDO MARTIN CRUCE",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51235",
+        "Jug_Sale": "JUAN MARQUES",
+        "CarneEntra": "42911",
+        "Jug_Entra": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "28",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MARTIN VIGORITO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45776",
+        "Nombre": "NICOLAS DOMINGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48293",
+        "Nombre": "RODRIGO VIDAL",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "49325",
+        "Nombre": "TOMAS FERNANDEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "46862",
+        "Nombre": "JUAN IGNACIO GARCIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "49895",
+        "Nombre": "AGUSTIN GONZALEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "43859",
+        "Nombre": "AGUSTIN MOREIRA",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47817",
+        "Nombre": "CAMILO GILI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46863",
+        "Nombre": "FRANCISCO CASARINO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47379",
+        "Nombre": "FEDERICO DANIEL GONZALEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47184",
+        "Nombre": "NICOLAS FLEGINSKY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43853",
+        "Nombre": "HORACIO BENVENUTTO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47817",
+        "Jug_Sale": "CAMILO GILI",
+        "CarneEntra": "47375",
+        "Jug_Entra": "JOAQUIN MARQUEZ",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49895",
+        "Jug_Sale": "AGUSTIN GONZALEZ",
+        "CarneEntra": "48311",
+        "Jug_Entra": "SANTIAGO ANDRES PEREZ",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47184",
+        "Jug_Sale": "NICOLAS FLEGINSKY",
+        "CarneEntra": "45772",
+        "Jug_Entra": "LUCAS POMI",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47379",
+        "Jug_Sale": "FEDERICO DANIEL GONZALEZ",
+        "CarneEntra": "49334",
+        "Jug_Entra": "SANTIAGO LAMAS",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46863",
+        "Jug_Sale": "FRANCISCO CASARINO",
+        "CarneEntra": "44127",
+        "Jug_Entra": "JULIAN FERNANDEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43853",
+        "Nombre": "HORACIO BENVENUTTO",
+        "minutos": "78",
+        "EnContra": "1"
+      },
+      {
+        "carne": "47184",
+        "Nombre": "NICOLAS FLEGINSKY",
+        "minutos": "5",
+        "EnContra": "1"
+      },
+      {
+        "carne": "47184",
+        "Nombre": "NICOLAS FLEGINSKY",
+        "minutos": "10",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "CAMILO GILI"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "84621",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2023-09-30 15:30:00",
+    "Cancha": "SAN ISIDRO LOMAS",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "84621"
+  },
+  "detalles": {
+    "nro_partido": "383",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "SAN ISIDRO LOMAS",
+    "Fecha_Inicio": "2023-09-30 17:15:00",
+    "Fecha_fin": "2023-09-30 17:15:00",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52990",
+        "Nombre": "NICOLAS FEDERICO DIAZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "56514",
+        "Nombre": "BRUNO DI TOMASSO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "52683",
+        "Nombre": "FRANCO CHEMELLO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "59868",
+        "Nombre": "LUCAS MARICHAL",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "56511",
+        "Nombre": "MAURO PISANO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "57708",
+        "Nombre": "VALENTIN CUÑA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "53965",
+        "Nombre": "BRUNO MICHELENA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56516",
+        "Nombre": "FELIPE VERO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "56507",
+        "Nombre": "LUCAS OLIVERA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "57472",
+        "Nombre": "AGUSTIN PISANO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "52991",
+        "Nombre": "FRANCO MICHELENA",
+        "camiseta": "99",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56511",
+        "Jug_Sale": "MAURO PISANO",
+        "CarneEntra": "60887",
+        "Jug_Entra": "DANIEL HUGALDE",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56516",
+        "Jug_Sale": "FELIPE VERO",
+        "CarneEntra": "59865",
+        "Jug_Entra": "MAXIMO PISANO",
+        "camiseta": "11",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "56511",
+        "Jug_Sale": "MAURO PISANO",
+        "CarneEntra": "59869",
+        "Jug_Entra": "LUKAS BERNARD KASEK",
+        "camiseta": "22",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "57472",
+        "Jug_Sale": "AGUSTIN PISANO",
+        "CarneEntra": "58412",
+        "Jug_Entra": "FRANCO REPETTO",
+        "camiseta": "14",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53965",
+        "Nombre": "BRUNO MICHELENA",
+        "minutos": "20",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "59283",
+        "Nombre": "MANUEL MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52820",
+        "Jug_Sale": "SEBASTIAN CLEMENTE",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "56908",
+        "Jug_Entra": "GUILLERMO HOUNIE",
+        "camiseta": "77",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "51135",
+        "Jug_Entra": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "55122",
+        "Jug_Entra": "NICOLAS POL",
+        "camiseta": "9",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "59283",
+        "Jug_Sale": "MANUEL MOREIRA",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "81",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "59281",
+        "Jug_Sale": "PABLO JOAQUIN ILAHARREGUY",
+        "CarneEntra": "51134",
+        "Jug_Entra": "TOMAS LAFFITTE",
+        "camiseta": "80",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "53341",
+        "Jug_Entra": "MANUEL AÑON",
+        "camiseta": "99",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "minutos": "4",
+        "EnContra": "1"
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "minutos": "56",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "87",
+        "EnContra": "1"
+      },
+      {
+        "carne": "59283",
+        "Nombre": "MANUEL MOREIRA",
+        "minutos": "18",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

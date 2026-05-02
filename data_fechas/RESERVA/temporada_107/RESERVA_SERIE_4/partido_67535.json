@@ -1,0 +1,319 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 4\"",
+  "fecha": "5",
+  "partido_id": "67535",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2020-08-22 11:15:00",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Locatario": "A.E.B.U",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "67535"
+  },
+  "detalles": {
+    "nro_partido": "134",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 4\"",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Fecha_Inicio": "2020-08-22 13:05:00",
+    "Fecha_fin": "2020-08-22 13:05:00",
+    "Locatario": "A.E.B.U",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39300",
+        "Nombre": "MATEO BERDOU",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45405",
+        "Nombre": "JULIAN ALEJANDRO ALBARELLOS",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22469",
+        "Nombre": "NICOLAS MORENO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40924",
+        "Nombre": "NICOLAS SELTNERCICH",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "41083",
+        "Nombre": "RODRIGO MILLAN",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "26911",
+        "Nombre": "BRUNO GIANCARLO GENTILE",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "33548",
+        "Nombre": "MAURO POGGI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "37292",
+        "Nombre": "RODRIGO SANTOS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32792",
+        "Nombre": "RODRIGO RISSOTTO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "28706",
+        "Nombre": "GONZALO DE PENA",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "43521",
+        "Nombre": "PABLO JOAQUIN COLINET",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40924",
+        "Jug_Sale": "NICOLAS SELTNERCICH",
+        "CarneEntra": "36422",
+        "Jug_Entra": "MAXIMILIANO DANIEL SQUADRONI",
+        "camiseta": "79",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "37292",
+        "Jug_Sale": "RODRIGO SANTOS",
+        "CarneEntra": "40928",
+        "Jug_Entra": "SANTIAGO SARACHU",
+        "camiseta": "39",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "32792",
+        "Jug_Sale": "RODRIGO RISSOTTO",
+        "CarneEntra": "37292",
+        "Jug_Entra": "RODRIGO SANTOS",
+        "camiseta": "9",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "33548",
+        "Jug_Sale": "MAURO POGGI",
+        "CarneEntra": "32780",
+        "Jug_Entra": "GUILLERMO JOSE CUELLO",
+        "camiseta": "99",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "22469",
+        "Jug_Sale": "NICOLAS MORENO",
+        "CarneEntra": "34935",
+        "Jug_Entra": "SEBASTIAN DANIEL RAMOS",
+        "camiseta": "26",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "43521",
+        "Jug_Sale": "PABLO JOAQUIN COLINET",
+        "CarneEntra": "38570",
+        "Jug_Entra": "JAVIER NICOLAS CLERICI",
+        "camiseta": "0",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28706",
+        "Nombre": "GONZALO DE PENA",
+        "minutos": "22",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "RODRIGO RISSOTTO"
+      },
+      {
+        "Nombre": "JULIAN ALEJANDRO ALBARELLOS"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "5",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "73",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "17323",
+        "Jug_Entra": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "42262",
+        "Jug_Entra": "FELIPE LOPEZ",
+        "camiseta": "10",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "10",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "65",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE JUAN URIOSTE"
+      },
+      {
+        "Nombre": "FELIPE MARQUES"
+      }
+    ],
+    "expulsados": []
+  }
+}

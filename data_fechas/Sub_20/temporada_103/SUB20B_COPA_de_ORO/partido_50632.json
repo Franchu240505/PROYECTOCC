@@ -1,0 +1,281 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20\"B\" COPA de ORO",
+  "fecha": "6",
+  "partido_id": "50632",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2016-09-17 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CLUB SEMINARIO",
+    "GV": "2",
+    "ID": "50632"
+  },
+  "detalles": {
+    "nro_partido": "297",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20\"B\" COPA de ORO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-09-17 15:21:00",
+    "Fecha_fin": "2016-09-17 15:21:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "CLUB SEMINARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "66",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "39526",
+        "Jug_Entra": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "37132",
+        "Jug_Entra": "GUILLERMO VAZQUEZ",
+        "camiseta": "78",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37180",
+        "Jug_Sale": "ROBERTO SEBASTIAN RAVASCHIO",
+        "CarneEntra": "41900",
+        "Jug_Entra": "TOMAS RODRIGUEZ",
+        "camiseta": "74",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "45416",
+        "Jug_Entra": "HERNAN SOLARI",
+        "camiseta": "86",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "85",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41613",
+        "Nombre": "HERNAN PICERNO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42555",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "43035",
+        "Nombre": "LUCAS PIAGGIO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "39993",
+        "Nombre": "MAURICIO VALLES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "42017",
+        "Nombre": "JOAQUIN RODRIGUEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "43550",
+        "Nombre": "ISAAC PEREZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "41488",
+        "Nombre": "JUAN FRANCISCO PITTAMIGLIO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42297",
+        "Nombre": "JOSE MARIA MON",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "41492",
+        "Nombre": "TOMAS ALEJO SCHMID",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "43033",
+        "Nombre": "NICOLAS BIANCHI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "41478",
+        "Nombre": "AGUSTIN ROSATI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41488",
+        "Jug_Sale": "JUAN FRANCISCO PITTAMIGLIO",
+        "CarneEntra": "37207",
+        "Jug_Entra": "MAURO LAGOMARSINO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43033",
+        "Jug_Sale": "NICOLAS BIANCHI",
+        "CarneEntra": "40140",
+        "Jug_Entra": "JUAN PEDRO CORA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43550",
+        "Jug_Sale": "ISAAC PEREZ",
+        "CarneEntra": "43043",
+        "Jug_Entra": "JAVIER AMESTOY",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42297",
+        "Jug_Sale": "JOSE MARIA MON",
+        "CarneEntra": "39291",
+        "Jug_Entra": "SANTIAGO BONATO",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41478",
+        "Nombre": "AGUSTIN ROSATI",
+        "minutos": "8",
+        "EnContra": "1"
+      },
+      {
+        "carne": "41478",
+        "Nombre": "AGUSTIN ROSATI",
+        "minutos": "20",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

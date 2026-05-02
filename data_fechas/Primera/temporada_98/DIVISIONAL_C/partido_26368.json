@@ -1,0 +1,289 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "2",
+  "partido_id": "26368",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2011-05-15 10:00:00",
+    "Cancha": "MVCC",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "26368"
+  },
+  "detalles": {
+    "nro_partido": "92",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2011-05-15 11:44:00",
+    "Fecha_fin": "2011-05-15 11:44:00",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24058",
+        "Nombre": "LUIS ALBERTO RODRIGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22016",
+        "Nombre": "JORGE RODRIGUEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "11121",
+        "Nombre": "PAUL ALFRED MARTIN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24979",
+        "Nombre": "MATHIAS NICOLAS MELGAR",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16308",
+        "Nombre": "JAVIER JORGE FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21354",
+        "Nombre": "EDUARDO ADALBERTO BORGES",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21351",
+        "Nombre": "EMILIANO GENTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23908",
+        "Nombre": "CARLOS FABIAN HERNANDEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18911",
+        "Nombre": "MARCELO ANDRES DREWS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27210",
+        "Nombre": "BRUNO MARTIN SOUZA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18911",
+        "Jug_Sale": "MARCELO ANDRES DREWS",
+        "CarneEntra": "23885",
+        "Jug_Entra": "MAURICIO DANIEL HERNANDEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27210",
+        "Jug_Sale": "BRUNO MARTIN SOUZA",
+        "CarneEntra": "19443",
+        "Jug_Entra": "ADRIAN MAGALLANES",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23908",
+        "Jug_Sale": "CARLOS FABIAN HERNANDEZ",
+        "CarneEntra": "14737",
+        "Jug_Entra": "JOSE MARIA GALLINAL",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11121",
+        "Jug_Sale": "PAUL ALFRED MARTIN",
+        "CarneEntra": "26425",
+        "Jug_Entra": "RODRIGO VERDES",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16308",
+        "Jug_Sale": "JAVIER JORGE FERNANDEZ",
+        "CarneEntra": "18269",
+        "Jug_Entra": "ALVARO RAUL CASTRO",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14737",
+        "Nombre": "JOSE MARIA GALLINAL",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18911",
+        "Nombre": "MARCELO ANDRES DREWS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "28045",
+        "Jug_Entra": "FELIPE TOCHETTI",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "28017",
+        "Jug_Entra": "MATIAS ULISES PUIG",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

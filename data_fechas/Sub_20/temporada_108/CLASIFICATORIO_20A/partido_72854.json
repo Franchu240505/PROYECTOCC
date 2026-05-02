@@ -1,0 +1,53 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "13",
+  "partido_id": "72854",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2021-10-02 00:30:00",
+    "Cancha": "NO SE JUEGA",
+    "Locatario": "INDEPENDIENTE",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "72854"
+  },
+  "detalles": {
+    "nro_partido": "103",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "NO SE JUEGA",
+    "Fecha_Inicio": "2021-10-02 00:30:00",
+    "Fecha_fin": "2021-10-02 00:30:00",
+    "Locatario": "INDEPENDIENTE",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "1",
+    "observaciones": "Gana Old Christians por W.O."
+  },
+  "locatario": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"B\" PERMANENCIA",
+  "fecha": "2",
+  "partido_id": "47096",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2015-11-21 14:30:00",
+    "Cancha": "MVCC",
+    "Locatario": "CLUB ATLETICO BRAZO ORIENTAL",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "47096"
+  },
+  "detalles": {
+    "nro_partido": "404",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"B\" PERMANENCIA",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2015-11-21 16:18:00",
+    "Fecha_fin": "2015-11-21 16:18:00",
+    "Locatario": "CLUB ATLETICO BRAZO ORIENTAL",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "38924",
+        "Nombre": "MATEO ACCOSSANO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "41568",
+        "Nombre": "VITTORIO MAURIZIO PURICELLI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "41572",
+        "Nombre": "DIEGO MIGUEL BRISSET",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41565",
+        "Nombre": "MATEO LEMOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "41705",
+        "Nombre": "FEDERICO LACAÑO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "41571",
+        "Nombre": "GONZALO NICOLAS GALLO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39709",
+        "Nombre": "MARTIN ANIANO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40143",
+        "Nombre": "FEDERICO AGUSTIN RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "43937",
+        "Nombre": "RODRIGO PEREIRA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37111",
+        "Nombre": "FEDERICO LANTERO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "41704",
+        "Nombre": "FERMIN CALZADA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41705",
+        "Jug_Sale": "FEDERICO LACAÑO",
+        "CarneEntra": "39412",
+        "Jug_Entra": "MAURO PIRAN",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43937",
+        "Jug_Sale": "RODRIGO PEREIRA",
+        "CarneEntra": "37425",
+        "Jug_Entra": "DIEGO PABLO CAMACHO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37111",
+        "Jug_Sale": "FEDERICO LANTERO",
+        "CarneEntra": "43937",
+        "Jug_Entra": "RODRIGO PEREIRA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40143",
+        "Jug_Sale": "FEDERICO AGUSTIN RODRIGUEZ",
+        "CarneEntra": "41705",
+        "Jug_Entra": "FEDERICO LACAÑO",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40143",
+        "Nombre": "FEDERICO AGUSTIN RODRIGUEZ",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "36002",
+        "Jug_Entra": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "39424",
+        "Jug_Entra": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

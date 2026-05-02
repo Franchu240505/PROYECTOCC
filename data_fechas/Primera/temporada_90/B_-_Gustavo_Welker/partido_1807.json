@@ -1,0 +1,293 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "7",
+  "partido_id": "1807",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2003-07-13 10:00:00",
+    "Cancha": "ALBION",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "1",
+    "ID": "1807"
+  },
+  "detalles": {
+    "nro_partido": "381",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "ALBION",
+    "Fecha_Inicio": "2003-07-13 11:55:00",
+    "Fecha_fin": "2003-07-13 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9066",
+        "Nombre": "FELIPE EDUARDO STIRLING",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "14315",
+        "Nombre": "GUILLERMO DIEGO HUGHES",
+        "camiseta": "26",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14315",
+        "Jug_Sale": "GUILLERMO DIEGO HUGHES",
+        "CarneEntra": "13864",
+        "Jug_Entra": "JUAN PABLO JUTGLA",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "ANDRES SUPERVIELLE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16225",
+        "Nombre": "NICOLAS JUAN BRAUSE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "8667",
+        "Nombre": "MAXIMILIANO RICARDO SEIZER",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "13610",
+        "Nombre": "EMILIO SANTIAGO SEIZER",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16223",
+        "Nombre": "ANTONIO RUPENIAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16410",
+        "Nombre": "JUAN PEDRO SABELLA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "14673",
+        "Nombre": "JUAN JOSE LACALLE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15556",
+        "Nombre": "JUAN MARTIN HERBON",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "13142",
+        "Nombre": "LUIS IGNACIO HERBON",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "9083",
+        "Nombre": "ALEJANDRO ROBERTO SEIZER",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16224",
+        "Nombre": "OSCAR DIEGO PEÑA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "12825",
+        "Nombre": "JUAN MARTIN DE POSADAS",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14673",
+        "Jug_Sale": "JUAN JOSE LACALLE",
+        "CarneEntra": "14738",
+        "Jug_Entra": "DIEGO PAYSSE",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "8667",
+        "Jug_Sale": "MAXIMILIANO RICARDO SEIZER",
+        "CarneEntra": "14525",
+        "Jug_Entra": "JUAN FERNANDO CAMMAROTA",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16224",
+        "Jug_Sale": "OSCAR DIEGO PEÑA",
+        "CarneEntra": "16227",
+        "Jug_Entra": "JUAN MIGUEL CARDOSO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13142",
+        "Jug_Sale": "LUIS IGNACIO HERBON",
+        "CarneEntra": "16467",
+        "Jug_Entra": "FERNANDO JIMENEZ",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16223",
+        "Jug_Sale": "ANTONIO RUPENIAN",
+        "CarneEntra": "20192",
+        "Jug_Entra": "MARTIN RAFAEL CARDOSO",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9083",
+        "Nombre": "ALEJANDRO ROBERTO SEIZER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "EMILIO SANTIAGO SEIZER",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JUAN MARTIN DE POSADAS",
+        "observaciones": ""
+      }
+    ]
+  }
+}

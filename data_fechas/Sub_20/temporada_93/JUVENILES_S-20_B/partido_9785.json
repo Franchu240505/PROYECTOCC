@@ -1,0 +1,253 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "5",
+  "partido_id": "9785",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2006-05-28 19:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "J.M.L.M",
+    "GV": "1",
+    "ID": "9785"
+  },
+  "detalles": {
+    "nro_partido": "98",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-05-28 20:50:00",
+    "Fecha_fin": "2006-05-28 20:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS HENDERSON",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24053",
+        "Nombre": "JUAN IGNACIO MORO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25367",
+        "Nombre": "ANDRES BERNARDO ODIZZIO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "25232",
+        "Nombre": "JAVIER OSVALDO SCHELOTTO",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "25205",
+        "Nombre": "BRUNO PASCARETTA",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "24271",
+        "Nombre": "ANDRES GRASSO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "25047",
+        "Nombre": "DIEGO ANTONIO TRIPODI",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "25046",
+        "Nombre": "JOSE GABRIEL ORTIZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "25535",
+        "Nombre": "ALVARO DOMINGUEZ",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "20670",
+        "Nombre": "MARTIN MUSACCO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "25348",
+        "Nombre": "PATRICIO RUSSO",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "26580",
+        "Nombre": "RODRIGO MIGUEL GARCIA",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24271",
+        "Jug_Sale": "ANDRES GRASSO",
+        "CarneEntra": "21539",
+        "Jug_Entra": "JUAN PABLO MARTIN",
+        "camiseta": "38",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25205",
+        "Jug_Sale": "BRUNO PASCARETTA",
+        "CarneEntra": "26611",
+        "Jug_Entra": "PABLO MAURICIO GRAPPIOLO",
+        "camiseta": "70",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25232",
+        "Jug_Sale": "JAVIER OSVALDO SCHELOTTO",
+        "CarneEntra": "25394",
+        "Jug_Entra": "RODRIGO DELLA SANTA",
+        "camiseta": "30",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24271",
+        "Nombre": "ANDRES GRASSO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ANDRES BERNARDO ODIZZIO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

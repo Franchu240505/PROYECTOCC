@@ -1,0 +1,194 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "4",
+  "partido_id": "75806",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2022-05-07 11:15:00",
+    "Cancha": "CAMPUS DEL OESTE",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "75806"
+  },
+  "detalles": {
+    "nro_partido": "25",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "CAMPUS DEL OESTE",
+    "Fecha_Inicio": "2022-05-07 13:02:00",
+    "Fecha_fin": "2022-05-07 13:02:00",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55015",
+        "Nombre": "FRANCISCO GRAMPIN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53037",
+        "Nombre": "ROMAN FERRERO",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "51214",
+        "Nombre": "FACUNDO MIRANDA",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "55018",
+        "Nombre": "PATRICIO ELIAS SOLARI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "54820",
+        "Nombre": "LEONARDO DANIEL VIDART",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "24425",
+        "Nombre": "NICOLAS GONZALEZ",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "56653",
+        "Nombre": "JOAQUIN CUBON",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "51216",
+        "Nombre": "IGNACIO ARRIOLA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "55671",
+        "Nombre": "JOAQUIN GUSTAVO MIGUES",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "56",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "66",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "70",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "10",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

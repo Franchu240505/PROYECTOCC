@@ -1,0 +1,263 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "15",
+  "partido_id": "40028",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2014-08-10 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CLUB FUERZA AEREA",
+    "GV": "2",
+    "ID": "40028"
+  },
+  "detalles": {
+    "nro_partido": "1027",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2014-08-10 12:00:00",
+    "Fecha_fin": "2014-08-10 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "CLUB FUERZA AEREA",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "38015",
+        "Nombre": "ALFONSO BARRAGAN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28486",
+        "Nombre": "BRUNO ALVAREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24179",
+        "Nombre": "SERGIO DANIEL BIANCHI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "36916",
+        "Nombre": "SANTIAGO NICOLAS RUGLIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "36394",
+        "Nombre": "MATIAS AGOSTIN RAMALLO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19834",
+        "Nombre": "DIEGO NICOLAS CABRAL",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24920",
+        "Nombre": "GERMAN DANIEL PEREIRA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "36137",
+        "Nombre": "FEDERICO MENDEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28198",
+        "Nombre": "MATIAS ANDRES CAGIAO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "27122",
+        "Nombre": "LEANDRO MIGUEL GONZALEZ",
+        "camiseta": "52",
+        "Capitan": ""
+      },
+      {
+        "carne": "24991",
+        "Nombre": "ARMANDO BERNABEL HONORIO",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20772",
+        "Nombre": "IGNACIO GONZALEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19834",
+        "Jug_Sale": "DIEGO NICOLAS CABRAL",
+        "CarneEntra": "21755",
+        "Jug_Entra": "ROBERTO BORBONET",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24179",
+        "Jug_Sale": "SERGIO DANIEL BIANCHI",
+        "CarneEntra": "24312",
+        "Jug_Entra": "JUAN NICOLAS DA SILVA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21755",
+        "Jug_Sale": "ROBERTO BORBONET",
+        "CarneEntra": "17844",
+        "Jug_Entra": "YAMANDU SEBASTIAN SILVA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28198",
+        "Jug_Sale": "MATIAS ANDRES CAGIAO",
+        "CarneEntra": "26411",
+        "Jug_Entra": "JOAQUIN ANTONACCI",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20772",
+        "Nombre": "IGNACIO GONZALEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28198",
+        "Nombre": "MATIAS ANDRES CAGIAO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

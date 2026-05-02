@@ -1,0 +1,282 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional B (per.desc)",
+  "fecha": "4",
+  "partido_id": "18229",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2008-10-26 10:00:00",
+    "Cancha": "EL FUTURO ( RUBEN MARTINEZ)",
+    "Locatario": "OLIMAR",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "18229"
+  },
+  "detalles": {
+    "nro_partido": "1256",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional B (per.desc)",
+    "Cancha": "EL FUTURO ( RUBEN MARTINEZ)",
+    "Fecha_Inicio": "2008-10-26 11:55:00",
+    "Fecha_fin": "2008-10-26 11:55:00",
+    "Locatario": "OLIMAR",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16047",
+        "Nombre": "SANTIAGO FELIPE BERTAMINI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26588",
+        "Nombre": "WALTER ANDRES BOLDRINI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21063",
+        "Nombre": "MAURICIO MORSI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16925",
+        "Nombre": "HENRY MAURICIO ACUÑA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20727",
+        "Nombre": "DIEGO SEBASTIAN BORBA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16310",
+        "Nombre": "IGNACIO POSADA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19773",
+        "Nombre": "MATTEO CABALLERO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19849",
+        "Nombre": "GASTON FERNANDEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16593",
+        "Nombre": "JOSE MIGUEL ELOSEGUI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21414",
+        "Nombre": "GERMAN DEVITTA",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21063",
+        "Jug_Sale": "MAURICIO MORSI",
+        "CarneEntra": "21799",
+        "Jug_Entra": "MARTIN FERNANDEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19849",
+        "Jug_Sale": "GASTON FERNANDEZ",
+        "CarneEntra": "21083",
+        "Jug_Entra": "ANDRES BELLO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16593",
+        "Jug_Sale": "JOSE MIGUEL ELOSEGUI",
+        "CarneEntra": "21274",
+        "Jug_Entra": "MARTIN BASAISTEGUI",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21414",
+        "Jug_Sale": "GERMAN DEVITTA",
+        "CarneEntra": "10059",
+        "Jug_Entra": "GONZALO FABIAN WELKER",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26588",
+        "Jug_Sale": "WALTER ANDRES BOLDRINI",
+        "CarneEntra": "16871",
+        "Jug_Entra": "NICOLAS GABRIEL CAMPANELLA",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21414",
+        "Nombre": "GERMAN DEVITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "19964",
+        "Jug_Entra": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

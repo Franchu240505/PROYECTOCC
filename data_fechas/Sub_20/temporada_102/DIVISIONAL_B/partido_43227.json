@@ -1,0 +1,264 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "2",
+  "partido_id": "43227",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2015-04-25 13:30:00",
+    "Cancha": "MVCC",
+    "Locatario": "SAN JUAN BAUTISTA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "43227"
+  },
+  "detalles": {
+    "nro_partido": "38",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2015-04-25 13:30:00",
+    "Fecha_fin": "2015-04-25 13:30:00",
+    "Locatario": "SAN JUAN BAUTISTA",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "41069",
+        "Nombre": "FELIPE GOICOECHEA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42075",
+        "Nombre": "NICOLAS RIANI",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38832",
+        "Nombre": "FACUNDO CARDOZO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39633",
+        "Nombre": "GUSMAN BERRETTA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39052",
+        "Nombre": "PABLO ALFREDO JANSSEN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "35182",
+        "Nombre": "RODRIGO SASTRE",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "35178",
+        "Nombre": "ANDRES GARCIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35139",
+        "Nombre": "NICOLAS LANDEIRA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "41550",
+        "Nombre": "SEBASTIAN EIRALDI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43340",
+        "Nombre": "SANTIAGO MISOL",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "37529",
+        "Nombre": "FEDERICO MOREIRA",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35182",
+        "Jug_Sale": "RODRIGO SASTRE",
+        "CarneEntra": "35634",
+        "Jug_Entra": "MATIAS VERDIE",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43340",
+        "Jug_Sale": "SANTIAGO MISOL",
+        "CarneEntra": "34877",
+        "Jug_Entra": "SANTIAGO BALSAS",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41550",
+        "Jug_Sale": "SEBASTIAN EIRALDI",
+        "CarneEntra": "41837",
+        "Jug_Entra": "FRANCISCO DOMINGO COSCO",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35178",
+        "Jug_Sale": "ANDRES GARCIA",
+        "CarneEntra": "34876",
+        "Jug_Entra": "MARTIN PAPANTONAKIS",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39052",
+        "Jug_Sale": "PABLO ALFREDO JANSSEN",
+        "CarneEntra": "37014",
+        "Jug_Entra": "FELIPE BOADO",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43340",
+        "Nombre": "SANTIAGO MISOL",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43348",
+        "Nombre": "MATIAS INCIARTE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "39754",
+        "Jug_Entra": "JOAQUIN FEDERICO SLINGER",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43348",
+        "Jug_Sale": "MATIAS INCIARTE",
+        "CarneEntra": "35673",
+        "Jug_Entra": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO MARAFFI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,311 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "4",
+  "partido_id": "81069",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2023-05-13 15:45:00",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "81069"
+  },
+  "detalles": {
+    "nro_partido": "31",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Fecha_Inicio": "2023-05-13 17:30:00",
+    "Fecha_fin": "2023-05-13 17:30:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "EL JUGADOR LUCAS ALVAREZ C.I 5717716-1 NO SE ENCUENTRA FICHADO EN CLUB NAUTICO Y PUNTA GORDA "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "59567",
+        "Nombre": "FACUNDO CRUZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "49015",
+        "Nombre": "FACUNDO BARTELLONE",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "51158",
+        "Nombre": "LUCIANO CORBELLINI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53595",
+        "Nombre": "CARLOS GONZALO DANERS",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "53372",
+        "Nombre": "JUAN MANUEL FERNANDEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "53375",
+        "Nombre": "JUAN NICOLAS MARTINEZ",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "49711",
+        "Nombre": "SANTIAGO CABRERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49709",
+        "Nombre": "FELIPE CABRERA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "48018",
+        "Nombre": "FELIPE RAFAEL ARBURUA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "49011",
+        "Nombre": "SANTIAGO GALLO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "50991",
+        "Nombre": "MAXIMILIANO GAGLIAMONE",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53375",
+        "Jug_Sale": "JUAN NICOLAS MARTINEZ",
+        "CarneEntra": "53381",
+        "Jug_Entra": "SANTIAGO GATTI",
+        "camiseta": "51",
+        "minutos": "40"
+      },
+      {
+        "CarneSale": "53595",
+        "Jug_Sale": "CARLOS GONZALO DANERS",
+        "CarneEntra": "49489",
+        "Jug_Entra": "PAOLO PARIANI",
+        "camiseta": "15",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "53372",
+        "Jug_Sale": "JUAN MANUEL FERNANDEZ",
+        "CarneEntra": "53378",
+        "Jug_Entra": "NICOLAS SILVA",
+        "camiseta": "14",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "50991",
+        "Jug_Sale": "MAXIMILIANO GAGLIAMONE",
+        "CarneEntra": "60484",
+        "Jug_Entra": "JUAN BENVENUTTO",
+        "camiseta": "77",
+        "minutos": "78"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO GALLO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "MAXIMILIANO GAGLIAMONE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "59281",
+        "Jug_Sale": "PABLO JOAQUIN ILAHARREGUY",
+        "CarneEntra": "51135",
+        "Jug_Entra": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "55122",
+        "Jug_Entra": "NICOLAS POL",
+        "camiseta": "77",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "51134",
+        "Jug_Entra": "TOMAS LAFFITTE",
+        "camiseta": "92",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "59283",
+        "Jug_Entra": "MANUEL MOREIRA",
+        "camiseta": "10",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "52819",
+        "Jug_Sale": "IÑAKI LARRAECHEA",
+        "CarneEntra": "52606",
+        "Jug_Entra": "JUAN DIEGO CALABUIG",
+        "camiseta": "3",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "56908",
+        "Jug_Entra": "GUILLERMO HOUNIE",
+        "camiseta": "76",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51050",
+        "Jug_Sale": "IGNACIO PIRAS",
+        "CarneEntra": "52602",
+        "Jug_Entra": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "minutos": "43",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "25",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "83",
+        "EnContra": "1"
+      },
+      {
+        "carne": "59283",
+        "Nombre": "MANUEL MOREIRA",
+        "minutos": "87",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

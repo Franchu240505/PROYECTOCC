@@ -1,0 +1,272 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "1",
+  "partido_id": "15578",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2008-05-11 21:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "O.C.C Jrs.",
+    "GV": "1",
+    "ID": "15578"
+  },
+  "detalles": {
+    "nro_partido": "9",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2008-05-11 23:20:00",
+    "Fecha_fin": "2008-05-11 23:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "O.C.C Jrs.",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "71",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "52",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "102",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "22032",
+        "Jug_Entra": "MARTIN DE LEON",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9116",
+        "Nombre": "GONZALO VIÑAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "17323",
+        "Nombre": "PAUL NICHOLAS ELLIS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "11078",
+        "Nombre": "ANDRES LORENZO MARTINEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "13704",
+        "Nombre": "SANTIAGO FERNANDEZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "17775",
+        "Nombre": "JUAN LUIS GRANATO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "24306",
+        "Nombre": "JUAN DIEGO CARRASCO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "13460",
+        "Nombre": "GUSTAVO MANUEL PERRIER",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16325",
+        "Nombre": "JUAN ANDRES FLORES",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "14917",
+        "Nombre": "FEDERICO SASSI",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25121",
+        "Nombre": "AGUSTIN GIOSCIA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16325",
+        "Jug_Sale": "JUAN ANDRES FLORES",
+        "CarneEntra": "11077",
+        "Jug_Entra": "ALVARO RAFAEL BERRETA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14917",
+        "Jug_Sale": "FEDERICO SASSI",
+        "CarneEntra": "21431",
+        "Jug_Entra": "MICHAEL GEORGE ELLIS",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "24810",
+        "Jug_Entra": "JUAN PABLO REGUSCI",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11078",
+        "Jug_Sale": "ANDRES LORENZO MARTINEZ",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14917",
+        "Nombre": "FEDERICO SASSI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GUSTAVO MANUEL PERRIER",
+        "observaciones": ""
+      }
+    ]
+  }
+}

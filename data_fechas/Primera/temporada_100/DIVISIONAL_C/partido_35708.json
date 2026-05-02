@@ -1,0 +1,294 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "14",
+  "partido_id": "35708",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2013-07-21 10:00:00",
+    "Cancha": "MICROSULES",
+    "Locatario": "UNION S.R.S.",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "35708"
+  },
+  "detalles": {
+    "nro_partido": "961",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "MICROSULES",
+    "Fecha_Inicio": "2013-07-21 11:50:00",
+    "Fecha_fin": "2013-07-21 11:50:00",
+    "Locatario": "UNION S.R.S.",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "30099",
+        "Nombre": "JONATHAN NICOLAS CASAÑOL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23792",
+        "Nombre": "GERARDO JOAQUIN PERERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "25533",
+        "Nombre": "RODRIGO WALTER BAILLO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20308",
+        "Nombre": "BRUNO CROSTA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21577",
+        "Nombre": "SANTIAGO BRENA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "30028",
+        "Nombre": "JUAN POMBO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28765",
+        "Nombre": "PABLO ANDRES RAFTOPULOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21981",
+        "Nombre": "SANTIAGO SANCHEZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "20312",
+        "Nombre": "NICOLAS CARLE",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "19545",
+        "Nombre": "GASTON VARELA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "30027",
+        "Nombre": "GABRIEL RODRIGUEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21577",
+        "Jug_Sale": "SANTIAGO BRENA",
+        "CarneEntra": "20319",
+        "Jug_Entra": "JUAN JOSE ZORRILLA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20312",
+        "Jug_Sale": "NICOLAS CARLE",
+        "CarneEntra": "33499",
+        "Jug_Entra": "JULIAN CONDE",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28765",
+        "Jug_Sale": "PABLO ANDRES RAFTOPULOS",
+        "CarneEntra": "22861",
+        "Jug_Entra": "MATIAS NIEVES",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21577",
+        "Jug_Sale": "SANTIAGO BRENA",
+        "CarneEntra": "27624",
+        "Jug_Entra": "JUAN PABLO PORRO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30028",
+        "Jug_Sale": "JUAN POMBO",
+        "CarneEntra": "31011",
+        "Jug_Entra": "ADRIAN MARCEL VERDES",
+        "camiseta": "30",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "81",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "29796",
+        "Jug_Entra": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

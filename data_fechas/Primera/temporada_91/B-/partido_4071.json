@@ -1,0 +1,301 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "5",
+  "partido_id": "4071",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2004-05-30 10:30:00",
+    "Cancha": "MVCC",
+    "Locatario": "CHAMPAGNAT",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "4071"
+  },
+  "detalles": {
+    "nro_partido": "274",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2004-05-30 12:30:00",
+    "Fecha_fin": "2004-05-30 12:30:00",
+    "Locatario": "CHAMPAGNAT",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9642",
+        "Nombre": "VICTOR GABRIEL EMALDI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21175",
+        "Nombre": "GONZALO DIEGO RODRIGUEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "10239",
+        "Nombre": "GUILLERMO JUAN PERAZZO",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "12744",
+        "Nombre": "DIEGO XAVIER DI BELLO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19666",
+        "Nombre": "ALVARO JORGE SABINI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21659",
+        "Nombre": "JOAQUIN JOSE MENDIOLA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "14472",
+        "Nombre": "GERARDO SEBASTIAN DI BELLO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "14077",
+        "Nombre": "PABLO ROBAINA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15845",
+        "Nombre": "DIEGO MOLINARI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "9366",
+        "Nombre": "ALEJANDRO DANIEL ARIGON",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "19038",
+        "Nombre": "MARTIN ANDRES MUÑOZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14077",
+        "Jug_Sale": "PABLO ROBAINA",
+        "CarneEntra": "20182",
+        "Jug_Entra": "AGUSTIN GABRIEL SILVERA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14472",
+        "Jug_Sale": "GERARDO SEBASTIAN DI BELLO",
+        "CarneEntra": "10997",
+        "Jug_Entra": "HERNAN JORGE CAL",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21659",
+        "Jug_Sale": "JOAQUIN JOSE MENDIOLA",
+        "CarneEntra": "20383",
+        "Jug_Entra": "SANTIAGO ROBAINA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12744",
+        "Jug_Sale": "DIEGO XAVIER DI BELLO",
+        "CarneEntra": "10212",
+        "Jug_Entra": "FEDERICO BACHINO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19666",
+        "Jug_Sale": "ALVARO JORGE SABINI",
+        "CarneEntra": "23151",
+        "Jug_Entra": "MAURICIO REYMUNDE",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9366",
+        "Nombre": "ALEJANDRO DANIEL ARIGON",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "33",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18920",
+        "Jug_Sale": "MARCELO FILIPPINI",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "10800",
+        "Jug_Entra": "FEDERICO PINTOS",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "88",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

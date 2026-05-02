@@ -1,0 +1,281 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "10",
+  "partido_id": "16840",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2008-07-27 10:00:00",
+    "Cancha": "HARAS CUC",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "16840"
+  },
+  "detalles": {
+    "nro_partido": "630",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "HARAS CUC",
+    "Fecha_Inicio": "2008-07-27 10:50:00",
+    "Fecha_fin": "2008-07-27 10:50:00",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20559",
+        "Nombre": "FELIPE FERNANDEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21592",
+        "Nombre": "MARTIN ANDRES SEOANE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "17964",
+        "Nombre": "MARTIN ACOSTA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22252",
+        "Nombre": "JUAN PABLO DIAZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "15856",
+        "Nombre": "DAVID IGNACIO SILVA",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21480",
+        "Nombre": "MARCO GASTON GENTINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21695",
+        "Nombre": "DIEGO IGNACIO BORBA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18909",
+        "Nombre": "HECTOR DANIEL EROSA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "28180",
+        "Nombre": "GERMAN PEREIRO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22363",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "25119",
+        "Nombre": "GONZALO DANIEL BRAVO",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22252",
+        "Jug_Sale": "JUAN PABLO DIAZ",
+        "CarneEntra": "14681",
+        "Jug_Entra": "DIEGO ROBINO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21480",
+        "Jug_Sale": "MARCO GASTON GENTINI",
+        "CarneEntra": "23168",
+        "Jug_Entra": "NICOLAS TAURISANO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21695",
+        "Jug_Sale": "DIEGO IGNACIO BORBA",
+        "CarneEntra": "22655",
+        "Jug_Entra": "MARCELO CORDINI",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18909",
+        "Jug_Sale": "HECTOR DANIEL EROSA",
+        "CarneEntra": "17919",
+        "Jug_Entra": "PEDRO MUSLERA",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22363",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "28180",
+        "Nombre": "GERMAN PEREIRO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "22032",
+        "Jug_Entra": "MARTIN DE LEON",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

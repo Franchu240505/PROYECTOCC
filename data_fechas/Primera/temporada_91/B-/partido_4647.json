@@ -1,0 +1,253 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "10",
+  "partido_id": "4647",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2004-07-18 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "HACHE DE FUTBOL",
+    "GV": "1",
+    "ID": "4647"
+  },
+  "detalles": {
+    "nro_partido": "594",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2004-07-18 11:50:00",
+    "Fecha_fin": "2004-07-18 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "HACHE DE FUTBOL",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "23964",
+        "Nombre": "RAFAEL RIVERA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "13864",
+        "Jug_Entra": "JUAN PABLO JUTGLA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16749",
+        "Nombre": "GERMAN ANDRES BONANATA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16707",
+        "Nombre": "DIEGO HERNANI TOBIAS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16767",
+        "Nombre": "PABLO DAGLIO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "8861",
+        "Nombre": "DANIEL ALBERTO SZODO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16709",
+        "Nombre": "BRUNO CHIESA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "17218",
+        "Nombre": "PABLO ENRIQUE MARGENAT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "17041",
+        "Nombre": "ANDRES ZUNINI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16768",
+        "Nombre": "ALFONSO LUIS MARGENAT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20435",
+        "Nombre": "IGNACIO JOSE GONZALEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16753",
+        "Nombre": "PABLO BABUGLIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16772",
+        "Nombre": "GUZMAN CARLOS GONZALEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16768",
+        "Jug_Sale": "ALFONSO LUIS MARGENAT",
+        "CarneEntra": "17813",
+        "Jug_Entra": "MATIAS FABIAN URANGA",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16772",
+        "Jug_Sale": "GUZMAN CARLOS GONZALEZ",
+        "CarneEntra": "16768",
+        "Jug_Entra": "ALFONSO LUIS MARGENAT",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16768",
+        "Nombre": "ALFONSO LUIS MARGENAT",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ANDRES ZUNINI",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "PABLO ENRIQUE MARGENAT",
+        "observaciones": ""
+      }
+    ]
+  }
+}

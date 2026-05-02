@@ -1,0 +1,295 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "6",
+  "partido_id": "34628",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2013-05-26 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GV": "3",
+    "ID": "34628"
+  },
+  "detalles": {
+    "nro_partido": "387",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2013-05-26 12:00:00",
+    "Fecha_fin": "2013-05-26 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28042",
+        "Jug_Sale": "ALFONSO ROBERTO PAULLIER",
+        "CarneEntra": "30140",
+        "Jug_Entra": "GUZMAN JOSE ALFONSO",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "12361",
+        "Jug_Entra": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS INCIARTE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "32297",
+        "Nombre": "MAXIMILIANO CANO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "25508",
+        "Nombre": "CARLOS ANTONIO CASALDERREY",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22438",
+        "Nombre": "MARTIN ALVARO ORMAECHEA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22295",
+        "Nombre": "SANTIAGO MELLADO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "26507",
+        "Nombre": "GUIDO ADRIAN SCOTTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26164",
+        "Nombre": "MARTIN ALEJANDRO CARDOZO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "27146",
+        "Nombre": "DIEGO SEBASTIAN BELLENDA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "30189",
+        "Nombre": "FACUNDO ALVAREZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18397",
+        "Nombre": "PABLO ANTONIO RAMIREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "29264",
+        "Nombre": "GASTON LEONARDO NOBLE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "32291",
+        "Nombre": "FRANCO VIÑOLY",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32291",
+        "Jug_Sale": "FRANCO VIÑOLY",
+        "CarneEntra": "37588",
+        "Jug_Entra": "JOSE IGNACIO SAN MARTIN",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25508",
+        "Jug_Sale": "CARLOS ANTONIO CASALDERREY",
+        "CarneEntra": "20816",
+        "Jug_Entra": "GERMAN DANIEL RISSO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29264",
+        "Jug_Sale": "GASTON LEONARDO NOBLE",
+        "CarneEntra": "31561",
+        "Jug_Entra": "MATHIAS GUSTAVO OSSOLA",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30189",
+        "Jug_Sale": "FACUNDO ALVAREZ",
+        "CarneEntra": "31075",
+        "Jug_Entra": "MAURICIO COLINA",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29264",
+        "Nombre": "GASTON LEONARDO NOBLE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37588",
+        "Nombre": "JOSE IGNACIO SAN MARTIN",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37588",
+        "Nombre": "JOSE IGNACIO SAN MARTIN",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "PABLO ANTONIO RAMIREZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

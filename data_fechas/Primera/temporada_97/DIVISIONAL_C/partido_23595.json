@@ -1,0 +1,268 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "9",
+  "partido_id": "23595",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2010-07-25 12:00:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "DEPORTIVO MORON",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "23595"
+  },
+  "detalles": {
+    "nro_partido": "609",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2010-07-25 13:49:00",
+    "Fecha_fin": "2010-07-25 13:49:00",
+    "Locatario": "DEPORTIVO MORON",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "17470",
+        "Nombre": "JUAN SEBASTIAN ARRIETA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "25389",
+        "Nombre": "SANTIAGO RODRIGO MADEIRO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21464",
+        "Nombre": "ALEJANDRO BOIX",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24840",
+        "Nombre": "GUILLERMO ALEJANDRO AROTCE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24836",
+        "Nombre": "AGUSTIN ROLDAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33783",
+        "Nombre": "LEONARDO GABRIEL RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27759",
+        "Nombre": "DIEGO ANDRES PAREDES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33204",
+        "Nombre": "ANDRES COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "25013",
+        "Nombre": "ISMAEL LUJAN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "29442",
+        "Nombre": "GONZALO PUIG",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "11241",
+        "Nombre": "FRANCISCO FOSSATI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29442",
+        "Jug_Sale": "GONZALO PUIG",
+        "CarneEntra": "20987",
+        "Jug_Entra": "MAXIMILIANO SANTIAGO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24840",
+        "Jug_Sale": "GUILLERMO ALEJANDRO AROTCE",
+        "CarneEntra": "14794",
+        "Jug_Entra": "GERMAN CHIFFLET",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25013",
+        "Jug_Sale": "ISMAEL LUJAN",
+        "CarneEntra": "23743",
+        "Jug_Entra": "FEDERICO BOIX",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21464",
+        "Jug_Sale": "ALEJANDRO BOIX",
+        "CarneEntra": "24666",
+        "Jug_Entra": "MARTIN OSVALDO AZAMBUJA",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

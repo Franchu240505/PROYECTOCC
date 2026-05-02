@@ -1,0 +1,307 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20\"B\" COPA de ORO",
+  "fecha": "10",
+  "partido_id": "51184",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2016-10-15 13:30:00",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Locatario": "A.E.B.U",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "5",
+    "ID": "51184"
+  },
+  "detalles": {
+    "nro_partido": "341",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20\"B\" COPA de ORO",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Fecha_Inicio": "2016-10-15 15:20:00",
+    "Fecha_fin": "2016-10-15 15:20:00",
+    "Locatario": "A.E.B.U",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43151",
+        "Nombre": "BRIAN ANIBAL AMARAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37287",
+        "Nombre": "SEBASTIAN LOZA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39363",
+        "Nombre": "SEBASTIAN RODRIGUEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "37147",
+        "Nombre": "SANTIAGO GOMEZ",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43347",
+        "Nombre": "MARTIN BINNEWIES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "41958",
+        "Nombre": "FACUNDO ALEJANDRO FEIJO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "42241",
+        "Nombre": "LEANDRO PASSERINI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46433",
+        "Nombre": "JULIAN MATHIAS ROCHA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37229",
+        "Nombre": "MATIAS JOSE RIESTRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37292",
+        "Nombre": "RODRIGO SANTOS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35005",
+        "Nombre": "PABLO CALDERON",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39363",
+        "Jug_Sale": "SEBASTIAN RODRIGUEZ",
+        "CarneEntra": "34935",
+        "Jug_Entra": "SEBASTIAN DANIEL RAMOS",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37292",
+        "Jug_Sale": "RODRIGO SANTOS",
+        "CarneEntra": "39471",
+        "Jug_Entra": "PAOLO BIASSINI",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35005",
+        "Jug_Sale": "PABLO CALDERON",
+        "CarneEntra": "41703",
+        "Jug_Entra": "GUILLERMO JUAN CENGUERI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43347",
+        "Jug_Sale": "MARTIN BINNEWIES",
+        "CarneEntra": "41469",
+        "Jug_Entra": "AGUSTIN RODRIGO PAZOS",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37229",
+        "Jug_Sale": "MATIAS JOSE RIESTRA",
+        "CarneEntra": "45405",
+        "Jug_Entra": "JULIAN ALEJANDRO ALBARELLOS",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43347",
+        "Nombre": "MARTIN BINNEWIES",
+        "minutos": "38",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41900",
+        "Nombre": "TOMAS RODRIGUEZ",
+        "camiseta": "74",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "66",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "camiseta": "78",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37170",
+        "Jug_Sale": "SEBASTIAN REGULES",
+        "CarneEntra": "46235",
+        "Jug_Entra": "JACINTO SANTANNA",
+        "camiseta": "86",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41900",
+        "Jug_Sale": "TOMAS RODRIGUEZ",
+        "CarneEntra": "39753",
+        "Jug_Entra": "JUAN FRANCISCO NOYA",
+        "camiseta": "67",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "39526",
+        "Jug_Entra": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37132",
+        "Jug_Sale": "GUILLERMO VAZQUEZ",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "minutos": "68",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "8",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "18",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "21",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "24",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

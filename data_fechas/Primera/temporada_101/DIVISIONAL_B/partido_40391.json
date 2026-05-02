@@ -1,0 +1,281 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "5",
+  "partido_id": "40391",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2014-08-21 22:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "SAN AGUSTIN",
+    "GV": "2",
+    "ID": "40391"
+  },
+  "detalles": {
+    "nro_partido": "305",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2014-08-21 23:59:00",
+    "Fecha_fin": "2014-08-21 23:59:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "SAN AGUSTIN",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "38867",
+        "Jug_Entra": "MATEO PALLARES",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "30140",
+        "Jug_Entra": "GUZMAN JOSE ALFONSO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41192",
+        "Nombre": "AGUSTIN COLOMBO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "28090",
+        "Nombre": "BRUNO POPPOLO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "25141",
+        "Nombre": "MATHIAS FRAGA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24022",
+        "Nombre": "ENZO EMMANUEL DELLA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21746",
+        "Nombre": "NICOLAS FERNANDEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23021",
+        "Nombre": "RICHARD ALEXIS ALBORNOZ",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26054",
+        "Nombre": "ANDRES ALVAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "23894",
+        "Nombre": "FERNANDO JAVIER ORDOÑEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20331",
+        "Nombre": "AGUSTIN GIRIBON",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "31995",
+        "Nombre": "JORGE IGNACIO DIAZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35265",
+        "Nombre": "MANUEL CURIEL",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24022",
+        "Jug_Sale": "ENZO EMMANUEL DELLA",
+        "CarneEntra": "28829",
+        "Jug_Entra": "SERGIO GERARDO BESOMI",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20331",
+        "Jug_Sale": "AGUSTIN GIRIBON",
+        "CarneEntra": "23088",
+        "Jug_Entra": "SEBASTIAN PEREZ",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26054",
+        "Jug_Sale": "ANDRES ALVAREZ",
+        "CarneEntra": "33990",
+        "Jug_Entra": "NICOLAS ALVAREZ",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23894",
+        "Jug_Sale": "FERNANDO JAVIER ORDOÑEZ",
+        "CarneEntra": "38613",
+        "Jug_Entra": "MIGUEL ANGEL ARIAS",
+        "camiseta": "70",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21746",
+        "Jug_Sale": "NICOLAS FERNANDEZ",
+        "CarneEntra": "26054",
+        "Jug_Entra": "ANDRES ALVAREZ",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21746",
+        "Nombre": "NICOLAS FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23894",
+        "Nombre": "FERNANDO JAVIER ORDOÑEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

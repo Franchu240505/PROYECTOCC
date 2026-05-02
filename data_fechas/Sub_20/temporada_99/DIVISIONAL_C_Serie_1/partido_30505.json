@@ -1,0 +1,279 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" C \" Serie 1",
+  "fecha": "3",
+  "partido_id": "30505",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2012-05-19 15:30:00",
+    "Cancha": "PICHINCHA",
+    "Locatario": "CLUB RICHARD ANDERSON UNIV.",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "30505"
+  },
+  "detalles": {
+    "nro_partido": "70",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \" Serie 1",
+    "Cancha": "PICHINCHA",
+    "Fecha_Inicio": "2012-05-19 17:15:00",
+    "Fecha_fin": "2012-05-19 17:15:00",
+    "Locatario": "CLUB RICHARD ANDERSON UNIV.",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35616",
+        "Nombre": "GILBERTO MARTIN PRATTO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38104",
+        "Nombre": "MARTIN IGNACIO REY",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "34856",
+        "Nombre": "ALEJANDRO ALVAREZ",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33037",
+        "Nombre": "GONZALO PARADA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "32285",
+        "Nombre": "JUAN JOSE POSE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "32544",
+        "Nombre": "AGUSTIN GUILLERMO VAZQUEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "30006",
+        "Nombre": "ARIEL MADERA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "38202",
+        "Nombre": "LUIS IGNACIO SEOANE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "37360",
+        "Nombre": "DIEGO LEONARDO CARBONE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "31708",
+        "Nombre": "DIEGO VELASCO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33713",
+        "Nombre": "FERNANDO JOSE BARCALA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34856",
+        "Jug_Sale": "ALEJANDRO ALVAREZ",
+        "CarneEntra": "36935",
+        "Jug_Entra": "JUAN MARTIN SOTO",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32544",
+        "Jug_Sale": "AGUSTIN GUILLERMO VAZQUEZ",
+        "CarneEntra": "34866",
+        "Jug_Entra": "JUAN CERVIÑO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33713",
+        "Jug_Sale": "FERNANDO JOSE BARCALA",
+        "CarneEntra": "38096",
+        "Jug_Entra": "FELIPE EDUARDO PERDOMO",
+        "camiseta": "26",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "30006",
+        "Nombre": "ARIEL MADERA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28703",
+        "Nombre": "JUAN MARIA DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30908",
+        "Nombre": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32831",
+        "Jug_Sale": "IGNACIO ANDRES PONTE",
+        "CarneEntra": "35195",
+        "Jug_Entra": "FRANCO RUSSO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32278",
+        "Jug_Sale": "JAVIER LUSSICH",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30908",
+        "Jug_Sale": "DIEGO CLAVERA",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32809",
+        "Jug_Sale": "NICOLAS PENA",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33524",
+        "Jug_Sale": "NICOLAS CHIANCONE",
+        "CarneEntra": "33182",
+        "Jug_Entra": "EDUARDO BLENGIO",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "30908",
+        "Nombre": "DIEGO CLAVERA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

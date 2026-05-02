@@ -1,0 +1,245 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "72461",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2021-09-25 11:15:00",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "72461"
+  },
+  "detalles": {
+    "nro_partido": "93",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Fecha_Inicio": "2021-09-25 13:05:00",
+    "Fecha_fin": "2021-09-25 13:05:00",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "37630",
+        "Nombre": "JUAN MARTIN MONTAÑO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "36823",
+        "Nombre": "MATIAS DEBAT",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "35167",
+        "Nombre": "JUAN MARTIN AROCENA",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "43092",
+        "Nombre": "JUAN DIEGO MONTANS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "41117",
+        "Nombre": "LUIS FERNANDO HERBIN",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "45428",
+        "Nombre": "NICOLAS SALKIND",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37661",
+        "Nombre": "JUAN AGUSTIN DIAZ",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "45792",
+        "Nombre": "MARTIN EDUARDO IRASTORZA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32996",
+        "Nombre": "JUAN DIEGO BALBI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "36816",
+        "Nombre": "MARTIN COLELLA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "31892",
+        "Nombre": "TOMAS DELUCCA",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45792",
+        "Jug_Sale": "MARTIN EDUARDO IRASTORZA",
+        "CarneEntra": "35145",
+        "Jug_Entra": "IGNACIO COLELLA",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32996",
+        "Jug_Sale": "JUAN DIEGO BALBI",
+        "CarneEntra": "33358",
+        "Jug_Entra": "JUAN MANUEL COSTA",
+        "camiseta": "16",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "36816",
+        "Jug_Sale": "MARTIN COLELLA",
+        "CarneEntra": "35435",
+        "Jug_Entra": "SANTIAGO VIANA",
+        "camiseta": "18",
+        "minutos": "75"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "37322",
+        "Jug_Entra": "ANDRES ENRIQUE URIOSTE",
+        "camiseta": "22",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "91",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "7",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "minutos": "84"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "9",
+  "partido_id": "2252",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2003-08-16 15:30:00",
+    "Cancha": "ELBIO FERNANDEZ",
+    "Locatario": "ELBIO FERNANDEZ",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "2252"
+  },
+  "detalles": {
+    "nro_partido": "152",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "ELBIO FERNANDEZ",
+    "Fecha_Inicio": "2003-08-16 17:20:00",
+    "Fecha_fin": "2003-08-16 17:20:00",
+    "Locatario": "ELBIO FERNANDEZ",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21579",
+        "Nombre": "FACUNDO RODRIGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22193",
+        "Nombre": "DIEGO DOLCEY PEREZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "19878",
+        "Nombre": "MATIAS CARCAVALLO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "22198",
+        "Nombre": "TONY MARTIN ISI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "18624",
+        "Nombre": "JAVIER AGUSTIN ALAGIA",
+        "camiseta": "48",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22928",
+        "Nombre": "GASTON CARCAVALLO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21798",
+        "Nombre": "WALTER MARCELO SOSA",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "19615",
+        "Nombre": "FEDERICO ARTIGAS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22534",
+        "Nombre": "JOAQUIN CORBO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22343",
+        "Nombre": "GONZALO AGUSTIN DUTOUR",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "21887",
+        "Nombre": "NICOLAS PATRICIO RAMIREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19878",
+        "Jug_Sale": "MATIAS CARCAVALLO",
+        "CarneEntra": "18889",
+        "Jug_Entra": "GUSTAVO RICARDO CANEPA",
+        "camiseta": "89",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22534",
+        "Jug_Sale": "JOAQUIN CORBO",
+        "CarneEntra": "21602",
+        "Jug_Entra": "SEBASTIAN ARTIGAS",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22928",
+        "Jug_Sale": "GASTON CARCAVALLO",
+        "CarneEntra": "23173",
+        "Jug_Entra": "JORGE NELSON SILVA",
+        "camiseta": "82",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21887",
+        "Jug_Sale": "NICOLAS PATRICIO RAMIREZ",
+        "CarneEntra": "20401",
+        "Jug_Entra": "JUAN PEDRO QUAGLIATA",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18889",
+        "Nombre": "GUSTAVO RICARDO CANEPA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22928",
+        "Nombre": "GASTON CARCAVALLO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GONZALO AGUSTIN DUTOUR",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22124",
+        "Nombre": "DOMINGO ZAFFARONI",
+        "camiseta": "55",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17772",
+        "Nombre": "GONZALO MARTIN MENAFRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "22652",
+        "Jug_Entra": "JUAN CARLOS PEREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18311",
+        "Jug_Sale": "DANIEL NICOLAS RUBIO",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "17771",
+        "Jug_Entra": "AGUSTIN ARDOINO",
+        "camiseta": "71",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

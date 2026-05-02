@@ -1,0 +1,301 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "86668",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2024-05-11 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "SANTA ELENA LAGOMAR",
+    "GV": "0",
+    "ID": "86668"
+  },
+  "detalles": {
+    "nro_partido": "37",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-05-11 17:30:00",
+    "Fecha_fin": "2024-05-11 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "SANTA ELENA LAGOMAR",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52622",
+        "Nombre": "NICOLAS CLEMENTE",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52622",
+        "Jug_Sale": "NICOLAS CLEMENTE",
+        "CarneEntra": "52966",
+        "Jug_Entra": "LUCAS FRANCISCO PRESSO",
+        "camiseta": "11",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "53341",
+        "Jug_Entra": "MANUEL AÑON",
+        "camiseta": "30",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "52608",
+        "Jug_Sale": "SANTIAGO MARCELO MACHADO",
+        "CarneEntra": "55596",
+        "Jug_Entra": "JUAN DIEGO ETCHEVERRY",
+        "camiseta": "13",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "51134",
+        "Jug_Entra": "TOMAS LAFFITTE",
+        "camiseta": "21",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "18",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "52331",
+        "Jug_Sale": "JOSE PEDRO PARODI",
+        "CarneEntra": "52604",
+        "Jug_Entra": "FRANCISCO REYES",
+        "camiseta": "6",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "52602",
+        "Jug_Sale": "JUAN DIEGO DE CASTRO",
+        "CarneEntra": "55223",
+        "Jug_Entra": "SANTINO LAVENTURE",
+        "camiseta": "3",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "minutos": "13",
+        "EnContra": "0"
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "minutos": "66",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "74",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "53417",
+        "Nombre": "MARCOS FERNANDEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "56496",
+        "Nombre": "MANUEL MULA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "57829",
+        "Nombre": "FRANCO ALESSANDRO BARROSO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "55587",
+        "Nombre": "IGNACIO KAPITAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "58027",
+        "Nombre": "GUZMAN FEDERICO DEMARCO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "50407",
+        "Nombre": "FELIPE PONS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "53269",
+        "Nombre": "JUAN MANUEL RODRIGUEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "63090",
+        "Nombre": "FRANCO DIAZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "55193",
+        "Nombre": "BRUNO BUERO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56503",
+        "Nombre": "JOAQUIN SANCHEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "54107",
+        "Nombre": "MATIAS FAGUNDEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55193",
+        "Jug_Sale": "BRUNO BUERO",
+        "CarneEntra": "52787",
+        "Jug_Entra": "IGNACIO SLINGER",
+        "camiseta": "19",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "56496",
+        "Jug_Sale": "MANUEL MULA",
+        "CarneEntra": "59742",
+        "Jug_Entra": "MATEO JOSE ONETTO",
+        "camiseta": "8",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "56503",
+        "Jug_Sale": "JOAQUIN SANCHEZ",
+        "CarneEntra": "63087",
+        "Jug_Entra": "FELIPE GUGLIELMETTI",
+        "camiseta": "16",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "50407",
+        "Jug_Sale": "FELIPE PONS",
+        "CarneEntra": "53101",
+        "Jug_Entra": "ROBERTO FRANCISCO PORTA",
+        "camiseta": "14",
+        "minutos": "70"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GUZMAN FEDERICO DEMARCO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

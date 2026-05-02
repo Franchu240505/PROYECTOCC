@@ -1,0 +1,294 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2006",
+  "fecha": "2",
+  "partido_id": "9323",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2006-05-07 10:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "HACHE DE FUTBOL",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "9323"
+  },
+  "detalles": {
+    "nro_partido": "74",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2006",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2006-05-07 11:55:00",
+    "Fecha_fin": "2006-05-07 11:55:00",
+    "Locatario": "HACHE DE FUTBOL",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22704",
+        "Nombre": "DIEGO MARTIN CORRALES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16676",
+        "Nombre": "LEONARDO GABRIEL URANGA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "17532",
+        "Nombre": "CRYSTHIAN MARTIN HIRIGOYEN",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16707",
+        "Nombre": "DIEGO HERNANI TOBIAS",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16923",
+        "Nombre": "GERARDO JAVIER SAN VICENTE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "16797",
+        "Nombre": "JAVIER IMKEN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "16768",
+        "Nombre": "ALFONSO LUIS MARGENAT",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "23492",
+        "Nombre": "SANTIAGO MATIAS ORTIZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20435",
+        "Nombre": "IGNACIO JOSE GONZALEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17813",
+        "Nombre": "MATIAS FABIAN URANGA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16753",
+        "Nombre": "PABLO BABUGLIA",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16676",
+        "Jug_Sale": "LEONARDO GABRIEL URANGA",
+        "CarneEntra": "16767",
+        "Jug_Entra": "PABLO DAGLIO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17813",
+        "Jug_Sale": "MATIAS FABIAN URANGA",
+        "CarneEntra": "17218",
+        "Jug_Entra": "PABLO ENRIQUE MARGENAT",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23492",
+        "Jug_Sale": "SANTIAGO MATIAS ORTIZ",
+        "CarneEntra": "17803",
+        "Jug_Entra": "ALVARO LEVIN",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16797",
+        "Jug_Sale": "JAVIER IMKEN",
+        "CarneEntra": "18152",
+        "Jug_Entra": "MATHIAS GONZALEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16753",
+        "Jug_Sale": "PABLO BABUGLIA",
+        "CarneEntra": "21254",
+        "Jug_Entra": "GONZALO FELDMAN",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16768",
+        "Nombre": "ALFONSO LUIS MARGENAT",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23492",
+        "Nombre": "SANTIAGO MATIAS ORTIZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GERARDO JAVIER SAN VICENTE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "11147",
+        "Jug_Entra": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "91",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "14",
+  "partido_id": "64256",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2019-07-20 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CLUB SEMINARIO",
+    "GV": "1",
+    "ID": "64256"
+  },
+  "detalles": {
+    "nro_partido": "110",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-07-20 17:36:00",
+    "Fecha_fin": "2019-07-20 17:36:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CLUB SEMINARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40992",
+        "Nombre": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40992",
+        "Jug_Sale": "JUAN PEDRO URRESTARAZU",
+        "CarneEntra": "49487",
+        "Jug_Entra": "FACUNDO MARTIN CRUCE",
+        "camiseta": "99",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51235",
+        "Jug_Sale": "JUAN MARQUES",
+        "CarneEntra": "46266",
+        "Jug_Entra": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "9",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "51504",
+        "Jug_Sale": "JUAN PEDRO TITO",
+        "CarneEntra": "47120",
+        "Jug_Entra": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "minutos": "76"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "minutos": "48",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "minutos": "12",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN PEDRO URRESTARAZU"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45817",
+        "Nombre": "MATIAS ESTAPE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44206",
+        "Nombre": "JOSE PEDRO GIL",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "41822",
+        "Nombre": "PEDRO ADOLFO O`NEILL",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47683",
+        "Nombre": "JUAN IGNACIO VIOLA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44910",
+        "Nombre": "SANTIAGO RAPPA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "48062",
+        "Nombre": "MATEO MIGUEL MANCINI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "48063",
+        "Nombre": "GENARO CARUSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "45815",
+        "Nombre": "FRANCISCO MARICHAL",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46261",
+        "Nombre": "BRUNO MARTIN MINASIAN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47816",
+        "Nombre": "NICOLAS CESAR MAUTONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "47696",
+        "Nombre": "IGNACIO TOMAS ESTEFAN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47816",
+        "Jug_Sale": "NICOLAS CESAR MAUTONE",
+        "CarneEntra": "47673",
+        "Jug_Entra": "FRANCISCO JAVIER CAMPON",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44206",
+        "Jug_Sale": "JOSE PEDRO GIL",
+        "CarneEntra": "43688",
+        "Jug_Entra": "LUIS ALVAREZ",
+        "camiseta": "14",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "46261",
+        "Jug_Sale": "BRUNO MARTIN MINASIAN",
+        "CarneEntra": "38993",
+        "Jug_Entra": "EMILIO ECHAGÜE",
+        "camiseta": "5",
+        "minutos": "71"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43688",
+        "Nombre": "LUIS ALVAREZ",
+        "minutos": "91",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

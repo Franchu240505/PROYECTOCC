@@ -1,0 +1,279 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "14",
+  "partido_id": "20907",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2009-09-23 22:30:00",
+    "Cancha": "LANDIA",
+    "Locatario": "MARISCAL NASAZZI",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "20907"
+  },
+  "detalles": {
+    "nro_partido": "941",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2009-09-23 00:20:00",
+    "Fecha_fin": "2009-09-23 00:20:00",
+    "Locatario": "MARISCAL NASAZZI",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16774",
+        "Nombre": "PABLO IGNACIO SANTAMARINA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28133",
+        "Nombre": "JORGE ANDRES BONINO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22428",
+        "Nombre": "FELIPE JORGE FAJARDO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "17509",
+        "Nombre": "ANDRES AMORIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16782",
+        "Nombre": "JUAN MARTIN HUGHES",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "15330",
+        "Nombre": "MATIAS RAFAEL PLADA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20285",
+        "Nombre": "RODRIGO GASTAMBIDE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22357",
+        "Nombre": "RODRIGO GAMARRA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "10772",
+        "Nombre": "SEBASTIAN EIREA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29269",
+        "Nombre": "GUSTAVO NELSON BAÑALES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "22671",
+        "Nombre": "JUAN PABLO CIBILS",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17509",
+        "Jug_Sale": "ANDRES AMORIN",
+        "CarneEntra": "25088",
+        "Jug_Entra": "RODRIGO PRADO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29269",
+        "Jug_Sale": "GUSTAVO NELSON BAÑALES",
+        "CarneEntra": "22358",
+        "Jug_Entra": "RODRIGO OTEGUI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15330",
+        "Jug_Sale": "MATIAS RAFAEL PLADA",
+        "CarneEntra": "28541",
+        "Jug_Entra": "IGNACIO BONINO",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "15330",
+        "Nombre": "MATIAS RAFAEL PLADA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32615",
+        "Nombre": "HORACIO FERNANDEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32615",
+        "Jug_Sale": "HORACIO FERNANDEZ",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "18307",
+        "Jug_Entra": "FACUNDO MARIA PALADINO",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

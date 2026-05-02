@@ -1,0 +1,282 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "6",
+  "partido_id": "80000",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2022-10-23 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "2",
+    "ID": "80000"
+  },
+  "detalles": {
+    "nro_partido": "1044",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-10-23 13:05:00",
+    "Fecha_fin": "2022-10-23 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "32",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "5",
+        "minutos": "76"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27691",
+        "Nombre": "SEBASTIAN ROLANDO SORIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40716",
+        "Nombre": "JOAQUIN NICOLAS LESSA",
+        "camiseta": "62",
+        "Capitan": ""
+      },
+      {
+        "carne": "37108",
+        "Nombre": "RODRIGO GUERRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23989",
+        "Nombre": "MAURICIO SANTIAGO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "41113",
+        "Nombre": "FACUNDO CANEPA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "40378",
+        "Nombre": "MATEO POPPOLO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35602",
+        "Nombre": "GIANFRANCO PONZIO",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "38540",
+        "Nombre": "JOAQUIN SAEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45433",
+        "Nombre": "FELIPE BENZANO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39337",
+        "Nombre": "RAFAEL CYRO TORRE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "30849",
+        "Nombre": "MANUEL BARBOZA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40716",
+        "Jug_Sale": "JOAQUIN NICOLAS LESSA",
+        "CarneEntra": "35041",
+        "Jug_Entra": "JOAQUIN GUERRA",
+        "camiseta": "5",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "45433",
+        "Jug_Sale": "FELIPE BENZANO",
+        "CarneEntra": "24985",
+        "Jug_Entra": "BERNARDO RAFAEL PALAUS",
+        "camiseta": "99",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "30849",
+        "Jug_Sale": "MANUEL BARBOZA",
+        "CarneEntra": "49017",
+        "Jug_Entra": "MARTIN ALGORTA",
+        "camiseta": "55",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "23989",
+        "Jug_Sale": "MAURICIO SANTIAGO",
+        "CarneEntra": "49491",
+        "Jug_Entra": "PEDRO GALLO",
+        "camiseta": "15",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "39337",
+        "Jug_Sale": "RAFAEL CYRO TORRE",
+        "CarneEntra": "50222",
+        "Jug_Entra": "NAHUEL PERALTA",
+        "camiseta": "70",
+        "minutos": "92"
+      },
+      {
+        "CarneSale": "40378",
+        "Jug_Sale": "MATEO POPPOLO",
+        "CarneEntra": "29905",
+        "Jug_Entra": "FELIPE SURRACO",
+        "camiseta": "30",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24985",
+        "Nombre": "BERNARDO RAFAEL PALAUS",
+        "minutos": "90",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39337",
+        "Nombre": "RAFAEL CYRO TORRE",
+        "minutos": "12",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

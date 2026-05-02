@@ -1,0 +1,280 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "1",
+  "partido_id": "18755",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2009-05-10 10:00:00",
+    "Cancha": "HARAS DEL RINCON",
+    "Locatario": "DEPORTIVO DURBAN",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "18755"
+  },
+  "detalles": {
+    "nro_partido": "19",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "HARAS DEL RINCON",
+    "Fecha_Inicio": "2009-05-10 12:00:00",
+    "Fecha_fin": "2009-05-10 12:00:00",
+    "Locatario": "DEPORTIVO DURBAN",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "17828",
+        "Nombre": "LUIS FERNANDO CANEPA",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18021",
+        "Nombre": "ANDRES GERMAN FAGIOLINO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21425",
+        "Nombre": "JUAN IGNACIO FERNANDEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "32061",
+        "Nombre": "SANTIAGO MENDAÑA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "23676",
+        "Nombre": "BRUNO BIANCHI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20183",
+        "Nombre": "PABLO BRUGNINI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17100",
+        "Nombre": "DIEGO ALVARO CARLUCCIO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23075",
+        "Nombre": "MARTIN DANIEL SILVEIRA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "31656",
+        "Nombre": "RODRIGO MATIAS FRATELLI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23384",
+        "Nombre": "MARTIN HIRIART",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21427",
+        "Nombre": "ANDRES TILVE",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23384",
+        "Jug_Sale": "MARTIN HIRIART",
+        "CarneEntra": "13778",
+        "Jug_Entra": "MARCELO SERGIO ICASURIAGA",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31656",
+        "Jug_Sale": "RODRIGO MATIAS FRATELLI",
+        "CarneEntra": "15662",
+        "Jug_Entra": "ALBERTO CAMILO AIELLO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21427",
+        "Jug_Sale": "ANDRES TILVE",
+        "CarneEntra": "23170",
+        "Jug_Entra": "GUILLERMO PASSOS",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23075",
+        "Jug_Sale": "MARTIN DANIEL SILVEIRA",
+        "CarneEntra": "22222",
+        "Jug_Entra": "RAMIRO FRANCISCO OLMOS",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21427",
+        "Jug_Sale": "ANDRES TILVE",
+        "CarneEntra": "16311",
+        "Jug_Entra": "GASTON CAMBRE",
+        "camiseta": "27",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17100",
+        "Nombre": "DIEGO ALVARO CARLUCCIO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "observaciones": ""
+      }
+    ]
+  }
+}

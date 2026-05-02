@@ -1,0 +1,292 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "10",
+  "partido_id": "27771",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2011-08-10 20:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "2",
+    "ID": "27771"
+  },
+  "detalles": {
+    "nro_partido": "214",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-08-10 22:20:00",
+    "Fecha_fin": "2011-08-10 22:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "\r\n "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26731",
+        "Nombre": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "30140",
+        "Nombre": "GUZMAN JOSE ALFONSO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26727",
+        "Nombre": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26731",
+        "Jug_Sale": "JOSE PEDRO ARAMENDIA",
+        "CarneEntra": "30216",
+        "Jug_Entra": "JOAQUIN MARQUES",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26727",
+        "Jug_Sale": "CARLOS EDUARDO SCHECK",
+        "CarneEntra": "28996",
+        "Jug_Entra": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33361",
+        "Jug_Sale": "GERONIMO CASSONI",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33837",
+        "Jug_Sale": "MARTIN GUIDOBONO",
+        "CarneEntra": "28421",
+        "Jug_Entra": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "31010",
+        "Nombre": "DIEGO RICARDO CANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "31298",
+        "Nombre": "SANTIAGO OMAR TORIJA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "30063",
+        "Nombre": "FRANCISCO AGUSTIN MARONNA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "29792",
+        "Nombre": "NICOLAS TRIANON",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28172",
+        "Nombre": "AGUSTIN MACKINNON",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31878",
+        "Nombre": "MAXIMILIANO SALA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33217",
+        "Nombre": "GONZALO DEGREGORIO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31285",
+        "Nombre": "FRANCISCO DELLA SANTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27758",
+        "Nombre": "VICTOR GUILLERMO ASPIROT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "31838",
+        "Nombre": "BAYROL MARTIN ALMADA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "30237",
+        "Nombre": "LUCAS TADEO LOPEZ",
+        "camiseta": "0",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31878",
+        "Jug_Sale": "MAXIMILIANO SALA",
+        "CarneEntra": "35470",
+        "Jug_Entra": "LEONARDO FABIAN SUAREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33217",
+        "Jug_Sale": "GONZALO DEGREGORIO",
+        "CarneEntra": "32362",
+        "Jug_Entra": "GASTON GUZMAN TRUJILLO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29792",
+        "Jug_Sale": "NICOLAS TRIANON",
+        "CarneEntra": "33227",
+        "Jug_Entra": "JUAQUIN ANDRES SARDIÑA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28172",
+        "Jug_Sale": "AGUSTIN MACKINNON",
+        "CarneEntra": "29700",
+        "Jug_Entra": "JUAN MARTIN DOMINGUEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31285",
+        "Jug_Sale": "FRANCISCO DELLA SANTA",
+        "CarneEntra": "31287",
+        "Jug_Entra": "JUAN MANUEL GONZALEZ",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31298",
+        "Nombre": "SANTIAGO OMAR TORIJA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "31838",
+        "Nombre": "BAYROL MARTIN ALMADA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

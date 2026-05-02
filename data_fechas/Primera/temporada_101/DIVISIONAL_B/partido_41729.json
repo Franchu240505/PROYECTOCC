@@ -1,0 +1,267 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "10",
+  "partido_id": "41729",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2014-10-19 10:00:00",
+    "Cancha": "PARQUE ELLIS (SALESIANOS)",
+    "Locatario": "SALESIANOS DE LAS PIEDRAS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "41729"
+  },
+  "detalles": {
+    "nro_partido": "686",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "PARQUE ELLIS (SALESIANOS)",
+    "Fecha_Inicio": "2014-10-19 12:00:00",
+    "Fecha_fin": "2014-10-19 12:00:00",
+    "Locatario": "SALESIANOS DE LAS PIEDRAS",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24370",
+        "Nombre": "JUAN PABLO ROMERO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24801",
+        "Nombre": "MATHIAS VARGAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "25893",
+        "Nombre": "DIEGO JAVIER FREGOSSI",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23471",
+        "Nombre": "MICHEL PRONK",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "34386",
+        "Nombre": "BRUNO JAVIER CHAVEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24795",
+        "Nombre": "RODRIGO NICOLAS MENDEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "30203",
+        "Nombre": "MAXIMILIANO MATEAUDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "30494",
+        "Nombre": "IGNACIO ROLDAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26467",
+        "Nombre": "KRISTIAN MAURICIO RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "29889",
+        "Nombre": "LUIS ALBERTO PINASCO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "38697",
+        "Nombre": "SANTIAGO BAEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24801",
+        "Jug_Sale": "MATHIAS VARGAS",
+        "CarneEntra": "42750",
+        "Jug_Entra": "GONZALO NAHUEL RODRIGUEZ",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29889",
+        "Jug_Sale": "LUIS ALBERTO PINASCO",
+        "CarneEntra": "28434",
+        "Jug_Entra": "MATHIAS DAMIAN GOMEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30203",
+        "Jug_Sale": "MAXIMILIANO MATEAUDA",
+        "CarneEntra": "13430",
+        "Jug_Entra": "MARCELO MAURICIO CATALDO",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24795",
+        "Jug_Sale": "RODRIGO NICOLAS MENDEZ",
+        "CarneEntra": "28469",
+        "Jug_Entra": "CARLOS ANDRES MERINO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30494",
+        "Jug_Sale": "IGNACIO ROLDAN",
+        "CarneEntra": "41168",
+        "Jug_Entra": "NICOLAS SANTOS",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26467",
+        "Nombre": "KRISTIAN MAURICIO RODRIGUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22652",
+        "Nombre": "JUAN CARLOS PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22652",
+        "Jug_Sale": "JUAN CARLOS PEREZ",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "51",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

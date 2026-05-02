@@ -1,0 +1,241 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM Y DESC",
+  "fecha": "6",
+  "partido_id": "8938",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2005-11-20 10:00:00",
+    "Cancha": "CAMPO DEP. INSTITUTO CRANDON",
+    "Locatario": "ESTUDIANTES ESPAÑOLES",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "7",
+    "ID": "8938"
+  },
+  "detalles": {
+    "nro_partido": "1313",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM Y DESC",
+    "Cancha": "CAMPO DEP. INSTITUTO CRANDON",
+    "Fecha_Inicio": "2005-11-20 10:45:00",
+    "Fecha_fin": "2005-11-20 10:45:00",
+    "Locatario": "ESTUDIANTES ESPAÑOLES",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "7",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23686",
+        "Nombre": "GUILLERMO FABIAN GAGLIARDI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22365",
+        "Nombre": "MAXIMILIANO PANCRACI LARRUINA",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "13665",
+        "Nombre": "PABLO HERIBERTO GADEA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19723",
+        "Nombre": "FEDERICO JAVIER GEDANKE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "15713",
+        "Nombre": "MARCOS JAVIER ROSSI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23408",
+        "Nombre": "CARLOS ALEXEI CABALLERO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "1065",
+        "Nombre": "MANUEL FERREIRO",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "23812",
+        "Nombre": "YAMANDU DELGADO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "23487",
+        "Nombre": "DIEGO ROCHE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23685",
+        "Nombre": "SEBASTIAN JOSE DELGADO",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16903",
+        "Jug_Sale": "JORGE CARLOS RACHETTI",
+        "CarneEntra": "16597",
+        "Jug_Entra": "JUAN IGNACIO RACHETTI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "14059",
+        "Jug_Entra": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

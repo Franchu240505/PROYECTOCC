@@ -1,0 +1,264 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" C \" Serie 1",
+  "fecha": "8",
+  "partido_id": "31178",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2012-06-23 15:30:00",
+    "Cancha": "LOS ALAMOS",
+    "Locatario": "ARNOLD GESELL",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "31178"
+  },
+  "detalles": {
+    "nro_partido": "195",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \" Serie 1",
+    "Cancha": "LOS ALAMOS",
+    "Fecha_Inicio": "2012-06-23 17:24:00",
+    "Fecha_fin": "2012-06-23 17:24:00",
+    "Locatario": "ARNOLD GESELL",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "El equipo Arnold Gesell no presentó balones oficiales "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35931",
+        "Nombre": "LUIS MIGUEL OCAÑO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38160",
+        "Nombre": "FRANCO BRANCATO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35930",
+        "Nombre": "SEBASTIAN SCAPPINO",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38216",
+        "Nombre": "FABRICIO PIROTTO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37814",
+        "Nombre": "ALVARO DAMIAN COITINHO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37813",
+        "Nombre": "ALEXIS JOAQUIN CONDE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "38295",
+        "Nombre": "FABRIZIO ALEJANDRO DIVENUTO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "38239",
+        "Nombre": "SANTIAGO MARTIN SOSA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "37818",
+        "Nombre": "AUGUSTO JOSE NOGUEIRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "35355",
+        "Nombre": "RODRIGO IGLESIAS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "38376",
+        "Nombre": "NICOLAS FOSSALI",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37818",
+        "Jug_Sale": "AUGUSTO JOSE NOGUEIRA",
+        "CarneEntra": "38161",
+        "Jug_Entra": "NICOLAS GARCIA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35355",
+        "Jug_Sale": "RODRIGO IGLESIAS",
+        "CarneEntra": "37818",
+        "Jug_Entra": "AUGUSTO JOSE NOGUEIRA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33182",
+        "Nombre": "EDUARDO BLENGIO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28421",
+        "Jug_Sale": "JOSE JAOQUIN BOIX",
+        "CarneEntra": "35195",
+        "Jug_Entra": "FRANCO RUSSO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30216",
+        "Jug_Sale": "JOAQUIN MARQUES",
+        "CarneEntra": "32041",
+        "Jug_Entra": "ALEJANDRO UBILLA",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32809",
+        "Jug_Sale": "NICOLAS PENA",
+        "CarneEntra": "31289",
+        "Jug_Entra": "NICOLAS DELAFOND",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33182",
+        "Jug_Sale": "EDUARDO BLENGIO",
+        "CarneEntra": "38414",
+        "Jug_Entra": "ALEJO APARICIO DURAN",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

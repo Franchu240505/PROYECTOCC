@@ -1,0 +1,298 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "2",
+  "partido_id": "62388",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2019-04-06 15:30:00",
+    "Cancha": "CITY PARK",
+    "Locatario": "CITY PARK",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "62388"
+  },
+  "detalles": {
+    "nro_partido": "13",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "CITY PARK",
+    "Fecha_Inicio": "2019-04-06 17:15:00",
+    "Fecha_fin": "2019-04-06 17:15:00",
+    "Locatario": "CITY PARK",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51559",
+        "Nombre": "MARTIN NAHUEL IBARRA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46985",
+        "Nombre": "FEDERICO ANDRES VIOLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51549",
+        "Nombre": "JUANIGNACIO ISI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "51540",
+        "Nombre": "JUAN PEDRO CORBO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "45539",
+        "Nombre": "NICOLAS GOLPE",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41802",
+        "Nombre": "PABLO EZEQUIEL MARTINEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47929",
+        "Nombre": "DAMIAN SUAREZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "44229",
+        "Nombre": "MAURO DIDIER BORGES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "47296",
+        "Nombre": "PEDRO GONZALEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47293",
+        "Nombre": "MATIAS BALSEIRO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "51547",
+        "Nombre": "ENZO NAHUEL ARCAMONE",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47293",
+        "Jug_Sale": "MATIAS BALSEIRO",
+        "CarneEntra": "51539",
+        "Jug_Entra": "MATIAS LUNARDELLI",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "41802",
+        "Jug_Sale": "PABLO EZEQUIEL MARTINEZ",
+        "CarneEntra": "43673",
+        "Jug_Entra": "SEBASTIAN SUAREZ",
+        "camiseta": "13",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "44229",
+        "Jug_Sale": "MAURO DIDIER BORGES",
+        "CarneEntra": "51552",
+        "Jug_Entra": "MATIAS ALEJANDRO FRUCTOS",
+        "camiseta": "15",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "51549",
+        "Jug_Sale": "JUANIGNACIO ISI",
+        "CarneEntra": "51552",
+        "Jug_Entra": "MATIAS ALEJANDRO FRUCTOS",
+        "camiseta": "8",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "46985",
+        "Jug_Sale": "FEDERICO ANDRES VIOLA",
+        "CarneEntra": "44229",
+        "Jug_Entra": "MAURO DIDIER BORGES",
+        "camiseta": "10",
+        "minutos": "88"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JUANIGNACIO ISI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "4",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "42800",
+        "Jug_Entra": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "47120",
+        "Jug_Entra": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "48430",
+        "Jug_Sale": "JUAN MARTIN FAVARO",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "minutos": "81"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "37",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "minutos": "70",
+        "EnContra": "1"
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "minutos": "14",
+        "EnContra": "1"
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "minutos": "62",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

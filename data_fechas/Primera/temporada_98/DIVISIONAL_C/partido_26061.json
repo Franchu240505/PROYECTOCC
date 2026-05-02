@@ -1,0 +1,280 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "1",
+  "partido_id": "26061",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2011-05-08 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "O.C.C Jrs.",
+    "GV": "0",
+    "ID": "26061"
+  },
+  "detalles": {
+    "nro_partido": "17",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-05-08 12:00:00",
+    "Fecha_fin": "2011-05-08 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "O.C.C Jrs.",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28045",
+        "Nombre": "FELIPE TOCHETTI",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28045",
+        "Jug_Sale": "FELIPE TOCHETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "23399",
+        "Jug_Entra": "FRANCISCO MARIA RUBIO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "28022",
+        "Jug_Entra": "DANTE JUAN IOCCO",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "28022",
+        "Nombre": "DANTE JUAN IOCCO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28167",
+        "Nombre": "ALFONSO DIAZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "17775",
+        "Nombre": "JUAN LUIS GRANATO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17323",
+        "Nombre": "PAUL NICHOLAS ELLIS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16393",
+        "Nombre": "ANDREW ALBERT ELLIS",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "14516",
+        "Nombre": "WALTER DIEGO NESSI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "25636",
+        "Nombre": "MATEO DANIEL GARCIA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "11077",
+        "Nombre": "ALVARO RAFAEL BERRETA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24317",
+        "Nombre": "DIEGO IGNACIO PUPPO",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29796",
+        "Jug_Sale": "JUAN IGNACIO PUPPO",
+        "CarneEntra": "13704",
+        "Jug_Entra": "SANTIAGO FERNANDEZ",
+        "camiseta": "80",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24317",
+        "Jug_Sale": "DIEGO IGNACIO PUPPO",
+        "CarneEntra": "14917",
+        "Jug_Entra": "FEDERICO SASSI",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16393",
+        "Jug_Sale": "ANDREW ALBERT ELLIS",
+        "CarneEntra": "24306",
+        "Jug_Entra": "JUAN DIEGO CARRASCO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23981",
+        "Jug_Sale": "NICOLAS NAYA",
+        "CarneEntra": "22071",
+        "Jug_Entra": "ENRIQUE PABLO GARCIA",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

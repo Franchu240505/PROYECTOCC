@@ -1,0 +1,282 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "8",
+  "partido_id": "4422",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2004-06-20 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "SAN EUGENIO",
+    "GV": "0",
+    "ID": "4422"
+  },
+  "detalles": {
+    "nro_partido": "465",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2004-06-20 12:05:00",
+    "Fecha_fin": "2004-06-20 12:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "SAN EUGENIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23964",
+        "Nombre": "RAFAEL RIVERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "14315",
+        "Jug_Entra": "GUILLERMO DIEGO HUGHES",
+        "camiseta": "88",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "17812",
+        "Nombre": "DANIEL HUGO GUTIERREZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "16376",
+        "Nombre": "SEBASTIAN OTT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "14680",
+        "Nombre": "PABLO ANDRES MARTINEZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15025",
+        "Nombre": "RICARDO GUSTAVO BARRENECHE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "13240",
+        "Nombre": "JOSE SANTIAGO VIEJO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16202",
+        "Nombre": "JOAQUIN PEREYRA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "14604",
+        "Nombre": "MARCOS WERNER",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19398",
+        "Nombre": "JERONIMO SIMON ALVAREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "14789",
+        "Nombre": "GONZALO JAVIER MACIEL",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "14679",
+        "Nombre": "MARTIN GALVAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19997",
+        "Nombre": "JUAN AUGUSTO RODRIGUEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14679",
+        "Jug_Sale": "MARTIN GALVAN",
+        "CarneEntra": "19997",
+        "Jug_Entra": "JUAN AUGUSTO RODRIGUEZ",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19398",
+        "Jug_Sale": "JERONIMO SIMON ALVAREZ",
+        "CarneEntra": "14789",
+        "Jug_Entra": "GONZALO JAVIER MACIEL",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19997",
+        "Jug_Sale": "JUAN AUGUSTO RODRIGUEZ",
+        "CarneEntra": "16424",
+        "Jug_Entra": "PABLO MARTIN VILLOLDO",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17812",
+        "Jug_Sale": "DANIEL HUGO GUTIERREZ",
+        "CarneEntra": "19239",
+        "Jug_Entra": "IGNACIO ROSA",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14789",
+        "Jug_Sale": "GONZALO JAVIER MACIEL",
+        "CarneEntra": "16208",
+        "Jug_Entra": "MARTIN BORRETTI",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

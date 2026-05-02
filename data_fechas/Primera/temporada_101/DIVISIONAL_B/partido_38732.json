@@ -1,0 +1,237 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "3",
+  "partido_id": "38732",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2014-05-11 11:00:00",
+    "Cancha": "COMPLEJO COLEGIO JESÚS MARÍA",
+    "Locatario": "CLUB JESUS MARIA",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "38732"
+  },
+  "detalles": {
+    "nro_partido": "166",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "COMPLEJO COLEGIO JESÚS MARÍA",
+    "Fecha_Inicio": "2014-05-11 12:50:00",
+    "Fecha_fin": "2014-05-11 12:50:00",
+    "Locatario": "CLUB JESUS MARIA",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21866",
+        "Nombre": "NICOLAS LOPEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "25135",
+        "Nombre": "RODRIGO CAMPOAMOR",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19288",
+        "Nombre": "JUAN IGNACIO BAZZANI",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33924",
+        "Nombre": "ISMAEL SILVA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19079",
+        "Nombre": "DAMIAN MORETTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "17173",
+        "Nombre": "SANTIAGO VERA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19289",
+        "Nombre": "ANDRES CABANO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18309",
+        "Nombre": "MATEO VIDAL",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20222",
+        "Nombre": "ANDRES MARIA UGARTE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "23159",
+        "Nombre": "NICOLAS LOPEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "32537",
+        "Nombre": "GIOVANNI ALDO AGOGLIA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23159",
+        "Jug_Sale": "NICOLAS LOPEZ",
+        "CarneEntra": "31253",
+        "Jug_Entra": "ADRIAN IGNACIO CAFFARELLI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18309",
+        "Jug_Sale": "MATEO VIDAL",
+        "CarneEntra": "19287",
+        "Jug_Entra": "GABRIEL SOUTO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17173",
+        "Jug_Sale": "SANTIAGO VERA",
+        "CarneEntra": "26516",
+        "Jug_Entra": "FEDERICO MARTIN SUAREZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19079",
+        "Jug_Sale": "DAMIAN MORETTI",
+        "CarneEntra": "27038",
+        "Jug_Entra": "JAVIER CARRAU",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "45",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22032",
+        "Jug_Sale": "MARTIN DE LEON",
+        "CarneEntra": "38015",
+        "Jug_Entra": "ALFONSO BARRAGAN",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

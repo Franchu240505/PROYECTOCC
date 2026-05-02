@@ -1,0 +1,292 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "13",
+  "partido_id": "17255",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2008-08-17 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "C.A.L.I.",
+    "GV": "4",
+    "ID": "17255"
+  },
+  "detalles": {
+    "nro_partido": "837",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2008-08-17 12:00:00",
+    "Fecha_fin": "2008-08-17 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "C.A.L.I.",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "19267",
+        "Nombre": "FEDERICO CALACHA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "23297",
+        "Jug_Entra": "NICOLAS PLATERO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "FEDERICO CALACHA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19865",
+        "Nombre": "RODRIGO ARIAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "13842",
+        "Nombre": "PABLO SEBASTIAN PIRAN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20131",
+        "Nombre": "GONZALO DANIEL FERNANDEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17981",
+        "Nombre": "CHRISTIAN DARWIN DE LOS",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "20722",
+        "Nombre": "JUAN MANUEL GONZALEZ",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "18922",
+        "Nombre": "FELIPE ZELMAR GONZALEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20040",
+        "Nombre": "GONZALO SEBASTIAN MOTTA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17976",
+        "Nombre": "GONZALO MONTES",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15632",
+        "Nombre": "JOSE ANTONIO HUERTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20253",
+        "Nombre": "PABLO CARLEVARO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20719",
+        "Nombre": "DIEGO MARTIN PAEZ",
+        "camiseta": "71",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17976",
+        "Jug_Sale": "GONZALO MONTES",
+        "CarneEntra": "20252",
+        "Jug_Entra": "MARTIN AMOROSO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15632",
+        "Jug_Sale": "JOSE ANTONIO HUERTA",
+        "CarneEntra": "8434",
+        "Jug_Entra": "DARDO ALVARO INGOLD",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20040",
+        "Jug_Sale": "GONZALO SEBASTIAN MOTTA",
+        "CarneEntra": "22667",
+        "Jug_Entra": "JUAN IGNACIO BARRIOS",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "13842",
+        "Nombre": "PABLO SEBASTIAN PIRAN",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20040",
+        "Nombre": "GONZALO SEBASTIAN MOTTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20040",
+        "Nombre": "GONZALO SEBASTIAN MOTTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20131",
+        "Nombre": "GONZALO DANIEL FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

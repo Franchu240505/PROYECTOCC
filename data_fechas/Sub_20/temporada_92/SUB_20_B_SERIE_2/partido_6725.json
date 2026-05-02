@@ -1,0 +1,244 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "5",
+  "partido_id": "6725",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2005-06-18 15:30:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "JUAN XXIII",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "6725"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22065",
+        "Nombre": "PABLO JAVIER VERGES",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21916",
+        "Nombre": "CAMILO JOAQUIN MATTOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21931",
+        "Nombre": "PABLO ANDRES SIMON",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20678",
+        "Nombre": "FEDERICO ANDRES COORE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21453",
+        "Nombre": "NICOLAS RAUL MARTINEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22589",
+        "Nombre": "MATIAS DOMINGUEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20826",
+        "Nombre": "IGNACIO ALONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21496",
+        "Nombre": "AGUSTIN GABRIEL PANGALLO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21532",
+        "Nombre": "MARTIN CERVINI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18778",
+        "Nombre": "SANTIAGO WALTER CAMPO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21916",
+        "Jug_Sale": "CAMILO JOAQUIN MATTOS",
+        "CarneEntra": "21461",
+        "Jug_Entra": "MATIAS NICOLAS CARRO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21496",
+        "Jug_Sale": "AGUSTIN GABRIEL PANGALLO",
+        "CarneEntra": "22063",
+        "Jug_Entra": "GUILLERMO LUIS CASTELLO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20826",
+        "Jug_Sale": "IGNACIO ALONSO",
+        "CarneEntra": "21458",
+        "Jug_Entra": "PABLO JOSE MARTON",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24191",
+        "Nombre": "FRANCISCO JAVIER ITURRIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21628",
+        "Nombre": "RODRIGO JUAN TRAIBEL",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23232",
+        "Jug_Sale": "PEDRO VIERA",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

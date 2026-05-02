@@ -1,0 +1,264 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "9",
+  "partido_id": "63930",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2019-06-09 11:15:00",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "63930"
+  },
+  "detalles": {
+    "nro_partido": "68",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Fecha_Inicio": "2019-06-09 13:20:00",
+    "Fecha_fin": "2019-06-09 13:20:00",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "32517",
+        "Nombre": "VENANCIO FLORES",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "29732",
+        "Nombre": "FERNANDO ARTOLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "43969",
+        "Nombre": "MAURO DONNANGELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "31952",
+        "Nombre": "JOAQUIN REBELLATO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "28371",
+        "Nombre": "MAXIMILIANO JAVIER CRISTIANI",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31878",
+        "Nombre": "MAXIMILIANO SALA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26011",
+        "Nombre": "MAURO GIAMMARCHI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33247",
+        "Nombre": "BRUNO PEREZ",
+        "camiseta": "63",
+        "Capitan": ""
+      },
+      {
+        "carne": "37376",
+        "Nombre": "MARTIN GENNARO SIMEONE",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "29653",
+        "Nombre": "MARTIN MUSETTI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26011",
+        "Jug_Sale": "MAURO GIAMMARCHI",
+        "CarneEntra": "48364",
+        "Jug_Entra": "JUAN FELIPE RUIZ",
+        "camiseta": "4",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "29732",
+        "Jug_Sale": "FERNANDO ARTOLA",
+        "CarneEntra": "28144",
+        "Jug_Entra": "ANDRES ANTONIO BESIO",
+        "camiseta": "16",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "31878",
+        "Jug_Sale": "MAXIMILIANO SALA",
+        "CarneEntra": "19944",
+        "Jug_Entra": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "33247",
+        "Jug_Sale": "BRUNO PEREZ",
+        "CarneEntra": "27444",
+        "Jug_Entra": "FERNANDO RUBEN MATO",
+        "camiseta": "84",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "28619",
+        "Jug_Sale": "NICOLAS RODRIGUEZ",
+        "CarneEntra": "37605",
+        "Jug_Entra": "FELIPE DORNELES",
+        "camiseta": "68",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "minutos": "81",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "71",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SEBASTIAN REGULES",
+        "observaciones": ""
+      }
+    ]
+  }
+}

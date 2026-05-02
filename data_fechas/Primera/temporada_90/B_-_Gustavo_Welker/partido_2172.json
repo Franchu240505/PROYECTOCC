@@ -1,0 +1,280 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "10",
+  "partido_id": "2172",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2003-08-17 10:00:00",
+    "Cancha": "--",
+    "Locatario": "RANGERS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "2172"
+  },
+  "detalles": {
+    "nro_partido": "567",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "--",
+    "Fecha_Inicio": "2003-08-17 11:51:00",
+    "Fecha_fin": "2003-08-17 11:51:00",
+    "Locatario": "RANGERS",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "15294",
+        "Nombre": "WALTER FERNANDO PLANKE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11258",
+        "Nombre": "FERNANDO DELGADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16574",
+        "Nombre": "JOSE LUIS PAGANO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "15867",
+        "Nombre": "CAMILO CHA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "14225",
+        "Nombre": "ALEJANDRO JOSE GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15990",
+        "Nombre": "GERMAN DIEGO LOPEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18847",
+        "Nombre": "SEBASTIAN ALEJANDRO GARBORA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "14473",
+        "Nombre": "JAVIER PAZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15820",
+        "Nombre": "SANTIAGO RICARDO BALADAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "9852",
+        "Nombre": "TOMAS GONZALO ESTEVEZ",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "12346",
+        "Nombre": "MARTIN JAVIER TIERRA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "12346",
+        "Jug_Sale": "MARTIN JAVIER TIERRA",
+        "CarneEntra": "19965",
+        "Jug_Entra": "PABLO DELGADO",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14473",
+        "Jug_Sale": "JAVIER PAZ",
+        "CarneEntra": "13502",
+        "Jug_Entra": "PABLO VESCOVI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15820",
+        "Jug_Sale": "SANTIAGO RICARDO BALADAN",
+        "CarneEntra": "12346",
+        "Jug_Entra": "MARTIN JAVIER TIERRA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15990",
+        "Jug_Sale": "GERMAN DIEGO LOPEZ",
+        "CarneEntra": "14473",
+        "Jug_Entra": "JAVIER PAZ",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "15820",
+        "Nombre": "SANTIAGO RICARDO BALADAN",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9067",
+        "Nombre": "DIEGO ANTONIO KENNY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "13864",
+        "Nombre": "JUAN PABLO JUTGLA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22111",
+        "Nombre": "NICOLAS EDUARDO GIBERNAU",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "18687",
+        "Jug_Entra": "DIEGO ANDRES SZILAGYI",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10800",
+        "Jug_Sale": "FEDERICO PINTOS",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22111",
+        "Jug_Sale": "NICOLAS EDUARDO GIBERNAU",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "7555",
+        "Jug_Entra": "PABLO LEONARDO BAGOT",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "5728",
+        "Jug_Entra": "LUCAS RODRIGUEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN PABLO JUTGLA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

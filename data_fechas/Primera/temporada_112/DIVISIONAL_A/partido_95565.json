@@ -1,0 +1,309 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "95565",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2025-09-07 11:32:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "SANTA ELENA LAGOMAR",
+    "GV": "2",
+    "ID": "95565"
+  },
+  "detalles": {
+    "nro_partido": "70",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-09-07 13:39:00",
+    "Fecha_fin": "2025-09-07 13:39:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "SANTA ELENA LAGOMAR",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "99",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "7",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "91",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "56908",
+        "Jug_Entra": "GUILLERMO HOUNIE",
+        "camiseta": "71",
+        "minutos": "82"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "IGNACIO MACHADO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40031",
+        "Nombre": "MATEO GUERRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41018",
+        "Nombre": "FEDERICO IGNACIO TAMBUSSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49228",
+        "Nombre": "SANTIAGO QUINTANS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "55926",
+        "Nombre": "FRANCISCO MARIO COUTURE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "50407",
+        "Nombre": "FELIPE PONS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "53426",
+        "Nombre": "JUAN MANUEL BELLO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "36488",
+        "Nombre": "LUIS RODRIGO CABRERA",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54416",
+        "Nombre": "JOAQUIN FALCON",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46302",
+        "Nombre": "HERNAN CRESPO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "56503",
+        "Nombre": "JOAQUIN SANCHEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "53269",
+        "Nombre": "JUAN MANUEL RODRIGUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46302",
+        "Jug_Sale": "HERNAN CRESPO",
+        "CarneEntra": "38985",
+        "Jug_Entra": "MATEO BARAYBAR",
+        "camiseta": "20",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "56503",
+        "Jug_Sale": "JOAQUIN SANCHEZ",
+        "CarneEntra": "41027",
+        "Jug_Entra": "FELIPE ESTEVEZ",
+        "camiseta": "10",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "54416",
+        "Jug_Sale": "JOAQUIN FALCON",
+        "CarneEntra": "49212",
+        "Jug_Entra": "TOMAS ECHEVARRIA",
+        "camiseta": "17",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "53426",
+        "Jug_Sale": "JUAN MANUEL BELLO",
+        "CarneEntra": "49220",
+        "Jug_Entra": "JULIAN LEMA",
+        "camiseta": "6",
+        "minutos": "90"
+      },
+      {
+        "CarneSale": "53269",
+        "Jug_Sale": "JUAN MANUEL RODRIGUEZ",
+        "CarneEntra": "39437",
+        "Jug_Entra": "MATÌAS BROCH",
+        "camiseta": "21",
+        "minutos": "90"
+      },
+      {
+        "CarneSale": "50407",
+        "Jug_Sale": "FELIPE PONS",
+        "CarneEntra": "55147",
+        "Jug_Entra": "EDUARDO IVAN UBAL",
+        "camiseta": "15",
+        "minutos": "93"
+      },
+      {
+        "CarneSale": "41018",
+        "Jug_Sale": "FEDERICO IGNACIO TAMBUSSO",
+        "CarneEntra": "59921",
+        "Jug_Entra": "RENZO EZEQUIEL CYGAN",
+        "camiseta": "24",
+        "minutos": "93"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41027",
+        "Nombre": "FELIPE ESTEVEZ",
+        "minutos": "88",
+        "EnContra": "1"
+      },
+      {
+        "carne": "54416",
+        "Nombre": "JOAQUIN FALCON",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN MANUEL RODRIGUEZ"
+      },
+      {
+        "Nombre": "FRANCISCO MARIO COUTURE"
+      }
+    ],
+    "expulsados": []
+  }
+}

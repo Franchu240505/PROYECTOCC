@@ -1,0 +1,295 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "14",
+  "partido_id": "8096",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2005-10-02 10:00:00",
+    "Cancha": "SANTA RITA",
+    "Locatario": "SAN AGUSTIN",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "8096"
+  },
+  "detalles": {
+    "nro_partido": "854",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "SANTA RITA",
+    "Fecha_Inicio": "2005-10-02 11:55:00",
+    "Fecha_fin": "2005-10-02 11:55:00",
+    "Locatario": "SAN AGUSTIN",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "\r\n\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "14032",
+        "Nombre": "MARIANO MALLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16209",
+        "Nombre": "GABRIEL RIVERO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21550",
+        "Nombre": "MATIAS JAVIER SANTOS",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "15239",
+        "Nombre": "JULIO RICARDO SANCHEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23507",
+        "Nombre": "LUIS MARTIN BRUM",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "20138",
+        "Nombre": "GONZALO DANIEL VEIGA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17513",
+        "Nombre": "RAFAEL IGNACIO CANOVAS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16331",
+        "Nombre": "CHRISTIAN MARCEL ALBORNOZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "10086",
+        "Nombre": "MARCELO MARIANO CAULIN",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16921",
+        "Nombre": "FEDERICO AMESPIL",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "12726",
+        "Nombre": "GONZALO FEDERICO GUASCO",
+        "camiseta": "26",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16331",
+        "Jug_Sale": "CHRISTIAN MARCEL ALBORNOZ",
+        "CarneEntra": "12928",
+        "Jug_Entra": "JAVIER ANDRES LUSSICH",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21550",
+        "Jug_Sale": "MATIAS JAVIER SANTOS",
+        "CarneEntra": "21407",
+        "Jug_Entra": "RAFAEL EDISON GARCIA",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16921",
+        "Jug_Sale": "FEDERICO AMESPIL",
+        "CarneEntra": "20153",
+        "Jug_Entra": "GUZMAN GABRIEL AMORIN",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20138",
+        "Jug_Sale": "GONZALO DANIEL VEIGA",
+        "CarneEntra": "21746",
+        "Jug_Entra": "NICOLAS FERNANDEZ",
+        "camiseta": "36",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10086",
+        "Jug_Sale": "MARCELO MARIANO CAULIN",
+        "CarneEntra": "21551",
+        "Jug_Entra": "JUAN IGNACIO SANJURJO",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "10086",
+        "Nombre": "MARCELO MARIANO CAULIN",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "10086",
+        "Nombre": "MARCELO MARIANO CAULIN",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21551",
+        "Nombre": "JUAN IGNACIO SANJURJO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "19838",
+        "Jug_Entra": "DIEGO SCASSO",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "17528",
+        "Jug_Entra": "MATIAS EMETERIO BALPARDA",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

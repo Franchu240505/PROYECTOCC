@@ -1,0 +1,291 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "7",
+  "partido_id": "81573",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2023-06-03 11:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "J.M.L.M",
+    "GV": "1",
+    "ID": "81573"
+  },
+  "detalles": {
+    "nro_partido": "51",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-06-03 13:15:00",
+    "Fecha_fin": "2023-06-03 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26806",
+        "Nombre": "JULIO MANUEL LESTIDO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26806",
+        "Jug_Sale": "JULIO MANUEL LESTIDO",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "19",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "46070",
+        "Jug_Entra": "DANIEL GONZALO PEREZ",
+        "camiseta": "15",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "12",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "51",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "61",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "42",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41531",
+        "Nombre": "JOAQUIN BELTRAN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "43862",
+        "Nombre": "SANTIAGO TORRE",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "35093",
+        "Nombre": "JUAN MARTIN PALACIOS",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "52585",
+        "Nombre": "SEBASTIAN LOPEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "47534",
+        "Nombre": "SANTIAGO FLEGINSKY",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "47817",
+        "Nombre": "CAMILO GILI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46863",
+        "Nombre": "FRANCISCO CASARINO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37460",
+        "Nombre": "JOAQUIN PERDOMO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "48293",
+        "Nombre": "RODRIGO VIDAL",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "49609",
+        "Nombre": "PEDRO DIESTE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "43853",
+        "Nombre": "HORACIO BENVENUTTO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47817",
+        "Jug_Sale": "CAMILO GILI",
+        "CarneEntra": "43479",
+        "Jug_Entra": "JOAQUIN NEGRO",
+        "camiseta": "10",
+        "minutos": "46"
+      },
+      {
+        "CarneSale": "37460",
+        "Jug_Sale": "JOAQUIN PERDOMO",
+        "CarneEntra": "46326",
+        "Jug_Entra": "LUCAS PARDO",
+        "camiseta": "21",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "49609",
+        "Jug_Sale": "PEDRO DIESTE",
+        "CarneEntra": "49009",
+        "Jug_Entra": "FACUNDO ACUÑA",
+        "camiseta": "22",
+        "minutos": "81"
+      },
+      {
+        "CarneSale": "47817",
+        "Jug_Sale": "CAMILO GILI",
+        "CarneEntra": "44127",
+        "Jug_Entra": "JULIAN FERNANDEZ",
+        "camiseta": "11",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43479",
+        "Nombre": "JOAQUIN NEGRO",
+        "minutos": "52",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

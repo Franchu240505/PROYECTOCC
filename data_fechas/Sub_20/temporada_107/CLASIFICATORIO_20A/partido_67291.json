@@ -1,0 +1,259 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "3",
+  "partido_id": "67291",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2020-08-08 16:00:00",
+    "Cancha": "LOS TEROS",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "67291"
+  },
+  "detalles": {
+    "nro_partido": "17",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "LOS TEROS",
+    "Fecha_Inicio": "2020-08-08 17:55:00",
+    "Fecha_fin": "2020-08-08 17:55:00",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47611",
+        "Nombre": "FERNAN BZUROVSKI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "47618",
+        "Nombre": "JUAN PEDRO CAMOU",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "45789",
+        "Nombre": "JUAN PABLO COLELLA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "45327",
+        "Nombre": "SANTIAGO STARICCO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "43172",
+        "Nombre": "HERNAN YAÑEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "45792",
+        "Nombre": "MARTIN EDUARDO IRASTORZA",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50712",
+        "Nombre": "MATEO QUIROGA",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "52840",
+        "Nombre": "BENJAMIN ALVAREZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "47275",
+        "Nombre": "FELIPE JORCIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "45790",
+        "Nombre": "PEDRO BARBARO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "48077",
+        "Nombre": "AGUSTIN MARTINEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47275",
+        "Jug_Sale": "FELIPE JORCIN",
+        "CarneEntra": "46231",
+        "Jug_Entra": "JUAN BAUTISTA HONTOU",
+        "camiseta": "92",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "43172",
+        "Jug_Sale": "HERNAN YAÑEZ",
+        "CarneEntra": "49214",
+        "Jug_Entra": "FELIPE HERNANDEZ",
+        "camiseta": "88",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "45792",
+        "Jug_Sale": "MARTIN EDUARDO IRASTORZA",
+        "CarneEntra": "45379",
+        "Jug_Entra": "LUIS MATIAS BELDERRAIN",
+        "camiseta": "4",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "50712",
+        "Jug_Sale": "MATEO QUIROGA",
+        "CarneEntra": "49619",
+        "Jug_Entra": "JUAN SEBASTIAN BOSELLI",
+        "camiseta": "28",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "PEDRO BARBARO"
+      },
+      {
+        "Nombre": "FELIPE JORCIN"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "47790",
+        "Jug_Entra": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "47790",
+        "Jug_Sale": "JUAN FRANCISCO PEREYRA",
+        "CarneEntra": "46922",
+        "Jug_Entra": "FRANCO NICOLA",
+        "camiseta": "20",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "9",
+        "minutos": "84"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "MARTIN VIGORITO"
+      },
+      {
+        "Nombre": "SANTOS JUAN HOUNIE"
+      }
+    ],
+    "expulsados": []
+  }
+}

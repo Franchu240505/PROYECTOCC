@@ -1,0 +1,299 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "66758",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2019-12-08 09:00:00",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "66758"
+  },
+  "detalles": {
+    "nro_partido": "1028",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Fecha_Inicio": "2019-12-08 10:53:00",
+    "Fecha_fin": "2019-12-08 10:53:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34463",
+        "Nombre": "LUCAS PABLO MUTO",
+        "camiseta": "29",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35358",
+        "Nombre": "GONZALO MARTIN RUSSO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37108",
+        "Nombre": "RODRIGO GUERRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23989",
+        "Nombre": "MAURICIO SANTIAGO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "48579",
+        "Nombre": "MATHIAS RICHINO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35841",
+        "Nombre": "ADOLFO SAEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40378",
+        "Nombre": "MATEO POPPOLO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "38540",
+        "Nombre": "JOAQUIN SAEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "45433",
+        "Nombre": "FELIPE BENZANO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "30849",
+        "Nombre": "MANUEL BARBOZA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39337",
+        "Nombre": "RAFAEL CYRO TORRE",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35358",
+        "Jug_Sale": "GONZALO MARTIN RUSSO",
+        "CarneEntra": "41113",
+        "Jug_Entra": "FACUNDO CANEPA",
+        "camiseta": "25",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "45433",
+        "Jug_Sale": "FELIPE BENZANO",
+        "CarneEntra": "35602",
+        "Jug_Entra": "GIANFRANCO PONZIO",
+        "camiseta": "41",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "39337",
+        "Jug_Sale": "RAFAEL CYRO TORRE",
+        "CarneEntra": "32518",
+        "Jug_Entra": "LUCAS FLORES",
+        "camiseta": "14",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "30849",
+        "Jug_Sale": "MANUEL BARBOZA",
+        "CarneEntra": "33646",
+        "Jug_Entra": "DIEGO MARTIN DEFEO",
+        "camiseta": "7",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "38540",
+        "Jug_Sale": "JOAQUIN SAEZ",
+        "CarneEntra": "36212",
+        "Jug_Entra": "TOMAS VINCENT",
+        "camiseta": "9",
+        "minutos": "96"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23989",
+        "Nombre": "MAURICIO SANTIAGO",
+        "minutos": "37",
+        "EnContra": "0"
+      },
+      {
+        "carne": "38540",
+        "Nombre": "JOAQUIN SAEZ",
+        "minutos": "6",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39337",
+        "Nombre": "RAFAEL CYRO TORRE",
+        "minutos": "15",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37170",
+        "Jug_Sale": "SEBASTIAN REGULES",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "minutos": "77"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "23",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "minutos": "38",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "88",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

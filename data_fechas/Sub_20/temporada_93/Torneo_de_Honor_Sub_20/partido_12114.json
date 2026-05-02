@@ -1,0 +1,237 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Torneo de Honor Sub 20",
+  "fecha": "4",
+  "partido_id": "12114",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2006-12-02 18:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "LA BLANQUEADA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "12114"
+  },
+  "detalles": {
+    "nro_partido": "497",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "3",
+    "Divisional": "Torneo de Honor Sub 20",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2006-12-02 19:50:00",
+    "Fecha_fin": "2006-12-02 19:50:00",
+    "Locatario": "LA BLANQUEADA",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25115",
+        "Nombre": "NICOLAS ANDRES TAMBURRINO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "26410",
+        "Nombre": "MATIAS MOSCONA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19712",
+        "Nombre": "RODRIGO SERVETTI",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21463",
+        "Nombre": "SANTIAGO GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "25313",
+        "Nombre": "LIBER EDUARDO CARRILLO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23978",
+        "Nombre": "GERMAN DEAGOSTO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22090",
+        "Nombre": "FERNANDO GABRIEL PARODI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19193",
+        "Nombre": "JOSE MATIAS BLANCO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21293",
+        "Nombre": "SEBASTIAN NICOLAS BARLOCCO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26415",
+        "Nombre": "MARTIN GABRIEL MORILLO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26421",
+        "Nombre": "NICOLAS MENENDEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26410",
+        "Jug_Sale": "MATIAS MOSCONA",
+        "CarneEntra": "19347",
+        "Jug_Entra": "SEBASTIAN ALEJANDRO PASTORINO",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26421",
+        "Jug_Sale": "NICOLAS MENENDEZ",
+        "CarneEntra": "27109",
+        "Jug_Entra": "PABLO NICOLAS PARODI",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19193",
+        "Jug_Sale": "JOSE MATIAS BLANCO",
+        "CarneEntra": "25084",
+        "Jug_Entra": "MARCELO HEBER GUNINO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26415",
+        "Jug_Sale": "MARTIN GABRIEL MORILLO",
+        "CarneEntra": "25974",
+        "Jug_Entra": "FAVIO ADRIAN BUZZI",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26421",
+        "Nombre": "NICOLAS MENENDEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

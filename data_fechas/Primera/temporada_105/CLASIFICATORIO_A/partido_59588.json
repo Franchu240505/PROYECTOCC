@@ -1,0 +1,285 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "11",
+  "partido_id": "59588",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2018-09-09 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "PLAYA HONDA UNIVERSITARIO",
+    "GV": "3",
+    "ID": "59588"
+  },
+  "detalles": {
+    "nro_partido": "83",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-09-09 13:00:00",
+    "Fecha_fin": "2018-09-09 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "PLAYA HONDA UNIVERSITARIO",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "20",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "17",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "21",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "43345",
+        "Jug_Sale": "SANTIAGO PALLARES",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "2",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "PABLO CRISTOBO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20559",
+        "Nombre": "FELIPE FERNANDEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37787",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "36095",
+        "Nombre": "FRANCISCO INNELLA",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "26828",
+        "Nombre": "JUAN IGNACIO MANERA",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34510",
+        "Nombre": "CARLOS SANTIAGO LORENZO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "46832",
+        "Nombre": "EMILIANO DANTAZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42744",
+        "Nombre": "MATHIAS ALVAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "27229",
+        "Nombre": "MARTIN HEBER GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23097",
+        "Nombre": "MARIO MENDLOWICZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40183",
+        "Nombre": "FERNANDO MICHEL CHACON",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46832",
+        "Jug_Sale": "EMILIANO DANTAZ",
+        "CarneEntra": "33970",
+        "Jug_Entra": "MATHIAS DANIEL VENEROSO",
+        "camiseta": "20",
+        "minutos": "25"
+      },
+      {
+        "CarneSale": "23097",
+        "Jug_Sale": "MARIO MENDLOWICZ",
+        "CarneEntra": "21047",
+        "Jug_Entra": "MARTIN FELIPEZ",
+        "camiseta": "25",
+        "minutos": "30"
+      },
+      {
+        "CarneSale": "18017",
+        "Jug_Sale": "NICOLAS PIROTTO",
+        "CarneEntra": "41179",
+        "Jug_Entra": "EUGENIO SUPPARO",
+        "camiseta": "19",
+        "minutos": "34"
+      },
+      {
+        "CarneSale": "27229",
+        "Jug_Sale": "MARTIN HEBER GARCIA",
+        "CarneEntra": "22718",
+        "Jug_Entra": "SANTIAGO ABOAL",
+        "camiseta": "30",
+        "minutos": "38"
+      },
+      {
+        "CarneSale": "36095",
+        "Jug_Sale": "FRANCISCO INNELLA",
+        "CarneEntra": "40827",
+        "Jug_Entra": "RAFAEL INDARTE",
+        "camiseta": "26",
+        "minutos": "43"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "minutos": "72",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27229",
+        "Nombre": "MARTIN HEBER GARCIA",
+        "minutos": "36",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37787",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "minutos": "42",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

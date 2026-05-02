@@ -1,0 +1,53 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "55761",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2017-12-14 17:30:00",
+    "Cancha": "WALKOVER",
+    "Locatario": "OLD BRENDANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "55761"
+  },
+  "detalles": {
+    "nro_partido": "254",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "WALKOVER",
+    "Fecha_Inicio": "2017-12-14 12:00:00",
+    "Fecha_fin": "2017-12-14 12:00:00",
+    "Locatario": "OLD BRENDANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "1",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

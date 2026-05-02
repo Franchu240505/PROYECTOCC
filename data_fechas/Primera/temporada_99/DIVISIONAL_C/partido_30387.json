@@ -1,0 +1,242 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "3",
+  "partido_id": "30387",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2012-05-13 11:00:00",
+    "Cancha": "SAGRADA FAMILIA",
+    "Locatario": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "30387"
+  },
+  "detalles": {
+    "nro_partido": "173",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "SAGRADA FAMILIA",
+    "Fecha_Inicio": "2012-05-13 12:50:00",
+    "Fecha_fin": "2012-05-13 12:50:00",
+    "Locatario": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "36737",
+        "Nombre": "CHRISTIAN FABRICIO GAITAN",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "31798",
+        "Nombre": "GONZALO MANASSI",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "29859",
+        "Nombre": "GUSTAVO GUZMAN AMESPIL",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "22438",
+        "Nombre": "MARTIN ALVARO ORMAECHEA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22295",
+        "Nombre": "SANTIAGO MELLADO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18397",
+        "Nombre": "PABLO ANTONIO RAMIREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "26164",
+        "Nombre": "MARTIN ALEJANDRO CARDOZO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26507",
+        "Nombre": "GUIDO ADRIAN SCOTTI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20816",
+        "Nombre": "GERMAN DANIEL RISSO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24428",
+        "Nombre": "SEBASTIAN CARLOS BALSEIRO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "37588",
+        "Nombre": "JOSE IGNACIO SAN MARTIN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18397",
+        "Jug_Sale": "PABLO ANTONIO RAMIREZ",
+        "CarneEntra": "35842",
+        "Jug_Entra": "STEPHEN MCCARTHY",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20816",
+        "Jug_Sale": "GERMAN DANIEL RISSO",
+        "CarneEntra": "30189",
+        "Jug_Entra": "FACUNDO ALVAREZ",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "18068",
+        "Nombre": "DIEGO BERCIANOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "75854",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2022-05-12 22:00:00",
+    "Cancha": "FUERZA AEREA",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "COLEGIO SANTA ELENA",
+    "GV": "0",
+    "ID": "75854"
+  },
+  "detalles": {
+    "nro_partido": "33",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "FUERZA AEREA",
+    "Fecha_Inicio": "2022-05-12 00:10:00",
+    "Fecha_fin": "2022-05-12 00:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "COLEGIO SANTA ELENA",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "63",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47744",
+        "Nombre": "GERONIMO VIDART",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49312",
+        "Nombre": "MARTIN PANIZZA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43886",
+        "Nombre": "RENZO CARISSIMI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "47962",
+        "Nombre": "FRANCISCO NANTES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41058",
+        "Nombre": "BRUNO RETAMAR",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49318",
+        "Nombre": "FABRIZIO BEIROA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "42936",
+        "Nombre": "LEANDRO LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "43805",
+        "Nombre": "MARTIN SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49311",
+        "Nombre": "JOAQUIN ANTONIO MACHIN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37076",
+        "Nombre": "GONZALO TURRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "38308",
+        "Nombre": "PABLO CAPECI",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

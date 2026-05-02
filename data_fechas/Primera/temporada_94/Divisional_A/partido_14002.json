@@ -1,0 +1,250 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" A \"",
+  "fecha": "13",
+  "partido_id": "14002",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2007-09-02 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "DEFENSOR SPORTING",
+    "GV": "2",
+    "ID": "14002"
+  },
+  "detalles": {
+    "nro_partido": "821",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2007-09-02 11:50:00",
+    "Fecha_fin": "2007-09-02 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "DEFENSOR SPORTING",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "11147",
+        "Jug_Entra": "DIEGO RODOLFO PEREZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24065",
+        "Nombre": "MAURO NICOLAS VIERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21922",
+        "Nombre": "NERY EDUARDO MORAES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20395",
+        "Nombre": "FREDDY GONZALO MUTTER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "15773",
+        "Nombre": "HUGO ANDRES RIVA",
+        "camiseta": "24",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26636",
+        "Nombre": "JUAN SEBASTIAN MORALES",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18808",
+        "Nombre": "GUSTAVO MARTIN NAVARRO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "28503",
+        "Nombre": "ADOLFO JOSE OLIVERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28755",
+        "Nombre": "JOSE ANDRES LOPEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21830",
+        "Nombre": "PAOLO STEFFANO COPATTI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17456",
+        "Nombre": "LAZARO GABRIEL CUNHA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24529",
+        "Nombre": "MARTIN MARTINEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21922",
+        "Jug_Sale": "NERY EDUARDO MORAES",
+        "CarneEntra": "21959",
+        "Jug_Entra": "PABLO GERMAN SILVA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17456",
+        "Jug_Sale": "LAZARO GABRIEL CUNHA",
+        "CarneEntra": "28329",
+        "Jug_Entra": "FABRICIO GUASQUE",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24529",
+        "Jug_Sale": "MARTIN MARTINEZ",
+        "CarneEntra": "29304",
+        "Jug_Entra": "MARCOS ROBERTO RODRIGUEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28329",
+        "Nombre": "FABRICIO GUASQUE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28755",
+        "Nombre": "JOSE ANDRES LOPEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

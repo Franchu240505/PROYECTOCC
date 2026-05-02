@@ -1,0 +1,257 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "4",
+  "partido_id": "16022",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2008-06-08 10:00:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "16022"
+  },
+  "detalles": {
+    "nro_partido": "216",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2008-06-08 12:00:00",
+    "Fecha_fin": "2008-06-08 12:00:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16225",
+        "Nombre": "NICOLAS JUAN BRAUSE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16223",
+        "Nombre": "ANTONIO RUPENIAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16410",
+        "Nombre": "JUAN PEDRO SABELLA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "15501",
+        "Nombre": "JOSE PEDRO ZUBILLAGA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "19652",
+        "Nombre": "NICOLAS VILASECA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "20192",
+        "Nombre": "MARTIN RAFAEL CARDOSO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16467",
+        "Nombre": "FERNANDO JIMENEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "21640",
+        "Nombre": "FEDERICO VILASECA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22442",
+        "Nombre": "MATIAS BURGOS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16827",
+        "Nombre": "JAVIER BURGOS",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26189",
+        "Nombre": "JUAN MANUEL PITTALUGA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22442",
+        "Jug_Sale": "MATIAS BURGOS",
+        "CarneEntra": "13142",
+        "Jug_Entra": "LUIS IGNACIO HERBON",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16223",
+        "Jug_Sale": "ANTONIO RUPENIAN",
+        "CarneEntra": "18136",
+        "Jug_Entra": "RODNEY CARLOS BRUCE",
+        "camiseta": "37",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21640",
+        "Jug_Sale": "FEDERICO VILASECA",
+        "CarneEntra": "21266",
+        "Jug_Entra": "JUAN MARTIN TERRA",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16827",
+        "Nombre": "JAVIER BURGOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FERNANDO JIMENEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "19964",
+        "Jug_Entra": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

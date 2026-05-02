@@ -1,0 +1,278 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "14",
+  "partido_id": "89763",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2024-09-21 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "GV": "2",
+    "ID": "89763"
+  },
+  "detalles": {
+    "nro_partido": "112",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-09-21 17:30:00",
+    "Fecha_fin": "2024-09-21 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52623",
+        "Nombre": "ALEJO PARODI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52607",
+        "Nombre": "GUZMAN ARECHAVALETA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52623",
+        "Jug_Sale": "ALEJO PARODI",
+        "CarneEntra": "54053",
+        "Jug_Entra": "FRANCO BUYSAN",
+        "camiseta": "15",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "55216",
+        "Jug_Entra": "GASPAR HUGHES",
+        "camiseta": "91",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "52607",
+        "Jug_Sale": "GUZMAN ARECHAVALETA",
+        "CarneEntra": "55250",
+        "Jug_Entra": "TOMAS PEREYRA",
+        "camiseta": "33",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "52622",
+        "Jug_Entra": "NICOLAS CLEMENTE",
+        "camiseta": "77",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "minutos": "38",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN PABLO MOREIRA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "56381",
+        "Nombre": "THIAGO NICOLAS ROMANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "60140",
+        "Nombre": "JOAN CLAVIJO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "60137",
+        "Nombre": "ELEAZAR TORRES",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "56167",
+        "Nombre": "AGUSTIN DOS REIS",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "59646",
+        "Nombre": "FABRICIO NICOLAS RAMOS",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "62974",
+        "Nombre": "JOAQUIN DOURADO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "54698",
+        "Nombre": "SEBASTIAN MARCOS GONZALEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "54617",
+        "Nombre": "TOMAS DIAZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "54886",
+        "Nombre": "FELIPE BENTANCOURT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "60781",
+        "Nombre": "JUAN JOSE NOGUEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "56033",
+        "Nombre": "ALEXIS DAVID FLORES",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "59646",
+        "Jug_Sale": "FABRICIO NICOLAS RAMOS",
+        "CarneEntra": "54702",
+        "Jug_Entra": "CAMILO ESPINDOLA",
+        "camiseta": "14",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56033",
+        "Jug_Sale": "ALEXIS DAVID FLORES",
+        "CarneEntra": "53761",
+        "Jug_Entra": "EMILIANO GASPAR TRUJILLO",
+        "camiseta": "7",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "62974",
+        "Jug_Sale": "JOAQUIN DOURADO",
+        "CarneEntra": "56110",
+        "Jug_Entra": "IGNACIO TABEIRA",
+        "camiseta": "10",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "54617",
+        "Jug_Sale": "TOMAS DIAZ",
+        "CarneEntra": "63314",
+        "Jug_Entra": "IGNACIO GEREMIAS HERNANDEZ",
+        "camiseta": "47",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "54886",
+        "Nombre": "FELIPE BENTANCOURT",
+        "minutos": "17",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56167",
+        "Nombre": "AGUSTIN DOS REIS",
+        "minutos": "47",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "COPA DE PLATA",
+  "fecha": "2",
+  "partido_id": "69103",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2020-10-24 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "GV": "1",
+    "ID": "69103"
+  },
+  "detalles": {
+    "nro_partido": "188",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "COPA DE PLATA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-10-24 13:20:00",
+    "Fecha_fin": "2020-10-24 13:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "17323",
+        "Nombre": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "32",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "14",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "minutos": "11",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "38",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "93",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35217",
+        "Nombre": "GONZALO SILBERSTEIN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35084",
+        "Nombre": "SEBASTIAN BAIKOVICIUS",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40821",
+        "Nombre": "SEBASTIAN SONNENSCHEIN",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39124",
+        "Nombre": "DARIO SZTERMAN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35082",
+        "Nombre": "AXEL ZAIDENSZTAT",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47664",
+        "Nombre": "AGUSTIN ORTIZ DE TARANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37102",
+        "Nombre": "NICOLAS DIEGO MARIÑANSKY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43627",
+        "Nombre": "GONZALO IVAN AVELLANEDA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35847",
+        "Nombre": "RONI STRIMBER",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "49492",
+        "Nombre": "FEDERICO WEVERMAN",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "35101",
+        "Nombre": "FEDERICO LOPEZ",
+        "camiseta": "45",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35101",
+        "Jug_Sale": "FEDERICO LOPEZ",
+        "CarneEntra": "44950",
+        "Jug_Entra": "DIEGO LIPATIN",
+        "camiseta": "33",
+        "minutos": "25"
+      },
+      {
+        "CarneSale": "35084",
+        "Jug_Sale": "SEBASTIAN BAIKOVICIUS",
+        "CarneEntra": "39368",
+        "Jug_Entra": "MATHIAS GERTNER",
+        "camiseta": "21",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "37102",
+        "Jug_Sale": "NICOLAS DIEGO MARIÑANSKY",
+        "CarneEntra": "37416",
+        "Jug_Entra": "JAVIER LEMPERT",
+        "camiseta": "3",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "35847",
+        "Jug_Sale": "RONI STRIMBER",
+        "CarneEntra": "26234",
+        "Jug_Entra": "FEDERICO SCHINDLER",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "43627",
+        "Jug_Sale": "GONZALO IVAN AVELLANEDA",
+        "CarneEntra": "37384",
+        "Jug_Entra": "ERIC SONSOL",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47664",
+        "Jug_Sale": "AGUSTIN ORTIZ DE TARANCO",
+        "CarneEntra": "43445",
+        "Jug_Entra": "SEBASTIAN ZOLKWER",
+        "camiseta": "11",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49492",
+        "Nombre": "FEDERICO WEVERMAN",
+        "minutos": "80",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SEBASTIAN SONNENSCHEIN"
+      }
+    ],
+    "expulsados": []
+  }
+}

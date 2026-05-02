@@ -1,0 +1,295 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\" SERIE (2)",
+  "fecha": "3",
+  "partido_id": "47971",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2016-05-14 15:30:00",
+    "Cancha": "SAGRADA FAMILIA",
+    "Locatario": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "47971"
+  },
+  "detalles": {
+    "nro_partido": "55",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" SERIE (2)",
+    "Cancha": "SAGRADA FAMILIA",
+    "Fecha_Inicio": "2016-05-14 17:20:00",
+    "Fecha_fin": "2016-05-14 17:20:00",
+    "Locatario": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Se tuvo que hacer retirar a un parcial por reiteradas incorrecciones verbales que tuvo hacia el árbitro. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "41778",
+        "Nombre": "NICOLAS MACCIO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41068",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "45424",
+        "Nombre": "ANDRES VALLARINO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "45415",
+        "Nombre": "JUAN AGUSTIN SUAREZ",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "36380",
+        "Nombre": "IGNACIO DEVESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43136",
+        "Nombre": "GABRIEL JOAQUIN SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "38146",
+        "Nombre": "FEDERICO TRAVERSA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "43137",
+        "Nombre": "BRUNO VALLARINO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "43140",
+        "Nombre": "CRISTIAN GARCIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43138",
+        "Nombre": "LUIS GONZALO GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "43227",
+        "Nombre": "RAMIRO GUSTAVO FUSTEL",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43227",
+        "Jug_Sale": "RAMIRO GUSTAVO FUSTEL",
+        "CarneEntra": "45414",
+        "Jug_Entra": "OSCAR MIGUEL TORRES",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45424",
+        "Jug_Sale": "ANDRES VALLARINO",
+        "CarneEntra": "45424",
+        "Jug_Entra": "ANDRES VALLARINO",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43136",
+        "Jug_Sale": "GABRIEL JOAQUIN SUAREZ",
+        "CarneEntra": "43227",
+        "Jug_Entra": "RAMIRO GUSTAVO FUSTEL",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43140",
+        "Jug_Sale": "CRISTIAN GARCIA",
+        "CarneEntra": "45822",
+        "Jug_Entra": "FRANCO SCARPONI",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43140",
+        "Nombre": "CRISTIAN GARCIA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45415",
+        "Nombre": "JUAN AGUSTIN SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LUIS GONZALO GARCIA"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "LUIS GONZALO GARCIA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "camiseta": "78",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39427",
+        "Nombre": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39753",
+        "Nombre": "JUAN FRANCISCO NOYA",
+        "camiseta": "74",
+        "Capitan": ""
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "40577",
+        "Jug_Entra": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39753",
+        "Jug_Sale": "JUAN FRANCISCO NOYA",
+        "CarneEntra": "41900",
+        "Jug_Entra": "TOMAS RODRIGUEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39427",
+        "Jug_Sale": "JUAN PEDRO CALANDRA",
+        "CarneEntra": "39526",
+        "Jug_Entra": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "86",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "7",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "observaciones": ""
+      }
+    ]
+  }
+}

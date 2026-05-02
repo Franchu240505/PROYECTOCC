@@ -1,0 +1,280 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "4",
+  "partido_id": "60546",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2018-10-21 09:00:00",
+    "Cancha": "ESCUELA NAVAL",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "60546"
+  },
+  "detalles": {
+    "nro_partido": "27",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "ESCUELA NAVAL",
+    "Fecha_Inicio": "2018-10-21 10:50:00",
+    "Fecha_fin": "2018-10-21 10:50:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46206",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33217",
+        "Nombre": "GONZALO DEGREGORIO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24919",
+        "Nombre": "GUILLERMO EMILIO GARELLA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40521",
+        "Nombre": "CHRISTIAN EDUARDO FERRET",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "30119",
+        "Nombre": "GONZALO PUIG",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35132",
+        "Nombre": "GIANFRANCO ROVETTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "44968",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "38674",
+        "Nombre": "RODRIGO MANUEL NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "38466",
+        "Nombre": "IGNACIO CANCELA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "31833",
+        "Nombre": "JUAN MARTIN COURTOISIE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33218",
+        "Nombre": "FACUNDO MARQUES",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33217",
+        "Jug_Sale": "GONZALO DEGREGORIO",
+        "CarneEntra": "31284",
+        "Jug_Entra": "FELIPE MARIA CALZA",
+        "camiseta": "14",
+        "minutos": "8"
+      },
+      {
+        "CarneSale": "38674",
+        "Jug_Sale": "RODRIGO MANUEL NOGUEIRA",
+        "CarneEntra": "47940",
+        "Jug_Entra": "JUAN AGUSTIN CARBALLO",
+        "camiseta": "36",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "31833",
+        "Jug_Sale": "JUAN MARTIN COURTOISIE",
+        "CarneEntra": "28386",
+        "Jug_Entra": "JUAN DANIEL FEUER",
+        "camiseta": "3",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "44968",
+        "Jug_Sale": "JOAQUIN GARCIA",
+        "CarneEntra": "39776",
+        "Jug_Entra": "HERNAN ZORRILLA DE SAN MART",
+        "camiseta": "10",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "38466",
+        "Jug_Sale": "IGNACIO CANCELA",
+        "CarneEntra": "45341",
+        "Jug_Entra": "JERONIMO LIMA",
+        "camiseta": "24",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24919",
+        "Nombre": "GUILLERMO EMILIO GARELLA",
+        "minutos": "71",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35132",
+        "Nombre": "GIANFRANCO ROVETTA",
+        "minutos": "50",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35132",
+        "Nombre": "GIANFRANCO ROVETTA",
+        "minutos": "84",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "40060",
+        "Jug_Sale": "MATEO LONG",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "97",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "15398",
+        "Jug_Entra": "PABLO CRISTOBO",
+        "camiseta": "7",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "16336",
+        "Jug_Entra": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "minutos": "70"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

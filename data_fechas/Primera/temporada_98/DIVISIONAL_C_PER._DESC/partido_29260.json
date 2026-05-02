@@ -1,0 +1,252 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. DESC.",
+  "fecha": "3",
+  "partido_id": "29260",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2011-11-06 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "FAMILIAR UNIVERSITARIO",
+    "GV": "1",
+    "ID": "29260"
+  },
+  "detalles": {
+    "nro_partido": "1308",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. DESC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-11-06 11:55:00",
+    "Fecha_fin": "2011-11-06 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "FAMILIAR UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11987",
+        "Jug_Sale": "JUAN MANUEL ARROSPIDE",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "36751",
+        "Jug_Entra": "JOSE MIGUEL MARTINEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29730",
+        "Nombre": "FABIAN LEANDRO MAKOWSKI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "17505",
+        "Nombre": "JUAN PABLO PIGNATARO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28031",
+        "Nombre": "FEDERICO MAKOWSKI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "34511",
+        "Nombre": "FEDERICO NICOLAS SILVA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "26239",
+        "Nombre": "DANIEL SISTO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "36488",
+        "Nombre": "LUIS RODRIGO CABRERA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "24653",
+        "Nombre": "DIEGO NICOLAS BANACORE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15747",
+        "Nombre": "JORGE PABLO DOMINGUEZ",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "36489",
+        "Nombre": "ADRIAN MATIAS DIAZ",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "36716",
+        "Nombre": "JOAQUIN JACQUES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "27656",
+        "Nombre": "NICOLAS ALEJANDRO MEYER",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24653",
+        "Jug_Sale": "DIEGO NICOLAS BANACORE",
+        "CarneEntra": "33624",
+        "Jug_Entra": "FELIPE RUSIÑOL",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27656",
+        "Jug_Sale": "NICOLAS ALEJANDRO MEYER",
+        "CarneEntra": "31235",
+        "Jug_Entra": "LEONARDO OYHARZABAL",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34511",
+        "Nombre": "FEDERICO NICOLAS SILVA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"C\" TITULO y ASCENSO",
+  "fecha": "3",
+  "partido_id": "37534",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2013-10-20 10:00:00",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "37534"
+  },
+  "detalles": {
+    "nro_partido": "1326",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" TITULO y ASCENSO",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Fecha_Inicio": "2013-10-20 11:50:00",
+    "Fecha_fin": "2013-10-20 11:50:00",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16234",
+        "Nombre": "JUAN PABLO QUEIROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38412",
+        "Nombre": "FELIX KOSSMANN",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "27930",
+        "Nombre": "SANTIAGO DE AZPITARTE",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "26521",
+        "Nombre": "SEBASTIAN DE AZPITARTE",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "27961",
+        "Nombre": "JUAN MANUEL SCHAICH",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28020",
+        "Nombre": "JOAQUIN JOSE CURA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16262",
+        "Nombre": "GONZALO NION",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "27399",
+        "Nombre": "JOAQUIN PASQUET",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "26675",
+        "Nombre": "MATIAS ALONSO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34883",
+        "Nombre": "SANTIAGO ANDRES GARELLI",
+        "camiseta": "90",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26521",
+        "Jug_Sale": "SEBASTIAN DE AZPITARTE",
+        "CarneEntra": "23941",
+        "Jug_Entra": "JUAN MARTIN SISTO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16262",
+        "Jug_Sale": "GONZALO NION",
+        "CarneEntra": "23274",
+        "Jug_Entra": "FEDERICO JOSE FRADILETTI",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27930",
+        "Jug_Sale": "SANTIAGO DE AZPITARTE",
+        "CarneEntra": "37752",
+        "Jug_Entra": "MARTIN SIMONET",
+        "camiseta": "94",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29507",
+        "Jug_Sale": "ANTONIO SOTO",
+        "CarneEntra": "20044",
+        "Jug_Entra": "JUAN FRANCISCO ALAGIA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27399",
+        "Jug_Sale": "JOAQUIN PASQUET",
+        "CarneEntra": "32273",
+        "Jug_Entra": "NICOLAS SCHAICH",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOAQUIN JOSE CURA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

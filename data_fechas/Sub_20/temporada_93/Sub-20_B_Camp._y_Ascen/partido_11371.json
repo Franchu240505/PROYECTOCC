@@ -1,0 +1,269 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub-20 B Camp. y Ascen.",
+  "fecha": "3",
+  "partido_id": "11371",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2006-10-07 17:00:00",
+    "Cancha": "BASE AEREA 1",
+    "Locatario": "GOMENSORO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "11371"
+  },
+  "detalles": {
+    "nro_partido": "386",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "Sub-20 B Camp. y Ascen.",
+    "Cancha": "BASE AEREA 1",
+    "Fecha_Inicio": "2006-10-07 19:10:00",
+    "Fecha_fin": "2006-10-07 19:10:00",
+    "Locatario": "GOMENSORO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25340",
+        "Nombre": "AREL SIRIN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20528",
+        "Nombre": "DIEGO TRAVERS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22694",
+        "Nombre": "GUZMAN MANTA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "22802",
+        "Nombre": "ANDRES CARLOS ANGELERO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26629",
+        "Nombre": "FERNANDO MATIAS ESNAL",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20527",
+        "Nombre": "NICOLAS RIENZI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26683",
+        "Nombre": "MARTIN MANUEL BAYARRES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26682",
+        "Nombre": "GUILLERMO VARELA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20529",
+        "Nombre": "LEANDRO MANTA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27667",
+        "Nombre": "HUGO AGUSTIN NIETO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22801",
+        "Nombre": "FERNANDO RIENZI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26682",
+        "Jug_Sale": "GUILLERMO VARELA",
+        "CarneEntra": "24269",
+        "Jug_Entra": "AGUSTIN PABLO TORRES NEGREIRA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27667",
+        "Jug_Sale": "HUGO AGUSTIN NIETO",
+        "CarneEntra": "19970",
+        "Jug_Entra": "RODRIGO JASA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19970",
+        "Nombre": "RODRIGO JASA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "61",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23981",
+        "Jug_Sale": "NICOLAS NAYA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "25231",
+        "Jug_Entra": "LORENZO LUIS PREVE",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

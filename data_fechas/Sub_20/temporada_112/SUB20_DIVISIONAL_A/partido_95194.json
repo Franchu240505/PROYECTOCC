@@ -1,0 +1,53 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "95194",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2025-12-30 15:30:00",
+    "Cancha": "WALKOVER",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CIRCULO DE TENIS MONTEVIDEO",
+    "GV": "0",
+    "ID": "95194"
+  },
+  "detalles": {
+    "nro_partido": "35",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "WALKOVER",
+    "Fecha_Inicio": "2025-12-30 15:30:00",
+    "Fecha_fin": "2025-12-30 15:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "1",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"B\" TITULO Y ASCENSOS",
+  "fecha": "5",
+  "partido_id": "51931",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2016-11-13 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "PEÑAROL UNIVERSITARIO",
+    "GV": "3",
+    "ID": "51931"
+  },
+  "detalles": {
+    "nro_partido": "1351",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"B\" TITULO Y ASCENSOS",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-11-13 13:15:00",
+    "Fecha_fin": "2016-11-13 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "PEÑAROL UNIVERSITARIO",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Finalizado el partido el DT de PEÑAROL protestas de forma muy insistente y violenta contra la terna. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26727",
+        "Nombre": "CARLOS EDUARDO SCHECK",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26727",
+        "Jug_Sale": "CARLOS EDUARDO SCHECK",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "37159",
+        "Jug_Entra": "MATEO REGULES",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43345",
+        "Jug_Sale": "SANTIAGO PALLARES",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "36530",
+        "Nombre": "MATIAS IROLDI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24991",
+        "Nombre": "ARMANDO BERNABEL HONORIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "17067",
+        "Nombre": "GERARDO MARTIN DELUCA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "27993",
+        "Nombre": "FEDERICO PIANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "27528",
+        "Nombre": "MARTIN SEBASTIAN ALE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43818",
+        "Nombre": "JOSE NICOLAS BESSON",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "38041",
+        "Nombre": "FEDERICO GOROZURRETA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44444",
+        "Nombre": "LEONARDO PASTORINO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "27583",
+        "Nombre": "ESTEBAN DAVID ZAPATA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "28329",
+        "Nombre": "FABRICIO GUASQUE",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44611",
+        "Nombre": "LAZARO GABRIEL ZOPPI",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44444",
+        "Jug_Sale": "LEONARDO PASTORINO",
+        "CarneEntra": "29431",
+        "Jug_Entra": "FRANCISCO JORGE AGUERRE",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17067",
+        "Nombre": "GERARDO MARTIN DELUCA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27583",
+        "Nombre": "ESTEBAN DAVID ZAPATA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28329",
+        "Nombre": "FABRICIO GUASQUE",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

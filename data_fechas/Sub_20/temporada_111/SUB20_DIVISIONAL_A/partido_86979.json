@@ -1,0 +1,314 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "86979",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2024-05-18 13:30:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "JUAN XXIII",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "86979"
+  },
+  "detalles": {
+    "nro_partido": "45",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2024-05-18 15:20:00",
+    "Fecha_fin": "2024-05-18 15:20:00",
+    "Locatario": "JUAN XXIII",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "61876",
+        "Nombre": "JOAQUIN DE DIOS",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "59802",
+        "Nombre": "VALENTINO GORAN BARREIRO",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "58867",
+        "Nombre": "BRUNO MARASCO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "58047",
+        "Nombre": "ALFONSO RODRIGUEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "58650",
+        "Nombre": "GERMAN FRANCISCO SILVEIRA",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "58428",
+        "Nombre": "BAUTISTA ONEILL",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "63190",
+        "Nombre": "MAURO CELIBERTI",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "54665",
+        "Nombre": "SANTIAGO PRINA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "52912",
+        "Nombre": "TIAGO SANTINI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50344",
+        "Nombre": "FELIPE MANUEL NIETO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "61875",
+        "Nombre": "MARTIN VITABAR",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52912",
+        "Jug_Sale": "TIAGO SANTINI",
+        "CarneEntra": "62440",
+        "Jug_Entra": "FRANCO MIGUEL ALBORNOZ",
+        "camiseta": "4",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "61875",
+        "Jug_Sale": "MARTIN VITABAR",
+        "CarneEntra": "62712",
+        "Jug_Entra": "MAURICIO CHIFFONE",
+        "camiseta": "29",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "59802",
+        "Jug_Sale": "VALENTINO GORAN BARREIRO",
+        "CarneEntra": "56837",
+        "Jug_Entra": "RENZO BORGATO",
+        "camiseta": "3",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "54665",
+        "Jug_Sale": "SANTIAGO PRINA",
+        "CarneEntra": "61869",
+        "Jug_Entra": "FELIPE DASTUGUE",
+        "camiseta": "33",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "58428",
+        "Jug_Sale": "BAUTISTA ONEILL",
+        "CarneEntra": "61867",
+        "Jug_Entra": "MATEO ALVAREZ",
+        "camiseta": "28",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "58650",
+        "Jug_Sale": "GERMAN FRANCISCO SILVEIRA",
+        "CarneEntra": "62437",
+        "Jug_Entra": "ESTIVEN HILARIO CARDOZO",
+        "camiseta": "51",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "63190",
+        "Jug_Sale": "MAURO CELIBERTI",
+        "CarneEntra": "59104",
+        "Jug_Entra": "LUCAS AGUSTIN WENZEL",
+        "camiseta": "10",
+        "minutos": "85"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52622",
+        "Nombre": "NICOLAS CLEMENTE",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52622",
+        "Jug_Sale": "NICOLAS CLEMENTE",
+        "CarneEntra": "52606",
+        "Jug_Entra": "JUAN DIEGO CALABUIG",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52608",
+        "Jug_Sale": "SANTIAGO MARCELO MACHADO",
+        "CarneEntra": "51135",
+        "Jug_Entra": "JOAQUIN FABREGAT",
+        "camiseta": "6",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "53341",
+        "Jug_Entra": "MANUEL AÑON",
+        "camiseta": "14",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "52331",
+        "Jug_Sale": "JOSE PEDRO PARODI",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "18",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "54053",
+        "Jug_Sale": "FRANCO BUYSAN",
+        "CarneEntra": "52966",
+        "Jug_Entra": "LUCAS FRANCISCO PRESSO",
+        "camiseta": "11",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "51050",
+        "Jug_Sale": "IGNACIO PIRAS",
+        "CarneEntra": "53967",
+        "Jug_Entra": "ALFONSO VIGORITO",
+        "camiseta": "15",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "62365",
+        "Jug_Entra": "JOSE AGUSTIN BÖCKING",
+        "camiseta": "80",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "minutos": "85",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "41",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

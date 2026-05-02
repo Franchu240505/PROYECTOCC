@@ -1,0 +1,259 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "11",
+  "partido_id": "2373",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2003-08-30 16:05:00",
+    "Cancha": "HOBBINS (CNEL RAIZ 2462)",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "2373"
+  },
+  "detalles": {
+    "nro_partido": "181",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "HOBBINS (CNEL RAIZ 2462)",
+    "Fecha_Inicio": "2003-08-30 17:51:00",
+    "Fecha_fin": "2003-08-30 17:51:00",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21617",
+        "Nombre": "LUIS PABLO GASCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21786",
+        "Nombre": "HECTOR IGNACIO MESA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19235",
+        "Nombre": "JAVIER ANDRES PEÑALOZA",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20526",
+        "Nombre": "RODRIGO CRIADO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "22796",
+        "Nombre": "FEDERICO AMILCAR GUERRERO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19421",
+        "Nombre": "MARTIN GREGORIO REYES",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20441",
+        "Nombre": "MARTIN PEDRANA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "19300",
+        "Nombre": "NICHOLAS BAILON",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "17982",
+        "Nombre": "JUAN DOMINGO MIGUES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20442",
+        "Nombre": "ISMAEL ENRIQUEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "21498",
+        "Nombre": "SEBASTIAN LIENDO XAVIER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17982",
+        "Jug_Sale": "JUAN DOMINGO MIGUES",
+        "CarneEntra": "19420",
+        "Jug_Entra": "ERNESTO OCAMPO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19421",
+        "Jug_Sale": "MARTIN GREGORIO REYES",
+        "CarneEntra": "19418",
+        "Jug_Entra": "DANIEL ALEJANDRO MORA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20441",
+        "Jug_Sale": "MARTIN PEDRANA",
+        "CarneEntra": "18677",
+        "Jug_Entra": "RODRIGO ZARAGOZA",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19300",
+        "Jug_Sale": "NICHOLAS BAILON",
+        "CarneEntra": "22873",
+        "Jug_Entra": "PEDRO MARCO TURTURIELLO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20526",
+        "Jug_Sale": "RODRIGO CRIADO",
+        "CarneEntra": "19300",
+        "Jug_Entra": "NICHOLAS BAILON",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21498",
+        "Nombre": "SEBASTIAN LIENDO XAVIER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "17772",
+        "Nombre": "GONZALO MARTIN MENAFRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22921",
+        "Nombre": "NICOLAS PABLO VERDIER",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "17771",
+        "Nombre": "AGUSTIN ARDOINO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22921",
+        "Jug_Sale": "NICOLAS PABLO VERDIER",
+        "CarneEntra": "22212",
+        "Jug_Entra": "IGNACIO ALEJANDRO ALGORTA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17771",
+        "Jug_Sale": "AGUSTIN ARDOINO",
+        "CarneEntra": "22652",
+        "Jug_Entra": "JUAN CARLOS PEREZ",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

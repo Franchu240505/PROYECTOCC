@@ -1,0 +1,312 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "4º FINAL SUPERCOPA ORO",
+  "fecha": "1",
+  "partido_id": "65972",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2019-10-19 11:15:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "65972"
+  },
+  "detalles": {
+    "nro_partido": "292",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "3",
+    "Divisional": "4º FINAL SUPERCOPA ORO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2019-10-19 13:30:00",
+    "Fecha_fin": "2019-10-19 13:30:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43193",
+        "Nombre": "MATHIAS ADINOLFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "34814",
+        "Nombre": "IGNACIO CARSIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42141",
+        "Nombre": "GIANFRANCO SIENRA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "34812",
+        "Nombre": "FELIPE MOTTA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "37081",
+        "Nombre": "SANTIAGO LAGO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47144",
+        "Nombre": "MATIAS SANTANA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35037",
+        "Nombre": "FEDERICO CARSIN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "45228",
+        "Nombre": "SEBASTIAN PACHECO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39911",
+        "Nombre": "LORENZO RAUL TENCA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "36992",
+        "Nombre": "AGUSTIN RAMOS",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34814",
+        "Jug_Sale": "IGNACIO CARSIN",
+        "CarneEntra": "39169",
+        "Jug_Entra": "GONZALO FEDERICO PRADA",
+        "camiseta": "80",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47144",
+        "Jug_Sale": "MATIAS SANTANA",
+        "CarneEntra": "30998",
+        "Jug_Entra": "NICOLAS OYENARD",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34812",
+        "Jug_Sale": "FELIPE MOTTA",
+        "CarneEntra": "40530",
+        "Jug_Entra": "IGNACIO DEGENER",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37081",
+        "Jug_Sale": "SANTIAGO LAGO",
+        "CarneEntra": "38988",
+        "Jug_Entra": "MATIAS NICOLAS GONZALEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45228",
+        "Jug_Sale": "SEBASTIAN PACHECO",
+        "CarneEntra": "34815",
+        "Jug_Entra": "IGNACIO MEDERO",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "minutos": "9",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LORENZO RAUL TENCA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "55",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "52396",
+        "Jug_Entra": "TOMAS DI LORENZO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "88",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "minutos": "17",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "minutos": "28",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "minutos": "33",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE MARQUES"
+      },
+      {
+        "Nombre": "FEDERICO BARRIOS"
+      }
+    ],
+    "expulsados": []
+  }
+}

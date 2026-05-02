@@ -1,0 +1,284 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "TITULO \"A\"",
+  "fecha": "7",
+  "partido_id": "61817",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2018-11-30 20:00:00",
+    "Cancha": "LOS HORNEROS",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "3",
+    "ID": "61817"
+  },
+  "detalles": {
+    "nro_partido": "358",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "TITULO \"A\"",
+    "Cancha": "LOS HORNEROS",
+    "Fecha_Inicio": "2018-11-30 21:59:00",
+    "Fecha_fin": "2018-11-30 21:59:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46346",
+        "Nombre": "FELIPE BARRERE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40992",
+        "Nombre": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "47120",
+        "Nombre": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "46224",
+        "Nombre": "MATIAS RUVIRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46224",
+        "Jug_Sale": "MATIAS RUVIRA",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "0",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "44042",
+        "Jug_Entra": "NICOLAS ARMAND UGON",
+        "camiseta": "0",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "46266",
+        "Jug_Sale": "FRANCISCO MUSSIO",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "0",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "40992",
+        "Jug_Sale": "JUAN PEDRO URRESTARAZU",
+        "CarneEntra": "44033",
+        "Jug_Entra": "FACUNDO ALONSO",
+        "camiseta": "0",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "50375",
+        "Jug_Entra": "JERONIMO JOSE LESTIDO",
+        "camiseta": "0",
+        "minutos": "82"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS JOSE REGUSCI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47521",
+        "Nombre": "CRISTIAN ADRIAN TEJERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40761",
+        "Nombre": "MAXIMILIANO SIENRA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40767",
+        "Nombre": "MARTIN HAIEK",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "45488",
+        "Nombre": "MARCOS ALEXANDER BON",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39163",
+        "Nombre": "FRANCO CURBELO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "45231",
+        "Nombre": "GIANFRANCO NICOLAS COPPES",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "41453",
+        "Nombre": "DIEGO JOAQUIN TARDEO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "39700",
+        "Nombre": "IGNACIO JORGE PEREIRA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "41493",
+        "Nombre": "NICOLAS MARTIN BORGES",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "42728",
+        "Nombre": "MATEO SELLANES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45505",
+        "Nombre": "SANTIAGO DANIEL TORRES",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41493",
+        "Jug_Sale": "NICOLAS MARTIN BORGES",
+        "CarneEntra": "40110",
+        "Jug_Entra": "FABIAN ANDRES MACHADO",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "40767",
+        "Jug_Sale": "MARTIN HAIEK",
+        "CarneEntra": "45225",
+        "Jug_Entra": "LAUTARO PEREZ",
+        "camiseta": "9",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "42728",
+        "Jug_Sale": "MATEO SELLANES",
+        "CarneEntra": "45224",
+        "Jug_Entra": "MARTIN NUÑEZ",
+        "camiseta": "39",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "39163",
+        "Jug_Sale": "FRANCO CURBELO",
+        "CarneEntra": "45222",
+        "Jug_Entra": "ENZO SEBASTIAN LUBRANO",
+        "camiseta": "24",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "45225",
+        "Nombre": "LAUTARO PEREZ",
+        "minutos": "89",
+        "EnContra": "1"
+      },
+      {
+        "carne": "45505",
+        "Nombre": "SANTIAGO DANIEL TORRES",
+        "minutos": "39",
+        "EnContra": "1"
+      },
+      {
+        "carne": "45505",
+        "Nombre": "SANTIAGO DANIEL TORRES",
+        "minutos": "51",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

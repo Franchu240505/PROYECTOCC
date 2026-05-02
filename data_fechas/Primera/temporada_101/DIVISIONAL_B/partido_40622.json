@@ -1,0 +1,247 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "6",
+  "partido_id": "40622",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2014-08-31 10:00:00",
+    "Cancha": "HARAS CUC",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "40622"
+  },
+  "detalles": {
+    "nro_partido": "385",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "HARAS CUC",
+    "Fecha_Inicio": "2014-08-31 12:00:00",
+    "Fecha_fin": "2014-08-31 12:00:00",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Se deja constancia de que el primer asistente no se presentó al encuentro y que se expulsó a un parcial de old christians por insultar al árbitro."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27030",
+        "Nombre": "NICOLAS THEODOSOPOULOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39852",
+        "Nombre": "MATHIAS EZEQUIEL MARTINEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38657",
+        "Nombre": "PIERINO ANTONIO SACCO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "34600",
+        "Nombre": "STEFANO VITTORIO CAMAROTE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "37544",
+        "Nombre": "DIEGO MARTIN GINARD",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "37543",
+        "Nombre": "BERNARDO MONTE DE OCA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21479",
+        "Nombre": "CHRISTIAN FAVIO NUÑEZ",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21005",
+        "Nombre": "LUIS IGNACIO GONZALEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21480",
+        "Nombre": "MARCO GASTON GENTINI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39858",
+        "Nombre": "JOSE IGNACIO LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18909",
+        "Nombre": "HECTOR DANIEL EROSA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21480",
+        "Jug_Sale": "MARCO GASTON GENTINI",
+        "CarneEntra": "21592",
+        "Jug_Entra": "MARTIN ANDRES SEOANE",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39858",
+        "Jug_Sale": "JOSE IGNACIO LOPEZ",
+        "CarneEntra": "23168",
+        "Jug_Entra": "NICOLAS TAURISANO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18909",
+        "Jug_Sale": "HECTOR DANIEL EROSA",
+        "CarneEntra": "22655",
+        "Jug_Entra": "MARCELO CORDINI",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37543",
+        "Jug_Sale": "BERNARDO MONTE DE OCA",
+        "CarneEntra": "40355",
+        "Jug_Entra": "MARCELO CONDE",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18909",
+        "Nombre": "HECTOR DANIEL EROSA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37543",
+        "Nombre": "BERNARDO MONTE DE OCA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GONZALO NAYA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

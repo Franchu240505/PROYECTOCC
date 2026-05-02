@@ -1,0 +1,280 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "3",
+  "partido_id": "62671",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2019-04-28 11:15:00",
+    "Cancha": "JUVENTUD MELILLA",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "62671"
+  },
+  "detalles": {
+    "nro_partido": "17",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "JUVENTUD MELILLA",
+    "Fecha_Inicio": "2019-04-28 12:50:00",
+    "Fecha_fin": "2019-04-28 12:50:00",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Expulsado parcial de San Isidro Lomas."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "32644",
+        "Nombre": "JOSE IGNACIO STRATTA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "43591",
+        "Nombre": "BRUNO LENZUE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33102",
+        "Nombre": "NICOLAS EMILIO LASSERRA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33775",
+        "Nombre": "BRUNO FRANCO PASTORINO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "38777",
+        "Nombre": "LADARIO MARCELO DA ROSA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32503",
+        "Nombre": "SANTIAGO ESTEBAN GONZALEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43407",
+        "Nombre": "LAUTARO GALINIANES",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "38697",
+        "Nombre": "SANTIAGO BAEZ",
+        "camiseta": "94",
+        "Capitan": ""
+      },
+      {
+        "carne": "33101",
+        "Nombre": "LEONARDO SEBASTIAN VIDALIN",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32028",
+        "Nombre": "FACUNDO RODRIGUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "29926",
+        "Nombre": "JOAQUIN TEJERIA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29926",
+        "Jug_Sale": "JOAQUIN TEJERIA",
+        "CarneEntra": "28455",
+        "Jug_Entra": "FEDERICO BRUZZONE",
+        "camiseta": "3",
+        "minutos": "63"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33101",
+        "Nombre": "LEONARDO SEBASTIAN VIDALIN",
+        "minutos": "38",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43407",
+        "Nombre": "LAUTARO GALINIANES",
+        "minutos": "21",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LEONARDO SEBASTIAN VIDALIN"
+      },
+      {
+        "Nombre": "BRUNO FRANCO PASTORINO"
+      },
+      {
+        "Nombre": "LAUTARO GALINIANES"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO BAEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "minutos": "52"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "23",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "21",
+        "minutos": "71"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "minutos": "31",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "minutos": "40",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "24",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "DIEGO SEBASTIAN SUAREZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

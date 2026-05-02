@@ -1,0 +1,284 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "2",
+  "partido_id": "90432",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2024-10-12 11:15:00",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Locatario": "INDEPENDIENTE",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "90432"
+  },
+  "detalles": {
+    "nro_partido": "497",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Fecha_Inicio": "2024-10-12 13:30:00",
+    "Fecha_fin": "2024-10-12 13:30:00",
+    "Locatario": "INDEPENDIENTE",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "50503",
+        "Nombre": "AGUSTIN NADAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46441",
+        "Nombre": "MARTIN PABLO RIVAS",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "42893",
+        "Nombre": "GABRIEL PEREYRA",
+        "camiseta": "43",
+        "Capitan": ""
+      },
+      {
+        "carne": "35552",
+        "Nombre": "JORGE MATIAS AMATO",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "29833",
+        "Nombre": "IGNACIO SENATORE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "43314",
+        "Nombre": "CONRADO GAMBETTA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "43774",
+        "Nombre": "FELIPE HEIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50140",
+        "Nombre": "LEANDRO GERONA",
+        "camiseta": "49",
+        "Capitan": ""
+      },
+      {
+        "carne": "46217",
+        "Nombre": "SIMON RODRIGUEZ",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "33634",
+        "Nombre": "SEBASTIAN SOSA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43314",
+        "Jug_Sale": "CONRADO GAMBETTA",
+        "CarneEntra": "44034",
+        "Jug_Entra": "HORACIO RODRIGUEZ",
+        "camiseta": "4",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "29833",
+        "Jug_Sale": "IGNACIO SENATORE",
+        "CarneEntra": "60709",
+        "Jug_Entra": "LAUTARO DIAZ",
+        "camiseta": "50",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "43774",
+        "Jug_Sale": "FELIPE HEIN",
+        "CarneEntra": "43439",
+        "Jug_Entra": "FACUNDO GARCIA",
+        "camiseta": "79",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "46974",
+        "Jug_Sale": "FACUNDO TEJERA",
+        "CarneEntra": "45728",
+        "Jug_Entra": "DIEGO REY",
+        "camiseta": "51",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "50140",
+        "Jug_Sale": "LEANDRO GERONA",
+        "CarneEntra": "38308",
+        "Jug_Entra": "PABLO CAPECI",
+        "camiseta": "20",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "46217",
+        "Jug_Sale": "SIMON RODRIGUEZ",
+        "CarneEntra": "62653",
+        "Jug_Entra": "MATEO DIAZ",
+        "camiseta": "11",
+        "minutos": "77"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "51",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "27",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "23",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

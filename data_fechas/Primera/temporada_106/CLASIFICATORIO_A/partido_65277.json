@@ -1,0 +1,281 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "4",
+  "partido_id": "65277",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2019-09-15 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "1",
+    "ID": "65277"
+  },
+  "detalles": {
+    "nro_partido": "32",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-09-15 12:49:00",
+    "Fecha_fin": "2019-09-15 12:49:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "30",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "43345",
+        "Jug_Sale": "SANTIAGO PALLARES",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "11",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "54",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "75",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42829",
+        "Nombre": "CARLOS ANDRES FERREIRA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "42913",
+        "Nombre": "MARTIN MASLLORENS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24919",
+        "Nombre": "GUILLERMO EMILIO GARELLA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31298",
+        "Nombre": "SANTIAGO OMAR TORIJA",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "28307",
+        "Nombre": "ALEJANDRO DA CUNHA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "31833",
+        "Nombre": "JUAN MARTIN COURTOISIE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35011",
+        "Nombre": "FEDERICO MANUEL ALFARO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "31284",
+        "Nombre": "FELIPE MARIA CALZA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35132",
+        "Nombre": "GIANFRANCO ROVETTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "36051",
+        "Nombre": "GONZALO PEREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "33018",
+        "Nombre": "ALEJANDRO ANDRES VIVAS",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36051",
+        "Jug_Sale": "GONZALO PEREZ",
+        "CarneEntra": "47940",
+        "Jug_Entra": "JUAN AGUSTIN CARBALLO",
+        "camiseta": "36",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "35132",
+        "Jug_Sale": "GIANFRANCO ROVETTA",
+        "CarneEntra": "38674",
+        "Jug_Entra": "RODRIGO MANUEL NOGUEIRA",
+        "camiseta": "23",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "31284",
+        "Jug_Sale": "FELIPE MARIA CALZA",
+        "CarneEntra": "38466",
+        "Jug_Entra": "IGNACIO CANCELA",
+        "camiseta": "12",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "33018",
+        "Jug_Sale": "ALEJANDRO ANDRES VIVAS",
+        "CarneEntra": "31286",
+        "Jug_Entra": "GONZALO CASANOVA",
+        "camiseta": "9",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "31833",
+        "Jug_Sale": "JUAN MARTIN COURTOISIE",
+        "CarneEntra": "45341",
+        "Jug_Entra": "JERONIMO LIMA",
+        "camiseta": "25",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "47940",
+        "Nombre": "JUAN AGUSTIN CARBALLO",
+        "minutos": "80",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

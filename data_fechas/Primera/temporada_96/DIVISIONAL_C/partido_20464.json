@@ -1,0 +1,281 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "12",
+  "partido_id": "20464",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2009-08-30 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "GV": "1",
+    "ID": "20464"
+  },
+  "detalles": {
+    "nro_partido": "798",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-08-30 11:45:00",
+    "Fecha_fin": "2009-08-30 11:45:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32615",
+        "Nombre": "HORACIO FERNANDEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "23297",
+        "Jug_Entra": "NICOLAS PLATERO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "19554",
+        "Jug_Entra": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32615",
+        "Jug_Sale": "HORACIO FERNANDEZ",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32615",
+        "Nombre": "HORACIO FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "13560",
+        "Nombre": "MIGUEL ANGEL SUAREZ",
+        "camiseta": "0",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28379",
+        "Nombre": "MATIAS SUAREZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "22016",
+        "Nombre": "JORGE RODRIGUEZ",
+        "camiseta": "56",
+        "Capitan": ""
+      },
+      {
+        "carne": "14737",
+        "Nombre": "JOSE MARIA GALLINAL",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18269",
+        "Nombre": "ALVARO RAUL CASTRO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21351",
+        "Nombre": "EMILIANO GENTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "29358",
+        "Nombre": "BRUNO MARTIN PERDOMO",
+        "camiseta": "57",
+        "Capitan": ""
+      },
+      {
+        "carne": "21354",
+        "Nombre": "EDUARDO ADALBERTO BORGES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "17068",
+        "Nombre": "RAFAEL FEDERICO MORATO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23533",
+        "Nombre": "SEBASTIAN CAMILO OGARA",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20289",
+        "Jug_Sale": "CARLOS ARMANDO ROTTONDO",
+        "CarneEntra": "16441",
+        "Jug_Entra": "ERNESTO VALENTIN CAMEJO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29358",
+        "Jug_Sale": "BRUNO MARTIN PERDOMO",
+        "CarneEntra": "23862",
+        "Jug_Entra": "SEBASTIAN CARLOS GARCIA",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23533",
+        "Jug_Sale": "SEBASTIAN CAMILO OGARA",
+        "CarneEntra": "27210",
+        "Jug_Entra": "BRUNO MARTIN SOUZA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28379",
+        "Jug_Sale": "MATIAS SUAREZ",
+        "CarneEntra": "23908",
+        "Jug_Entra": "CARLOS FABIAN HERNANDEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21354",
+        "Nombre": "EDUARDO ADALBERTO BORGES",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

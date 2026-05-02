@@ -1,0 +1,305 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "4",
+  "partido_id": "62782",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2019-05-04 11:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "COLEGIO Y LICEO INGLES",
+    "GV": "0",
+    "ID": "62782"
+  },
+  "detalles": {
+    "nro_partido": "147",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-05-04 13:30:00",
+    "Fecha_fin": "2019-05-04 13:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "COLEGIO Y LICEO INGLES",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "77",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "68",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "45",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "minutos": "53",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "minutos": "73",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE JUAN URIOSTE"
+      },
+      {
+        "Nombre": "DIEGO RAFAEL ZAFFARONI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "37150",
+        "Nombre": "GERONIMO AGUSTIN KACHELE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "27090",
+        "Nombre": "FEDERICO MATIAS PELUFFO",
+        "camiseta": "72",
+        "Capitan": ""
+      },
+      {
+        "carne": "29912",
+        "Nombre": "MATEO CAPUTTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "36939",
+        "Nombre": "SEBASTIAN AMOZA",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "29931",
+        "Nombre": "GERMAN SUAREZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "29443",
+        "Nombre": "SEBASTIAN GRANOTICH",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "41134",
+        "Nombre": "MARTIN PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "45308",
+        "Nombre": "MATEO MONTAÑES",
+        "camiseta": "82",
+        "Capitan": ""
+      },
+      {
+        "carne": "35340",
+        "Nombre": "ANDRES TORRES-PARDO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26534",
+        "Nombre": "GUILLERMO ADOLFO VIGNOLO",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40079",
+        "Nombre": "GUZMAN AMILIVIA",
+        "camiseta": "70",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26534",
+        "Jug_Sale": "GUILLERMO ADOLFO VIGNOLO",
+        "CarneEntra": "36954",
+        "Jug_Entra": "JOAQUIN SANSBERRO",
+        "camiseta": "17",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "45308",
+        "Jug_Sale": "MATEO MONTAÑES",
+        "CarneEntra": "41122",
+        "Jug_Entra": "MANUEL DELFINO",
+        "camiseta": "20",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "27090",
+        "Jug_Sale": "FEDERICO MATIAS PELUFFO",
+        "CarneEntra": "41040",
+        "Jug_Entra": "MANUEL MENDIBURU",
+        "camiseta": "77",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "41134",
+        "Jug_Sale": "MARTIN PEREZ",
+        "CarneEntra": "42049",
+        "Jug_Entra": "NICOLAS ONETTO",
+        "camiseta": "42",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "36939",
+        "Jug_Sale": "SEBASTIAN AMOZA",
+        "CarneEntra": "41582",
+        "Jug_Entra": "FEDERICO ETCHEGOYEN",
+        "camiseta": "28",
+        "minutos": "79"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "GERMAN SUAREZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

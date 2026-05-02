@@ -1,0 +1,287 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "4º FINAL SUPERCOPA",
+  "fecha": "2",
+  "partido_id": "61253",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2018-11-17 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "GV": "1",
+    "ID": "61253"
+  },
+  "detalles": {
+    "nro_partido": "221",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "3",
+    "Divisional": "4º FINAL SUPERCOPA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-11-17 13:15:00",
+    "Fecha_fin": "2018-11-17 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "35"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "37132",
+        "Jug_Entra": "GUILLERMO VAZQUEZ",
+        "camiseta": "8",
+        "minutos": "44"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "22",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "minutos": "71"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "54",
+        "EnContra": "0"
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "minutos": "89",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "86",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39135",
+        "Nombre": "SANTIAGO PERELLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35344",
+        "Nombre": "SANTIAGO CASTELO",
+        "camiseta": "96",
+        "Capitan": ""
+      },
+      {
+        "carne": "28224",
+        "Nombre": "IGNACIO JOSE IRAOLA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "36792",
+        "Nombre": "FRANCISCO IRAOLA",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "33358",
+        "Nombre": "JUAN MANUEL COSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "35314",
+        "Nombre": "FEDERICO ALLO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "34974",
+        "Nombre": "FRANCO COLELLA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33378",
+        "Nombre": "AGUSTIN ORTEGA",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35167",
+        "Nombre": "JUAN MARTIN AROCENA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37661",
+        "Nombre": "JUAN AGUSTIN DIAZ",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "35773",
+        "Nombre": "CARLOS ANDRES GARBUYO",
+        "camiseta": "79",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37661",
+        "Jug_Sale": "JUAN AGUSTIN DIAZ",
+        "CarneEntra": "41519",
+        "Jug_Entra": "MATEO ROLDOS",
+        "camiseta": "19",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "35314",
+        "Jug_Sale": "FEDERICO ALLO",
+        "CarneEntra": "50463",
+        "Jug_Entra": "JAVIER OROÑO",
+        "camiseta": "37",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "35773",
+        "Jug_Sale": "CARLOS ANDRES GARBUYO",
+        "CarneEntra": "35435",
+        "Jug_Entra": "SANTIAGO VIANA",
+        "camiseta": "18",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "28224",
+        "Jug_Sale": "IGNACIO JOSE IRAOLA",
+        "CarneEntra": "35631",
+        "Jug_Entra": "JUAN BAUTISTA CALLANDER",
+        "camiseta": "19",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "35344",
+        "Jug_Sale": "SANTIAGO CASTELO",
+        "CarneEntra": "35551",
+        "Jug_Entra": "JOAQUIN APARICIO GUADALUPE",
+        "camiseta": "29",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "36792",
+        "Nombre": "FRANCISCO IRAOLA",
+        "minutos": "32",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

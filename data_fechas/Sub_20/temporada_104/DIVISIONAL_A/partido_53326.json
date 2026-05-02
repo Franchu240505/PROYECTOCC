@@ -1,0 +1,256 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "53326",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2017-06-10 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CLUB SEMINARIO",
+    "GV": "0",
+    "ID": "53326"
+  },
+  "detalles": {
+    "nro_partido": "163",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-06-10 15:20:00",
+    "Fecha_fin": "2017-06-10 15:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "CLUB SEMINARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46346",
+        "Nombre": "FELIPE BARRERE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "46235",
+        "Jug_Entra": "JACINTO SANTANNA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37180",
+        "Jug_Sale": "ROBERTO SEBASTIAN RAVASCHIO",
+        "CarneEntra": "40577",
+        "Jug_Entra": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44029",
+        "Jug_Sale": "TOMAS SANTIAGO SLINGER",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42263",
+        "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+        "CarneEntra": "39526",
+        "Jug_Entra": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44033",
+        "Jug_Sale": "FACUNDO ALONSO",
+        "CarneEntra": "45068",
+        "Jug_Entra": "JUAN JOSE POL",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "MATIAS HAM"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41613",
+        "Nombre": "HERNAN PICERNO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39004",
+        "Nombre": "IGNACIO TOTORICA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39291",
+        "Nombre": "SANTIAGO BONATO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "41492",
+        "Nombre": "TOMAS ALEJO SCHMID",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42449",
+        "Nombre": "JUAN ANDRES ROIBAL",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "44896",
+        "Nombre": "VICENTE LOPEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "40621",
+        "Nombre": "JUAN DIEGO MAROTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39147",
+        "Nombre": "SEBASTIAN ECHEVERZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "37207",
+        "Nombre": "MAURO LAGOMARSINO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39993",
+        "Nombre": "MAURICIO VALLES",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "37424",
+        "Nombre": "SANTIAGO PEREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41492",
+        "Jug_Sale": "TOMAS ALEJO SCHMID",
+        "CarneEntra": "39014",
+        "Jug_Entra": "ANDRES MARIA IGLESIAS",
+        "camiseta": "10",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "39004",
+        "Jug_Sale": "IGNACIO TOTORICA",
+        "CarneEntra": "40712",
+        "Jug_Entra": "SANTIAGO VERA",
+        "camiseta": "13",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JUAN DIEGO MAROTE"
+      },
+      {
+        "Nombre": "JUAN ANDRES ROIBAL"
+      }
+    ],
+    "expulsados": []
+  }
+}

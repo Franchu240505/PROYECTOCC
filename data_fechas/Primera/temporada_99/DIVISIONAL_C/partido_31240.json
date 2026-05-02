@@ -1,0 +1,272 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "9",
+  "partido_id": "31240",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2012-06-24 10:00:00",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Locatario": "LA 12 UNIVERSITARIA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "31240"
+  },
+  "detalles": {
+    "nro_partido": "632",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Fecha_Inicio": "2012-06-24 11:53:00",
+    "Fecha_fin": "2012-06-24 11:53:00",
+    "Locatario": "LA 12 UNIVERSITARIA",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34491",
+        "Nombre": "STTEFANO ABANONI",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "37726",
+        "Nombre": "JUAN SEBASTIAN GOMEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "13587",
+        "Nombre": "CARLOS ANDRES TRONCOSO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17557",
+        "Nombre": "IGNACIO CALVELO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21208",
+        "Nombre": "ARTURO KEUSHKERIAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18646",
+        "Nombre": "PABLO ALONSO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "25732",
+        "Nombre": "BOLIVAR IGNACIO ESCUDERO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "26224",
+        "Nombre": "FEDERICO MARTIN MARROCHE",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "19573",
+        "Nombre": "MARCELO GERMAN MARROCHE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23868",
+        "Nombre": "GONZALO ANDRES GUTIERREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "32533",
+        "Nombre": "JUAN IGNACIO TECHERA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25732",
+        "Jug_Sale": "BOLIVAR IGNACIO ESCUDERO",
+        "CarneEntra": "33703",
+        "Jug_Entra": "MATHIAS ISMAEL CAZET",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32533",
+        "Jug_Sale": "JUAN IGNACIO TECHERA",
+        "CarneEntra": "30618",
+        "Jug_Entra": "PEDRO FERNANDO ARES",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23868",
+        "Jug_Sale": "GONZALO ANDRES GUTIERREZ",
+        "CarneEntra": "37503",
+        "Jug_Entra": "NICOLAS RODRIGO BRANDI",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18646",
+        "Nombre": "PABLO ALONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO CALVELO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25307",
+        "Jug_Sale": "RAFAEL MARASCIO",
+        "CarneEntra": "26639",
+        "Jug_Entra": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "4",
+  "partido_id": "52942",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2017-05-12 21:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "ELBIO FERNANDEZ",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "52942"
+  },
+  "detalles": {
+    "nro_partido": "212",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-05-12 23:20:00",
+    "Fecha_fin": "2017-05-12 23:20:00",
+    "Locatario": "ELBIO FERNANDEZ",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47464",
+        "Nombre": "CAMILO ENRIQUE RODRIGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "19878",
+        "Nombre": "MATIAS CARCAVALLO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "37746",
+        "Nombre": "PABLO MIGUEL MARTINEZ",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "23219",
+        "Nombre": "LEANDRO RAMOS",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "25260",
+        "Nombre": "DIEGO THEODOSOPOULOS",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "35359",
+        "Nombre": "ARIEL EDUARDO GARCIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "28448",
+        "Nombre": "JUAN DIEGO PEÑA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "25354",
+        "Nombre": "DIEGO DANIEL SANCHEZ",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21798",
+        "Nombre": "WALTER MARCELO SOSA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22069",
+        "Nombre": "MAURO DANIEL MASTRANGELO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "44045",
+        "Nombre": "RODRIGO AGUSTIN PARRILLA",
+        "camiseta": "31",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23219",
+        "Jug_Sale": "LEANDRO RAMOS",
+        "CarneEntra": "28083",
+        "Jug_Entra": "JUAN PEDRO BALBI",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22069",
+        "Jug_Sale": "MAURO DANIEL MASTRANGELO",
+        "CarneEntra": "37727",
+        "Jug_Entra": "NICOLAS GARGANO",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37746",
+        "Jug_Sale": "PABLO MIGUEL MARTINEZ",
+        "CarneEntra": "16254",
+        "Jug_Entra": "NICOLAS SALABERRY",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19878",
+        "Nombre": "MATIAS CARCAVALLO",
+        "minutos": "76",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "WALTER MARCELO SOSA"
+      },
+      {
+        "Nombre": "MAURO DANIEL MASTRANGELO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "29796",
+        "Jug_Entra": "JUAN IGNACIO PUPPO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "89",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "53",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "IGNACIO MARIA PEREZ"
+      },
+      {
+        "Nombre": "GONZALO TELLERIA"
+      }
+    ],
+    "expulsados": []
+  }
+}

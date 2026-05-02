@@ -1,0 +1,255 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"C\" TITULO y ASCENSO",
+  "fecha": "6",
+  "partido_id": "37892",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2013-11-10 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "UNION S.R.S.",
+    "GV": "2",
+    "ID": "37892"
+  },
+  "detalles": {
+    "nro_partido": "1520",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" TITULO y ASCENSO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2013-11-10 11:50:00",
+    "Fecha_fin": "2013-11-10 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "UNION S.R.S.",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30099",
+        "Nombre": "JONATHAN NICOLAS CASAÑOL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22861",
+        "Nombre": "MATIAS NIEVES",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "25533",
+        "Nombre": "RODRIGO WALTER BAILLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22462",
+        "Nombre": "PEDRO CAPRANI",
+        "camiseta": "29",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21577",
+        "Nombre": "SANTIAGO BRENA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28765",
+        "Nombre": "PABLO ANDRES RAFTOPULOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "25848",
+        "Nombre": "CARLOS JONATHAN TOLEDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23792",
+        "Nombre": "GERARDO JOAQUIN PERERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20319",
+        "Nombre": "JUAN JOSE ZORRILLA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "30027",
+        "Nombre": "GABRIEL RODRIGUEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19545",
+        "Nombre": "GASTON VARELA",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25848",
+        "Jug_Sale": "CARLOS JONATHAN TOLEDO",
+        "CarneEntra": "30028",
+        "Jug_Entra": "JUAN POMBO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23792",
+        "Jug_Sale": "GERARDO JOAQUIN PERERA",
+        "CarneEntra": "33499",
+        "Jug_Entra": "JULIAN CONDE",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30027",
+        "Jug_Sale": "GABRIEL RODRIGUEZ",
+        "CarneEntra": "20325",
+        "Jug_Entra": "ERNESTO MAXIMILIANO MURIAS",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19545",
+        "Nombre": "GASTON VARELA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "30027",
+        "Nombre": "GABRIEL RODRIGUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

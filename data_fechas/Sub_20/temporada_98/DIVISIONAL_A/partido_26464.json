@@ -1,0 +1,263 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "3",
+  "partido_id": "26464",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2011-05-21 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "GV": "0",
+    "ID": "26464"
+  },
+  "detalles": {
+    "nro_partido": "50",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-05-21 17:30:00",
+    "Fecha_fin": "2011-05-21 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35525",
+        "Nombre": "JORGE SANTIAGO PACHECO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "30140",
+        "Nombre": "GUZMAN JOSE ALFONSO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "33837",
+        "Jug_Entra": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35525",
+        "Jug_Sale": "JORGE SANTIAGO PACHECO",
+        "CarneEntra": "26727",
+        "Jug_Entra": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "37",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GERONIMO CASSONI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35581",
+        "Nombre": "RENATO ODRIOZOLA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "35835",
+        "Nombre": "DIEGO MARCELO BARBOSA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "31706",
+        "Nombre": "MAXIMILIANO BARGAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "27244",
+        "Nombre": "EMILIANO CARRIO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35460",
+        "Nombre": "MAXIMO JOAQUIN CASTRO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26447",
+        "Nombre": "GONZALO DOL",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35836",
+        "Nombre": "FABIAN MATHIAS INFANZON",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "28348",
+        "Nombre": "SANTIAGO MARTINELLI",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30147",
+        "Nombre": "SANTIAGO SORAVILLA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26412",
+        "Nombre": "DIEGO ALDEBAR TILLIMAN",
+        "camiseta": "43",
+        "Capitan": ""
+      },
+      {
+        "carne": "29802",
+        "Nombre": "PABLO ANDRES VOITURET",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31706",
+        "Jug_Sale": "MAXIMILIANO BARGAS",
+        "CarneEntra": "33640",
+        "Jug_Entra": "JOAQUIN DEGENER",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29802",
+        "Jug_Sale": "PABLO ANDRES VOITURET",
+        "CarneEntra": "26449",
+        "Jug_Entra": "ERISON EDUARDO ROSA",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35835",
+        "Jug_Sale": "DIEGO MARCELO BARBOSA",
+        "CarneEntra": "31706",
+        "Jug_Entra": "MAXIMILIANO BARGAS",
+        "camiseta": "98",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO MARTINELLI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

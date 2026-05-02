@@ -1,0 +1,252 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "9",
+  "partido_id": "7502",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2005-08-21 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "HACHE DE FUTBOL",
+    "GV": "1",
+    "ID": "7502"
+  },
+  "detalles": {
+    "nro_partido": "529",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-08-21 11:50:00",
+    "Fecha_fin": "2005-08-21 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "HACHE DE FUTBOL",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19883",
+        "Nombre": "SEBASTIAN MARTIN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16707",
+        "Nombre": "DIEGO HERNANI TOBIAS",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17532",
+        "Nombre": "CRYSTHIAN MARTIN HIRIGOYEN",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "8861",
+        "Nombre": "DANIEL ALBERTO SZODO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16709",
+        "Nombre": "BRUNO CHIESA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "17218",
+        "Nombre": "PABLO ENRIQUE MARGENAT",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16768",
+        "Nombre": "ALFONSO LUIS MARGENAT",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23492",
+        "Nombre": "SANTIAGO MATIAS ORTIZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16753",
+        "Nombre": "PABLO BABUGLIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "14942",
+        "Nombre": "NICOLAS DIEGO REINA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16797",
+        "Nombre": "JAVIER IMKEN",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "8861",
+        "Jug_Sale": "DANIEL ALBERTO SZODO",
+        "CarneEntra": "16753",
+        "Jug_Entra": "PABLO BABUGLIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16753",
+        "Jug_Sale": "PABLO BABUGLIA",
+        "CarneEntra": "23492",
+        "Jug_Entra": "SANTIAGO MATIAS ORTIZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16797",
+        "Jug_Sale": "JAVIER IMKEN",
+        "CarneEntra": "16768",
+        "Jug_Entra": "ALFONSO LUIS MARGENAT",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16768",
+        "Jug_Sale": "ALFONSO LUIS MARGENAT",
+        "CarneEntra": "16772",
+        "Jug_Entra": "GUZMAN CARLOS GONZALEZ",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23492",
+        "Jug_Sale": "SANTIAGO MATIAS ORTIZ",
+        "CarneEntra": "18014",
+        "Jug_Entra": "IGNACIO BOTTI",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16753",
+        "Nombre": "PABLO BABUGLIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

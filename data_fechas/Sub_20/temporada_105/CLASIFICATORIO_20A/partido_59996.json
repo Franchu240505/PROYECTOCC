@@ -1,0 +1,265 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "4",
+  "partido_id": "59996",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2018-10-02 22:00:00",
+    "Cancha": "COMPLEJO INVICTUS (INCIARTE)",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "GV": "1",
+    "ID": "59996"
+  },
+  "detalles": {
+    "nro_partido": "31",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMPLEJO INVICTUS (INCIARTE)",
+    "Fecha_Inicio": "2018-10-02 23:50:00",
+    "Fecha_fin": "2018-10-02 23:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "44042",
+        "Nombre": "NICOLAS ARMAND UGON",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47120",
+        "Nombre": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42262",
+        "Nombre": "FELIPE LOPEZ",
+        "camiseta": "79",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47120",
+        "Jug_Sale": "TOBIAS FEDERICO HOUNIE",
+        "CarneEntra": "46003",
+        "Jug_Entra": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "44029",
+        "Jug_Sale": "TOMAS SANTIAGO SLINGER",
+        "CarneEntra": "41000",
+        "Jug_Entra": "NICOLAS ARIGON",
+        "camiseta": "5",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "41003",
+        "Jug_Sale": "FEDERICO BARRIOS",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "15",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ALEJANDRO FYNN",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45789",
+        "Nombre": "JUAN PABLO COLELLA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "40030",
+        "Nombre": "ALEJO BZUROVSKI",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39133",
+        "Nombre": "IGNACIO DEBAT",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "43092",
+        "Nombre": "JUAN DIEGO MONTANS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "36920",
+        "Nombre": "JUAN IGNACIO REGO",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "38249",
+        "Nombre": "TOMAS FALCO",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "45792",
+        "Nombre": "MARTIN EDUARDO IRASTORZA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39525",
+        "Nombre": "MARTIN DONNANGELO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "36816",
+        "Nombre": "MARTIN COLELLA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "41429",
+        "Nombre": "AGUSTIN MARTINIANO SOSA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "49815",
+        "Nombre": "FRANCO BRANDI",
+        "camiseta": "34",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45792",
+        "Jug_Sale": "MARTIN EDUARDO IRASTORZA",
+        "CarneEntra": "41001",
+        "Jug_Entra": "DIEGO DABEZIES",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "41429",
+        "Jug_Sale": "AGUSTIN MARTINIANO SOSA",
+        "CarneEntra": "39927",
+        "Jug_Entra": "MARTIN HERNANDEZ",
+        "camiseta": "88",
+        "minutos": "33"
+      },
+      {
+        "CarneSale": "36816",
+        "Jug_Sale": "MARTIN COLELLA",
+        "CarneEntra": "50463",
+        "Jug_Entra": "JAVIER OROÑO",
+        "camiseta": "37",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "40030",
+        "Jug_Sale": "ALEJO BZUROVSKI",
+        "CarneEntra": "45327",
+        "Jug_Entra": "SANTIAGO STARICCO",
+        "camiseta": "32",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "49815",
+        "Jug_Sale": "FRANCO BRANDI",
+        "CarneEntra": "46124",
+        "Jug_Entra": "MATEO DUARTE",
+        "camiseta": "6",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40030",
+        "Nombre": "ALEJO BZUROVSKI",
+        "minutos": "53",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

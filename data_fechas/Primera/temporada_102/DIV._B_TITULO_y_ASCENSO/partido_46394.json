@@ -1,0 +1,269 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"B\" TITULO y ASCENSO",
+  "fecha": "2",
+  "partido_id": "46394",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2015-09-27 11:00:00",
+    "Cancha": "SAN ISIDRO LOMAS",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "46394"
+  },
+  "detalles": {
+    "nro_partido": "1147",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"B\" TITULO y ASCENSO",
+    "Cancha": "SAN ISIDRO LOMAS",
+    "Fecha_Inicio": "2015-09-27 13:00:00",
+    "Fecha_fin": "2015-09-27 13:00:00",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "32644",
+        "Nombre": "JOSE IGNACIO STRATTA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "25593",
+        "Nombre": "FELIX GABRIEL BELLOMO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33775",
+        "Nombre": "BRUNO FRANCO PASTORINO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43721",
+        "Nombre": "BRUNO RIVERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "33056",
+        "Nombre": "PABLO PANTIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33533",
+        "Nombre": "GUILLERMO GONZALO DE ARMAS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40527",
+        "Nombre": "SANTIAGO LARRALDE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "32028",
+        "Nombre": "FACUNDO RODRIGUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "33101",
+        "Nombre": "LEONARDO SEBASTIAN VIDALIN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "38777",
+        "Nombre": "LADARIO MARCELO DA ROSA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "29926",
+        "Nombre": "JOAQUIN TEJERIA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33533",
+        "Jug_Sale": "GUILLERMO GONZALO DE ARMAS",
+        "CarneEntra": "34193",
+        "Jug_Entra": "ANDRES EZEQUIEL DIAZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29926",
+        "Jug_Sale": "JOAQUIN TEJERIA",
+        "CarneEntra": "33057",
+        "Jug_Entra": "RUBEN LUIS BALERON",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33101",
+        "Jug_Sale": "LEONARDO SEBASTIAN VIDALIN",
+        "CarneEntra": "23470",
+        "Jug_Entra": "SEBASTIAN RAFAEL GONZALEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40527",
+        "Jug_Sale": "SANTIAGO LARRALDE",
+        "CarneEntra": "33102",
+        "Jug_Entra": "NICOLAS EMILIO LASSERRA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32028",
+        "Jug_Sale": "FACUNDO RODRIGUEZ",
+        "CarneEntra": "15400",
+        "Jug_Entra": "MAURO ENRIQUE GONZALEZ",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29926",
+        "Nombre": "JOAQUIN TEJERIA",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32028",
+        "Nombre": "FACUNDO RODRIGUEZ",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33057",
+        "Nombre": "RUBEN LUIS BALERON",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "14693",
+        "Nombre": "DIEGO JALMA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "25636",
+        "Nombre": "MATEO DANIEL GARCIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "99",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "90253",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2024-10-05 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "1",
+    "ID": "90253"
+  },
+  "detalles": {
+    "nro_partido": "493",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-10-05 13:10:00",
+    "Fecha_fin": "2024-10-05 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "26727",
+        "Jug_Entra": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "minutos": "71",
+        "EnContra": "0"
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "minutos": "83",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "59355",
+        "Nombre": "AUGUSTO GUERRA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "33332",
+        "Nombre": "JUAN IGNACIO ARANCIBIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "59048",
+        "Nombre": "FACUNDO GARCIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "46910",
+        "Nombre": "FELIPE VERDUN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "63478",
+        "Nombre": "MICHAEL NAHUEL PAIS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42915",
+        "Nombre": "IVAN LAGO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "31298",
+        "Nombre": "SANTIAGO OMAR TORIJA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18760",
+        "Nombre": "RODRIGO DEL CAMPO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "58921",
+        "Nombre": "LEANDRO ANDRES GRIGNETTI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "60490",
+        "Nombre": "NICOLAS OTERO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40692",
+        "Nombre": "NICOLAS COLLINS",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40692",
+        "Jug_Sale": "NICOLAS COLLINS",
+        "CarneEntra": "31292",
+        "Jug_Entra": "SANTIAGO ELIAS GAGGERO",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "31298",
+        "Jug_Sale": "SANTIAGO OMAR TORIJA",
+        "CarneEntra": "58350",
+        "Jug_Entra": "RAMIRO LEONCINI",
+        "camiseta": "21",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "60490",
+        "Jug_Sale": "NICOLAS OTERO",
+        "CarneEntra": "44869",
+        "Jug_Entra": "ISMAEL BLUM",
+        "camiseta": "11",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "42915",
+        "Jug_Sale": "IVAN LAGO",
+        "CarneEntra": "36099",
+        "Jug_Entra": "EZEQUIEL ROJAS",
+        "camiseta": "9",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "31298",
+        "Jug_Sale": "SANTIAGO OMAR TORIJA",
+        "CarneEntra": "53807",
+        "Jug_Entra": "JUAN PEDRO GOMEZ",
+        "camiseta": "14",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "58921",
+        "Nombre": "LEANDRO ANDRES GRIGNETTI",
+        "minutos": "34",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

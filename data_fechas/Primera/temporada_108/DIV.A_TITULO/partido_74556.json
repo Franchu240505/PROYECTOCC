@@ -1,0 +1,305 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"A\" TITULO",
+  "fecha": "6",
+  "partido_id": "74556",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2021-11-26 20:30:00",
+    "Cancha": "CARRASCO LAWN TENIS (KM 23)",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "2",
+    "ID": "74556"
+  },
+  "detalles": {
+    "nro_partido": "963",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"A\" TITULO",
+    "Cancha": "CARRASCO LAWN TENIS (KM 23)",
+    "Fecha_Inicio": "2021-11-26 21:50:00",
+    "Fecha_fin": "2021-11-26 21:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39597",
+        "Jug_Sale": "JUAN MANUEL VIGORITO",
+        "CarneEntra": "38310",
+        "Jug_Entra": "FEDERICO PONTE",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "32400",
+        "Jug_Entra": "MATIAS DANIEL RIOS",
+        "camiseta": "11",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "14",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "38310",
+        "Jug_Entra": "FEDERICO PONTE",
+        "camiseta": "3",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "93",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "80",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "75",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28362",
+        "Nombre": "JUAN PABLO MARSICANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39903",
+        "Nombre": "MANUEL FERNANDEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "40246",
+        "Nombre": "LUCAS NERY CALCAGNO",
+        "camiseta": "65",
+        "Capitan": ""
+      },
+      {
+        "carne": "31952",
+        "Nombre": "JOAQUIN REBELLATO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28144",
+        "Nombre": "ANDRES ANTONIO BESIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48826",
+        "Nombre": "JOAQUIN PODESTA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29653",
+        "Nombre": "MARTIN MUSETTI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27444",
+        "Nombre": "FERNANDO RUBEN MATO",
+        "camiseta": "84",
+        "Capitan": ""
+      },
+      {
+        "carne": "23708",
+        "Nombre": "LEANDRO JOSE FERNANDEZ",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28362",
+        "Jug_Sale": "JUAN PABLO MARSICANO",
+        "CarneEntra": "41005",
+        "Jug_Entra": "NICOLAS RAFFO",
+        "camiseta": "26",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28144",
+        "Jug_Sale": "ANDRES ANTONIO BESIO",
+        "CarneEntra": "46795",
+        "Jug_Entra": "BRUNO ABBATE",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "27444",
+        "Jug_Sale": "FERNANDO RUBEN MATO",
+        "CarneEntra": "26011",
+        "Jug_Entra": "MAURO GIAMMARCHI",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39903",
+        "Jug_Sale": "MANUEL FERNANDEZ",
+        "CarneEntra": "44809",
+        "Jug_Entra": "TOMAS JOSE SANZ",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28619",
+        "Jug_Sale": "NICOLAS RODRIGUEZ",
+        "CarneEntra": "44810",
+        "Jug_Entra": "SANTIAGO GONZALEZ",
+        "camiseta": "24",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "48826",
+        "Jug_Sale": "JOAQUIN PODESTA",
+        "CarneEntra": "40998",
+        "Jug_Entra": "FELIPE FRUGONE",
+        "camiseta": "5",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23708",
+        "Nombre": "LEANDRO JOSE FERNANDEZ",
+        "minutos": "11",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23708",
+        "Nombre": "LEANDRO JOSE FERNANDEZ",
+        "minutos": "6",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" TIT Y ASC",
+  "fecha": "2",
+  "partido_id": "21446",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2009-11-08 10:05:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "SUDAMERICA UNIVERSITARIO",
+    "GV": "1",
+    "ID": "21446"
+  },
+  "detalles": {
+    "nro_partido": "1154",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" TIT Y ASC",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-11-08 00:00:00",
+    "Fecha_fin": "2009-11-08 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "SUDAMERICA UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "19554",
+        "Jug_Entra": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19554",
+        "Jug_Sale": "EZEQUIEL ALEJANDRO GOMEZ",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23541",
+        "Nombre": "MANUEL PEREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26701",
+        "Nombre": "MARCELO GUSTAVO MEDINA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21491",
+        "Nombre": "DIEGO ESTAVILLO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20424",
+        "Nombre": "FEDERICO GONZALO GOMEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24018",
+        "Nombre": "CESAR FERNANDO CACERES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22382",
+        "Nombre": "TABARE JUAN PEREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32692",
+        "Nombre": "FERNANDO ANDRES LOPEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26843",
+        "Nombre": "JERONIMO JUAN TOYOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24676",
+        "Nombre": "MAXIMILIANO HUMBERTO CORRALES",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24600",
+        "Nombre": "GABRIEL ANTONIO FARCILLI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22243",
+        "Nombre": "JOAQUIN TOYOS",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24600",
+        "Jug_Sale": "GABRIEL ANTONIO FARCILLI",
+        "CarneEntra": "32202",
+        "Jug_Entra": "DARIO MARTIN PIZANO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26843",
+        "Jug_Sale": "JERONIMO JUAN TOYOS",
+        "CarneEntra": "25157",
+        "Jug_Entra": "MANUEL LOPEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22243",
+        "Nombre": "JOAQUIN TOYOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

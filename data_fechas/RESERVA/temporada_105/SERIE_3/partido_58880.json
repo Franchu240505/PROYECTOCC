@@ -1,0 +1,302 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "8",
+  "partido_id": "58880",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2018-07-14 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "CEIBOS CLUB",
+    "GV": "0",
+    "ID": "58880"
+  },
+  "detalles": {
+    "nro_partido": "104",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-07-14 13:05:00",
+    "Fecha_fin": "2018-07-14 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "CEIBOS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "17",
+        "minutos": "14"
+      },
+      {
+        "CarneSale": "35673",
+        "Jug_Sale": "ALBERTO JERONIMO NOGUERA",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "15",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "8",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "36002",
+        "Jug_Entra": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "51",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "59",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "minutos": "24",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "minutos": "52",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO NICOLAS NOGUERA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50045",
+        "Nombre": "EDER AGUSTIN SILVA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41413",
+        "Nombre": "BRUNO VIGNOTTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21279",
+        "Nombre": "GONZALO FEDERICO MULLIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26004",
+        "Nombre": "JOAQUIN FRASCHINI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "41411",
+        "Nombre": "JOAQUIN ALEJANDRO GOMEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "30063",
+        "Nombre": "FRANCISCO AGUSTIN MARONNA",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35405",
+        "Nombre": "NICOLAS ECHEGOYEN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "41897",
+        "Nombre": "IGNACIO CABRERA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "24753",
+        "Nombre": "FERNANDO CARRASCO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "30056",
+        "Nombre": "DIEGO JUAN REQUENA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "23902",
+        "Nombre": "ENRIQUE MARTIN BOIX",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41897",
+        "Jug_Sale": "IGNACIO CABRERA",
+        "CarneEntra": "32388",
+        "Jug_Entra": "AGUSTIN CALVO",
+        "camiseta": "18",
+        "minutos": "42"
+      },
+      {
+        "CarneSale": "30056",
+        "Jug_Sale": "DIEGO JUAN REQUENA",
+        "CarneEntra": "39059",
+        "Jug_Entra": "GUILLERMO JOSE BARREIRO",
+        "camiseta": "10",
+        "minutos": "44"
+      },
+      {
+        "CarneSale": "30063",
+        "Jug_Sale": "FRANCISCO AGUSTIN MARONNA",
+        "CarneEntra": "31779",
+        "Jug_Entra": "AGUSTIN OTEGUI",
+        "camiseta": "7",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "23902",
+        "Jug_Sale": "ENRIQUE MARTIN BOIX",
+        "CarneEntra": "35030",
+        "Jug_Entra": "DIEGO TOSAR",
+        "camiseta": "20",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "41411",
+        "Jug_Sale": "JOAQUIN ALEJANDRO GOMEZ",
+        "CarneEntra": "34953",
+        "Jug_Entra": "JUAN PEDRO TORRES NEGREIRA",
+        "camiseta": "14",
+        "minutos": "70"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FERNANDO CARRASCO"
+      },
+      {
+        "Nombre": "JOAQUIN FRASCHINI"
+      },
+      {
+        "Nombre": "JOAQUIN ALEJANDRO GOMEZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

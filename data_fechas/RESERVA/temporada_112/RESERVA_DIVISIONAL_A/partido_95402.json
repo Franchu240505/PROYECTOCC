@@ -1,0 +1,317 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "95402",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2025-08-30 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "2",
+    "ID": "95402"
+  },
+  "detalles": {
+    "nro_partido": "70",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-08-30 13:15:00",
+    "Fecha_fin": "2025-08-30 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "50842",
+        "Jug_Entra": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "56908",
+        "Jug_Sale": "GUILLERMO HOUNIE",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "14",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "94",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "32",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO RICARDO MOLINS"
+      },
+      {
+        "Nombre": "DIEGO RAFAEL ZAFFARONI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "58246",
+        "Nombre": "IGNACIO BARCELO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46910",
+        "Nombre": "FELIPE VERDUN",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42097",
+        "Nombre": "JUAN MANUEL LEIZA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31292",
+        "Nombre": "SANTIAGO ELIAS GAGGERO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "50718",
+        "Nombre": "MATEO JOSE QUINTELA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "61852",
+        "Nombre": "BRUNO CAMBIASO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "59302",
+        "Nombre": "TOMAS LEANDRO CESAR",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "57413",
+        "Nombre": "ENZO SEBASTIAN LAXAGUE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "60490",
+        "Nombre": "NICOLAS OTERO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "63478",
+        "Nombre": "MICHAEL NAHUEL PAIS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "56963",
+        "Nombre": "LUCAS BERTIN",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50718",
+        "Jug_Sale": "MATEO JOSE QUINTELA",
+        "CarneEntra": "62452",
+        "Jug_Entra": "FRANCISCO ARRUA",
+        "camiseta": "22",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "57413",
+        "Jug_Sale": "ENZO SEBASTIAN LAXAGUE",
+        "CarneEntra": "56667",
+        "Jug_Entra": "JUAN DIEGO GODOY",
+        "camiseta": "16",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "63478",
+        "Jug_Sale": "MICHAEL NAHUEL PAIS",
+        "CarneEntra": "58350",
+        "Jug_Entra": "RAMIRO LEONCINI",
+        "camiseta": "4",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "59302",
+        "Jug_Sale": "TOMAS LEANDRO CESAR",
+        "CarneEntra": "55500",
+        "Jug_Entra": "TOMAS KEUROGLIAN",
+        "camiseta": "6",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "56963",
+        "Nombre": "LUCAS BERTIN",
+        "minutos": "77",
+        "EnContra": "1"
+      },
+      {
+        "carne": "60490",
+        "Nombre": "NICOLAS OTERO",
+        "minutos": "17",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO ELIAS GAGGERO"
+      },
+      {
+        "Nombre": "JUAN MANUEL LEIZA"
+      },
+      {
+        "Nombre": "NICOLAS OTERO"
+      },
+      {
+        "Nombre": "BRUNO CAMBIASO"
+      }
+    ],
+    "expulsados": []
+  }
+}

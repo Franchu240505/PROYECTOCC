@@ -1,0 +1,272 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "14",
+  "partido_id": "10833",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2006-09-09 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "7",
+    "Visitante": "CEIBOS CLUB",
+    "GV": "0",
+    "ID": "10833"
+  },
+  "detalles": {
+    "nro_partido": "299",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-09-09 17:20:00",
+    "Fecha_fin": "2006-09-09 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "7",
+    "puntos_locatario": "3",
+    "Visitante": "CEIBOS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "24993",
+        "Jug_Entra": "CARLOS MARIA ALGORTA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "26975",
+        "Jug_Entra": "ALEJO BORDABERRY",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22627",
+        "Nombre": "JUAN ANDRES CARRERAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21202",
+        "Nombre": "MATIAS JAVIER CARLUCCIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21443",
+        "Nombre": "GONZALO SANTIAGO FARAL",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25009",
+        "Nombre": "MARCELO PABLO DUPIN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20178",
+        "Nombre": "KLAUS SCHNEEBERGER",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21091",
+        "Nombre": "RAFAEL EDUARDO INTHAMOUSSU",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21363",
+        "Nombre": "HERACLIO SEBASTIAN LABANDERA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21359",
+        "Nombre": "AGUSTIN DIEGO FRASCHINI",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "22265",
+        "Nombre": "WELLINGTON RODRIGO BERENGUER",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21645",
+        "Nombre": "FEDERICO JORGE TRAPP",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21310",
+        "Nombre": "MARTIN BAROFFIO",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25009",
+        "Jug_Sale": "MARCELO PABLO DUPIN",
+        "CarneEntra": "22526",
+        "Jug_Entra": "LUIS EDUARDO OLIVERA",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

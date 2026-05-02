@@ -1,0 +1,309 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "1",
+  "partido_id": "34177",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2013-04-21 11:00:00",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "34177"
+  },
+  "detalles": {
+    "nro_partido": "21",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Fecha_Inicio": "2013-04-21 12:50:00",
+    "Fecha_fin": "2013-04-21 12:50:00",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "38412",
+        "Nombre": "FELIX KOSSMANN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20044",
+        "Nombre": "JUAN FRANCISCO ALAGIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26521",
+        "Nombre": "SEBASTIAN DE AZPITARTE",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27947",
+        "Nombre": "DIEGO CALVETE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "27620",
+        "Nombre": "AUGUSTO HECTOR TRICOTTI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "23941",
+        "Nombre": "JUAN MARTIN SISTO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "27399",
+        "Nombre": "JOAQUIN PASQUET",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "27395",
+        "Nombre": "ERNESTO JULIO TRICOTTI",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "26675",
+        "Nombre": "MATIAS ALONSO",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "34883",
+        "Nombre": "SANTIAGO ANDRES GARELLI",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27395",
+        "Jug_Sale": "ERNESTO JULIO TRICOTTI",
+        "CarneEntra": "28020",
+        "Jug_Entra": "JOAQUIN JOSE CURA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26521",
+        "Jug_Sale": "SEBASTIAN DE AZPITARTE",
+        "CarneEntra": "23274",
+        "Jug_Entra": "FEDERICO JOSE FRADILETTI",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29507",
+        "Jug_Sale": "ANTONIO SOTO",
+        "CarneEntra": "16262",
+        "Jug_Entra": "GONZALO NION",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27399",
+        "Jug_Sale": "JOAQUIN PASQUET",
+        "CarneEntra": "23517",
+        "Jug_Entra": "ALEXANDER REINER KOSSMANN",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20044",
+        "Jug_Sale": "JUAN FRANCISCO ALAGIA",
+        "CarneEntra": "27961",
+        "Jug_Entra": "JUAN MANUEL SCHAICH",
+        "camiseta": "77",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23274",
+        "Nombre": "FEDERICO JOSE FRADILETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23941",
+        "Nombre": "JUAN MARTIN SISTO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26675",
+        "Nombre": "MATIAS ALONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN MARTIN SISTO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "38015",
+        "Nombre": "ALFONSO BARRAGAN",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "35280",
+        "Jug_Entra": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38015",
+        "Jug_Sale": "ALFONSO BARRAGAN",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "38867",
+        "Jug_Entra": "MATEO PALLARES",
+        "camiseta": "77",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "14",
+  "partido_id": "58917",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2018-07-14 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CLUB SEMINARIO",
+    "GV": "0",
+    "ID": "58917"
+  },
+  "detalles": {
+    "nro_partido": "106",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-07-14 17:20:00",
+    "Fecha_fin": "2018-07-14 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CLUB SEMINARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46346",
+        "Nombre": "FELIPE BARRERE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47120",
+        "Nombre": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "41000",
+        "Jug_Entra": "NICOLAS ARIGON",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44033",
+        "Jug_Sale": "FACUNDO ALONSO",
+        "CarneEntra": "41006",
+        "Jug_Entra": "AGUSTIN ALVAREZ",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "66",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "minutos": "32",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN DIEGO GONZALEZ"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45817",
+        "Nombre": "MATIAS ESTAPE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40621",
+        "Nombre": "JUAN DIEGO MAROTE",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "39147",
+        "Nombre": "SEBASTIAN ECHEVERZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "41822",
+        "Nombre": "PEDRO ADOLFO O`NEILL",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40622",
+        "Nombre": "GUILLERMO SOSA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "42449",
+        "Nombre": "JUAN ANDRES ROIBAL",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39017",
+        "Nombre": "GERMAN FRAGA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "48062",
+        "Nombre": "MATEO MIGUEL MANCINI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "39053",
+        "Nombre": "ANDRES BRUSCO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39004",
+        "Nombre": "IGNACIO TOTORICA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47696",
+        "Nombre": "IGNACIO TOMAS ESTEFAN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42449",
+        "Jug_Sale": "JUAN ANDRES ROIBAL",
+        "CarneEntra": "46261",
+        "Jug_Entra": "BRUNO MARTIN MINASIAN",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "48062",
+        "Jug_Sale": "MATEO MIGUEL MANCINI",
+        "CarneEntra": "41177",
+        "Jug_Entra": "GONZALO MUÑOZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39053",
+        "Jug_Sale": "ANDRES BRUSCO",
+        "CarneEntra": "43688",
+        "Jug_Entra": "LUIS ALVAREZ",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JUAN DIEGO MAROTE"
+      },
+      {
+        "Nombre": "IGNACIO TOMAS ESTEFAN"
+      }
+    ],
+    "expulsados": []
+  }
+}

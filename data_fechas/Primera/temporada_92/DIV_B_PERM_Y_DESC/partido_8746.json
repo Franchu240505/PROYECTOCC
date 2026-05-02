@@ -1,0 +1,257 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM Y DESC",
+  "fecha": "4",
+  "partido_id": "8746",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2005-11-06 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "GV": "1",
+    "ID": "8746"
+  },
+  "detalles": {
+    "nro_partido": "1183",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM Y DESC",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-11-06 11:45:00",
+    "Fecha_fin": "2005-11-06 11:45:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23046",
+        "Nombre": "ANDRES GABRIEL CANOBRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16308",
+        "Nombre": "JAVIER JORGE FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "11121",
+        "Nombre": "PAUL ALFRED MARTIN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25988",
+        "Nombre": "JUAN FRANCISCO TORRES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16427",
+        "Nombre": "FEDERICO MARCOS DEAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "11553",
+        "Nombre": "NICOLAS CARLOS RESTUCCIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17068",
+        "Nombre": "RAFAEL FEDERICO MORATO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18911",
+        "Nombre": "MARCELO ANDRES DREWS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "15616",
+        "Nombre": "SEBASTIAN DOMINGO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16359",
+        "Nombre": "RODOLFO MEZZERA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18911",
+        "Jug_Sale": "MARCELO ANDRES DREWS",
+        "CarneEntra": "12790",
+        "Jug_Entra": "DIEGO BENSION",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17068",
+        "Jug_Sale": "RAFAEL FEDERICO MORATO",
+        "CarneEntra": "16441",
+        "Jug_Entra": "ERNESTO VALENTIN CAMEJO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11553",
+        "Jug_Sale": "NICOLAS CARLOS RESTUCCIA",
+        "CarneEntra": "18057",
+        "Jug_Entra": "GUSTAVO CHIARINO",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16441",
+        "Nombre": "ERNESTO VALENTIN CAMEJO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

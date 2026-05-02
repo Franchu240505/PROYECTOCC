@@ -1,0 +1,329 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\" SERIE (2)",
+  "fecha": "7",
+  "partido_id": "48603",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2016-06-11 15:30:00",
+    "Cancha": "LOS MILAGROS",
+    "Locatario": "COLEGIO Y LICEO INGLES",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "6",
+    "ID": "48603"
+  },
+  "detalles": {
+    "nro_partido": "133",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" SERIE (2)",
+    "Cancha": "LOS MILAGROS",
+    "Fecha_Inicio": "2016-06-11 17:17:00",
+    "Fecha_fin": "2016-06-11 17:17:00",
+    "Locatario": "COLEGIO Y LICEO INGLES",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "6",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "37150",
+        "Nombre": "GERONIMO AGUSTIN KACHELE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "36939",
+        "Nombre": "SEBASTIAN AMOZA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39481",
+        "Nombre": "FELIPE REY",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "38312",
+        "Nombre": "ILAN BARUCH",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "41039",
+        "Nombre": "MATIAS PINO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "41151",
+        "Nombre": "MATIAS ENRIQUE SALAZAR",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "45310",
+        "Nombre": "TOMAS ANTONIO MILAT",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "39398",
+        "Nombre": "JOAQUIN RODRIGUEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "40079",
+        "Nombre": "GUZMAN AMILIVIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "45307",
+        "Nombre": "RICARDO MINOLA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "39287",
+        "Nombre": "NICOLAS MONTERO",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36939",
+        "Jug_Sale": "SEBASTIAN AMOZA",
+        "CarneEntra": "45308",
+        "Jug_Entra": "MATEO MONTAÑES",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45307",
+        "Jug_Sale": "RICARDO MINOLA",
+        "CarneEntra": "41043",
+        "Jug_Entra": "JUAN MANUEL DIEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41039",
+        "Jug_Sale": "MATIAS PINO",
+        "CarneEntra": "44530",
+        "Jug_Entra": "FEDERICO LAMPARIELLO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41151",
+        "Jug_Sale": "MATIAS ENRIQUE SALAZAR",
+        "CarneEntra": "39292",
+        "Jug_Entra": "GUILLERMO GIL",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40079",
+        "Jug_Sale": "GUZMAN AMILIVIA",
+        "CarneEntra": "41582",
+        "Jug_Entra": "FEDERICO ETCHEGOYEN",
+        "camiseta": "69",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40079",
+        "Nombre": "GUZMAN AMILIVIA",
+        "minutos": "44",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ILAN BARUCH"
+      },
+      {
+        "Nombre": "GUZMAN AMILIVIA"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JOAQUIN RODRIGUEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39427",
+        "Jug_Entra": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40577",
+        "Jug_Sale": "JOAQUIN ARTAGAVEYTIA",
+        "CarneEntra": "39424",
+        "Jug_Entra": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "37132",
+        "Jug_Entra": "GUILLERMO VAZQUEZ",
+        "camiseta": "78",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39526",
+        "Jug_Sale": "JUAN MARTIN BASIGALUZ",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "37187",
+        "Jug_Entra": "GUILLERMO DEAL",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "38559",
+        "Nombre": "JUAN PABLO GARCIA",
+        "minutos": "74",
+        "EnContra": "1"
+      },
+      {
+        "carne": "38559",
+        "Nombre": "JUAN PABLO GARCIA",
+        "minutos": "89",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "minutos": "80",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "minutos": "14",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "minutos": "64",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "minutos": "53",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS OEHLER"
+      }
+    ],
+    "expulsados": []
+  }
+}

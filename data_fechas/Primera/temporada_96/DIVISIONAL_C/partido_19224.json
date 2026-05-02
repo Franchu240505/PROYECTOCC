@@ -1,0 +1,278 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "4",
+  "partido_id": "19224",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2009-06-07 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "TACUAREMBO UNIVERSITARIO",
+    "GV": "1",
+    "ID": "19224"
+  },
+  "detalles": {
+    "nro_partido": "234",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-06-07 11:50:00",
+    "Fecha_fin": "2009-06-07 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "TACUAREMBO UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "23297",
+        "Jug_Entra": "NICOLAS PLATERO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "19554",
+        "Jug_Entra": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "27",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25753",
+        "Nombre": "JHON MICHAEL MANZZI",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22228",
+        "Nombre": "DIEGO EDGARDO SOSA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23225",
+        "Nombre": "GONZALO ALEXIS RODRIGUEZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18996",
+        "Nombre": "DAVID BENAVIDES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "29709",
+        "Nombre": "MILTON DANIEL MALDEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "27790",
+        "Nombre": "DIEGO ERNESTO CORREA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "25523",
+        "Nombre": "LEONARDO ENRIQUE MONTES DE OCA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18861",
+        "Nombre": "GLADIMIR MELO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "31074",
+        "Nombre": "FERNANDO SEBASTIAN BRIZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21704",
+        "Nombre": "GERARDO HUGO GONZALEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "31225",
+        "Nombre": "LUIS EDUARDO LAGOS",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18861",
+        "Jug_Sale": "GLADIMIR MELO",
+        "CarneEntra": "19440",
+        "Jug_Entra": "SANTIAGO CASTELLS",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31074",
+        "Jug_Sale": "FERNANDO SEBASTIAN BRIZ",
+        "CarneEntra": "32057",
+        "Jug_Entra": "GONZALO GABRIEL PEDROZO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31225",
+        "Jug_Sale": "LUIS EDUARDO LAGOS",
+        "CarneEntra": "26855",
+        "Jug_Entra": "MARCELO ENRIQUE DAVILA",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29709",
+        "Jug_Sale": "MILTON DANIEL MALDEZ",
+        "CarneEntra": "31238",
+        "Jug_Entra": "MAURO NAZARENO ALMIRON",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21704",
+        "Jug_Sale": "GERARDO HUGO GONZALEZ",
+        "CarneEntra": "20705",
+        "Jug_Entra": "FERNANDO ARIEL FALCON",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "25753",
+        "Nombre": "JHON MICHAEL MANZZI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DIEGO ERNESTO CORREA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "15",
+      "PG": "10",
+      "PE": "3",
+      "PP": "2",
+      "GF": "33",
+      "GC": "15",
+      "Puntos": "33"
+    },
+    {
+      "Institucion": "INDEPENDIENTE",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "5",
+      "PP": "1",
+      "GF": "27",
+      "GC": "11",
+      "Puntos": "32"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "2",
+      "PP": "4",
+      "GF": "27",
+      "GC": "15",
+      "Puntos": "29"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "15",
+      "PG": "8",
+      "PE": "4",
+      "PP": "3",
+      "GF": "25",
+      "GC": "11",
+      "Puntos": "28"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "1",
+      "PP": "5",
+      "GF": "30",
+      "GC": "13",
+      "Puntos": "28"
+    },
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "5",
+      "PP": "3",
+      "GF": "26",
+      "GC": "24",
+      "Puntos": "26"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "15",
+      "PG": "8",
+      "PE": "2",
+      "PP": "5",
+      "GF": "26",
+      "GC": "11",
+      "Puntos": "26"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "2",
+      "PP": "6",
+      "GF": "15",
+      "GC": "18",
+      "Puntos": "23"
+    },
+    {
+      "Institucion": "OBC AZULGRANA.",
+      "PJ": "15",
+      "PG": "6",
+      "PE": "3",
+      "PP": "6",
+      "GF": "17",
+      "GC": "21",
+      "Puntos": "21"
+    },
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "15",
+      "PG": "6",
+      "PE": "2",
+      "PP": "7",
+      "GF": "20",
+      "GC": "21",
+      "Puntos": "20"
+    },
+    {
+      "Institucion": "J.M.L.M",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "6",
+      "PP": "6",
+      "GF": "20",
+      "GC": "29",
+      "Puntos": "15"
+    },
+    {
+      "Institucion": "CENTRO CRISTOBAL COLON",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "3",
+      "PP": "9",
+      "GF": "18",
+      "GC": "37",
+      "Puntos": "12"
+    },
+    {
+      "Institucion": "OLD IVY",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "3",
+      "PP": "9",
+      "GF": "19",
+      "GC": "28",
+      "Puntos": "12"
+    },
+    {
+      "Institucion": "A.E.B.U",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "2",
+      "PP": "10",
+      "GF": "18",
+      "GC": "32",
+      "Puntos": "11"
+    },
+    {
+      "Institucion": "CITY PARK",
+      "PJ": "15",
+      "PG": "2",
+      "PE": "4",
+      "PP": "9",
+      "GF": "13",
+      "GC": "20",
+      "Puntos": "10"
+    },
+    {
+      "Institucion": "ALEMAN UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "1",
+      "PE": "5",
+      "PP": "9",
+      "GF": "11",
+      "GC": "39",
+      "Puntos": "8"
+    }
+  ]
+}

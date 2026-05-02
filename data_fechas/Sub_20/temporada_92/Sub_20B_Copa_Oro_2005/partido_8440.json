@@ -1,0 +1,282 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "7",
+  "partido_id": "8440",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2005-10-15 17:32:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "DEFENSOR SPORTING",
+    "GV": "2",
+    "ID": "8440"
+  },
+  "detalles": {
+    "nro_partido": "309",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-10-15 19:16:00",
+    "Fecha_fin": "2005-10-15 19:16:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "DEFENSOR SPORTING",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22436",
+        "Nombre": "FELIPE PELZEL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25121",
+        "Nombre": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "36",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "22164",
+        "Jug_Entra": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22018",
+        "Jug_Sale": "JERONIMO GINZO",
+        "CarneEntra": "24994",
+        "Jug_Entra": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22436",
+        "Jug_Sale": "FELIPE PELZEL",
+        "CarneEntra": "18376",
+        "Jug_Entra": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22018",
+        "Jug_Sale": "JERONIMO GINZO",
+        "CarneEntra": "24191",
+        "Jug_Entra": "FRANCISCO JAVIER ITURRIA",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20542",
+        "Nombre": "SANTIAGO JAVIER GARCIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21472",
+        "Nombre": "JORGE ATILIO MORALES",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21347",
+        "Nombre": "GUILLERMO FERNANDO TORIJA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21351",
+        "Nombre": "EMILIANO GENTA",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25384",
+        "Nombre": "JORGE ENRIQUE VALLES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23533",
+        "Nombre": "SEBASTIAN CAMILO OGARA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "25913",
+        "Nombre": "DIEGO MARTIN SUAREZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18269",
+        "Nombre": "ALVARO RAUL CASTRO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "25787",
+        "Nombre": "CARLOS DANIEL LOPEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "25914",
+        "Nombre": "ALEJANDRO GABRIEL PEREYRA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "19240",
+        "Nombre": "NICOLAS GABRIEL MARTINEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25384",
+        "Jug_Sale": "JORGE ENRIQUE VALLES",
+        "CarneEntra": "25787",
+        "Jug_Entra": "CARLOS DANIEL LOPEZ",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25914",
+        "Jug_Sale": "ALEJANDRO GABRIEL PEREYRA",
+        "CarneEntra": "20887",
+        "Jug_Entra": "EMILIANO MARIO TURCATTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25787",
+        "Jug_Sale": "CARLOS DANIEL LOPEZ",
+        "CarneEntra": "21465",
+        "Jug_Entra": "ADRIAN MERCADER",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25913",
+        "Jug_Sale": "DIEGO MARTIN SUAREZ",
+        "CarneEntra": "22160",
+        "Jug_Entra": "JOAQUIN MERCADER",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21347",
+        "Jug_Sale": "GUILLERMO FERNANDO TORIJA",
+        "CarneEntra": "18273",
+        "Jug_Entra": "JORGE EDUARDO DOMINGUEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21351",
+        "Nombre": "EMILIANO GENTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23533",
+        "Nombre": "SEBASTIAN CAMILO OGARA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

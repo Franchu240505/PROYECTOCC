@@ -1,0 +1,264 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\" PER.DESC.",
+  "fecha": "2",
+  "partido_id": "29010",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2011-10-29 17:45:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CENTRO CRISTOBAL COLON",
+    "GV": "1",
+    "ID": "29010"
+  },
+  "detalles": {
+    "nro_partido": "385",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" PER.DESC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-10-29 19:35:00",
+    "Fecha_fin": "2011-10-29 19:35:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CENTRO CRISTOBAL COLON",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "28703",
+        "Nombre": "JUAN MARIA DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33261",
+        "Nombre": "JOAQUIN PONCE DE LEON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "30908",
+        "Nombre": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "33837",
+        "Jug_Entra": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30908",
+        "Jug_Sale": "DIEGO CLAVERA",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33361",
+        "Jug_Sale": "GERONIMO CASSONI",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33261",
+        "Jug_Sale": "JOAQUIN PONCE DE LEON",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29107",
+        "Nombre": "FABRIZIO DANIEL BORSANI",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35667",
+        "Nombre": "MARCELO AGUSTIN PELLEGRINO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35661",
+        "Nombre": "IGNACIO GERMAN ARTIGAS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35668",
+        "Nombre": "MATTIAS JOAN ALVEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35664",
+        "Nombre": "JUAN IGNACIO CALASSO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35663",
+        "Nombre": "SANTIAGO MARIANO VIERA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "34452",
+        "Nombre": "BRUNO SANTIAGO MARITATO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "30068",
+        "Nombre": "MAURIZIO ADRIAN BORSANI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "36055",
+        "Nombre": "JOSE IGNACIO MANDIONI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35675",
+        "Nombre": "JHON XAVIER BAEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36056",
+        "Nombre": "EZEQUIEL FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34452",
+        "Jug_Sale": "BRUNO SANTIAGO MARITATO",
+        "CarneEntra": "32383",
+        "Jug_Entra": "MAURO GIOSCIA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36055",
+        "Jug_Sale": "JOSE IGNACIO MANDIONI",
+        "CarneEntra": "35947",
+        "Jug_Entra": "ALVARO JAVIER PIRIZ",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35675",
+        "Nombre": "JHON XAVIER BAEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO MARIANO VIERA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

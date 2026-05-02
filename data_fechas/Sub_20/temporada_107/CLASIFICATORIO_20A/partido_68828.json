@@ -1,0 +1,289 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "12",
+  "partido_id": "68828",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2020-10-12 16:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "2",
+    "ID": "68828"
+  },
+  "detalles": {
+    "nro_partido": "92",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-10-12 17:50:00",
+    "Fecha_fin": "2020-10-12 17:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Expulsado DT de Old Christians por protestas reiteradas."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "47289",
+        "Nombre": "LUIS PEDRO PONCE DE LEON",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "53976",
+        "Nombre": "MATEO STORACE",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53976",
+        "Jug_Sale": "MATEO STORACE",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "29",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "46844",
+        "Jug_Entra": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "51",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "42911",
+        "Jug_Sale": "SANTIAGO BELDERRAIN",
+        "CarneEntra": "47790",
+        "Jug_Entra": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "47289",
+        "Jug_Sale": "LUIS PEDRO PONCE DE LEON",
+        "CarneEntra": "50316",
+        "Jug_Entra": "MANUEL IRULEGUY",
+        "camiseta": "11",
+        "minutos": "72"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "32",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "IGNACIO MESIAS"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45220",
+        "Nombre": "THOMAS SHEPPARD",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52630",
+        "Nombre": "MAXIMILIANO NICOLAS OMERO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42809",
+        "Nombre": "EMILIANO WALTER FERREYRA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "50898",
+        "Nombre": "SANTIAGO MARTIN CASENAVE",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "46830",
+        "Nombre": "JULIAN NESTOR MUHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "45224",
+        "Nombre": "MARTIN NUÑEZ",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51790",
+        "Nombre": "BRUNO SOSA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46219",
+        "Nombre": "SANTIAGO SCAFFO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51519",
+        "Nombre": "NICOLAS VOMERO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45225",
+        "Nombre": "LAUTARO PEREZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "53782",
+        "Nombre": "EZEQUIEL EDUARDO CORREA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53782",
+        "Jug_Sale": "EZEQUIEL EDUARDO CORREA",
+        "CarneEntra": "48245",
+        "Jug_Entra": "MATEO LARROSA",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46830",
+        "Jug_Sale": "JULIAN NESTOR MUHA",
+        "CarneEntra": "46828",
+        "Jug_Entra": "CIPRIANO BAROFFIO",
+        "camiseta": "2",
+        "minutos": "4"
+      },
+      {
+        "CarneSale": "51519",
+        "Jug_Sale": "NICOLAS VOMERO",
+        "CarneEntra": "43194",
+        "Jug_Entra": "LUCAS MARTINEZ",
+        "camiseta": "18",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "45225",
+        "Jug_Sale": "LAUTARO PEREZ",
+        "CarneEntra": "45223",
+        "Jug_Entra": "ANDRES PEREZ",
+        "camiseta": "24",
+        "minutos": "93"
+      },
+      {
+        "CarneSale": "51790",
+        "Jug_Sale": "BRUNO SOSA",
+        "CarneEntra": "45222",
+        "Jug_Entra": "ENZO SEBASTIAN LUBRANO",
+        "camiseta": "10",
+        "minutos": "94"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "45225",
+        "Nombre": "LAUTARO PEREZ",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "48245",
+        "Nombre": "MATEO LARROSA",
+        "minutos": "2",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO MARTIN CASENAVE"
+      }
+    ],
+    "expulsados": []
+  }
+}

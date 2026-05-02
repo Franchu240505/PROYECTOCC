@@ -1,0 +1,314 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "1",
+  "partido_id": "69931",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2020-11-21 16:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "ELBIO FERNANDEZ",
+    "GV": "1",
+    "ID": "69931"
+  },
+  "detalles": {
+    "nro_partido": "2",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-11-21 18:30:00",
+    "Fecha_fin": "2020-11-21 18:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "ELBIO FERNANDEZ",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Se expulsa a DT de Old Christians "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "51736",
+        "Nombre": "PEDRO HINSCH",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53976",
+        "Nombre": "MATEO STORACE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "43890",
+        "Jug_Entra": "EMILIANO ROSS",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "53976",
+        "Jug_Sale": "MATEO STORACE",
+        "CarneEntra": "49018",
+        "Jug_Entra": "IGNACIO GARCIA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "51223",
+        "Jug_Entra": "ALFONSO CALANDRA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50316",
+        "Jug_Sale": "MANUEL IRULEGUY",
+        "CarneEntra": "47289",
+        "Jug_Entra": "LUIS PEDRO PONCE DE LEON",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51736",
+        "Jug_Sale": "PEDRO HINSCH",
+        "CarneEntra": "42911",
+        "Jug_Entra": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "47792",
+        "Jug_Entra": "FRANCISCO JOSE LAPIDO",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "27",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "86",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO  IGNACIO HERMIDA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50489",
+        "Nombre": "AGUSTIN FERREIRA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52043",
+        "Nombre": "FACUNDO OLIVERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "52196",
+        "Nombre": "JOAQUIN ARTIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "47445",
+        "Nombre": "EMILIANO MARTINEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "52135",
+        "Nombre": "LUCAS FONTES",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "49529",
+        "Nombre": "NAHUEL GARCIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47453",
+        "Nombre": "FEDERICO IZA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "49428",
+        "Nombre": "MATIAS SIMON",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51916",
+        "Nombre": "DANILO GUILLERMO BANGUESES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51793",
+        "Nombre": "GERONIMO BREMERMANN",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "50437",
+        "Nombre": "MARTIN ALEJANDRO COSTA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49529",
+        "Jug_Sale": "NAHUEL GARCIA",
+        "CarneEntra": "47449",
+        "Jug_Entra": "MATIAS MAURICIO GEDANKE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47445",
+        "Jug_Sale": "EMILIANO MARTINEZ",
+        "CarneEntra": "49213",
+        "Jug_Entra": "ANTONIO GABRIEL FLORES",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51793",
+        "Jug_Sale": "GERONIMO BREMERMANN",
+        "CarneEntra": "49215",
+        "Jug_Entra": "FACUNDO ALAIN BERTON",
+        "camiseta": "34",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51916",
+        "Jug_Sale": "DANILO GUILLERMO BANGUESES",
+        "CarneEntra": "45226",
+        "Jug_Entra": "AGUSTIN CRAVINO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50437",
+        "Jug_Sale": "MARTIN ALEJANDRO COSTA",
+        "CarneEntra": "49783",
+        "Jug_Entra": "NICOLAS BAROZZI",
+        "camiseta": "97",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47453",
+        "Jug_Sale": "FEDERICO IZA",
+        "CarneEntra": "46891",
+        "Jug_Entra": "SANTIAGO ALVAREZ",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51793",
+        "Nombre": "GERONIMO BREMERMANN",
+        "minutos": "53",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LUCAS FONTES",
+        "observaciones": ""
+      }
+    ]
+  }
+}

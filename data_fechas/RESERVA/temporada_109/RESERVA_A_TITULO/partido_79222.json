@@ -1,0 +1,268 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "79222",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2022-09-17 09:00:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "79222"
+  },
+  "detalles": {
+    "nro_partido": "436",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2022-09-17 10:45:00",
+    "Fecha_fin": "2022-09-17 10:45:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55768",
+        "Nombre": "MAURICIO SOSA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39220",
+        "Nombre": "RAFAEL JULIO MAILHOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33559",
+        "Nombre": "JULIO ALEXANDER GURIDI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "37258",
+        "Nombre": "LUIS PEDRO LENGUAS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26980",
+        "Nombre": "SANTIAGO NIELS SHAW",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42839",
+        "Nombre": "GERVASIO DE POSADAS",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "32038",
+        "Nombre": "LUCAS MARIA GARCIA",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37272",
+        "Nombre": "JUAN LUIS IRULEGUY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "41575",
+        "Nombre": "MANUEL TERRA",
+        "camiseta": "74",
+        "Capitan": ""
+      },
+      {
+        "carne": "31896",
+        "Nombre": "ALFONSO GUZMAN GALLO",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39036",
+        "Jug_Sale": "MANUEL LEIVA",
+        "CarneEntra": "40095",
+        "Jug_Entra": "MATIAS ORIBE",
+        "camiseta": "14",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "33559",
+        "Jug_Sale": "JULIO ALEXANDER GURIDI",
+        "CarneEntra": "39223",
+        "Jug_Entra": "SEBASTIAN OTTO MATSCHULAT",
+        "camiseta": "64",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "37272",
+        "Jug_Sale": "JUAN LUIS IRULEGUY",
+        "CarneEntra": "41581",
+        "Jug_Entra": "ALFONSO SIMETO",
+        "camiseta": "30",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "minutos": "68",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "7",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "46003",
+        "Jug_Entra": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "99",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

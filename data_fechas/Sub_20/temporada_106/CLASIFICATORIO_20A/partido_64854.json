@@ -1,0 +1,250 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "15",
+  "partido_id": "64854",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2019-08-31 15:45:00",
+    "Cancha": "PUNTO FUTBOL",
+    "Locatario": "CRANDON UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "64854"
+  },
+  "detalles": {
+    "nro_partido": "116",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "PUNTO FUTBOL",
+    "Fecha_Inicio": "2019-08-31 17:40:00",
+    "Fecha_fin": "2019-08-31 17:40:00",
+    "Locatario": "CRANDON UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46422",
+        "Nombre": "GONZALO IÑAKI DE PENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44106",
+        "Nombre": "SANTIAGO RIUS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "44101",
+        "Nombre": "AGUSTIN PEREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "43441",
+        "Nombre": "SERGIO DANIEL STELLA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "44097",
+        "Nombre": "NICOLAS LABASTIE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44868",
+        "Nombre": "MARTIN JOURDAN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51113",
+        "Nombre": "BRUNO CHELINI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "49884",
+        "Nombre": "TADEO RODRIGUEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51621",
+        "Nombre": "JUAN MARTIN CASTRO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "43395",
+        "Nombre": "FACUNDO LORENZO",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46937",
+        "Nombre": "MARTIN ROBATTO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44101",
+        "Jug_Sale": "AGUSTIN PEREZ",
+        "CarneEntra": "46034",
+        "Jug_Entra": "APARICIO PEDRO MACHADO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44868",
+        "Jug_Sale": "MARTIN JOURDAN",
+        "CarneEntra": "44141",
+        "Jug_Entra": "IGNACIO RAMIRO LOPEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46937",
+        "Jug_Sale": "MARTIN ROBATTO",
+        "CarneEntra": "44088",
+        "Jug_Entra": "FACUNDO DELGADO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44106",
+        "Jug_Sale": "SANTIAGO RIUS",
+        "CarneEntra": "46935",
+        "Jug_Entra": "MATEO PASSARINO",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49487",
+        "Nombre": "FACUNDO MARTIN CRUCE",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "41",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "90",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

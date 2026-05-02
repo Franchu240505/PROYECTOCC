@@ -1,0 +1,284 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "11",
+  "partido_id": "32239",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2012-09-09 10:00:00",
+    "Cancha": "MICROSULES",
+    "Locatario": "UNION S.R.S.",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "32239"
+  },
+  "detalles": {
+    "nro_partido": "781",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "MICROSULES",
+    "Fecha_Inicio": "2012-09-09 11:45:00",
+    "Fecha_fin": "2012-09-09 11:45:00",
+    "Locatario": "UNION S.R.S.",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21036",
+        "Nombre": "JUAN AGUSTIN MURIAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23792",
+        "Nombre": "GERARDO JOAQUIN PERERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22462",
+        "Nombre": "PEDRO CAPRANI",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "25533",
+        "Nombre": "RODRIGO WALTER BAILLO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28765",
+        "Nombre": "PABLO ANDRES RAFTOPULOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18910",
+        "Nombre": "GERMAN PORZIO",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21981",
+        "Nombre": "SANTIAGO SANCHEZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "33499",
+        "Nombre": "JULIAN CONDE",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "20312",
+        "Nombre": "NICOLAS CARLE",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "19152",
+        "Nombre": "GUILLERMO JULIANO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21577",
+        "Nombre": "SANTIAGO BRENA",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19152",
+        "Jug_Sale": "GUILLERMO JULIANO",
+        "CarneEntra": "26446",
+        "Jug_Entra": "DIEGO MARTIN PEREZ",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20312",
+        "Jug_Sale": "NICOLAS CARLE",
+        "CarneEntra": "31011",
+        "Jug_Entra": "ADRIAN MARCEL VERDES",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33499",
+        "Jug_Sale": "JULIAN CONDE",
+        "CarneEntra": "20325",
+        "Jug_Entra": "ERNESTO MAXIMILIANO MURIAS",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21577",
+        "Jug_Sale": "SANTIAGO BRENA",
+        "CarneEntra": "21349",
+        "Jug_Entra": "ALEJANDRO ANDRES SIERRA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28765",
+        "Jug_Sale": "PABLO ANDRES RAFTOPULOS",
+        "CarneEntra": "27624",
+        "Jug_Entra": "JUAN PABLO PORRO",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20312",
+        "Nombre": "NICOLAS CARLE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25533",
+        "Nombre": "RODRIGO WALTER BAILLO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25307",
+        "Jug_Sale": "RAFAEL MARASCIO",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26433",
+        "Jug_Sale": "FEDERICO DE LEON",
+        "CarneEntra": "29224",
+        "Jug_Entra": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29796",
+        "Jug_Sale": "JUAN IGNACIO PUPPO",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "7",
+  "partido_id": "67766",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2020-09-05 13:30:00",
+    "Cancha": "COLEGIO PIO",
+    "Locatario": "CLUB SEMINARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "67766"
+  },
+  "detalles": {
+    "nro_partido": "51",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COLEGIO PIO",
+    "Fecha_Inicio": "2020-09-05 15:20:00",
+    "Fecha_fin": "2020-09-05 15:20:00",
+    "Locatario": "CLUB SEMINARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Expulsado jugador Nº 47685."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45817",
+        "Nombre": "MATIAS ESTAPE",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46261",
+        "Nombre": "BRUNO MARTIN MINASIAN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "47683",
+        "Nombre": "JUAN IGNACIO VIOLA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49271",
+        "Nombre": "SANTIAGO MEIRELLES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53661",
+        "Nombre": "JUAN PEDRO CUMELLAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47681",
+        "Nombre": "BRUNO PABLO MORINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "45815",
+        "Nombre": "FRANCISCO MARICHAL",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44910",
+        "Nombre": "SANTIAGO RAPPA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "53659",
+        "Nombre": "ANDRES HERRERA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47696",
+        "Nombre": "IGNACIO TOMAS ESTEFAN",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "47673",
+        "Nombre": "FRANCISCO JAVIER CAMPON",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47673",
+        "Jug_Sale": "FRANCISCO JAVIER CAMPON",
+        "CarneEntra": "48286",
+        "Jug_Entra": "FRANCISCO AMEIGENDA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47681",
+        "Jug_Sale": "BRUNO PABLO MORINI",
+        "CarneEntra": "48063",
+        "Jug_Entra": "GENARO CARUSO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44910",
+        "Jug_Sale": "SANTIAGO RAPPA",
+        "CarneEntra": "47678",
+        "Jug_Entra": "PEDRO MACKINNON",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "53659",
+        "Jug_Sale": "ANDRES HERRERA",
+        "CarneEntra": "45690",
+        "Jug_Entra": "JUAN IGNACIO MEDINA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49271",
+        "Jug_Sale": "SANTIAGO MEIRELLES",
+        "CarneEntra": "47816",
+        "Jug_Entra": "NICOLAS CESAR MAUTONE",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "45817",
+        "Nombre": "MATIAS ESTAPE",
+        "minutos": "40",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FRANCISCO MARICHAL",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47790",
+        "Nombre": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50852",
+        "Nombre": "MATEO SCIARRA",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "46070",
+        "Jug_Entra": "DANIEL GONZALO PEREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50316",
+        "Jug_Sale": "MANUEL IRULEGUY",
+        "CarneEntra": "47289",
+        "Jug_Entra": "LUIS PEDRO PONCE DE LEON",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47790",
+        "Jug_Sale": "JUAN FRANCISCO PEREYRA",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50852",
+        "Jug_Sale": "MATEO SCIARRA",
+        "CarneEntra": "51222",
+        "Jug_Entra": "FRANCISCO JAVIER ARMAS",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "49018",
+        "Jug_Entra": "IGNACIO GARCIA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "68",
+        "EnContra": "1"
+      },
+      {
+        "carne": "47683",
+        "Nombre": "JUAN IGNACIO VIOLA",
+        "minutos": "30",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN PEDRO PIÑEYRUA"
+      }
+    ],
+    "expulsados": []
+  }
+}

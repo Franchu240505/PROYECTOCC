@@ -1,0 +1,286 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" C \" Serie 1",
+  "fecha": "6",
+  "partido_id": "31025",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2012-06-09 00:00:00",
+    "Cancha": "JACKSONVILLE",
+    "Locatario": "DEPORTIVO MORON",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "31025"
+  },
+  "detalles": {
+    "nro_partido": "143",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \" Serie 1",
+    "Cancha": "JACKSONVILLE",
+    "Fecha_Inicio": "2012-06-09 00:00:00",
+    "Fecha_fin": "2012-06-09 00:00:00",
+    "Locatario": "DEPORTIVO MORON",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34653",
+        "Nombre": "AGUSTIN GONZALEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35797",
+        "Nombre": "MATEO BARDACOSTA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "31893",
+        "Nombre": "MARTIN ANTONIO EZCURRA",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "30182",
+        "Nombre": "TELMO CANABARRO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35808",
+        "Nombre": "FABIAN ANDRES REVETRIA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "38137",
+        "Nombre": "MARTIN GOMEZ",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "33215",
+        "Nombre": "GASTON ABOAL",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "31693",
+        "Nombre": "GASTON COPPOLA",
+        "camiseta": "36",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37996",
+        "Nombre": "DIEGO GERMAN LOPEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "28953",
+        "Nombre": "DIEGO MARTIN GHUIETTI",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "31692",
+        "Nombre": "ADRIAN KARABELNIK",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37996",
+        "Jug_Sale": "DIEGO GERMAN LOPEZ",
+        "CarneEntra": "34752",
+        "Jug_Entra": "ALEJANDRO AGUIAR",
+        "camiseta": "37",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31692",
+        "Jug_Sale": "ADRIAN KARABELNIK",
+        "CarneEntra": "33338",
+        "Jug_Entra": "IGNACIO INDA",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35797",
+        "Jug_Sale": "MATEO BARDACOSTA",
+        "CarneEntra": "34304",
+        "Jug_Entra": "JUAN IGNACIO OLAGÜE",
+        "camiseta": "38",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33215",
+        "Jug_Sale": "GASTON ABOAL",
+        "CarneEntra": "32113",
+        "Jug_Entra": "SANTIAGO PEREZ",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30182",
+        "Jug_Sale": "TELMO CANABARRO",
+        "CarneEntra": "30180",
+        "Jug_Entra": "EDUARDO CALDERON",
+        "camiseta": "35",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33215",
+        "Nombre": "GASTON ABOAL",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28703",
+        "Nombre": "JUAN MARIA DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "30908",
+        "Nombre": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28421",
+        "Jug_Sale": "JOSE JAOQUIN BOIX",
+        "CarneEntra": "32831",
+        "Jug_Entra": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33117",
+        "Jug_Sale": "IGNACIO AGUSTIN KROGER",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32809",
+        "Jug_Sale": "NICOLAS PENA",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DIEGO CLAVERA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "82741",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2023-07-08 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GV": "1",
+    "ID": "82741"
+  },
+  "detalles": {
+    "nro_partido": "94",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-07-08 17:20:00",
+    "Fecha_fin": "2023-07-08 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "53341",
+        "Jug_Entra": "MANUEL AÑON",
+        "camiseta": "49",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "52331",
+        "Jug_Entra": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "51134",
+        "Jug_Entra": "TOMAS LAFFITTE",
+        "camiseta": "77",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "55122",
+        "Jug_Entra": "NICOLAS POL",
+        "camiseta": "47",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "59968",
+        "Jug_Entra": "ALEJO ARTAGAVEYTIA",
+        "camiseta": "24",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "55481",
+        "Jug_Entra": "JOSE IGNACIO ETCHEVERRY",
+        "camiseta": "37",
+        "minutos": "66"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "minutos": "9",
+        "EnContra": "0"
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "minutos": "21",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "55",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "25",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "42",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55481",
+        "Nombre": "JOSE IGNACIO ETCHEVERRY",
+        "minutos": "67",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "55786",
+        "Nombre": "GABRIEL RODRIGUEZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "59766",
+        "Nombre": "JOSE ANDRES MARQUEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51002",
+        "Nombre": "JUAN MANUEL PEREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "53497",
+        "Nombre": "JUAN MANUEL VIANA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "45854",
+        "Nombre": "JULIAN VELAZQUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "59771",
+        "Nombre": "FEDERICO AGUSTIN ACEVEDO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48803",
+        "Nombre": "MATIAS REVELLO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "58693",
+        "Nombre": "NICOLAS SANTIAGO ALVAREZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "53922",
+        "Nombre": "IGNACIO FERNANDEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55309",
+        "Nombre": "IGNACIO GONZALO RAMIREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "57665",
+        "Nombre": "IGNACIO NAHUEL RODRIGUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55309",
+        "Jug_Sale": "IGNACIO GONZALO RAMIREZ",
+        "CarneEntra": "61007",
+        "Jug_Entra": "ARLEY DANIEL CARRAZANA",
+        "camiseta": "44",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53497",
+        "Jug_Sale": "JUAN MANUEL VIANA",
+        "CarneEntra": "55791",
+        "Jug_Entra": "NAHUEL AGUSTIN ALVAREZ",
+        "camiseta": "99",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "57665",
+        "Jug_Sale": "IGNACIO NAHUEL RODRIGUEZ",
+        "CarneEntra": "56296",
+        "Jug_Entra": "NICOLAS FRANCO",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "45854",
+        "Jug_Sale": "JULIAN VELAZQUEZ",
+        "CarneEntra": "56715",
+        "Jug_Entra": "GERMAN MÜLLER",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "58693",
+        "Jug_Sale": "NICOLAS SANTIAGO ALVAREZ",
+        "CarneEntra": "58945",
+        "Jug_Entra": "NEY NUÑEZ",
+        "camiseta": "66",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53922",
+        "Jug_Sale": "IGNACIO FERNANDEZ",
+        "CarneEntra": "49158",
+        "Jug_Entra": "JOAQUIN MORALES",
+        "camiseta": "37",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "59766",
+        "Nombre": "JOSE ANDRES MARQUEZ",
+        "minutos": "69",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

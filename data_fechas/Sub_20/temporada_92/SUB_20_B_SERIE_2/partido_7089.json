@@ -1,0 +1,246 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "8",
+  "partido_id": "7089",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2005-07-30 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GV": "2",
+    "ID": "7089"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "36",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "18031",
+        "Jug_Entra": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23232",
+        "Jug_Sale": "PEDRO VIERA",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25080",
+        "Nombre": "PABLO DANIEL QUEIROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "25081",
+        "Nombre": "GABRIEL ALEJANDRO FERREIRA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25422",
+        "Nombre": "ALEJANDRO JAVIER SOUTO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "25087",
+        "Nombre": "AGUSTIN NUÑEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25951",
+        "Nombre": "HUGO RAFAEL LUIZZI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21513",
+        "Nombre": "AGUSTIN ANDRES GARCIA",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25283",
+        "Nombre": "ZELMAR SOSA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20816",
+        "Nombre": "GERMAN DANIEL RISSO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "25254",
+        "Nombre": "SEBASTIAN DANIEL PEREZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "25929",
+        "Nombre": "IGNACIO GUZMAN RIUS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "25197",
+        "Nombre": "CARLOS ANDRES DA SILVA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25929",
+        "Jug_Sale": "IGNACIO GUZMAN RIUS",
+        "CarneEntra": "25309",
+        "Jug_Entra": "FACUNDO ARRUA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20816",
+        "Jug_Sale": "GERMAN DANIEL RISSO",
+        "CarneEntra": "21311",
+        "Jug_Entra": "WILLIAMS JOSE HEREU",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21513",
+        "Nombre": "AGUSTIN ANDRES GARCIA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "25929",
+        "Nombre": "IGNACIO GUZMAN RIUS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

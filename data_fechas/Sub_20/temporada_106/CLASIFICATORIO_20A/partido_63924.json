@@ -1,0 +1,308 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "9",
+  "partido_id": "63924",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2019-06-08 15:30:00",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "63924"
+  },
+  "detalles": {
+    "nro_partido": "65",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Fecha_Inicio": "2019-06-08 17:17:00",
+    "Fecha_fin": "2019-06-08 17:17:00",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47611",
+        "Nombre": "FERNAN BZUROVSKI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "43493",
+        "Nombre": "FEDERICO HAZAN",
+        "camiseta": "49",
+        "Capitan": ""
+      },
+      {
+        "carne": "45789",
+        "Nombre": "JUAN PABLO COLELLA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "40030",
+        "Nombre": "ALEJO BZUROVSKI",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43092",
+        "Nombre": "JUAN DIEGO MONTANS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "45792",
+        "Nombre": "MARTIN EDUARDO IRASTORZA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "45428",
+        "Nombre": "NICOLAS SALKIND",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39525",
+        "Nombre": "MARTIN DONNANGELO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49212",
+        "Nombre": "TOMAS ECHEVARRIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "41429",
+        "Nombre": "AGUSTIN MARTINIANO SOSA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "45790",
+        "Nombre": "PEDRO BARBARO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45789",
+        "Jug_Sale": "JUAN PABLO COLELLA",
+        "CarneEntra": "49206",
+        "Jug_Entra": "TOMAS PONCE DE LEON",
+        "camiseta": "94",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45792",
+        "Jug_Sale": "MARTIN EDUARDO IRASTORZA",
+        "CarneEntra": "45327",
+        "Jug_Entra": "SANTIAGO STARICCO",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39525",
+        "Jug_Sale": "MARTIN DONNANGELO",
+        "CarneEntra": "45782",
+        "Jug_Entra": "JUAN SEBASTIAN SOUTINO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45428",
+        "Jug_Sale": "NICOLAS SALKIND",
+        "CarneEntra": "39788",
+        "Jug_Entra": "TIM ELBERSE",
+        "camiseta": "50",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45790",
+        "Jug_Sale": "PEDRO BARBARO",
+        "CarneEntra": "47275",
+        "Jug_Entra": "FELIPE JORCIN",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40030",
+        "Nombre": "ALEJO BZUROVSKI",
+        "minutos": "53",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45790",
+        "Nombre": "PEDRO BARBARO",
+        "minutos": "75",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49212",
+        "Nombre": "TOMAS ECHEVARRIA",
+        "minutos": "60",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ALEJO BZUROVSKI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "49487",
+        "Jug_Entra": "FACUNDO MARTIN CRUCE",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "46003",
+        "Jug_Entra": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46266",
+        "Jug_Sale": "FRANCISCO MUSSIO",
+        "CarneEntra": "42911",
+        "Jug_Entra": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51235",
+        "Jug_Sale": "JUAN MARQUES",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49487",
+        "Nombre": "FACUNDO MARTIN CRUCE",
+        "minutos": "65",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FRANCISCO GUADALUPE"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JUAN PEDRO TITO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

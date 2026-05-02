@@ -1,0 +1,236 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "12",
+  "partido_id": "28161",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2011-09-17 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "J.M.L.M",
+    "GV": "1",
+    "ID": "28161"
+  },
+  "detalles": {
+    "nro_partido": "254",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-09-17 17:20:00",
+    "Fecha_fin": "2011-09-17 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26731",
+        "Nombre": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35525",
+        "Nombre": "JORGE SANTIAGO PACHECO",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "35088",
+        "Jug_Entra": "FRANCISCO MARQUES",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35525",
+        "Jug_Sale": "JORGE SANTIAGO PACHECO",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26731",
+        "Jug_Sale": "JOSE PEDRO ARAMENDIA",
+        "CarneEntra": "28421",
+        "Jug_Entra": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "35280",
+        "Jug_Entra": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35197",
+        "Nombre": "JUAN MANUEL TRONCOSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33694",
+        "Nombre": "MAURICIO BELLO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "30239",
+        "Nombre": "IGNACIO BOROTRA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35004",
+        "Nombre": "MAURO RAUL MILANO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "29499",
+        "Nombre": "JUAN MARTIN BOGA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "27760",
+        "Nombre": "MARTIN ERNESTO TRAMBAUER",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28174",
+        "Nombre": "JUAN MARTIN PRESA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "31772",
+        "Nombre": "IGNACIO BENVENUTO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "27261",
+        "Nombre": "DIEGO MATIAS RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "30755",
+        "Nombre": "FEDERICO NEGRO",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "30241",
+        "Nombre": "FERNANDO BARREIRO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30755",
+        "Jug_Sale": "FEDERICO NEGRO",
+        "CarneEntra": "32458",
+        "Jug_Entra": "RODRIGO ACUÑA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27261",
+        "Nombre": "DIEGO MATIAS RODRIGUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

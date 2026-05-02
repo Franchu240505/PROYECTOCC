@@ -1,0 +1,261 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "1",
+  "partido_id": "47806",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2016-05-08 11:15:00",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "47806"
+  },
+  "detalles": {
+    "nro_partido": "14",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Fecha_Inicio": "2016-05-08 13:49:00",
+    "Fecha_fin": "2016-05-08 13:49:00",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "No había cuerda perimetral."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27616",
+        "Nombre": "FEDERICO ANDRES LANZA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "27528",
+        "Nombre": "MARTIN SEBASTIAN ALE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "27993",
+        "Nombre": "FEDERICO PIANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "17067",
+        "Nombre": "GERARDO MARTIN DELUCA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38041",
+        "Nombre": "FEDERICO GOROZURRETA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43818",
+        "Nombre": "JOSE NICOLAS BESSON",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "27583",
+        "Nombre": "ESTEBAN DAVID ZAPATA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "28329",
+        "Nombre": "FABRICIO GUASQUE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "29431",
+        "Nombre": "FRANCISCO JORGE AGUERRE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24991",
+        "Nombre": "ARMANDO BERNABEL HONORIO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22843",
+        "Nombre": "CARLOS ANDRES PALERMO",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28329",
+        "Jug_Sale": "FABRICIO GUASQUE",
+        "CarneEntra": "32169",
+        "Jug_Entra": "CESAR SEBASTIAN SAMANDU",
+        "camiseta": "21",
+        "minutos": "2"
+      },
+      {
+        "CarneSale": "27993",
+        "Jug_Sale": "FEDERICO PIANO",
+        "CarneEntra": "43813",
+        "Jug_Entra": "MARTIN JACCOTTET",
+        "camiseta": "23",
+        "minutos": "42"
+      },
+      {
+        "CarneSale": "22843",
+        "Jug_Sale": "CARLOS ANDRES PALERMO",
+        "CarneEntra": "39485",
+        "Jug_Entra": "GONZALO HERNAN RODRIGUEZ",
+        "camiseta": "2",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "29431",
+        "Jug_Sale": "FRANCISCO JORGE AGUERRE",
+        "CarneEntra": "39455",
+        "Jug_Entra": "CARLOS ANDRES DIAZ",
+        "camiseta": "3",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "27583",
+        "Jug_Sale": "ESTEBAN DAVID ZAPATA",
+        "CarneEntra": "44394",
+        "Jug_Entra": "PABLO ADRIAN CASTRO",
+        "camiseta": "10",
+        "minutos": "75"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "62",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "22099",
+        "Jug_Entra": "IGNACIO MARIA PEREZ",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38867",
+        "Jug_Sale": "MATEO PALLARES",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "64",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

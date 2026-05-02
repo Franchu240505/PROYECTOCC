@@ -1,0 +1,280 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "7",
+  "partido_id": "23273",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2010-07-04 10:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "23273"
+  },
+  "detalles": {
+    "nro_partido": "462",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2010-07-04 12:00:00",
+    "Fecha_fin": "2010-07-04 12:00:00",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29730",
+        "Nombre": "FABIAN LEANDRO MAKOWSKI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "26926",
+        "Nombre": "PABLO FERNANDO PELLEJERO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20389",
+        "Nombre": "ANDRES ALEJANDRO CLARA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "15321",
+        "Nombre": "SANTIAGO JOSE CABALLERO",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24315",
+        "Nombre": "GABRIEL REBELLATO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31085",
+        "Nombre": "SANTIAGO SOTELO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "15747",
+        "Nombre": "JORGE PABLO DOMINGUEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "27702",
+        "Nombre": "ESTEBAN MARCEL LEVRATTO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20723",
+        "Nombre": "SEBASTIAN SANCHEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "29772",
+        "Nombre": "ESTEBAN EDUARDO GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "27656",
+        "Nombre": "NICOLAS ALEJANDRO MEYER",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27656",
+        "Jug_Sale": "NICOLAS ALEJANDRO MEYER",
+        "CarneEntra": "27001",
+        "Jug_Entra": "RODRIGO GERMAN GARCIA",
+        "camiseta": "16",
+        "minutos": "1"
+      },
+      {
+        "CarneSale": "27702",
+        "Jug_Sale": "ESTEBAN MARCEL LEVRATTO",
+        "CarneEntra": "31252",
+        "Jug_Entra": "DIEGO FERNANDO NOCETTI",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20723",
+        "Jug_Sale": "SEBASTIAN SANCHEZ",
+        "CarneEntra": "26239",
+        "Jug_Entra": "DANIEL SISTO",
+        "camiseta": "69",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27656",
+        "Nombre": "NICOLAS ALEJANDRO MEYER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29772",
+        "Nombre": "ESTEBAN EDUARDO GARCIA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31085",
+        "Nombre": "SANTIAGO SOTELO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31252",
+        "Nombre": "DIEGO FERNANDO NOCETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "observaciones": ""
+      }
+    ]
+  }
+}

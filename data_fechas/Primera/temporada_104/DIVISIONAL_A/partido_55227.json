@@ -1,0 +1,297 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "55227",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2017-09-24 09:00:00",
+    "Cancha": "PICHINCHA",
+    "Locatario": "DEFENSOR SPORTING",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "55227"
+  },
+  "detalles": {
+    "nro_partido": "351",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "PICHINCHA",
+    "Fecha_Inicio": "2017-09-24 11:05:00",
+    "Fecha_fin": "2017-09-24 11:05:00",
+    "Locatario": "DEFENSOR SPORTING",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "A los 78min debí pedirle a un parcial que se retirara de los límites del terreno de juego por protestar mis fallos y los del asistente en forma por demas fuera de lugar."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "30639",
+        "Nombre": "NICOLAS FERNANDO ALVAREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45237",
+        "Nombre": "IGNACIO SANTIAGO DORNEL",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "28826",
+        "Nombre": "MILTON EDGARDO DE OLIVEIRA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42578",
+        "Nombre": "SANTIAGO TORRES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28503",
+        "Nombre": "ADOLFO JOSE OLIVERA",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22079",
+        "Nombre": "LUIS EDUARDO SALSAMENDI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40442",
+        "Nombre": "SANTIAGO RUGGERI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44848",
+        "Nombre": "MARCOS ADRIAN FERNANDEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "30486",
+        "Nombre": "SANTIAGO IVAN DE FREITAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42479",
+        "Nombre": "MARTIN PABLO ALAGIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "17178",
+        "Nombre": "EDUARDO ANDRES BALLINI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28503",
+        "Jug_Sale": "ADOLFO JOSE OLIVERA",
+        "CarneEntra": "41311",
+        "Jug_Entra": "LEONARDO DANIEL GARCIA",
+        "camiseta": "24",
+        "minutos": "24"
+      },
+      {
+        "CarneSale": "41311",
+        "Jug_Sale": "LEONARDO DANIEL GARCIA",
+        "CarneEntra": "35127",
+        "Jug_Entra": "NICOLAS DA COSTA",
+        "camiseta": "19",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "30486",
+        "Jug_Sale": "SANTIAGO IVAN DE FREITAS",
+        "CarneEntra": "34431",
+        "Jug_Entra": "CLAUDIO ANDRES ZANCHETTA",
+        "camiseta": "2",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "40442",
+        "Jug_Sale": "SANTIAGO RUGGERI",
+        "CarneEntra": "30486",
+        "Jug_Entra": "SANTIAGO IVAN DE FREITAS",
+        "camiseta": "4",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17178",
+        "Nombre": "EDUARDO ANDRES BALLINI",
+        "minutos": "61",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42479",
+        "Nombre": "MARTIN PABLO ALAGIA",
+        "minutos": "14",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "25",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "23",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "81",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "9",
+        "minutos": "92"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "93"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "minutos": "70",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "7",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "48",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "DIEGO SEBASTIAN SUAREZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "13",
+  "partido_id": "59980",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2018-09-27 19:45:00",
+    "Cancha": "LOS HORNEROS",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "59980"
+  },
+  "detalles": {
+    "nro_partido": "103",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "LOS HORNEROS",
+    "Fecha_Inicio": "2018-09-27 20:08:00",
+    "Fecha_fin": "2018-09-27 20:08:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Partido suspendido a los 24 minutos debido a tormenta eléctrica y granizo."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44894",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48369",
+        "Nombre": "LUCA BERTINI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39048",
+        "Nombre": "JUAN FRANCISCO DE HAEDO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41576",
+        "Nombre": "MARTIN JOSE IMHOF",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39220",
+        "Nombre": "RAFAEL JULIO MAILHOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42685",
+        "Nombre": "FRANCISCO DECURNEX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40048",
+        "Nombre": "GUZMAN RUIZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49792",
+        "Nombre": "JOAQUIN GOMEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40095",
+        "Nombre": "MATIAS ORIBE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "44915",
+        "Nombre": "JOAQUIN RUIZ",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "41581",
+        "Nombre": "ALFONSO SIMETO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "41575",
+        "Nombre": "MANUEL TERRA",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41581",
+        "Jug_Sale": "ALFONSO SIMETO",
+        "CarneEntra": "41063",
+        "Jug_Entra": "PHILLIP TATTON",
+        "camiseta": "17",
+        "minutos": "62"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39048",
+        "Nombre": "JUAN FRANCISCO DE HAEDO",
+        "minutos": "33",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MANUEL TERRA",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JOAQUIN RUIZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44042",
+        "Nombre": "NICOLAS ARMAND UGON",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "47120",
+        "Nombre": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "56",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42262",
+        "Nombre": "FELIPE LOPEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "42262",
+        "Jug_Entra": "FELIPE LOPEZ",
+        "camiseta": "17",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "84",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "60",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO BARRIOS"
+      },
+      {
+        "Nombre": "FELIPE LOPEZ"
+      },
+      {
+        "Nombre": "LUCAS MARIA FERRES"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "LUCAS MARIA FERRES",
+        "observaciones": ""
+      }
+    ]
+  }
+}

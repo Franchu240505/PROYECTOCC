@@ -1,0 +1,281 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "15",
+  "partido_id": "8245",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2005-10-09 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "DEPORTIVO MORON",
+    "GV": "2",
+    "ID": "8245"
+  },
+  "detalles": {
+    "nro_partido": "919",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-10-09 11:55:00",
+    "Fecha_fin": "2005-10-09 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "DEPORTIVO MORON",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "17470",
+        "Nombre": "JUAN SEBASTIAN ARRIETA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11993",
+        "Nombre": "SEBASTIAN BOIX",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15038",
+        "Nombre": "ALEJANDRO FEDERICO GONZALEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16474",
+        "Nombre": "GUILLERMO ROLAND FERNANDEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "13894",
+        "Nombre": "LEONARDO FABIAN PIZZORNO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "10682",
+        "Nombre": "RODRIGO ASTIAZARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "10268",
+        "Nombre": "LEONARDO BRUNO ARENARE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17156",
+        "Nombre": "ERNESTO GABRIEL FERREIRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "17717",
+        "Nombre": "GABRIEL GUSTAVO BUDELLI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "17342",
+        "Nombre": "LEANDRO AGOSTO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "11241",
+        "Nombre": "FRANCISCO FOSSATI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "10268",
+        "Jug_Sale": "LEONARDO BRUNO ARENARE",
+        "CarneEntra": "11596",
+        "Jug_Entra": "IGNACIO AMESPIL",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11993",
+        "Jug_Sale": "SEBASTIAN BOIX",
+        "CarneEntra": "22897",
+        "Jug_Entra": "JOSE IGNACIO NEGRIN",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10268",
+        "Jug_Sale": "LEONARDO BRUNO ARENARE",
+        "CarneEntra": "24725",
+        "Jug_Entra": "ANDRES MATIAS MATONTE",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16474",
+        "Jug_Sale": "GUILLERMO ROLAND FERNANDEZ",
+        "CarneEntra": "18536",
+        "Jug_Entra": "GASTON BUENO",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "10682",
+        "Nombre": "RODRIGO ASTIAZARAN",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17342",
+        "Nombre": "LEANDRO AGOSTO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

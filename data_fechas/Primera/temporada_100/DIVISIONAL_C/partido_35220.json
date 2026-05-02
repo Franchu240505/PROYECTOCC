@@ -1,0 +1,250 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "9",
+  "partido_id": "35220",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2013-06-16 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "JUAN XXIII",
+    "GV": "0",
+    "ID": "35220"
+  },
+  "detalles": {
+    "nro_partido": "616",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2013-06-16 11:51:00",
+    "Fecha_fin": "2013-06-16 11:51:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "JUAN XXIII",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "86",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "38867",
+        "Jug_Entra": "MATEO PALLARES",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27030",
+        "Nombre": "NICOLAS THEODOSOPOULOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24842",
+        "Nombre": "ALEJANDRO ANDRES SOCA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24172",
+        "Nombre": "NICOLAS BORGIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "12658",
+        "Nombre": "LEONARDO PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23810",
+        "Nombre": "NICOLAS RAMOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "23806",
+        "Nombre": "LUIS IGNACIO DOBAL",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28086",
+        "Nombre": "GUZMAN PRESNO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "19700",
+        "Nombre": "ANDRES PIÑEYRUA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "31708",
+        "Nombre": "DIEGO VELASCO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "32177",
+        "Nombre": "IGNACIO GARCIA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "28805",
+        "Nombre": "FEDERICO ROSSO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24842",
+        "Jug_Sale": "ALEJANDRO ANDRES SOCA",
+        "CarneEntra": "24942",
+        "Jug_Entra": "SANTIAGO GONZALO BARRIOS",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32177",
+        "Jug_Sale": "IGNACIO GARCIA",
+        "CarneEntra": "28709",
+        "Jug_Entra": "IGNACIO MARTINO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28805",
+        "Jug_Sale": "FEDERICO ROSSO",
+        "CarneEntra": "29248",
+        "Jug_Entra": "JUAN NICOLAS FORNASARI",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LUIS IGNACIO DOBAL",
+        "observaciones": ""
+      }
+    ]
+  }
+}

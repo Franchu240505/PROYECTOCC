@@ -1,0 +1,276 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "1",
+  "partido_id": "8208",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2005-08-27 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "DEPORTIVO MORON",
+    "GV": "1",
+    "ID": "8208"
+  },
+  "detalles": {
+    "nro_partido": "246",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-08-27 17:19:00",
+    "Fecha_fin": "2005-08-27 17:19:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "DEPORTIVO MORON",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22436",
+        "Nombre": "FELIPE PELZEL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21862",
+        "Jug_Entra": "JUAN PABLO TERNANDE",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23232",
+        "Jug_Sale": "PEDRO VIERA",
+        "CarneEntra": "25241",
+        "Jug_Entra": "JUAN SARUBBI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22436",
+        "Jug_Sale": "FELIPE PELZEL",
+        "CarneEntra": "24994",
+        "Jug_Entra": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JERONIMO GINZO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25271",
+        "Nombre": "PABLO ANDRES RODRIGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23743",
+        "Nombre": "FEDERICO BOIX",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19350",
+        "Nombre": "FEDERICO GONZALEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24666",
+        "Nombre": "MARTIN OSVALDO AZAMBUJA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22897",
+        "Nombre": "JOSE IGNACIO NEGRIN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "24180",
+        "Nombre": "FRANCISCO JOSE ERRAZQUIN",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24234",
+        "Nombre": "FEDERICO BRUM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22624",
+        "Nombre": "SEBASTIAN GUICHON",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "25389",
+        "Nombre": "SANTIAGO RODRIGO MADEIRO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "25363",
+        "Nombre": "GUILLERMO KASDORF",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "22676",
+        "Nombre": "JUAN IGANCIO GARAT",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25389",
+        "Jug_Sale": "SANTIAGO RODRIGO MADEIRO",
+        "CarneEntra": "24185",
+        "Jug_Entra": "MAXIMILIANO CAAMAÑO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23743",
+        "Jug_Sale": "FEDERICO BOIX",
+        "CarneEntra": "24830",
+        "Jug_Entra": "GONZALO NIN",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22624",
+        "Nombre": "SEBASTIAN GUICHON",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

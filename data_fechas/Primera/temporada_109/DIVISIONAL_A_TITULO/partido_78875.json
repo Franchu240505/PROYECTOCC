@@ -1,0 +1,311 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "78875",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2022-09-04 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "A.E.B.U",
+    "GV": "0",
+    "ID": "78875"
+  },
+  "detalles": {
+    "nro_partido": "1023",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-09-04 13:00:00",
+    "Fecha_fin": "2022-09-04 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "A.E.B.U",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "37170",
+        "Jug_Sale": "SEBASTIAN REGULES",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "minutos": "21",
+        "EnContra": "0"
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "minutos": "35",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "15",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "17",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "36",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "53",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "44959",
+        "Nombre": "FEDERICO NICOLAS COLMAN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23379",
+        "Nombre": "GONZALO REYES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "28388",
+        "Nombre": "JOAQUIN LIPSKIND",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "48154",
+        "Nombre": "AGUSTIN ALBONIGA MAYOR",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "41725",
+        "Nombre": "GABRIEL IGNACIO QUIROGA",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "31386",
+        "Nombre": "IGNACIO MORATORIO",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26539",
+        "Nombre": "JUAN IGNACIO RAMOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22598",
+        "Nombre": "CAMILO ANIBAL GUTIERREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26213",
+        "Nombre": "IVAN BOUISSA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "57261",
+        "Nombre": "LUCAS MARTIN AZCUE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26107",
+        "Nombre": "ISMAEL RODRIGUEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48154",
+        "Jug_Sale": "AGUSTIN ALBONIGA MAYOR",
+        "CarneEntra": "37229",
+        "Jug_Entra": "MATIAS JOSE RIESTRA",
+        "camiseta": "18",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "28388",
+        "Jug_Sale": "JOAQUIN LIPSKIND",
+        "CarneEntra": "57263",
+        "Jug_Entra": "NICOLAS GONZALEZ",
+        "camiseta": "9",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "57261",
+        "Jug_Sale": "LUCAS MARTIN AZCUE",
+        "CarneEntra": "57314",
+        "Jug_Entra": "IGNACIO CHOCHO",
+        "camiseta": "7",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "CAMILO ANIBAL GUTIERREZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

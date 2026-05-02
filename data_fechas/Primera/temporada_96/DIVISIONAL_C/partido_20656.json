@@ -1,0 +1,263 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "13",
+  "partido_id": "20656",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2009-09-13 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "GV": "0",
+    "ID": "20656"
+  },
+  "detalles": {
+    "nro_partido": "876",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-09-13 11:50:00",
+    "Fecha_fin": "2009-09-13 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32615",
+        "Nombre": "HORACIO FERNANDEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "23297",
+        "Jug_Entra": "NICOLAS PLATERO",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "18307",
+        "Jug_Entra": "FACUNDO MARIA PALADINO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26811",
+        "Nombre": "JOAQUIN ORMAECHEA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "14943",
+        "Nombre": "FABIAN SOSA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "31089",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20659",
+        "Nombre": "YAMANDU NICOLAS SAMURIO",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "12682",
+        "Nombre": "PABLO DANIEL BURDIN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "29477",
+        "Nombre": "IGNACIO ETCHEVERS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "31778",
+        "Nombre": "LUIS ANDRES LOPEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "15871",
+        "Nombre": "NELSON FERNANDO FIGUEREDO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "32161",
+        "Nombre": "DIEGO SEBASTIAN ROSSI",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "14545",
+        "Nombre": "MAURO EDUARDO COSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23329",
+        "Nombre": "ANGELO AGUSTIN TARANTO",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "15871",
+        "Jug_Sale": "NELSON FERNANDO FIGUEREDO",
+        "CarneEntra": "24107",
+        "Jug_Entra": "JONATHAN SIENRA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31089",
+        "Jug_Sale": "SANTIAGO MOREIRA",
+        "CarneEntra": "13535",
+        "Jug_Entra": "SERGIO MARCELO GALLO",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

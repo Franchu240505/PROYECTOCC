@@ -1,0 +1,278 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "2",
+  "partido_id": "57463",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2018-04-21 09:45:00",
+    "Cancha": "CARRASCO POLO",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "57463"
+  },
+  "detalles": {
+    "nro_partido": "79",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "CARRASCO POLO",
+    "Fecha_Inicio": "2018-04-21 11:45:00",
+    "Fecha_fin": "2018-04-21 11:45:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26399",
+        "Nombre": "SEBASTIAN MERA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "32466",
+        "Nombre": "ALFREDO LUIS PARIETTI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39045",
+        "Nombre": "SANTIAGO ASTIGARRAGA",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "22762",
+        "Nombre": "SEBASTIAN CERSOSIMO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "33722",
+        "Nombre": "JUAN IGNACIO MOLINARO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "34613",
+        "Nombre": "DIEGO MARIA CROSA",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22169",
+        "Nombre": "CARLOS ALBERTO RAMELA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "26852",
+        "Nombre": "ANDRES JOSE MERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31896",
+        "Nombre": "ALFONSO GUZMAN GALLO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44982",
+        "Nombre": "FEDERICO RUIZ",
+        "camiseta": "48",
+        "Capitan": ""
+      },
+      {
+        "carne": "34988",
+        "Nombre": "SEBASTIAN RAUL DE HAEDO",
+        "camiseta": "49",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31896",
+        "Jug_Sale": "ALFONSO GUZMAN GALLO",
+        "CarneEntra": "38820",
+        "Jug_Entra": "FELIPE ARANCIBIA",
+        "camiseta": "54",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26852",
+        "Jug_Sale": "ANDRES JOSE MERA",
+        "CarneEntra": "24012",
+        "Jug_Entra": "TOMAS JOLIVET",
+        "camiseta": "35",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32466",
+        "Jug_Sale": "ALFREDO LUIS PARIETTI",
+        "CarneEntra": "37275",
+        "Jug_Entra": "JOSE MARIA MAÑE",
+        "camiseta": "53",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22762",
+        "Jug_Sale": "SEBASTIAN CERSOSIMO",
+        "CarneEntra": "34993",
+        "Jug_Entra": "GUILLERMO VIVO",
+        "camiseta": "34",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34988",
+        "Jug_Sale": "SEBASTIAN RAUL DE HAEDO",
+        "CarneEntra": "42221",
+        "Jug_Entra": "AXEL WILLIAM LINDMAYER",
+        "camiseta": "43",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "38820",
+        "Nombre": "FELIPE ARANCIBIA",
+        "minutos": "56",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ALFONSO GUZMAN GALLO"
+      },
+      {
+        "Nombre": "DIEGO MARIA CROSA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37322",
+        "Nombre": "ANDRES ENRIQUE URIOSTE",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37132",
+        "Jug_Sale": "GUILLERMO VAZQUEZ",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37322",
+        "Jug_Sale": "ANDRES ENRIQUE URIOSTE",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "minutos": "15",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ANDRES ENRIQUE URIOSTE"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,61 @@
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.95rem;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-pill);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background var(--t-fast) var(--ease-out-expo),
+              border-color var(--t-fast) var(--ease-out-expo),
+              color var(--t-fast) var(--ease-out-expo),
+              transform var(--t-fast) var(--ease-out-expo);
+}
+
+.chip--sm { padding: 0.32rem 0.7rem; font-size: 0.66rem; }
+
+.chip:hover {
+  color: var(--text-0);
+  border-color: var(--stroke-strong);
+  transform: translateY(-1px);
+}
+
+.chip__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-3);
+  transition: background var(--t-fast) var(--ease-out-expo), box-shadow var(--t-fast) var(--ease-out-expo);
+}
+
+.chip.is-active {
+  color: var(--surface-0);
+  background: var(--accent-cyan);
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 0 4px rgba(61, 240, 255, 0.16);
+}
+
+.chip.is-active .chip__dot { background: var(--surface-0); }
+
+.chip--lime.is-active {
+  background: var(--accent-lime);
+  border-color: var(--accent-lime);
+  box-shadow: 0 0 0 4px rgba(202, 255, 51, 0.16);
+}
+
+.chip__count {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 1px 7px;
+  border-radius: var(--radius-pill);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: inherit;
+}
+
+.chip.is-active .chip__count { background: rgba(0, 0, 0, 0.18); }

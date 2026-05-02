@@ -1,0 +1,253 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"ORO\" (ASCENSO)",
+  "fecha": "6",
+  "partido_id": "3502",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2003-11-29 18:30:00",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Locatario": "E.L.F.",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "3502"
+  },
+  "detalles": {
+    "nro_partido": "378",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "3",
+    "Divisional": "SUB-20 \"ORO\" (ASCENSO)",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Fecha_Inicio": "2003-11-29 20:15:00",
+    "Fecha_fin": "2003-11-29 20:15:00",
+    "Locatario": "E.L.F.",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18519",
+        "Nombre": "GABRIEL TECHERA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "17990",
+        "Nombre": "HERMAN ROY ERRO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19308",
+        "Nombre": "CARLOS RODRIGO MATO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19935",
+        "Nombre": "ANDRES NERIS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "19491",
+        "Nombre": "MAURICIO GABUS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "17883",
+        "Nombre": "JOSE MARIA RODRIGUEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19346",
+        "Nombre": "MARCOS ENRIQUE GONZALEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17989",
+        "Nombre": "NICOLAS NELSON GAMARRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21768",
+        "Nombre": "JUAN ANTONIO ARRILLAGA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18341",
+        "Nombre": "GUILLERMO SALHON",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23051",
+        "Nombre": "SEBASTIAN RISSO",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23051",
+        "Jug_Sale": "SEBASTIAN RISSO",
+        "CarneEntra": "21390",
+        "Jug_Entra": "JUAN CARLOS BAROFFIO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21768",
+        "Jug_Sale": "JUAN ANTONIO ARRILLAGA",
+        "CarneEntra": "21392",
+        "Jug_Entra": "EDGAR RICARDO CANTERA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18341",
+        "Nombre": "GUILLERMO SALHON",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOSE MARIA RODRIGUEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17772",
+        "Nombre": "GONZALO MARTIN MENAFRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22212",
+        "Nombre": "IGNACIO ALEJANDRO ALGORTA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22652",
+        "Nombre": "JUAN CARLOS PEREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "30",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22212",
+        "Jug_Sale": "IGNACIO ALEJANDRO ALGORTA",
+        "CarneEntra": "22093",
+        "Jug_Entra": "LUIS ALBERTO CAVIGLIA",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17772",
+        "Jug_Sale": "GONZALO MARTIN MENAFRA",
+        "CarneEntra": "22124",
+        "Jug_Entra": "DOMINGO ZAFFARONI",
+        "camiseta": "55",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "PEDRO VIERA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

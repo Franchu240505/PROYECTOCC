@@ -1,0 +1,314 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "71865",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2021-08-31 21:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "GV": "1",
+    "ID": "71865"
+  },
+  "detalles": {
+    "nro_partido": "40",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-08-31 23:30:00",
+    "Fecha_fin": "2021-08-31 23:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "91",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "88",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "minutos": "44",
+        "EnContra": "0"
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "minutos": "55",
+        "EnContra": "0"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "minutos": "39",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO LOPEZ"
+      },
+      {
+        "Nombre": "NICOLAS JOSE REGUSCI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "43218",
+        "Nombre": "FELIPE LOPEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "27970",
+        "Nombre": "FELIPE GIRIBALDI",
+        "camiseta": "87",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40978",
+        "Nombre": "FEDERICO TOMAS MARTINEZ",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "27147",
+        "Nombre": "JUAN IGNACIO LEONE",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "49632",
+        "Nombre": "JUAN IGNACIO TOURNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "27961",
+        "Nombre": "JUAN MANUEL SCHAICH",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "46005",
+        "Nombre": "SANTIAGO DIAZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49625",
+        "Nombre": "SEBASTIAN SAGASTI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "43219",
+        "Nombre": "GUZMAN LORENZO",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "28020",
+        "Nombre": "JOAQUIN JOSE CURA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23517",
+        "Nombre": "ALEXANDER REINER KOSSMANN",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49625",
+        "Jug_Sale": "SEBASTIAN SAGASTI",
+        "CarneEntra": "42681",
+        "Jug_Entra": "SEBASTIAN ANTONIO CURA",
+        "camiseta": "26",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "27970",
+        "Jug_Sale": "FELIPE GIRIBALDI",
+        "CarneEntra": "27930",
+        "Jug_Entra": "SANTIAGO DE AZPITARTE",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43219",
+        "Jug_Sale": "GUZMAN LORENZO",
+        "CarneEntra": "40899",
+        "Jug_Entra": "JUAN MANUEL PERNAS",
+        "camiseta": "42",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "27961",
+        "Jug_Sale": "JUAN MANUEL SCHAICH",
+        "CarneEntra": "27620",
+        "Jug_Entra": "AUGUSTO HECTOR TRICOTTI",
+        "camiseta": "15",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "40978",
+        "Jug_Sale": "FEDERICO TOMAS MARTINEZ",
+        "CarneEntra": "39835",
+        "Jug_Entra": "FRANCISCO HELMUT QUINCKE",
+        "camiseta": "36",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "28020",
+        "Jug_Sale": "JOAQUIN JOSE CURA",
+        "CarneEntra": "30259",
+        "Jug_Entra": "RODRIGO MORENO",
+        "camiseta": "33",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "minutos": "8",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE GIRIBALDI"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "12",
+  "partido_id": "41205",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2014-09-28 11:00:00",
+    "Cancha": "LA MENNAIS",
+    "Locatario": "J.M.L.M",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "41205"
+  },
+  "detalles": {
+    "nro_partido": "838",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "LA MENNAIS",
+    "Fecha_Inicio": "2014-09-28 13:00:00",
+    "Fecha_fin": "2014-09-28 13:00:00",
+    "Locatario": "J.M.L.M",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21539",
+        "Nombre": "JUAN PABLO MARTIN",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "29499",
+        "Nombre": "JUAN MARTIN BOGA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27760",
+        "Nombre": "MARTIN ERNESTO TRAMBAUER",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "27261",
+        "Nombre": "DIEGO MATIAS RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30239",
+        "Nombre": "IGNACIO BOROTRA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42577",
+        "Nombre": "IGNACIO CHRISTOPHERSEN",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "32469",
+        "Nombre": "LUIS EMILIO MOREIRA",
+        "camiseta": "69",
+        "Capitan": ""
+      },
+      {
+        "carne": "32286",
+        "Nombre": "GONZALO VICTOR VEGA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22739",
+        "Nombre": "GUZMAN PANARIO",
+        "camiseta": "98",
+        "Capitan": ""
+      },
+      {
+        "carne": "32362",
+        "Nombre": "GASTON GUZMAN TRUJILLO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "15077",
+        "Nombre": "NICOLAS PEYROUS",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29499",
+        "Jug_Sale": "JUAN MARTIN BOGA",
+        "CarneEntra": "22739",
+        "Jug_Entra": "GUZMAN PANARIO",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22739",
+        "Jug_Sale": "GUZMAN PANARIO",
+        "CarneEntra": "30755",
+        "Jug_Entra": "FEDERICO NEGRO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32469",
+        "Jug_Sale": "LUIS EMILIO MOREIRA",
+        "CarneEntra": "38900",
+        "Jug_Entra": "GONZALO SCHIAFFARINO",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27261",
+        "Nombre": "DIEGO MATIAS RODRIGUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "27261",
+        "Nombre": "DIEGO MATIAS RODRIGUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32362",
+        "Nombre": "GASTON GUZMAN TRUJILLO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

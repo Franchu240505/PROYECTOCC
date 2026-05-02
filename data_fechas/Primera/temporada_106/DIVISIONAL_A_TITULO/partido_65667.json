@@ -1,0 +1,252 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "65667",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2019-09-29 11:15:00",
+    "Cancha": "ESCUELA NAVAL",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "65667"
+  },
+  "detalles": {
+    "nro_partido": "1019",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "ESCUELA NAVAL",
+    "Fecha_Inicio": "2019-09-29 13:07:00",
+    "Fecha_fin": "2019-09-29 13:07:00",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20559",
+        "Nombre": "FELIPE FERNANDEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40183",
+        "Nombre": "FERNANDO MICHEL CHACON",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "27601",
+        "Nombre": "PAOLO VANERIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "34510",
+        "Nombre": "CARLOS SANTIAGO LORENZO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42744",
+        "Nombre": "MATHIAS ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21504",
+        "Nombre": "FEDERICO LAMBACH",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52463",
+        "Nombre": "FACUNDO ALZAIBAR",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "38334",
+        "Nombre": "DIEGO VAZQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46832",
+        "Nombre": "EMILIANO DANTAZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "27229",
+        "Nombre": "MARTIN HEBER GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46832",
+        "Jug_Sale": "EMILIANO DANTAZ",
+        "CarneEntra": "51373",
+        "Jug_Entra": "SERGIO MAXIMILIANO PEREZ",
+        "camiseta": "28",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "38334",
+        "Jug_Sale": "DIEGO VAZQUEZ",
+        "CarneEntra": "20292",
+        "Jug_Entra": "FRANCISCO FORNELLA",
+        "camiseta": "18",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "18017",
+        "Jug_Sale": "NICOLAS PIROTTO",
+        "CarneEntra": "41179",
+        "Jug_Entra": "EUGENIO SUPPARO",
+        "camiseta": "24",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "minutos": "71",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "51504",
+        "Jug_Entra": "JUAN PEDRO TITO",
+        "camiseta": "32",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "minutos": "84"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

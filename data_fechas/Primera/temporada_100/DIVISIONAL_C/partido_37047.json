@@ -1,0 +1,265 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "2",
+  "partido_id": "37047",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2013-09-27 21:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "RANGERS",
+    "GV": "1",
+    "ID": "37047"
+  },
+  "detalles": {
+    "nro_partido": "94",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2013-09-27 22:50:00",
+    "Fecha_fin": "2013-09-27 22:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "RANGERS",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "55",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26639",
+        "Jug_Sale": "ANDRES TOMAS ALVAREZ",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS CROSTA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "33323",
+        "Nombre": "RICARDO NICOLAS FACAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18823",
+        "Nombre": "SANTIAGO ADOLFO DIAZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23622",
+        "Nombre": "NICOLAS BYK",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "29589",
+        "Nombre": "FLAVIO JUNIOR PRICOLI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "22559",
+        "Nombre": "MARTIN RODRIGUEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "19015",
+        "Nombre": "PABLO ANDRES ALDAYA",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32693",
+        "Nombre": "AGUSTIN JOURDAN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "40578",
+        "Nombre": "SANTIAGO DUARTE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37785",
+        "Nombre": "MATIAS FERRARI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30454",
+        "Nombre": "FACUNDO LANDA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "31866",
+        "Nombre": "CRISTIAN ANDRES PEREZ",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40578",
+        "Jug_Sale": "SANTIAGO DUARTE",
+        "CarneEntra": "37593",
+        "Jug_Entra": "GASPAR MANUEL DOLZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29589",
+        "Jug_Sale": "FLAVIO JUNIOR PRICOLI",
+        "CarneEntra": "18846",
+        "Jug_Entra": "SANTIAGO JAVIER CABRERA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31866",
+        "Jug_Sale": "CRISTIAN ANDRES PEREZ",
+        "CarneEntra": "34596",
+        "Jug_Entra": "SEBASTIAN MANZUR",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30454",
+        "Jug_Sale": "FACUNDO LANDA",
+        "CarneEntra": "40578",
+        "Jug_Entra": "SANTIAGO DUARTE",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18846",
+        "Nombre": "SANTIAGO JAVIER CABRERA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MARTIN RODRIGUEZ",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "SANTIAGO DUARTE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

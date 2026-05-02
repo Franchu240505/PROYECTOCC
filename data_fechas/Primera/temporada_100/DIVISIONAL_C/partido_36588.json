@@ -1,0 +1,245 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "12",
+  "partido_id": "36588",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2013-09-01 10:00:00",
+    "Cancha": "SAN EUGENIO",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "36588"
+  },
+  "detalles": {
+    "nro_partido": "832",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "SAN EUGENIO",
+    "Fecha_Inicio": "2013-09-01 11:50:00",
+    "Fecha_fin": "2013-09-01 11:50:00",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20136",
+        "Nombre": "GONZALO NICOLAS CERRI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18192",
+        "Nombre": "JUAN PABLO TORTAJADA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28265",
+        "Nombre": "SANTIAGO GASTON GIUFFRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16880",
+        "Nombre": "JUAN PABLO FORTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "36484",
+        "Nombre": "SEBASTIAN GIORDANO BASSI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "34955",
+        "Nombre": "MATHIAS ARTURO SANCHEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "38407",
+        "Nombre": "VITERBO XAVIER GARCIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "19369",
+        "Nombre": "LUIS IGNACIO FORTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "29845",
+        "Nombre": "HORACIO DAMIAN CASANOVA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "30104",
+        "Nombre": "GONZALO DIBARBOURE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "14816",
+        "Nombre": "JORGE FERNANDO BENTANCOR",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16880",
+        "Jug_Sale": "JUAN PABLO FORTE",
+        "CarneEntra": "33519",
+        "Jug_Entra": "PABLO BERMUDEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19369",
+        "Jug_Sale": "LUIS IGNACIO FORTE",
+        "CarneEntra": "38761",
+        "Jug_Entra": "CHRISTIANS ADRIAN QUIMBO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38407",
+        "Jug_Sale": "VITERBO XAVIER GARCIA",
+        "CarneEntra": "16877",
+        "Jug_Entra": "JUAN EMILIO SUSENA",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "26639",
+        "Jug_Entra": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "33",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "9",
+  "partido_id": "16708",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2008-07-20 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "OLIMAR",
+    "GV": "0",
+    "ID": "16708"
+  },
+  "detalles": {
+    "nro_partido": "560",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2008-07-20 12:00:00",
+    "Fecha_fin": "2008-07-20 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLIMAR",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "minutos": "207"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16047",
+        "Nombre": "SANTIAGO FELIPE BERTAMINI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16871",
+        "Nombre": "NICOLAS GABRIEL CAMPANELLA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16925",
+        "Nombre": "HENRY MAURICIO ACUÑA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22324",
+        "Nombre": "FERNANDO DIEGO DELLEPIANE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21063",
+        "Nombre": "MAURICIO MORSI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23561",
+        "Nombre": "GERMAN NICOLAS CHEBATAROFF",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19773",
+        "Nombre": "MATTEO CABALLERO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21083",
+        "Nombre": "ANDRES BELLO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21414",
+        "Nombre": "GERMAN DEVITTA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "10059",
+        "Nombre": "GONZALO FABIAN WELKER",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16871",
+        "Jug_Sale": "NICOLAS GABRIEL CAMPANELLA",
+        "CarneEntra": "21799",
+        "Jug_Entra": "MARTIN FERNANDEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23561",
+        "Jug_Sale": "GERMAN NICOLAS CHEBATAROFF",
+        "CarneEntra": "19849",
+        "Jug_Entra": "GASTON FERNANDEZ",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21063",
+        "Jug_Sale": "MAURICIO MORSI",
+        "CarneEntra": "21274",
+        "Jug_Entra": "MARTIN BASAISTEGUI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21414",
+        "Jug_Sale": "GERMAN DEVITTA",
+        "CarneEntra": "29959",
+        "Jug_Entra": "JUAN MANUEL MACHADO",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FERNANDO DIEGO DELLEPIANE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "78243",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2022-08-07 11:15:00",
+    "Cancha": "LA MENNAIS",
+    "Locatario": "J.M.L.M",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "78243"
+  },
+  "detalles": {
+    "nro_partido": "91",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "LA MENNAIS",
+    "Fecha_Inicio": "2022-08-07 13:05:00",
+    "Fecha_fin": "2022-08-07 13:05:00",
+    "Locatario": "J.M.L.M",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45776",
+        "Nombre": "NICOLAS DOMINGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37709",
+        "Nombre": "GONZALO GUBITOSI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "31667",
+        "Nombre": "DIEGO MARTIN BONAUDI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "51505",
+        "Nombre": "MATEO GIOSA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49895",
+        "Nombre": "AGUSTIN GONZALEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "46862",
+        "Nombre": "JUAN IGNACIO GARCIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "47375",
+        "Nombre": "JOAQUIN MARQUEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42577",
+        "Nombre": "IGNACIO CHRISTOPHERSEN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "27261",
+        "Nombre": "DIEGO MATIAS RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30755",
+        "Nombre": "FEDERICO NEGRO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46705",
+        "Nombre": "JUAN PABLO GONZALEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30755",
+        "Jug_Sale": "FEDERICO NEGRO",
+        "CarneEntra": "48311",
+        "Jug_Entra": "SANTIAGO ANDRES PEREZ",
+        "camiseta": "30",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "37709",
+        "Jug_Sale": "GONZALO GUBITOSI",
+        "CarneEntra": "47184",
+        "Jug_Entra": "NICOLAS FLEGINSKY",
+        "camiseta": "17",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "47375",
+        "Jug_Sale": "JOAQUIN MARQUEZ",
+        "CarneEntra": "52806",
+        "Jug_Entra": "SANTIAGO LUIS",
+        "camiseta": "7",
+        "minutos": "86"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO CHRISTOPHERSEN",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "55596",
+        "Jug_Entra": "JUAN DIEGO ETCHEVERRY",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "13",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "56",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

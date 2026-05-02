@@ -1,0 +1,297 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SEMI SUPERCOPA DE ORO",
+  "fecha": "1",
+  "partido_id": "66522",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2019-11-16 09:00:00",
+    "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "3",
+    "ID": "66522"
+  },
+  "detalles": {
+    "nro_partido": "323",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "4",
+    "Divisional": "SEMI SUPERCOPA DE ORO",
+    "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+    "Fecha_Inicio": "2019-11-16 11:00:00",
+    "Fecha_fin": "2019-11-16 11:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "El jugador Nº39600 de OCC insulta al árbitro en reiteradas situaciones."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "77",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "52",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "65",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS SARAVIA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50519",
+        "Nombre": "ESTEBAN FIGUEREDO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "40591",
+        "Nombre": "FRANCO LAREO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "25020",
+        "Nombre": "GASTON MARCOS BIANCHI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "35041",
+        "Nombre": "JOAQUIN GUERRA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35358",
+        "Nombre": "GONZALO MARTIN RUSSO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33646",
+        "Nombre": "DIEGO MARTIN DEFEO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "45771",
+        "Nombre": "FACUNDO DARIO MEDEIROS",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "37685",
+        "Nombre": "MATIAS LUIS IZQUIERDO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "30849",
+        "Nombre": "MANUEL BARBOZA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20774",
+        "Nombre": "DIEGO ALEMAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "45433",
+        "Nombre": "FELIPE BENZANO",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30849",
+        "Jug_Sale": "MANUEL BARBOZA",
+        "CarneEntra": "35841",
+        "Jug_Entra": "ADOLFO SAEZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20774",
+        "Jug_Sale": "DIEGO ALEMAN",
+        "CarneEntra": "38540",
+        "Jug_Entra": "JOAQUIN SAEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45771",
+        "Jug_Sale": "FACUNDO DARIO MEDEIROS",
+        "CarneEntra": "24870",
+        "Jug_Entra": "MAXIMILIANO PEREIRO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40591",
+        "Jug_Sale": "FRANCO LAREO",
+        "CarneEntra": "36212",
+        "Jug_Entra": "TOMAS VINCENT",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37685",
+        "Jug_Sale": "MATIAS LUIS IZQUIERDO",
+        "CarneEntra": "29905",
+        "Jug_Entra": "FELIPE SURRACO",
+        "camiseta": "30",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20774",
+        "Nombre": "DIEGO ALEMAN",
+        "minutos": "20",
+        "EnContra": "1"
+      },
+      {
+        "carne": "45433",
+        "Nombre": "FELIPE BENZANO",
+        "minutos": "57",
+        "EnContra": "1"
+      },
+      {
+        "carne": "45771",
+        "Nombre": "FACUNDO DARIO MEDEIROS",
+        "minutos": "62",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

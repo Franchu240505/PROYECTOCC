@@ -1,0 +1,301 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM. Y DESC.",
+  "fecha": "3",
+  "partido_id": "3061",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2003-10-23 21:02:00",
+    "Cancha": "ST PATRICKS",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "FAMILIAR UNIVERSITARIO",
+    "GV": "4",
+    "ID": "3061"
+  },
+  "detalles": {
+    "nro_partido": "1069",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM. Y DESC.",
+    "Cancha": "ST PATRICKS",
+    "Fecha_Inicio": "2003-10-23 22:53:00",
+    "Fecha_fin": "2003-10-23 22:53:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "FAMILIAR UNIVERSITARIO",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9067",
+        "Nombre": "DIEGO ANTONIO KENNY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "14315",
+        "Nombre": "GUILLERMO DIEGO HUGHES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10626",
+        "Jug_Sale": "GUSTAVO RUBEN TRELLES",
+        "CarneEntra": "13969",
+        "Jug_Entra": "NICOLAS CERVIÑO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14315",
+        "Jug_Sale": "GUILLERMO DIEGO HUGHES",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "17309",
+        "Jug_Entra": "GUSTAVO FERRES",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14315",
+        "Nombre": "GUILLERMO DIEGO HUGHES",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "8478",
+        "Nombre": "LUIS IGNACIO STARICCO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "9604",
+        "Nombre": "ALBERTO LARROSA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16594",
+        "Nombre": "GUSTAVO ZUNIN",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "10571",
+        "Nombre": "GABRIEL BERTOLINI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "17505",
+        "Nombre": "JUAN PABLO PIGNATARO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "14395",
+        "Nombre": "WASHINGTON MARTIN OGGIANI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17407",
+        "Nombre": "GUILLERMO RAUL CURBELO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16681",
+        "Nombre": "DANIEL GUSTAVO CURES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "9516",
+        "Nombre": "JULIO ALEJANDRO JAKOB",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "8263",
+        "Nombre": "MARCELO ESTAPE",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "12758",
+        "Nombre": "GIANNI FILOSI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16594",
+        "Jug_Sale": "GUSTAVO ZUNIN",
+        "CarneEntra": "15321",
+        "Jug_Entra": "SANTIAGO JOSE CABALLERO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9516",
+        "Jug_Sale": "JULIO ALEJANDRO JAKOB",
+        "CarneEntra": "13381",
+        "Jug_Entra": "ALFREDO JAVIER CAPRANI",
+        "camiseta": "91",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "8263",
+        "Jug_Sale": "MARCELO ESTAPE",
+        "CarneEntra": "20295",
+        "Jug_Entra": "HERNAN PEREZ",
+        "camiseta": "35",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16681",
+        "Jug_Sale": "DANIEL GUSTAVO CURES",
+        "CarneEntra": "17005",
+        "Jug_Entra": "RAFAEL STARICCO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12758",
+        "Jug_Sale": "GIANNI FILOSI",
+        "CarneEntra": "22919",
+        "Jug_Entra": "NICOLAS RAFAEL MORETTO",
+        "camiseta": "33",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "8263",
+        "Nombre": "MARCELO ESTAPE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "9516",
+        "Nombre": "JULIO ALEJANDRO JAKOB",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17407",
+        "Nombre": "GUILLERMO RAUL CURBELO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17505",
+        "Nombre": "JUAN PABLO PIGNATARO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

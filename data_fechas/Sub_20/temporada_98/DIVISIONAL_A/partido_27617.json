@@ -1,0 +1,280 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "9",
+  "partido_id": "27617",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2011-08-06 15:39:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "27617"
+  },
+  "detalles": {
+    "nro_partido": "191",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2011-08-06 17:16:00",
+    "Fecha_fin": "2011-08-06 17:16:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33429",
+        "Nombre": "SEBASTIAN ROMERO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35890",
+        "Nombre": "SANTIAGO AGUSTIN GUERRERO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29429",
+        "Nombre": "AGUSTIN CARDOZO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "30385",
+        "Nombre": "IGNACIO CURUCHAGA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "30998",
+        "Nombre": "NICOLAS OYENARD",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "31053",
+        "Nombre": "MARTIN NICOLAS BINCE",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35037",
+        "Nombre": "FEDERICO CARSIN",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35486",
+        "Nombre": "MAXIMILIANO ZEGERS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "29901",
+        "Nombre": "CAMILO LAGUNA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "30228",
+        "Nombre": "JAVIER ABREU",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "36392",
+        "Nombre": "JUAN IGNACIO DAVOINE",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35890",
+        "Jug_Sale": "SANTIAGO AGUSTIN GUERRERO",
+        "CarneEntra": "26357",
+        "Jug_Entra": "LUCAS FEDERICO DE OLARTE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29901",
+        "Jug_Sale": "CAMILO LAGUNA",
+        "CarneEntra": "35036",
+        "Jug_Entra": "MANUEL BERKE",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30228",
+        "Jug_Sale": "JAVIER ABREU",
+        "CarneEntra": "35890",
+        "Jug_Entra": "SANTIAGO AGUSTIN GUERRERO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26357",
+        "Jug_Sale": "LUCAS FEDERICO DE OLARTE",
+        "CarneEntra": "30228",
+        "Jug_Entra": "JAVIER ABREU",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31053",
+        "Nombre": "MARTIN NICOLAS BINCE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MAXIMILIANO ZEGERS",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "26731",
+        "Nombre": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26727",
+        "Nombre": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26731",
+        "Jug_Sale": "JOSE PEDRO ARAMENDIA",
+        "CarneEntra": "29684",
+        "Jug_Entra": "FRANCISCO MARQUES",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26727",
+        "Jug_Sale": "CARLOS EDUARDO SCHECK",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32417",
+        "Jug_Sale": "ALBERTO ANDRES LECUEDER",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33837",
+        "Jug_Sale": "MARTIN GUIDOBONO",
+        "CarneEntra": "28421",
+        "Jug_Entra": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

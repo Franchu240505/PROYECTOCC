@@ -1,0 +1,301 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "11",
+  "partido_id": "77390",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2022-06-25 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "3",
+    "ID": "77390"
+  },
+  "detalles": {
+    "nro_partido": "82",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-06-25 17:20:00",
+    "Fecha_fin": "2022-06-25 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "24",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "55392",
+        "Jug_Entra": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "46844",
+        "Jug_Entra": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "53219",
+        "Jug_Sale": "JOAQUIN LARRAECHA",
+        "CarneEntra": "58110",
+        "Jug_Entra": "JOAQUIN CABANELAS",
+        "camiseta": "14",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "minutos": "2",
+        "EnContra": "0"
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "minutos": "43",
+        "EnContra": "0"
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "minutos": "89",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATEO FABREGAT"
+      },
+      {
+        "Nombre": "MANUEL PARODI"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS ARROSPIDE",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51960",
+        "Nombre": "FEDERICO VAREIKA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "47505",
+        "Nombre": "NICOLAS MARTIN DECKER",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47506",
+        "Nombre": "ANDREW RONALD COOPER",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "49021",
+        "Nombre": "JUAN IGNACIO CANESSA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53596",
+        "Nombre": "TIAGO GARCIA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "47503",
+        "Nombre": "FRANCO CHIAPPARA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47515",
+        "Nombre": "JUAN MARIA SEIZER",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49027",
+        "Nombre": "BENJAMIN LOPEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49032",
+        "Nombre": "LUIS GONZALO VARGAS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47508",
+        "Nombre": "HERNAN HARDOY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "47513",
+        "Nombre": "MAXIMO VARGAS",
+        "camiseta": "91",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47508",
+        "Jug_Sale": "HERNAN HARDOY",
+        "CarneEntra": "49786",
+        "Jug_Entra": "JUAN IGNACIO HARDOY",
+        "camiseta": "11",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "49027",
+        "Jug_Sale": "BENJAMIN LOPEZ",
+        "CarneEntra": "51827",
+        "Jug_Entra": "PHILIPPE JUDE",
+        "camiseta": "43",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "47513",
+        "Nombre": "MAXIMO VARGAS",
+        "minutos": "80",
+        "EnContra": "1"
+      },
+      {
+        "carne": "47513",
+        "Nombre": "MAXIMO VARGAS",
+        "minutos": "92",
+        "EnContra": "1"
+      },
+      {
+        "carne": "49032",
+        "Nombre": "LUIS GONZALO VARGAS",
+        "minutos": "39",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS MARTIN DECKER"
+      },
+      {
+        "Nombre": "ANDREW RONALD COOPER"
+      },
+      {
+        "Nombre": "JUAN IGNACIO CANESSA"
+      }
+    ],
+    "expulsados": []
+  }
+}

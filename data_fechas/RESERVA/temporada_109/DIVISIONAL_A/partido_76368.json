@@ -1,0 +1,204 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "7",
+  "partido_id": "76368",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2022-05-28 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "2",
+    "ID": "76368"
+  },
+  "detalles": {
+    "nro_partido": "49",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-05-28 13:05:00",
+    "Fecha_fin": "2022-05-28 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "minutos": "62",
+        "EnContra": "0"
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "minutos": "70",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42829",
+        "Nombre": "CARLOS ANDRES FERREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "46910",
+        "Nombre": "FELIPE VERDUN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "32437",
+        "Nombre": "EMILIANO MARQUES",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "37578",
+        "Nombre": "GABRIEL TELIZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40720",
+        "Nombre": "RAMIRO JOSE MARTINEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "43899",
+        "Nombre": "MATIAS KOHN",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "45732",
+        "Nombre": "JUAN PABLO AMILIVIA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40693",
+        "Nombre": "DIEGO ADRIAN ROMERO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "40696",
+        "Nombre": "MATIAS YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "34879",
+        "Nombre": "MARTIN DIEGO RAMOS",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45732",
+        "Jug_Sale": "JUAN PABLO AMILIVIA",
+        "CarneEntra": "52052",
+        "Jug_Entra": "FEDERICO DUTRA",
+        "camiseta": "9",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43899",
+        "Nombre": "MATIAS KOHN",
+        "minutos": "39",
+        "EnContra": "1"
+      },
+      {
+        "carne": "52052",
+        "Nombre": "FEDERICO DUTRA",
+        "minutos": "87",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

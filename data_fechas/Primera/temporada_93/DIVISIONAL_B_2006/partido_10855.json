@@ -1,0 +1,262 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2006",
+  "fecha": "13",
+  "partido_id": "10855",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2006-09-10 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "SAN AGUSTIN",
+    "GV": "2",
+    "ID": "10855"
+  },
+  "detalles": {
+    "nro_partido": "789",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2006",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-09-10 11:50:00",
+    "Fecha_fin": "2006-09-10 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "SAN AGUSTIN",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "15739",
+        "Jug_Entra": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23760",
+        "Nombre": "RODRIGO SEBASTIAN VILLAVERDE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21407",
+        "Nombre": "RAFAEL EDISON GARCIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16209",
+        "Nombre": "GABRIEL RIVERO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21550",
+        "Nombre": "MATIAS JAVIER SANTOS",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "23021",
+        "Nombre": "RICHARD ALEXIS ALBORNOZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16331",
+        "Nombre": "CHRISTIAN MARCEL ALBORNOZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20138",
+        "Nombre": "GONZALO DANIEL VEIGA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "12726",
+        "Nombre": "GONZALO FEDERICO GUASCO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23699",
+        "Nombre": "AGUSTIN SANJURJO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21746",
+        "Nombre": "NICOLAS FERNANDEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "10086",
+        "Nombre": "MARCELO MARIANO CAULIN",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23699",
+        "Jug_Sale": "AGUSTIN SANJURJO",
+        "CarneEntra": "20737",
+        "Jug_Entra": "JAVIER GUSTAVO MARIÑO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21550",
+        "Jug_Sale": "MATIAS JAVIER SANTOS",
+        "CarneEntra": "23699",
+        "Jug_Entra": "AGUSTIN SANJURJO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10086",
+        "Jug_Sale": "MARCELO MARIANO CAULIN",
+        "CarneEntra": "20153",
+        "Jug_Entra": "GUZMAN GABRIEL AMORIN",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21746",
+        "Nombre": "NICOLAS FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23021",
+        "Nombre": "RICHARD ALEXIS ALBORNOZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "RAFAEL EDISON GARCIA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

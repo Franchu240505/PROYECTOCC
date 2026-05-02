@@ -1,0 +1,276 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIV.\"A\" PERMANENCIA",
+  "fecha": "1",
+  "partido_id": "74331",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2021-11-18 20:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "GV": "2",
+    "ID": "74331"
+  },
+  "detalles": {
+    "nro_partido": "392",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 DIV.\"A\" PERMANENCIA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-11-18 22:00:00",
+    "Fecha_fin": "2021-11-18 22:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "54879",
+        "Nombre": "MARCOS VALDES",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51222",
+        "Nombre": "FRANCISCO JAVIER ARMAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "52248",
+        "Nombre": "SANTIAGO GUARCH",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55392",
+        "Jug_Sale": "SANTIAGO COSTA",
+        "CarneEntra": "51219",
+        "Jug_Entra": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "52248",
+        "Jug_Sale": "SANTIAGO GUARCH",
+        "CarneEntra": "51223",
+        "Jug_Entra": "ALFONSO CALANDRA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "54878",
+        "Jug_Sale": "SANTIAGO MOREIRA",
+        "CarneEntra": "46842",
+        "Jug_Entra": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO MESIAS",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50624",
+        "Nombre": "FACUNDO GALBARINI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50631",
+        "Nombre": "LORENZO ALTAMIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47675",
+        "Nombre": "MAURICIO DIEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47885",
+        "Nombre": "IGNACIO BOERO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "55739",
+        "Nombre": "VALENTIN SILVEIRA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "51058",
+        "Nombre": "TADEO SOBA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50627",
+        "Nombre": "VICENTE MARTI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "45724",
+        "Nombre": "NICOLAS POLLERO",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50625",
+        "Nombre": "IGNACIO GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "49265",
+        "Nombre": "JUAN IGNACIO GONCALVES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "55102",
+        "Nombre": "LAUTARO GARCIA",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50631",
+        "Jug_Sale": "LORENZO ALTAMIRANO",
+        "CarneEntra": "52859",
+        "Jug_Entra": "ALEN DOMINGUEZ",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "55102",
+        "Jug_Sale": "LAUTARO GARCIA",
+        "CarneEntra": "52570",
+        "Jug_Entra": "JUAN FRANCISCO LOMBARDO",
+        "camiseta": "80",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49265",
+        "Jug_Sale": "JUAN IGNACIO GONCALVES",
+        "CarneEntra": "52182",
+        "Jug_Entra": "OCTAVIO VELASCO",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50627",
+        "Jug_Sale": "VICENTE MARTI",
+        "CarneEntra": "55158",
+        "Jug_Entra": "LAUTARO LUJAN",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49265",
+        "Nombre": "JUAN IGNACIO GONCALVES",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55739",
+        "Nombre": "VALENTIN SILVEIRA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

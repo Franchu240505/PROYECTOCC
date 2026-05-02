@@ -1,0 +1,296 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "3",
+  "partido_id": "62596",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2019-04-27 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "GV": "2",
+    "ID": "62596"
+  },
+  "detalles": {
+    "nro_partido": "20",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-04-27 17:20:00",
+    "Fecha_fin": "2019-04-27 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulsado Delegado de O.C.C."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48430",
+        "Jug_Sale": "JUAN MARTIN FAVARO",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "77",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51504",
+        "Jug_Sale": "JUAN PEDRO TITO",
+        "CarneEntra": "42800",
+        "Jug_Entra": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "47120",
+        "Jug_Entra": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "32",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "77",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "12",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATEO VINCENT"
+      },
+      {
+        "Nombre": "NICOLAS JOSE REGUSCI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50624",
+        "Nombre": "FACUNDO GALBARINI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51060",
+        "Nombre": "MARTIN TIERNO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42677",
+        "Nombre": "DIEGO ALBERTO CLAVIJO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "42773",
+        "Nombre": "GUILLERMO ROCCA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39022",
+        "Nombre": "RODOLFO SANTIAGO STORACE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "45724",
+        "Nombre": "NICOLAS POLLERO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43804",
+        "Nombre": "NICOLAS MAZZARELLI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "49504",
+        "Nombre": "VALENTIN OPER",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51058",
+        "Nombre": "TADEO SOBA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "47693",
+        "Nombre": "FACUNDO GASTON BARRIOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "49505",
+        "Nombre": "JUAN MANUEL SALA",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51060",
+        "Jug_Sale": "MARTIN TIERNO",
+        "CarneEntra": "43297",
+        "Jug_Entra": "MATIAS BALSAS",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42677",
+        "Jug_Sale": "DIEGO ALBERTO CLAVIJO",
+        "CarneEntra": "51066",
+        "Jug_Entra": "JUAN IGNACIO MISA",
+        "camiseta": "59",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39022",
+        "Jug_Sale": "RODOLFO SANTIAGO STORACE",
+        "CarneEntra": "51664",
+        "Jug_Entra": "MATEO NAVARRETE",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51058",
+        "Jug_Sale": "TADEO SOBA",
+        "CarneEntra": "47804",
+        "Jug_Entra": "FRANCISCO RETTA",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42677",
+        "Nombre": "DIEGO ALBERTO CLAVIJO",
+        "minutos": "2",
+        "EnContra": "1"
+      },
+      {
+        "carne": "45724",
+        "Nombre": "NICOLAS POLLERO",
+        "minutos": "88",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FACUNDO GASTON BARRIOS"
+      }
+    ],
+    "expulsados": []
+  }
+}

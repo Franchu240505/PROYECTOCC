@@ -1,0 +1,273 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "81839",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2023-06-10 11:15:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "81839"
+  },
+  "detalles": {
+    "nro_partido": "63",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2023-06-10 13:05:00",
+    "Fecha_fin": "2023-06-10 13:05:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45220",
+        "Nombre": "THOMAS SHEPPARD",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "46828",
+        "Nombre": "CIPRIANO BAROFFIO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "50898",
+        "Nombre": "SANTIAGO MARTIN CASENAVE",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "35020",
+        "Nombre": "FEDERICO YANNUZZI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "49076",
+        "Nombre": "SANTIAGO NICOLAS D’ANGELO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39002",
+        "Nombre": "FEDERICO LOURTET",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46836",
+        "Nombre": "ANDRES OMAR GIORGI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45224",
+        "Nombre": "MARTIN NUÑEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "45225",
+        "Nombre": "LAUTARO PEREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "45505",
+        "Nombre": "SANTIAGO DANIEL TORRES",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46836",
+        "Jug_Sale": "ANDRES OMAR GIORGI",
+        "CarneEntra": "46833",
+        "Jug_Entra": "TOMAS MEDERO",
+        "camiseta": "9",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "45224",
+        "Jug_Sale": "MARTIN NUÑEZ",
+        "CarneEntra": "40530",
+        "Jug_Entra": "IGNACIO DEGENER",
+        "camiseta": "21",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "50898",
+        "Jug_Sale": "SANTIAGO MARTIN CASENAVE",
+        "CarneEntra": "45228",
+        "Jug_Entra": "SEBASTIAN PACHECO",
+        "camiseta": "22",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "45225",
+        "Jug_Sale": "LAUTARO PEREZ",
+        "CarneEntra": "45223",
+        "Jug_Entra": "ANDRES PEREZ",
+        "camiseta": "15",
+        "minutos": "92"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "45224",
+        "Nombre": "MARTIN NUÑEZ",
+        "minutos": "57",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45225",
+        "Nombre": "LAUTARO PEREZ",
+        "minutos": "91",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26806",
+        "Nombre": "JULIO MANUEL LESTIDO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "55596",
+        "Jug_Entra": "JUAN DIEGO ETCHEVERRY",
+        "camiseta": "18",
+        "minutos": "48"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "7",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "46003",
+        "Jug_Entra": "MARTIN VIGORITO",
+        "camiseta": "22",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "23",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "80",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional B (per.desc)",
+  "fecha": "2",
+  "partido_id": "17964",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2008-10-08 21:00:00",
+    "Cancha": "MVCC",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "GV": "0",
+    "ID": "17964"
+  },
+  "detalles": {
+    "nro_partido": "1117",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional B (per.desc)",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2008-10-08 22:55:00",
+    "Fecha_fin": "2008-10-08 22:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "23297",
+        "Jug_Entra": "NICOLAS PLATERO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "19964",
+        "Jug_Entra": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "23964",
+        "Jug_Entra": "RAFAEL RIVERA",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23889",
+        "Nombre": "ANDRES BAUDO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "23888",
+        "Nombre": "AGUSTIN BELL",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "19951",
+        "Nombre": "EMILIANO ROMERO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23862",
+        "Nombre": "SEBASTIAN CARLOS GARCIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "26425",
+        "Nombre": "RODRIGO VERDES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21351",
+        "Nombre": "EMILIANO GENTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16441",
+        "Nombre": "ERNESTO VALENTIN CAMEJO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21354",
+        "Nombre": "EDUARDO ADALBERTO BORGES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "14737",
+        "Nombre": "JOSE MARIA GALLINAL",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17068",
+        "Nombre": "RAFAEL FEDERICO MORATO",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14737",
+        "Jug_Sale": "JOSE MARIA GALLINAL",
+        "CarneEntra": "23885",
+        "Jug_Entra": "MAURICIO DANIEL HERNANDEZ",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23889",
+        "Jug_Sale": "ANDRES BAUDO",
+        "CarneEntra": "13560",
+        "Jug_Entra": "MIGUEL ANGEL SUAREZ",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19951",
+        "Jug_Sale": "EMILIANO ROMERO",
+        "CarneEntra": "15819",
+        "Jug_Entra": "ALBERTO HILL",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16441",
+        "Jug_Sale": "ERNESTO VALENTIN CAMEJO",
+        "CarneEntra": "23694",
+        "Jug_Entra": "NICOLAS ENRIQUE FOCACCIO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17068",
+        "Jug_Sale": "RAFAEL FEDERICO MORATO",
+        "CarneEntra": "18269",
+        "Jug_Entra": "ALVARO RAUL CASTRO",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

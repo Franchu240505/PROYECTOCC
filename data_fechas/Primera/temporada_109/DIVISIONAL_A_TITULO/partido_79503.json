@@ -1,0 +1,263 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "79503",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2022-09-25 09:00:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "79503"
+  },
+  "detalles": {
+    "nro_partido": "1036",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2022-09-25 11:00:00",
+    "Fecha_fin": "2022-09-25 11:00:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44894",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39045",
+        "Nombre": "SANTIAGO ASTIGARRAGA",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "29671",
+        "Nombre": "MARTIN GUSTAVO GUERRA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "26390",
+        "Nombre": "ROBERTO MATIAS GIMENEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "41063",
+        "Nombre": "PHILLIP TATTON",
+        "camiseta": "94",
+        "Capitan": ""
+      },
+      {
+        "carne": "37276",
+        "Nombre": "BERCH RUPENIAN",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34988",
+        "Nombre": "SEBASTIAN RAUL DE HAEDO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42815",
+        "Nombre": "ALFONSO JOSE MARTINELLI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42071",
+        "Nombre": "SANTIAGO ALGORTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "45241",
+        "Nombre": "JUAN FERMIN REMEDI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37276",
+        "Jug_Sale": "BERCH RUPENIAN",
+        "CarneEntra": "39220",
+        "Jug_Entra": "RAFAEL JULIO MAILHOS",
+        "camiseta": "6",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "45241",
+        "Jug_Sale": "JUAN FERMIN REMEDI",
+        "CarneEntra": "41581",
+        "Jug_Entra": "ALFONSO SIMETO",
+        "camiseta": "30",
+        "minutos": "16"
+      },
+      {
+        "CarneSale": "29955",
+        "Jug_Sale": "NICOLAS CASAROTTI",
+        "CarneEntra": "37275",
+        "Jug_Entra": "JOSE MARIA MAÑE",
+        "camiseta": "3",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "41063",
+        "Jug_Sale": "PHILLIP TATTON",
+        "CarneEntra": "42305",
+        "Jug_Entra": "KEONI EDWARD GURIDI",
+        "camiseta": "14",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37276",
+        "Nombre": "BERCH RUPENIAN",
+        "minutos": "41",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42305",
+        "Nombre": "KEONI EDWARD GURIDI",
+        "minutos": "54",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO ALGORTA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "75",
+        "minutos": "76"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

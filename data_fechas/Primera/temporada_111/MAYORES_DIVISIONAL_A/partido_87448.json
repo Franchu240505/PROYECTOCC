@@ -1,0 +1,309 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "MAYORES DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "87448",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2024-06-02 09:00:00",
+    "Cancha": "COMPLEJO URUNDAY UNIVERSITARIO",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "87448"
+  },
+  "detalles": {
+    "nro_partido": "62",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "MAYORES DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO URUNDAY UNIVERSITARIO",
+    "Fecha_Inicio": "2024-06-02 00:00:00",
+    "Fecha_fin": "2024-06-02 00:00:00",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "36841",
+        "Nombre": "JUAN MANUEL RIVERO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40122",
+        "Nombre": "HUGO FERNANDO DONATTO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "54332",
+        "Nombre": "AGUSTIN PENELA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49704",
+        "Nombre": "SANTIAGO DEARMAS",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "41114",
+        "Nombre": "FACUNDO MEDEIROS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "62165",
+        "Nombre": "JUAN IGNACIO AFFONSO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "58206",
+        "Nombre": "TOMAS ARAGUSTO",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "54315",
+        "Nombre": "JUAN ANDRES VILARIÑO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "56391",
+        "Nombre": "FRANCO EZEQUIEL VIGNOLO",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "52533",
+        "Nombre": "GUZMAN FERNANDEZ",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "41285",
+        "Nombre": "RODRIGO FERNANDEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56391",
+        "Jug_Sale": "FRANCO EZEQUIEL VIGNOLO",
+        "CarneEntra": "29460",
+        "Jug_Entra": "MATIAS GIANNI PECORA",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "54315",
+        "Jug_Sale": "JUAN ANDRES VILARIÑO",
+        "CarneEntra": "56470",
+        "Jug_Entra": "BRUNO AGUSTIN FANTONI",
+        "camiseta": "7",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "41285",
+        "Jug_Sale": "RODRIGO FERNANDEZ",
+        "CarneEntra": "53212",
+        "Jug_Entra": "IONAS PATRICIO JOSPONIS",
+        "camiseta": "9",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "41114",
+        "Jug_Sale": "FACUNDO MEDEIROS",
+        "CarneEntra": "29713",
+        "Jug_Entra": "PAOLO ADRIAN DI VINCENZO",
+        "camiseta": "17",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "52533",
+        "Jug_Sale": "GUZMAN FERNANDEZ",
+        "CarneEntra": "39228",
+        "Jug_Entra": "SANTIAGO FERNANDO PICABEA",
+        "camiseta": "19",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "58206",
+        "Jug_Sale": "TOMAS ARAGUSTO",
+        "CarneEntra": "29713",
+        "Jug_Entra": "PAOLO ADRIAN DI VINCENZO",
+        "camiseta": "8",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52533",
+        "Nombre": "GUZMAN FERNANDEZ",
+        "minutos": "10",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "53416",
+        "Nombre": "JUAN MUGUERZA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "50",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "37187",
+        "Jug_Entra": "GUILLERMO DEAL",
+        "camiseta": "3",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "50842",
+        "Jug_Entra": "NICOLAS ARROSPIDE",
+        "camiseta": "20",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "28",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "38",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "80",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "minutos": "61",
+        "EnContra": "1"
+      },
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "minutos": "79",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

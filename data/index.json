@@ -1,0 +1,247 @@
+{
+  "torneos": [
+    {
+      "torneo": "PRIMERA",
+      "carpeta": "Primera",
+      "temporadas": [
+        {
+          "temporada": "113",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_113.json"
+        },
+        {
+          "temporada": "112",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_112.json"
+        },
+        {
+          "temporada": "111",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_111.json"
+        },
+        {
+          "temporada": "110",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_110.json"
+        },
+        {
+          "temporada": "109",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_109.json"
+        },
+        {
+          "temporada": "108",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_108.json"
+        },
+        {
+          "temporada": "107",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_107.json"
+        },
+        {
+          "temporada": "106",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_106.json"
+        },
+        {
+          "temporada": "105",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_105.json"
+        },
+        {
+          "temporada": "104",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_104.json"
+        },
+        {
+          "temporada": "103",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_103.json"
+        },
+        {
+          "temporada": "102",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_102.json"
+        },
+        {
+          "temporada": "101",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_101.json"
+        },
+        {
+          "temporada": "100",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_100.json"
+        },
+        {
+          "temporada": "99",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_99.json"
+        },
+        {
+          "temporada": "98",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_98.json"
+        },
+        {
+          "temporada": "97",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_97.json"
+        },
+        {
+          "temporada": "96",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_96.json"
+        },
+        {
+          "temporada": "95",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_95.json"
+        },
+        {
+          "temporada": "94",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_94.json"
+        },
+        {
+          "temporada": "93",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_93.json"
+        },
+        {
+          "temporada": "92",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_92.json"
+        },
+        {
+          "temporada": "91",
+          "serie": "DIV_A",
+          "archivo": "data/Primera/temporada_91.json"
+        }
+      ]
+    },
+    {
+      "torneo": "RESERVA",
+      "carpeta": "RESERVA",
+      "temporadas": [
+        {
+          "temporada": "113",
+          "serie": "DIV_A",
+          "archivo": "data/RESERVA/temporada_113.json"
+        },
+        {
+          "temporada": "112",
+          "serie": "DIV_A",
+          "archivo": "data/RESERVA/temporada_112.json"
+        },
+        {
+          "temporada": "111",
+          "serie": "DIV_A",
+          "archivo": "data/RESERVA/temporada_111.json"
+        },
+        {
+          "temporada": "110",
+          "serie": "DIV_A",
+          "archivo": "data/RESERVA/temporada_110.json"
+        },
+        {
+          "temporada": "109",
+          "serie": "DIV_A",
+          "archivo": "data/RESERVA/temporada_109.json"
+        },
+        {
+          "temporada": "108",
+          "serie": "DIV_A",
+          "archivo": "data/RESERVA/temporada_108.json"
+        }
+      ]
+    },
+    {
+      "torneo": "SUB20",
+      "carpeta": "Sub_20",
+      "temporadas": [
+        {
+          "temporada": "113",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_113.json"
+        },
+        {
+          "temporada": "112",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_112.json"
+        },
+        {
+          "temporada": "111",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_111.json"
+        },
+        {
+          "temporada": "110",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_110.json"
+        },
+        {
+          "temporada": "109",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_109.json"
+        },
+        {
+          "temporada": "104",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_104.json"
+        },
+        {
+          "temporada": "103",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_103.json"
+        },
+        {
+          "temporada": "102",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_102.json"
+        },
+        {
+          "temporada": "101",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_101.json"
+        },
+        {
+          "temporada": "100",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_100.json"
+        },
+        {
+          "temporada": "99",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_99.json"
+        },
+        {
+          "temporada": "98",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_98.json"
+        },
+        {
+          "temporada": "97",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_97.json"
+        },
+        {
+          "temporada": "96",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_96.json"
+        },
+        {
+          "temporada": "95",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_95.json"
+        },
+        {
+          "temporada": "94",
+          "serie": "DIV_A",
+          "archivo": "data/Sub_20/temporada_94.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" TIT Y ASC",
+  "fecha": "6",
+  "partido_id": "21884",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2009-12-03 22:00:00",
+    "Cancha": "MVCC",
+    "Locatario": "MARISCAL NASAZZI",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "21884"
+  },
+  "detalles": {
+    "nro_partido": "1442",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" TIT Y ASC",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2009-12-03 23:55:00",
+    "Fecha_fin": "2009-12-03 23:55:00",
+    "Locatario": "MARISCAL NASAZZI",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29269",
+        "Nombre": "GUSTAVO NELSON BAÑALES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22428",
+        "Nombre": "FELIPE JORGE FAJARDO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "17358",
+        "Nombre": "MATIAS DE FREITAS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "28133",
+        "Nombre": "JORGE ANDRES BONINO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "17509",
+        "Nombre": "ANDRES AMORIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "23336",
+        "Nombre": "CARLOS GABRIEL GULIAK",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22671",
+        "Nombre": "JUAN PABLO CIBILS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25651",
+        "Nombre": "CRISTIAN AROCHA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "26525",
+        "Nombre": "JOAQUIN ROSSI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28541",
+        "Nombre": "IGNACIO BONINO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28157",
+        "Nombre": "RODRIGO TURTIRIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28541",
+        "Jug_Sale": "IGNACIO BONINO",
+        "CarneEntra": "22358",
+        "Jug_Entra": "RODRIGO OTEGUI",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26525",
+        "Jug_Sale": "JOAQUIN ROSSI",
+        "CarneEntra": "23891",
+        "Jug_Entra": "SEBASTIAN GALISTEO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25651",
+        "Jug_Sale": "CRISTIAN AROCHA",
+        "CarneEntra": "31576",
+        "Jug_Entra": "JOAQUIN RAUL PEREZ",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28157",
+        "Jug_Sale": "RODRIGO TURTIRIELLO",
+        "CarneEntra": "14415",
+        "Jug_Entra": "MARTIN IGNACIO PLADA",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28133",
+        "Nombre": "JORGE ANDRES BONINO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "19554",
+        "Nombre": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "75",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19554",
+        "Jug_Sale": "EZEQUIEL ALEJANDRO GOMEZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

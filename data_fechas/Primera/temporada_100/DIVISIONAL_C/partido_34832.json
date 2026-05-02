@@ -1,0 +1,265 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "7",
+  "partido_id": "34832",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2013-06-02 10:00:00",
+    "Cancha": "PICHINCHA",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "34832"
+  },
+  "detalles": {
+    "nro_partido": "467",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "PICHINCHA",
+    "Fecha_Inicio": "2013-06-02 12:00:00",
+    "Fecha_fin": "2013-06-02 12:00:00",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25562",
+        "Nombre": "MARTIN JESUS BOLLA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24315",
+        "Nombre": "GABRIEL REBELLATO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "28278",
+        "Nombre": "DIEGO MARTIN GIOSSA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "26239",
+        "Nombre": "DANIEL SISTO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "38810",
+        "Nombre": "DANIEL BELVER",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "26838",
+        "Nombre": "JOAQUIN VICENTE PIEDRA CUEVA",
+        "camiseta": "26",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38811",
+        "Nombre": "JUAN IGNACIO PEREIRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27658",
+        "Nombre": "FRANCISCO VIDAL",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "31235",
+        "Nombre": "LEONARDO OYHARZABAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "34073",
+        "Nombre": "ALVARO MARTIN BADARACCO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "34960",
+        "Nombre": "MARTIN CARBALLO",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34960",
+        "Jug_Sale": "MARTIN CARBALLO",
+        "CarneEntra": "18605",
+        "Jug_Entra": "PABLO ANDRES BANACORE",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38810",
+        "Jug_Sale": "DANIEL BELVER",
+        "CarneEntra": "36515",
+        "Jug_Entra": "SEBASTIAN ARSUAGA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28278",
+        "Jug_Sale": "DIEGO MARTIN GIOSSA",
+        "CarneEntra": "35008",
+        "Jug_Entra": "ANDRES PEREZ",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34073",
+        "Nombre": "ALVARO MARTIN BADARACCO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "38015",
+        "Jug_Entra": "ALFONSO BARRAGAN",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "35280",
+        "Jug_Entra": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

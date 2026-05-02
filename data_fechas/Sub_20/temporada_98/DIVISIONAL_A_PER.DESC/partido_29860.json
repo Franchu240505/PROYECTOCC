@@ -1,0 +1,279 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\" PER.DESC.",
+  "fecha": "7",
+  "partido_id": "29860",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2011-12-03 17:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "1",
+    "ID": "29860"
+  },
+  "detalles": {
+    "nro_partido": "491",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" PER.DESC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-12-03 19:15:00",
+    "Fecha_fin": "2011-12-03 19:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35088",
+        "Nombre": "FRANCISCO MARQUES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "35367",
+        "Nombre": "BRUNO GUZMAN SOSA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "29224",
+        "Jug_Entra": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35367",
+        "Jug_Sale": "BRUNO GUZMAN SOSA",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35368",
+        "Jug_Sale": "NICOLAS SARAVIA",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35088",
+        "Nombre": "FRANCISCO MARQUES",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35088",
+        "Nombre": "FRANCISCO MARQUES",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35088",
+        "Nombre": "FRANCISCO MARQUES",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30778",
+        "Nombre": "FEDERICO MUTTER",
+        "camiseta": "94",
+        "Capitan": ""
+      },
+      {
+        "carne": "33424",
+        "Nombre": "EDUARDO MARCELO CUÑARRO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "31638",
+        "Nombre": "FAUSTO FAVALE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29833",
+        "Nombre": "IGNACIO SENATORE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "34979",
+        "Nombre": "JUAN JOSE RUIZ DE AZCARATE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "28379",
+        "Nombre": "MATIAS SUAREZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29449",
+        "Nombre": "JAVIER MAGNONE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "34017",
+        "Nombre": "SANTIAGO SOSA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "31736",
+        "Nombre": "JOSE PEDRO LOZANO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31000",
+        "Nombre": "DAMIAN JACKSON",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32373",
+        "Nombre": "AGUSTIN OLIVERI",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29449",
+        "Jug_Sale": "JAVIER MAGNONE",
+        "CarneEntra": "33319",
+        "Jug_Entra": "JUAN CARLOS PINTOS",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28379",
+        "Jug_Sale": "MATIAS SUAREZ",
+        "CarneEntra": "30720",
+        "Jug_Entra": "GUZMAN LEANDRO CANCELA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33424",
+        "Jug_Sale": "EDUARDO MARCELO CUÑARRO",
+        "CarneEntra": "35798",
+        "Jug_Entra": "ALEJANDRO GABRIEL GONZALEZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34017",
+        "Jug_Sale": "SANTIAGO SOSA",
+        "CarneEntra": "28379",
+        "Jug_Entra": "MATIAS SUAREZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34979",
+        "Jug_Sale": "JUAN JOSE RUIZ DE AZCARATE",
+        "CarneEntra": "29449",
+        "Jug_Entra": "JAVIER MAGNONE",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29449",
+        "Nombre": "JAVIER MAGNONE",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

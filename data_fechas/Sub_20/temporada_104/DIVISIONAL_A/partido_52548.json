@@ -1,0 +1,279 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "52548",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2017-04-28 20:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "GV": "1",
+    "ID": "52548"
+  },
+  "detalles": {
+    "nro_partido": "28",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-04-28 22:30:00",
+    "Fecha_fin": "2017-04-28 22:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44029",
+        "Jug_Sale": "TOMAS SANTIAGO SLINGER",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "41003",
+        "Jug_Entra": "FEDERICO BARRIOS",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "39526",
+        "Jug_Entra": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37180",
+        "Jug_Sale": "ROBERTO SEBASTIAN RAVASCHIO",
+        "CarneEntra": "43758",
+        "Jug_Entra": "JUAN DIEGO OTEGUI",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44033",
+        "Jug_Sale": "FACUNDO ALONSO",
+        "CarneEntra": "37178",
+        "Jug_Entra": "FELIPE BUYSAN",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JAVIER ANDRES ZAFFARONI"
+      },
+      {
+        "Nombre": "ALEJANDRO FYNN"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39135",
+        "Nombre": "SANTIAGO PERELLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35167",
+        "Nombre": "JUAN MARTIN AROCENA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43328",
+        "Nombre": "PEDRO ARAUJO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "36823",
+        "Nombre": "MATIAS DEBAT",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43092",
+        "Nombre": "JUAN DIEGO MONTANS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47614",
+        "Nombre": "GIULIANO DUCE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41117",
+        "Nombre": "LUIS FERNANDO HERBIN",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "39525",
+        "Nombre": "MARTIN DONNANGELO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39927",
+        "Nombre": "MARTIN HERNANDEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35584",
+        "Nombre": "LUCAS GUIMARAES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "36816",
+        "Nombre": "MARTIN COLELLA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35167",
+        "Jug_Sale": "JUAN MARTIN AROCENA",
+        "CarneEntra": "39331",
+        "Jug_Entra": "FELIPE OMAR GOYENOLA",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47614",
+        "Jug_Sale": "GIULIANO DUCE",
+        "CarneEntra": "36800",
+        "Jug_Entra": "FEDERICO SARTORI",
+        "camiseta": "28",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35584",
+        "Nombre": "LUCAS GUIMARAES",
+        "minutos": "24",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN MARTIN AROCENA"
+      },
+      {
+        "Nombre": "MARTIN DONNANGELO"
+      },
+      {
+        "Nombre": "GIULIANO DUCE"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JUAN DIEGO MONTANS",
+        "observaciones": ""
+      }
+    ]
+  }
+}

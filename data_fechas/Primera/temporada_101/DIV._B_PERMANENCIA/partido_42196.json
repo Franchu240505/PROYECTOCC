@@ -1,0 +1,259 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"B\" PERMANENCIA",
+  "fecha": "3",
+  "partido_id": "42196",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2014-11-09 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "MALVIN 59",
+    "GV": "5",
+    "ID": "42196"
+  },
+  "detalles": {
+    "nro_partido": "1344",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"B\" PERMANENCIA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2014-11-09 12:00:00",
+    "Fecha_fin": "2014-11-09 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "MALVIN 59",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Se deja constancia que fue expulsado el DT de malvin por reiteradas protestas. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "29796",
+        "Jug_Entra": "JUAN IGNACIO PUPPO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "11149",
+        "Nombre": "GUSTAVO DANIEL BARRENECHEA",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40814",
+        "Nombre": "AGUSTIN ALVEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28711",
+        "Nombre": "JOAQUIN IZQUIERDO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22121",
+        "Nombre": "ANDRES MARIA DE LOS SANTOS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27186",
+        "Nombre": "PABLO ESTEBAN FAGUNDEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40816",
+        "Nombre": "JORGE BARRIOS",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "19890",
+        "Nombre": "JAVIER GOÑI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "29736",
+        "Nombre": "ALEJANDRO BIANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "37554",
+        "Nombre": "FEDERICO BRIAN O´NEILL",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "11149",
+        "Jug_Sale": "GUSTAVO DANIEL BARRENECHEA",
+        "CarneEntra": "28032",
+        "Jug_Entra": "RAMIRO GONZALEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37554",
+        "Jug_Sale": "FEDERICO BRIAN O´NEILL",
+        "CarneEntra": "41268",
+        "Jug_Entra": "MAXIMILIANO DE LOS SANTOS",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19890",
+        "Nombre": "JAVIER GOÑI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "29736",
+        "Nombre": "ALEJANDRO BIANCO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

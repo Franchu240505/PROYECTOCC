@@ -1,0 +1,274 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "9",
+  "partido_id": "8702",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2005-11-01 20:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "CLUB ESTUDIANTES INGENIERIA",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "8702"
+  },
+  "detalles": {
+    "nro_partido": "330",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-11-01 21:50:00",
+    "Fecha_fin": "2005-11-01 21:50:00",
+    "Locatario": "CLUB ESTUDIANTES INGENIERIA",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25312",
+        "Nombre": "RICARDO SANTIAGO DOSSETTI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "25299",
+        "Nombre": "JAVIER EDUARDO CORREA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "25156",
+        "Nombre": "ALVARO ANDRES FERREIRA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21804",
+        "Nombre": "MANUEL VILLAR",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21722",
+        "Nombre": "NICOLAS ROCHA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23106",
+        "Nombre": "GASTON ZABALZA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "25311",
+        "Nombre": "FEDERICO MARTIN BASSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "25157",
+        "Nombre": "MANUEL LOPEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25163",
+        "Nombre": "MATIAS ANDRES FERREYRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "25335",
+        "Nombre": "PABLO KOK",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "25164",
+        "Nombre": "IGNACIO TEJEIRA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25335",
+        "Jug_Sale": "PABLO KOK",
+        "CarneEntra": "25362",
+        "Jug_Entra": "MAURICIO D AMBROSIO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23106",
+        "Jug_Sale": "GASTON ZABALZA",
+        "CarneEntra": "25303",
+        "Jug_Entra": "JUAN PABLO RIOS",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25156",
+        "Jug_Sale": "ALVARO ANDRES FERREIRA",
+        "CarneEntra": "25176",
+        "Jug_Entra": "FEDERICO NICOLAS ZANOTTA",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25299",
+        "Jug_Sale": "JAVIER EDUARDO CORREA",
+        "CarneEntra": "25337",
+        "Jug_Entra": "LUIS IGNACIO DE LEON",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24191",
+        "Nombre": "FRANCISCO JAVIER ITURRIA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "25121",
+        "Nombre": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23232",
+        "Jug_Sale": "PEDRO VIERA",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "44",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "25425",
+        "Jug_Entra": "FACUNDO RICARDO SILVEIRA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "22164",
+        "Jug_Entra": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24191",
+        "Nombre": "FRANCISCO JAVIER ITURRIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

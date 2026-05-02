@@ -1,0 +1,297 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM. Y DESC.",
+  "fecha": "5",
+  "partido_id": "3276",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2003-11-09 10:06:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "OLIMAR",
+    "GV": "3",
+    "ID": "3276"
+  },
+  "detalles": {
+    "nro_partido": "1192",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM. Y DESC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2003-11-09 11:58:00",
+    "Fecha_fin": "2003-11-09 11:58:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLIMAR",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9066",
+        "Nombre": "FELIPE EDUARDO STIRLING",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "7555",
+        "Nombre": "PABLO LEONARDO BAGOT",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "14315",
+        "Jug_Entra": "GUILLERMO DIEGO HUGHES",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "7555",
+        "Jug_Sale": "PABLO LEONARDO BAGOT",
+        "CarneEntra": "21792",
+        "Jug_Entra": "IGNACIO ENRIQUE VOITURET",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "14042",
+        "Jug_Entra": "NICOLAS ALBERTO DURAN",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "7555",
+        "Nombre": "PABLO LEONARDO BAGOT",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "15980",
+        "Nombre": "MARCELO VILLAR",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20727",
+        "Nombre": "DIEGO SEBASTIAN BORBA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16310",
+        "Nombre": "IGNACIO POSADA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22324",
+        "Nombre": "FERNANDO DIEGO DELLEPIANE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "15756",
+        "Nombre": "DANIEL EDUARDO MEDERO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "13477",
+        "Nombre": "JUAN ENRIQUE DIAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "9698",
+        "Nombre": "ANDRES ROBERTO SOLER",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17693",
+        "Nombre": "HORACIO DANIEL CARBONE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "17614",
+        "Nombre": "DARLAN FLAVIO RODRIGUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19849",
+        "Nombre": "GASTON FERNANDEZ",
+        "camiseta": "49",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16310",
+        "Jug_Sale": "IGNACIO POSADA",
+        "CarneEntra": "20537",
+        "Jug_Entra": "BERNARDO VALENTIN VIÑOLES",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19849",
+        "Jug_Sale": "GASTON FERNANDEZ",
+        "CarneEntra": "15849",
+        "Jug_Entra": "MIGUEL ANGEL MORALES",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20727",
+        "Jug_Sale": "DIEGO SEBASTIAN BORBA",
+        "CarneEntra": "16925",
+        "Jug_Entra": "HENRY MAURICIO ACUÑA",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9698",
+        "Nombre": "ANDRES ROBERTO SOLER",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17693",
+        "Nombre": "HORACIO DANIEL CARBONE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

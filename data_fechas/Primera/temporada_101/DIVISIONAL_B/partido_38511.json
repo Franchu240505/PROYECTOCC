@@ -1,0 +1,257 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "2",
+  "partido_id": "38511",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2014-05-04 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "TROUVILLE UNIVERSITARIO",
+    "GV": "0",
+    "ID": "38511"
+  },
+  "detalles": {
+    "nro_partido": "85",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2014-05-04 12:00:00",
+    "Fecha_fin": "2014-05-04 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "TROUVILLE UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "81",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26563",
+        "Nombre": "EDGARDO NOVO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "19643",
+        "Nombre": "MATIAS TESTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35737",
+        "Nombre": "JHONATAN VITABAR",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21568",
+        "Nombre": "MARCOS QUAGLIOTTI",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38962",
+        "Nombre": "RODRIGO RUETE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19456",
+        "Nombre": "MATIAS ERNESTO PALAUS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "33093",
+        "Nombre": "MATIAS CLARO",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "35580",
+        "Nombre": "NORBERTO NICOLAS ISLAS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "17146",
+        "Nombre": "ANDRES ISMAEL ERRO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "36733",
+        "Nombre": "NICOLAS SEBASTIAN GUNARIS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "24985",
+        "Nombre": "BERNARDO RAFAEL PALAUS",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38962",
+        "Jug_Sale": "RODRIGO RUETE",
+        "CarneEntra": "36413",
+        "Jug_Entra": "JOY SEBASTIAN VERA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19643",
+        "Jug_Sale": "MATIAS TESTA",
+        "CarneEntra": "40933",
+        "Jug_Entra": "RODRIGO PEREZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17146",
+        "Jug_Sale": "ANDRES ISMAEL ERRO",
+        "CarneEntra": "38962",
+        "Jug_Entra": "RODRIGO RUETE",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS CLARO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

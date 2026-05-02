@@ -1,0 +1,262 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \"B\" Tit. y Asc",
+  "fecha": "1",
+  "partido_id": "11268",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2006-10-01 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD IVY",
+    "GV": "1",
+    "ID": "11268"
+  },
+  "detalles": {
+    "nro_partido": "984",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional \"B\" Tit. y Asc",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-10-01 11:50:00",
+    "Fecha_fin": "2006-10-01 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD IVY",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16444",
+        "Nombre": "TEODORO COLAROFF",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20067",
+        "Nombre": "ALFONSO GARCIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16368",
+        "Nombre": "DIEGO REGUSCI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "19816",
+        "Nombre": "JUAN MANUEL MENDIOROZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18114",
+        "Nombre": "RAFAEL CARDOSO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "16472",
+        "Nombre": "PABLO IGNACIO MUXI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "14792",
+        "Nombre": "MATEO CARDOSO",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15062",
+        "Nombre": "JUAN MARTIN CHOUHY",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20292",
+        "Nombre": "FRANCISCO FORNELLA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "19885",
+        "Nombre": "ALEJANDRO CASH",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "16818",
+        "Nombre": "JUAN MANUEL GONZALEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "15062",
+        "Jug_Sale": "JUAN MARTIN CHOUHY",
+        "CarneEntra": "20291",
+        "Jug_Entra": "JUAN MANUEL FERRES",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20292",
+        "Jug_Sale": "FRANCISCO FORNELLA",
+        "CarneEntra": "20176",
+        "Jug_Entra": "SANTIAGO MARFETAN",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16818",
+        "Jug_Sale": "JUAN MANUEL GONZALEZ",
+        "CarneEntra": "22585",
+        "Jug_Entra": "FRANCISCO BOSCH",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16818",
+        "Nombre": "JUAN MANUEL GONZALEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "RAFAEL CARDOSO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "13",
+  "partido_id": "69065",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2020-10-18 09:00:00",
+    "Cancha": "COMPLEJO DUARTE",
+    "Locatario": "RENTISTAS UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "69065"
+  },
+  "detalles": {
+    "nro_partido": "103",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "COMPLEJO DUARTE",
+    "Fecha_Inicio": "2020-10-18 10:50:00",
+    "Fecha_fin": "2020-10-18 10:50:00",
+    "Locatario": "RENTISTAS UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52399",
+        "Nombre": "FEDERICO JOAQUIN GARCIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39852",
+        "Nombre": "MATHIAS EZEQUIEL MARTINEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "51670",
+        "Nombre": "RODRIGO BERGARA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "41015",
+        "Nombre": "AGUSTIN FOLIADOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "51669",
+        "Nombre": "ALEXANDRO SANDES",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "45497",
+        "Nombre": "PABLO ANDRE FERNANDEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "47097",
+        "Nombre": "ALVARO DAMIAN COLMAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32837",
+        "Nombre": "ENZO GIANNI DIPAULO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47225",
+        "Nombre": "FACUNDO FOLIADOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "31043",
+        "Nombre": "BRUNO LASALA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "38201",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51669",
+        "Jug_Sale": "ALEXANDRO SANDES",
+        "CarneEntra": "28481",
+        "Jug_Entra": "MAXIMILIANO GERMAN SANCHEZ",
+        "camiseta": "25",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47097",
+        "Jug_Sale": "ALVARO DAMIAN COLMAN",
+        "CarneEntra": "33153",
+        "Jug_Entra": "CARLOS SEBASTIAN FUENTES",
+        "camiseta": "15",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "31043",
+        "Jug_Sale": "BRUNO LASALA",
+        "CarneEntra": "31579",
+        "Jug_Entra": "MATIAS JAVIER GONZALEZ",
+        "camiseta": "18",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "32837",
+        "Jug_Sale": "ENZO GIANNI DIPAULO",
+        "CarneEntra": "37074",
+        "Jug_Entra": "BRUNO SANTIAGO ARBIA",
+        "camiseta": "2",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31043",
+        "Nombre": "BRUNO LASALA",
+        "minutos": "55",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FACUNDO FOLIADOS"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51504",
+        "Jug_Sale": "JUAN PEDRO TITO",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "16336",
+        "Jug_Entra": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "7",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "92",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

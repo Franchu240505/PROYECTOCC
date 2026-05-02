@@ -1,0 +1,295 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "15",
+  "partido_id": "73187",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2021-10-16 16:00:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "73187"
+  },
+  "detalles": {
+    "nro_partido": "120",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2021-10-16 17:50:00",
+    "Fecha_fin": "2021-10-16 17:50:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44894",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47505",
+        "Nombre": "NICOLAS MARTIN DECKER",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47413",
+        "Nombre": "LUCAS MARTIN VILLARONGA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "47506",
+        "Nombre": "ANDREW RONALD COOPER",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "53596",
+        "Nombre": "TIAGO GARCIA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "47503",
+        "Nombre": "FRANCO CHIAPPARA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47515",
+        "Nombre": "JUAN MARIA SEIZER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49027",
+        "Nombre": "BENJAMIN LOPEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49786",
+        "Nombre": "JUAN IGNACIO HARDOY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49032",
+        "Nombre": "LUIS GONZALO VARGAS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "48369",
+        "Nombre": "LUCA BERTINI",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49032",
+        "Jug_Sale": "LUIS GONZALO VARGAS",
+        "CarneEntra": "51653",
+        "Jug_Entra": "JOSE MARIA TEJERA",
+        "camiseta": "80",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "49027",
+        "Jug_Sale": "BENJAMIN LOPEZ",
+        "CarneEntra": "53930",
+        "Jug_Entra": "MAXIMO RICARDO SEIZER",
+        "camiseta": "9",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "47503",
+        "Jug_Sale": "FRANCO CHIAPPARA",
+        "CarneEntra": "44904",
+        "Jug_Entra": "JUAN SEGUNDO BONOMI",
+        "camiseta": "30",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "48369",
+        "Jug_Sale": "LUCA BERTINI",
+        "CarneEntra": "55702",
+        "Jug_Entra": "FRANCISCO APARICIO BUSTILLO",
+        "camiseta": "26",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49786",
+        "Jug_Sale": "JUAN IGNACIO HARDOY",
+        "CarneEntra": "44892",
+        "Jug_Entra": "MARTIN ORTEGA",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47413",
+        "Jug_Sale": "LUCAS MARTIN VILLARONGA",
+        "CarneEntra": "47416",
+        "Jug_Entra": "JUAN MARTIN STIRLING",
+        "camiseta": "3",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "48369",
+        "Nombre": "LUCA BERTINI",
+        "minutos": "77",
+        "EnContra": "0"
+      },
+      {
+        "carne": "48369",
+        "Nombre": "LUCA BERTINI",
+        "minutos": "83",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49786",
+        "Nombre": "JUAN IGNACIO HARDOY",
+        "minutos": "13",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46842",
+        "Jug_Sale": "JUAN MANUEL HERMIDA",
+        "CarneEntra": "46366",
+        "Jug_Entra": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "51219",
+        "Jug_Sale": "ENRIQUE LARRAECHEA",
+        "CarneEntra": "51886",
+        "Jug_Entra": "LUCAS ALONSO",
+        "camiseta": "75",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "52602",
+        "Jug_Sale": "JUAN DIEGO DE CASTRO",
+        "CarneEntra": "48918",
+        "Jug_Entra": "JUAN IGNACIO ROSPIDE",
+        "camiseta": "14",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "23",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

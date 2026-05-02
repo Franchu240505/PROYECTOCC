@@ -1,0 +1,289 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "7",
+  "partido_id": "53174",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2017-06-04 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "1",
+    "ID": "53174"
+  },
+  "detalles": {
+    "nro_partido": "417",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-06-04 13:20:00",
+    "Fecha_fin": "2017-06-04 13:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "78",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "16336",
+        "Jug_Entra": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "11",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "66",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "15398",
+        "Jug_Sale": "PABLO CRISTOBO",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "minutos": "40",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS GARCIA PINTOS"
+      },
+      {
+        "Nombre": "FEDERICO CHIANCONE"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47215",
+        "Nombre": "GASTON GERMAN QUINTANA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "32221",
+        "Nombre": "ALEJANDRO AMERICO GARCIA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "31989",
+        "Nombre": "LUCAS TRIÑANES",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "34231",
+        "Nombre": "SEBASTIAN NICOLAS RODRIGUEZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "40282",
+        "Nombre": "DIEGO FERNANDO VARINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40010",
+        "Nombre": "NICOLAS GASTON CORREA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22901",
+        "Nombre": "JUAN IGNACIO LOZANO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "31736",
+        "Nombre": "JOSE PEDRO LOZANO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "29449",
+        "Nombre": "JAVIER MAGNONE",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33634",
+        "Nombre": "SEBASTIAN SOSA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23863",
+        "Nombre": "DIEGO LASALVIA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40282",
+        "Jug_Sale": "DIEGO FERNANDO VARINI",
+        "CarneEntra": "39313",
+        "Jug_Entra": "AGUSTIN PEREZ",
+        "camiseta": "36",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "23863",
+        "Jug_Sale": "DIEGO LASALVIA",
+        "CarneEntra": "41791",
+        "Jug_Entra": "SANTIAGO MARTIN GONZALEZ",
+        "camiseta": "32",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "22901",
+        "Jug_Sale": "JUAN IGNACIO LOZANO",
+        "CarneEntra": "30261",
+        "Jug_Entra": "JOAQUIN MURARA",
+        "camiseta": "38",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "33634",
+        "Jug_Sale": "SEBASTIAN SOSA",
+        "CarneEntra": "27037",
+        "Jug_Entra": "PABLO FRANCISCO CROCE",
+        "camiseta": "36",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "31736",
+        "Jug_Sale": "JOSE PEDRO LOZANO",
+        "CarneEntra": "23863",
+        "Jug_Entra": "DIEGO LASALVIA",
+        "camiseta": "10",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33634",
+        "Nombre": "SEBASTIAN SOSA",
+        "minutos": "49",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN IGNACIO LOZANO"
+      },
+      {
+        "Nombre": "LUCAS TRIÑANES"
+      },
+      {
+        "Nombre": "SEBASTIAN NICOLAS RODRIGUEZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

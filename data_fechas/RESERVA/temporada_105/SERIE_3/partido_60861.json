@@ -1,0 +1,325 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "5",
+  "partido_id": "60861",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2018-11-03 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "13",
+    "Visitante": "DANUBIO FUTBOL CLUB",
+    "GV": "2",
+    "ID": "60861"
+  },
+  "detalles": {
+    "nro_partido": "197",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-11-03 10:58:00",
+    "Fecha_fin": "2018-11-03 10:58:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "13",
+    "puntos_locatario": "3",
+    "Visitante": "DANUBIO FUTBOL CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "0",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "33",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "minutos": "34",
+        "EnContra": "0"
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "minutos": "14",
+        "EnContra": "0"
+      },
+      {
+        "carne": "30908",
+        "Nombre": "DIEGO CLAVERA",
+        "minutos": "88",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "minutos": "81",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "13",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "27",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "24",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "29",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "64",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "minutos": "25",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "minutos": "40",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "minutos": "82",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39749",
+        "Nombre": "SANTIAGO OLIVERI",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34405",
+        "Nombre": "BORIS ALEJANDRO BUYANOFF",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "50429",
+        "Nombre": "MAXIMILIANO BARBOZA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47918",
+        "Nombre": "SANTIAGO FERNANDEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50334",
+        "Nombre": "JOSE MANUEL ALVAREZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "49295",
+        "Nombre": "SEBASTIAN ANDRES DAVE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50171",
+        "Nombre": "MARCELO  FERNANDO GOUNGIAN",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "49293",
+        "Nombre": "BRAULIO JAUREGUY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "41353",
+        "Nombre": "MAURICIO AGUSTIN FERNANDEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "33529",
+        "Nombre": "EMILIANO SHINICHI BOLATTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23408",
+        "Nombre": "CARLOS ALEXEI CABALLERO",
+        "camiseta": "98",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "41353",
+        "Nombre": "MAURICIO AGUSTIN FERNANDEZ",
+        "minutos": "38",
+        "EnContra": "1"
+      },
+      {
+        "carne": "41353",
+        "Nombre": "MAURICIO AGUSTIN FERNANDEZ",
+        "minutos": "48",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "BRAULIO JAUREGUY",
+        "observaciones": ""
+      }
+    ]
+  }
+}

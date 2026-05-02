@@ -1,0 +1,287 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "14",
+  "partido_id": "77887",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2022-07-24 09:00:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "JUAN XXIII",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "77887"
+  },
+  "detalles": {
+    "nro_partido": "108",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2022-07-24 10:55:00",
+    "Fecha_fin": "2022-07-24 10:55:00",
+    "Locatario": "JUAN XXIII",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47883",
+        "Nombre": "STIVEN ACOSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51518",
+        "Nombre": "SANTIAGO BRANCATO",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "21348",
+        "Nombre": "PABLO CORREA",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "33489",
+        "Nombre": "JUAN MANUEL YAÑEZ",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29899",
+        "Nombre": "ALEJANDRO PUCHIELE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "28086",
+        "Nombre": "GUZMAN PRESNO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40583",
+        "Nombre": "NICOLAS BRANCATO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "32536",
+        "Nombre": "DIEGO ALBERTO PEREZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "30983",
+        "Nombre": "RENZO LUCAS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "41108",
+        "Nombre": "NICOLAS ALONSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "41174",
+        "Nombre": "JUAN PABLO PASTORINO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40583",
+        "Jug_Sale": "NICOLAS BRANCATO",
+        "CarneEntra": "57074",
+        "Jug_Entra": "PABLO DAMIAN CASTRO",
+        "camiseta": "2",
+        "minutos": "35"
+      },
+      {
+        "CarneSale": "41174",
+        "Jug_Sale": "JUAN PABLO PASTORINO",
+        "CarneEntra": "37774",
+        "Jug_Entra": "RICHARD FERNANDO BARBOZA",
+        "camiseta": "21",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "41108",
+        "Jug_Sale": "NICOLAS ALONSO",
+        "CarneEntra": "52645",
+        "Jug_Entra": "AGUSTIN QUARTINO",
+        "camiseta": "23",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "51518",
+        "Jug_Sale": "SANTIAGO BRANCATO",
+        "CarneEntra": "21478",
+        "Jug_Entra": "RENZO SEBASTIAN CHIMELIR",
+        "camiseta": "15",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "21348",
+        "Jug_Sale": "PABLO CORREA",
+        "CarneEntra": "21458",
+        "Jug_Entra": "PABLO JOSE MARTON",
+        "camiseta": "20",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28086",
+        "Nombre": "GUZMAN PRESNO",
+        "minutos": "73",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32536",
+        "Nombre": "DIEGO ALBERTO PEREZ",
+        "minutos": "17",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "27",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "11",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "18",
+        "minutos": "77"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "THOMAS SCHIMDT",
+        "observaciones": ""
+      }
+    ]
+  }
+}

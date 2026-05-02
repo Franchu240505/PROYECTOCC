@@ -1,0 +1,263 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "3",
+  "partido_id": "3850",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2004-05-16 10:00:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "MOSSENS",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "3850"
+  },
+  "detalles": {
+    "nro_partido": "143",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2004-05-16 11:55:00",
+    "Fecha_fin": "2004-05-16 11:55:00",
+    "Locatario": "MOSSENS",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24123",
+        "Nombre": "CHRISTIAN FABIAN PALACIOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22135",
+        "Nombre": "TABARE ROCCA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "15860",
+        "Nombre": "RODRIGO JUANICO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22702",
+        "Nombre": "FERNANDO TEXEIRA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "17591",
+        "Nombre": "JUAN PELUFFO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "15857",
+        "Nombre": "JERONIMO GRAVINA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "17363",
+        "Nombre": "FEDERICO JOSE IZETA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17671",
+        "Nombre": "MAURICIO HIDALGO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "11111",
+        "Nombre": "OSIRIS YAMANDU GONZALEZ",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15056",
+        "Nombre": "DIEGO ANGEL DE LA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "15242",
+        "Nombre": "EMILIANO GUILLERMO VIGNA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "15860",
+        "Jug_Sale": "RODRIGO JUANICO",
+        "CarneEntra": "24219",
+        "Jug_Entra": "EDUARDO MIRANDA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22702",
+        "Jug_Sale": "FERNANDO TEXEIRA",
+        "CarneEntra": "22075",
+        "Jug_Entra": "GASTON CALDEIRO",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "15056",
+        "Nombre": "DIEGO ANGEL DE LA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "17363",
+        "Nombre": "FEDERICO JOSE IZETA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN PELUFFO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "OSIRIS YAMANDU GONZALEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "4699",
+        "Jug_Entra": "EDUARDO JORGE FAVARO",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

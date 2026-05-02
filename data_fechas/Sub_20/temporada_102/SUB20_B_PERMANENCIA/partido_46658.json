@@ -1,0 +1,330 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"B\" PERMANENCIA",
+  "fecha": "4",
+  "partido_id": "46658",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2015-10-17 14:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "8",
+    "Visitante": "COLEGIO SANTA ELENA",
+    "GV": "1",
+    "ID": "46658"
+  },
+  "detalles": {
+    "nro_partido": "436",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"B\" PERMANENCIA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-10-17 16:15:00",
+    "Fecha_fin": "2015-10-17 16:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "8",
+    "puntos_locatario": "3",
+    "Visitante": "COLEGIO SANTA ELENA",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "39427",
+        "Jug_Entra": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "42178",
+        "Jug_Entra": "JUAN MIGUEL ALVAREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "41900",
+        "Jug_Entra": "TOMAS RODRIGUEZ",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41900",
+        "Nombre": "TOMAS RODRIGUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42201",
+        "Nombre": "FRANCO ANTONIO DI BELLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40010",
+        "Nombre": "NICOLAS GASTON CORREA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "42937",
+        "Nombre": "DIEGO PENINO",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "35524",
+        "Nombre": "MAURICIO GRISI",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38135",
+        "Nombre": "JUAN ALFONSO FERNANDEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "44549",
+        "Nombre": "SANTIAGO MARTIN RIBEIRO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "37448",
+        "Nombre": "JOAQUIN MANUEL BRIT",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "42936",
+        "Nombre": "LEANDRO LOPEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44498",
+        "Nombre": "JUAN IGNACIO MARTINEZ",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "43884",
+        "Nombre": "RODRIGO KRALICEK",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "43117",
+        "Nombre": "ANDRES BARG",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42937",
+        "Jug_Sale": "DIEGO PENINO",
+        "CarneEntra": "43116",
+        "Jug_Entra": "JOAQUIN TAGLIAFERRO",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43884",
+        "Jug_Sale": "RODRIGO KRALICEK",
+        "CarneEntra": "42202",
+        "Jug_Entra": "MARTIN ALEJANDRO QUINTERO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37448",
+        "Jug_Sale": "JOAQUIN MANUEL BRIT",
+        "CarneEntra": "35074",
+        "Jug_Entra": "SEBASTIAN GENTA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44498",
+        "Jug_Sale": "JUAN IGNACIO MARTINEZ",
+        "CarneEntra": "44548",
+        "Jug_Entra": "MASSIMILIANO STEFANO PRIBAZ",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43117",
+        "Jug_Sale": "ANDRES BARG",
+        "CarneEntra": "44619",
+        "Jug_Entra": "FRANCO SPOSITO",
+        "camiseta": "28",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42936",
+        "Nombre": "LEANDRO LOPEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN ALFONSO FERNANDEZ",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "SANTIAGO MARTIN RIBEIRO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "LEANDRO LOPEZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

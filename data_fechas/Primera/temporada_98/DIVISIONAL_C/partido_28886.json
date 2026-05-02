@@ -1,0 +1,277 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "15",
+  "partido_id": "28886",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2011-10-23 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "GV": "1",
+    "ID": "28886"
+  },
+  "detalles": {
+    "nro_partido": "1057",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-10-23 11:45:00",
+    "Fecha_fin": "2011-10-23 11:45:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "El partido finaliza 9 minutos antes por el pedido de los jugadores y el delegado de Odontologia (tenían en cancha dos jugadores lesionados)."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "28045",
+        "Nombre": "FELIPE TOCHETTI",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28045",
+        "Jug_Sale": "FELIPE TOCHETTI",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "11270",
+        "Nombre": "DINO GABRIEL CASTELLANOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "13535",
+        "Nombre": "SERGIO MARCELO GALLO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "31778",
+        "Nombre": "LUIS ANDRES LOPEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "12682",
+        "Nombre": "PABLO DANIEL BURDIN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35517",
+        "Nombre": "GONZALO GASTON CROSI",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "33096",
+        "Nombre": "DIEGO MARTIN ALOY",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "27239",
+        "Nombre": "RODRIGO SEBASTIAN PINTOS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20659",
+        "Nombre": "YAMANDU NICOLAS SAMURIO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19498",
+        "Nombre": "IGNACIO NICOLAS SILVA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "36695",
+        "Nombre": "AGUSTIN JOSE PEÑA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23766",
+        "Nombre": "SEBASTIAN DE MARTINO",
+        "camiseta": "45",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "19498",
+        "Nombre": "IGNACIO NICOLAS SILVA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "YAMANDU NICOLAS SAMURIO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

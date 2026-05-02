@@ -1,0 +1,275 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "1",
+  "partido_id": "75087",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2022-04-02 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "GV": "3",
+    "ID": "75087"
+  },
+  "detalles": {
+    "nro_partido": "1",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-04-02 13:05:00",
+    "Fecha_fin": "2022-04-02 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "38310",
+        "Jug_Sale": "FEDERICO PONTE",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "14",
+        "minutos": "75"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE MARQUES"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35690",
+        "Nombre": "MARTIN UBILLA",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "35153",
+        "Nombre": "JUAN PEDRO FALCO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "34974",
+        "Nombre": "FRANCO COLELLA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "35167",
+        "Nombre": "JUAN MARTIN AROCENA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "47403",
+        "Nombre": "PATRICIO MARTINO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "41117",
+        "Nombre": "LUIS FERNANDO HERBIN",
+        "camiseta": "30",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45792",
+        "Nombre": "MARTIN EDUARDO IRASTORZA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "43092",
+        "Nombre": "JUAN DIEGO MONTANS",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "36816",
+        "Nombre": "MARTIN COLELLA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "31892",
+        "Nombre": "TOMAS DELUCCA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "48399",
+        "Nombre": "MAXIMILIANO FEDERICO BARRIOS",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43092",
+        "Jug_Sale": "JUAN DIEGO MONTANS",
+        "CarneEntra": "37661",
+        "Jug_Entra": "JUAN AGUSTIN DIAZ",
+        "camiseta": "42",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "41117",
+        "Jug_Sale": "LUIS FERNANDO HERBIN",
+        "CarneEntra": "35773",
+        "Jug_Entra": "CARLOS ANDRES GARBUYO",
+        "camiseta": "39",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "36816",
+        "Jug_Sale": "MARTIN COLELLA",
+        "CarneEntra": "38303",
+        "Jug_Entra": "NAHUEL DE MARIA",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35773",
+        "Jug_Sale": "CARLOS ANDRES GARBUYO",
+        "CarneEntra": "36822",
+        "Jug_Entra": "MARTIN CABANELAS",
+        "camiseta": "97",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "48399",
+        "Jug_Sale": "MAXIMILIANO FEDERICO BARRIOS",
+        "CarneEntra": "48077",
+        "Jug_Entra": "AGUSTIN MARTINEZ",
+        "camiseta": "10",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "35153",
+        "Jug_Sale": "JUAN PEDRO FALCO",
+        "CarneEntra": "44198",
+        "Jug_Entra": "FELIPE GARBUYO",
+        "camiseta": "27",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "31892",
+        "Jug_Sale": "TOMAS DELUCCA",
+        "CarneEntra": "28996",
+        "Jug_Entra": "FRANCISCO INCIARTE",
+        "camiseta": "91",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31892",
+        "Nombre": "TOMAS DELUCCA",
+        "minutos": "27",
+        "EnContra": "1"
+      },
+      {
+        "carne": "38303",
+        "Nombre": "NAHUEL DE MARIA",
+        "minutos": "91",
+        "EnContra": "1"
+      },
+      {
+        "carne": "48077",
+        "Nombre": "AGUSTIN MARTINEZ",
+        "minutos": "77",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LUIS FERNANDO HERBIN"
+      }
+    ],
+    "expulsados": []
+  }
+}

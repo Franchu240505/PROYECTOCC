@@ -1,0 +1,244 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "14",
+  "partido_id": "60391",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2018-10-16 22:10:00",
+    "Cancha": "LOS HORNEROS",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "60391"
+  },
+  "detalles": {
+    "nro_partido": "112",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "LOS HORNEROS",
+    "Fecha_Inicio": "2018-10-16 00:10:00",
+    "Fecha_fin": "2018-10-16 00:10:00",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulsados del terreno de juego dos parciales, uno de cada equipo por protestas."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "41005",
+        "Nombre": "NICOLAS RAFFO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "29732",
+        "Nombre": "FERNANDO ARTOLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "43969",
+        "Nombre": "MAURO DONNANGELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "31952",
+        "Nombre": "JOAQUIN REBELLATO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "31878",
+        "Nombre": "MAXIMILIANO SALA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34065",
+        "Nombre": "GABRIEL PFEFFER",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29653",
+        "Nombre": "MARTIN MUSETTI",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20675",
+        "Nombre": "RODRIGO RAUL TURNES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28371",
+        "Nombre": "MAXIMILIANO JAVIER CRISTIANI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20675",
+        "Jug_Sale": "RODRIGO RAUL TURNES",
+        "CarneEntra": "23708",
+        "Jug_Entra": "LEANDRO JOSE FERNANDEZ",
+        "camiseta": "32",
+        "minutos": "44"
+      },
+      {
+        "CarneSale": "28619",
+        "Jug_Sale": "NICOLAS RODRIGUEZ",
+        "CarneEntra": "27195",
+        "Jug_Entra": "MATIAS NICOLAS RODRIGUEZ",
+        "camiseta": "15",
+        "minutos": "81"
+      },
+      {
+        "CarneSale": "28371",
+        "Jug_Sale": "MAXIMILIANO JAVIER CRISTIANI",
+        "CarneEntra": "41534",
+        "Jug_Entra": "DIEGO NICOLAS CHIJANE",
+        "camiseta": "49",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "19944",
+        "Jug_Sale": "MAURICIO JAVIER GENINAZZI",
+        "CarneEntra": "30797",
+        "Jug_Entra": "SANTIAGO ROSENDE",
+        "camiseta": "25",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20675",
+        "Nombre": "RODRIGO RAUL TURNES",
+        "minutos": "15",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "30",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33117",
+        "Jug_Sale": "IGNACIO AGUSTIN KROGER",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "16336",
+        "Jug_Entra": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "minutos": "68"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

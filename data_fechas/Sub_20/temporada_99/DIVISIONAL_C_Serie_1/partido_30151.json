@@ -1,0 +1,268 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" C \" Serie 1",
+  "fecha": "1",
+  "partido_id": "30151",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2012-05-05 15:30:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "UT SERVIAM",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "30151"
+  },
+  "detalles": {
+    "nro_partido": "20",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \" Serie 1",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2012-05-05 17:48:00",
+    "Fecha_fin": "2012-05-05 17:48:00",
+    "Locatario": "UT SERVIAM",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "El equipo de Ut Serviam no presentó balones Umbro"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "28751",
+        "Nombre": "DIEGO ALEJANDRO IRAZOQUI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37920",
+        "Nombre": "RODRIGO ARCOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "31645",
+        "Nombre": "JOAQUIN SANSALONE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34946",
+        "Nombre": "SANTIAGO ACUÑA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "31601",
+        "Nombre": "JOAQUIN BERTELLI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "36576",
+        "Nombre": "ELIAS FELIX REGULES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28055",
+        "Nombre": "SANTIAGO MARIA IGLESIAS",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37854",
+        "Nombre": "JUAN GERARDO PERGOLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30385",
+        "Nombre": "IGNACIO CURUCHAGA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "32775",
+        "Nombre": "MARTIN RAUL CAMACHO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33228",
+        "Nombre": "FELIPE RAMIREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37854",
+        "Jug_Sale": "JUAN GERARDO PERGOLA",
+        "CarneEntra": "33873",
+        "Jug_Entra": "JOSE IGNACIO DALLORSO",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31601",
+        "Jug_Sale": "JOAQUIN BERTELLI",
+        "CarneEntra": "31636",
+        "Jug_Entra": "GABRIEL JOSE OLIVERA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34946",
+        "Jug_Sale": "SANTIAGO ACUÑA",
+        "CarneEntra": "28851",
+        "Jug_Entra": "GUILLERMO MUTAY",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36576",
+        "Jug_Sale": "ELIAS FELIX REGULES",
+        "CarneEntra": "37998",
+        "Jug_Entra": "JORGE MUÑOZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32775",
+        "Jug_Sale": "MARTIN RAUL CAMACHO",
+        "CarneEntra": "35613",
+        "Jug_Entra": "JOAQUIN LEZAMA",
+        "camiseta": "69",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "30385",
+        "Nombre": "IGNACIO CURUCHAGA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28703",
+        "Nombre": "JUAN MARIA DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "35259",
+        "Nombre": "SEBASTIAN URRESTARAZU",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30908",
+        "Nombre": "DIEGO CLAVERA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "33524",
+        "Jug_Entra": "NICOLAS CHIANCONE",
+        "camiseta": "44",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35259",
+        "Jug_Sale": "SEBASTIAN URRESTARAZU",
+        "CarneEntra": "32831",
+        "Jug_Entra": "IGNACIO ANDRES PONTE",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30908",
+        "Jug_Sale": "DIEGO CLAVERA",
+        "CarneEntra": "33182",
+        "Jug_Entra": "EDUARDO BLENGIO",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30216",
+        "Jug_Sale": "JOAQUIN MARQUES",
+        "CarneEntra": "35195",
+        "Jug_Entra": "FRANCO RUSSO",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

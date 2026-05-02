@@ -1,0 +1,168 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "J.M.L.M",
+      "PJ": "15",
+      "PG": "12",
+      "PE": "1",
+      "PP": "2",
+      "GF": "37",
+      "GC": "10",
+      "Puntos": "37"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "15",
+      "PG": "10",
+      "PE": "4",
+      "PP": "1",
+      "GF": "31",
+      "GC": "10",
+      "Puntos": "34"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "3",
+      "PP": "3",
+      "GF": "46",
+      "GC": "15",
+      "Puntos": "30"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "2",
+      "PP": "4",
+      "GF": "29",
+      "GC": "14",
+      "Puntos": "29"
+    },
+    {
+      "Institucion": "E.L.F.",
+      "PJ": "15",
+      "PG": "8",
+      "PE": "3",
+      "PP": "4",
+      "GF": "24",
+      "GC": "12",
+      "Puntos": "27"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "15",
+      "PG": "8",
+      "PE": "2",
+      "PP": "5",
+      "GF": "29",
+      "GC": "13",
+      "Puntos": "26"
+    },
+    {
+      "Institucion": "URUNDAY UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "8",
+      "PE": "1",
+      "PP": "6",
+      "GF": "29",
+      "GC": "23",
+      "Puntos": "25"
+    },
+    {
+      "Institucion": "CEIBOS CLUB",
+      "PJ": "15",
+      "PG": "8",
+      "PE": "1",
+      "PP": "6",
+      "GF": "20",
+      "GC": "19",
+      "Puntos": "25"
+    },
+    {
+      "Institucion": "SANTA ELENA LAGOMAR",
+      "PJ": "15",
+      "PG": "6",
+      "PE": "4",
+      "PP": "5",
+      "GF": "37",
+      "GC": "31",
+      "Puntos": "22"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "6",
+      "PE": "4",
+      "PP": "5",
+      "GF": "21",
+      "GC": "19",
+      "Puntos": "22"
+    },
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "15",
+      "PG": "5",
+      "PE": "5",
+      "PP": "5",
+      "GF": "19",
+      "GC": "16",
+      "Puntos": "20"
+    },
+    {
+      "Institucion": "SAN JUAN BAUTISTA",
+      "PJ": "15",
+      "PG": "5",
+      "PE": "1",
+      "PP": "9",
+      "GF": "16",
+      "GC": "22",
+      "Puntos": "16"
+    },
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "3",
+      "PP": "9",
+      "GF": "22",
+      "GC": "28",
+      "Puntos": "12"
+    },
+    {
+      "Institucion": "JUAN XXIII",
+      "PJ": "15",
+      "PG": "2",
+      "PE": "1",
+      "PP": "12",
+      "GF": "16",
+      "GC": "45",
+      "Puntos": "7"
+    },
+    {
+      "Institucion": "SAGRADA FAMILIA UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "2",
+      "PE": "0",
+      "PP": "13",
+      "GF": "10",
+      "GC": "69",
+      "Puntos": "6"
+    },
+    {
+      "Institucion": "SAN ISIDRO LOMAS UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "0",
+      "PE": "3",
+      "PP": "12",
+      "GF": "15",
+      "GC": "55",
+      "Puntos": "3"
+    }
+  ]
+}

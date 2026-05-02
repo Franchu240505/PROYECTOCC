@@ -1,0 +1,263 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "11",
+  "partido_id": "77648",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2022-07-03 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "3",
+    "ID": "77648"
+  },
+  "detalles": {
+    "nro_partido": "87",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-07-03 13:05:00",
+    "Fecha_fin": "2022-07-03 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "42",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30832",
+        "Nombre": "IGNACIO ODRIOZOLA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "42528",
+        "Nombre": "RODRIGO MARTIN ESPINOSA",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40110",
+        "Nombre": "FABIAN ANDRES MACHADO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "40761",
+        "Nombre": "MAXIMILIANO SIENRA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23904",
+        "Nombre": "GASTON ANDRES SUAREZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "38349",
+        "Nombre": "JUAN PABLO ECHEVERRIARZA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34528",
+        "Nombre": "JOAQUIN ANDRES AMOEDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51519",
+        "Nombre": "NICOLAS VOMERO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "30998",
+        "Nombre": "NICOLAS OYENARD",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "34818",
+        "Nombre": "JUAN MANUEL FRANZOSI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40761",
+        "Jug_Sale": "MAXIMILIANO SIENRA",
+        "CarneEntra": "39703",
+        "Jug_Entra": "GUILLERMO DANIEL TENCA",
+        "camiseta": "6",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "34818",
+        "Jug_Sale": "JUAN MANUEL FRANZOSI",
+        "CarneEntra": "45224",
+        "Jug_Entra": "MARTIN NUÑEZ",
+        "camiseta": "14",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "30998",
+        "Jug_Sale": "NICOLAS OYENARD",
+        "CarneEntra": "45505",
+        "Jug_Entra": "SANTIAGO DANIEL TORRES",
+        "camiseta": "17",
+        "minutos": "93"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "68",
+        "EnContra": "1"
+      },
+      {
+        "carne": "30998",
+        "Nombre": "NICOLAS OYENARD",
+        "minutos": "44",
+        "EnContra": "1"
+      },
+      {
+        "carne": "34818",
+        "Nombre": "JUAN MANUEL FRANZOSI",
+        "minutos": "83",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

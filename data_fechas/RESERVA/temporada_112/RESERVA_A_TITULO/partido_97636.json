@@ -1,0 +1,312 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "2",
+  "partido_id": "97636",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2025-11-08 09:00:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "97636"
+  },
+  "detalles": {
+    "nro_partido": "486",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2025-11-08 11:00:00",
+    "Fecha_fin": "2025-11-08 11:00:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52627",
+        "Nombre": "JOAQUIN BERRO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48653",
+        "Nombre": "MATIAS  BERNARDO VAZQUEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46828",
+        "Nombre": "CIPRIANO BAROFFIO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "50666",
+        "Nombre": "FACUNDO LAGO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "46836",
+        "Nombre": "ANDRES OMAR GIORGI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39002",
+        "Nombre": "FEDERICO LOURTET",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "48654",
+        "Nombre": "JUAN PABLO LOCATELLI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "45224",
+        "Nombre": "MARTIN NUÑEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "54830",
+        "Nombre": "GUILLERMO NIETO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48796",
+        "Nombre": "MARTIN JAVIER DIAZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46829",
+        "Nombre": "FACUNDO LABARTHE",
+        "camiseta": "55",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50666",
+        "Jug_Sale": "FACUNDO LAGO",
+        "CarneEntra": "50899",
+        "Jug_Entra": "EMILIANO CABRERA",
+        "camiseta": "28",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "45224",
+        "Jug_Sale": "MARTIN NUÑEZ",
+        "CarneEntra": "58654",
+        "Jug_Entra": "MATIAS NICOLAS BARRIOS",
+        "camiseta": "10",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "48796",
+        "Jug_Sale": "MARTIN JAVIER DIAZ",
+        "CarneEntra": "45505",
+        "Jug_Entra": "SANTIAGO DANIEL TORRES",
+        "camiseta": "21",
+        "minutos": "46"
+      },
+      {
+        "CarneSale": "50899",
+        "Jug_Sale": "EMILIANO CABRERA",
+        "CarneEntra": "54831",
+        "Jug_Entra": "JOAQUÌN GOLDARACENA",
+        "camiseta": "20",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "46829",
+        "Jug_Sale": "FACUNDO LABARTHE",
+        "CarneEntra": "49646",
+        "Jug_Entra": "APARICIO MUÑOZ",
+        "camiseta": "47",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "54830",
+        "Jug_Sale": "GUILLERMO NIETO",
+        "CarneEntra": "46848",
+        "Jug_Entra": "FACUNDO BERGARA",
+        "camiseta": "3",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "45224",
+        "Nombre": "MARTIN NUÑEZ",
+        "minutos": "40",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS  BERNARDO VAZQUEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "71",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "99",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "53416",
+        "Jug_Entra": "JUAN MUGUERZA",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "50842",
+        "Jug_Entra": "NICOLAS ARROSPIDE",
+        "camiseta": "9",
+        "minutos": "6"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "52602",
+        "Jug_Entra": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "94",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "minutos": "98",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "10",
+  "partido_id": "27819",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2011-08-31 21:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "RANGERS",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "27819"
+  },
+  "detalles": {
+    "nro_partido": "692",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-08-31 23:30:00",
+    "Fecha_fin": "2011-08-31 23:30:00",
+    "Locatario": "RANGERS",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33323",
+        "Nombre": "RICARDO NICOLAS FACAL",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "19015",
+        "Nombre": "PABLO ANDRES ALDAYA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "29589",
+        "Nombre": "FLAVIO JUNIOR PRICOLI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22730",
+        "Nombre": "MAURICIO DANIEL FLOCKEN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18823",
+        "Nombre": "SANTIAGO ADOLFO DIAZ",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21494",
+        "Nombre": "PABLO DANIEL LAMELA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20386",
+        "Nombre": "MATIAS BELLO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23622",
+        "Nombre": "NICOLAS BYK",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22559",
+        "Nombre": "MARTIN RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "29431",
+        "Nombre": "FRANCISCO JORGE AGUERRE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "33861",
+        "Nombre": "RODRIGO ACOSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23622",
+        "Jug_Sale": "NICOLAS BYK",
+        "CarneEntra": "32211",
+        "Jug_Entra": "JOAQUIN JOURDAN",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22730",
+        "Jug_Sale": "MAURICIO DANIEL FLOCKEN",
+        "CarneEntra": "32693",
+        "Jug_Entra": "AGUSTIN JOURDAN",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22559",
+        "Jug_Sale": "MARTIN RODRIGUEZ",
+        "CarneEntra": "34481",
+        "Jug_Entra": "CESAR NICOLAS SOSA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29431",
+        "Jug_Sale": "FRANCISCO JORGE AGUERRE",
+        "CarneEntra": "18847",
+        "Jug_Entra": "SEBASTIAN ALEJANDRO GARBORA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29589",
+        "Jug_Sale": "FLAVIO JUNIOR PRICOLI",
+        "CarneEntra": "19732",
+        "Jug_Entra": "HECTOR ALBURQUERQUE",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22730",
+        "Nombre": "MAURICIO DANIEL FLOCKEN",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32211",
+        "Nombre": "JOAQUIN JOURDAN",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "PABLO DANIEL LAMELA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "0",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "28017",
+        "Nombre": "MATIAS ULISES PUIG",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "28022",
+        "Nombre": "DANTE JUAN IOCCO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28022",
+        "Jug_Sale": "DANTE JUAN IOCCO",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25307",
+        "Jug_Sale": "RAFAEL MARASCIO",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28022",
+        "Nombre": "DANTE JUAN IOCCO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

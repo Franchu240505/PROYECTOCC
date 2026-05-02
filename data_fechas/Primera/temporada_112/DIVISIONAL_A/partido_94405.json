@@ -1,0 +1,289 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "94405",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2025-07-27 11:15:00",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Locatario": "INDEPENDIENTE",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "94405"
+  },
+  "detalles": {
+    "nro_partido": "93",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Fecha_Inicio": "2025-07-27 13:15:00",
+    "Fecha_fin": "2025-07-27 13:15:00",
+    "Locatario": "INDEPENDIENTE",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": " Expulsado Dt de Independiente por insulto al árbitro, también expulsado parcial."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "50503",
+        "Nombre": "AGUSTIN NADAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46441",
+        "Nombre": "MARTIN PABLO RIVAS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33714",
+        "Nombre": "NATHAN PERLA",
+        "camiseta": "24",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53095",
+        "Nombre": "MARTIN PEZZATTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44034",
+        "Nombre": "HORACIO RODRIGUEZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "51150",
+        "Nombre": "IGNACIO ARTIGAS FERREIRA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "43774",
+        "Nombre": "FELIPE HEIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "47493",
+        "Nombre": "JOAQUIN HERNAN GARCIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40073",
+        "Nombre": "JOAQUIN AVEDISIAN",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "45742",
+        "Nombre": "NEHUEN EZEQUIEL BONIFAZI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43439",
+        "Nombre": "FACUNDO GARCIA",
+        "camiseta": "79",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45742",
+        "Jug_Sale": "NEHUEN EZEQUIEL BONIFAZI",
+        "CarneEntra": "53060",
+        "Jug_Entra": "ESTEBAN EZEQUIEL ERRICALDE",
+        "camiseta": "14",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47493",
+        "Jug_Sale": "JOAQUIN HERNAN GARCIA",
+        "CarneEntra": "42394",
+        "Jug_Entra": "MARTINHO GABRIEL DA COSTA",
+        "camiseta": "13",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "51150",
+        "Jug_Sale": "IGNACIO ARTIGAS FERREIRA",
+        "CarneEntra": "46974",
+        "Jug_Entra": "FACUNDO TEJERA",
+        "camiseta": "41",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "33714",
+        "Jug_Sale": "NATHAN PERLA",
+        "CarneEntra": "66145",
+        "Jug_Entra": "IGNACIO BERTHEL",
+        "camiseta": "20",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FACUNDO GARCIA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "52602",
+        "Jug_Entra": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "56908",
+        "Jug_Entra": "GUILLERMO HOUNIE",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "53249",
+        "Jug_Entra": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "77",
+        "minutos": "90"
+      },
+      {
+        "CarneSale": "43345",
+        "Jug_Sale": "SANTIAGO PALLARES",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "61",
+        "minutos": "92"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "57",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

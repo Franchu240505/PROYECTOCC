@@ -1,0 +1,280 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "53420",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2017-06-11 11:15:00",
+    "Cancha": "VERDE BREMEN",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "53420"
+  },
+  "detalles": {
+    "nro_partido": "490",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "VERDE BREMEN",
+    "Fecha_Inicio": "2017-06-11 13:05:00",
+    "Fecha_fin": "2017-06-11 13:05:00",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46091",
+        "Nombre": "LEONARDO MACHADO",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "33066",
+        "Nombre": "RAFAEL ESTEBAN GIMENEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33763",
+        "Nombre": "CRISTIAN RODOLFO CHAMBIAN",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "25202",
+        "Nombre": "JUAN PABLO OLAVE",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "23446",
+        "Nombre": "DIEGO GIMENEZ",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27293",
+        "Nombre": "FERNANDO ALEM",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "29826",
+        "Nombre": "SANTIAGO GERMAN SILVA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "31406",
+        "Nombre": "GASTON COSTANZO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20875",
+        "Nombre": "JUAN ANDRES AREOSA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21536",
+        "Nombre": "FRANCISCO SEBASTIAN FRONTINI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34891",
+        "Nombre": "NICOLAS CHAIA",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20875",
+        "Jug_Sale": "JUAN ANDRES AREOSA",
+        "CarneEntra": "30991",
+        "Jug_Entra": "GONZALO HARRETCHE",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34891",
+        "Jug_Sale": "NICOLAS CHAIA",
+        "CarneEntra": "33773",
+        "Jug_Entra": "JUAN ANDRES MOROSOFF",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33763",
+        "Jug_Sale": "CRISTIAN RODOLFO CHAMBIAN",
+        "CarneEntra": "31382",
+        "Jug_Entra": "NICOLAS VICENTE DE TORO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31406",
+        "Jug_Sale": "GASTON COSTANZO",
+        "CarneEntra": "19586",
+        "Jug_Entra": "FEDERICO REYES",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29826",
+        "Jug_Sale": "SANTIAGO GERMAN SILVA",
+        "CarneEntra": "29861",
+        "Jug_Entra": "SANTIAGO JOSE PEREZ",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FERNANDO ALEM"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "0",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "66",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "88",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "7",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "87",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

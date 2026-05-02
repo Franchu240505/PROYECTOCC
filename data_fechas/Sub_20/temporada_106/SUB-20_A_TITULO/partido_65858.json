@@ -1,0 +1,283 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"A\" TITULO",
+  "fecha": "5",
+  "partido_id": "65858",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2019-10-19 16:30:00",
+    "Cancha": "DEPORTIVO EL GALLO",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "65858"
+  },
+  "detalles": {
+    "nro_partido": "401",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB-20 \"A\" TITULO",
+    "Cancha": "DEPORTIVO EL GALLO",
+    "Fecha_Inicio": "2019-10-19 18:20:00",
+    "Fecha_fin": "2019-10-19 18:20:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47070",
+        "Nombre": "JERONIMO CASTRO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51160",
+        "Nombre": "SEBASTIAN GONZALEZ",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "51420",
+        "Nombre": "LORENZO FODERE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "42097",
+        "Nombre": "JUAN MANUEL LEIZA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40692",
+        "Nombre": "NICOLAS COLLINS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "40720",
+        "Nombre": "RAMIRO JOSE MARTINEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "40695",
+        "Nombre": "MARTIN SCHMIDT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40642",
+        "Nombre": "JOSE HUBERTO MALLO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39099",
+        "Nombre": "MATHIAS ENRIQUE BOZZOLASCO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "50470",
+        "Nombre": "RONALDO ALEXANDER FAUST",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "40728",
+        "Nombre": "JOAQUIN RODRIGUEZ",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42097",
+        "Jug_Sale": "JUAN MANUEL LEIZA",
+        "CarneEntra": "52545",
+        "Jug_Entra": "ALEJANDRO GABRIEL GONZALEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40695",
+        "Jug_Sale": "MARTIN SCHMIDT",
+        "CarneEntra": "52500",
+        "Jug_Entra": "EMANUEL DA ROSA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51420",
+        "Jug_Sale": "LORENZO FODERE",
+        "CarneEntra": "45732",
+        "Jug_Entra": "JUAN PABLO AMILIVIA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40692",
+        "Jug_Sale": "NICOLAS COLLINS",
+        "CarneEntra": "44081",
+        "Jug_Entra": "SANTIAGO LIZARAZU",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50470",
+        "Jug_Sale": "RONALDO ALEXANDER FAUST",
+        "CarneEntra": "47999",
+        "Jug_Entra": "DIEGO BOUZON",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40642",
+        "Nombre": "JOSE HUBERTO MALLO",
+        "minutos": "17",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40642",
+        "Nombre": "JOSE HUBERTO MALLO",
+        "minutos": "66",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "RAMIRO JOSE MARTINEZ"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47790",
+        "Nombre": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40992",
+        "Nombre": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47790",
+        "Jug_Sale": "JUAN FRANCISCO PEREYRA",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40992",
+        "Jug_Sale": "JUAN PEDRO URRESTARAZU",
+        "CarneEntra": "49487",
+        "Jug_Entra": "FACUNDO MARTIN CRUCE",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51235",
+        "Jug_Sale": "JUAN MARQUES",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "minutos": "67",
+        "EnContra": "1"
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "minutos": "89",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "78561",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2022-08-20 13:30:00",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "78561"
+  },
+  "detalles": {
+    "nro_partido": "334",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Fecha_Inicio": "2022-08-20 15:30:00",
+    "Fecha_fin": "2022-08-20 15:30:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48273",
+        "Nombre": "SORIA PALLERO DIEGO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49017",
+        "Nombre": "MARTIN ALGORTA",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "47029",
+        "Nombre": "GUZMAN PIANGELUA",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "49011",
+        "Nombre": "SANTIAGO GALLO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "49491",
+        "Nombre": "PEDRO GALLO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49275",
+        "Nombre": "ALEJO DE GIOBBI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "48838",
+        "Nombre": "BRUNO GRAJALES",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "51510",
+        "Nombre": "MARTIN GUZMAN PUENTES",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "50222",
+        "Nombre": "NAHUEL PERALTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51158",
+        "Nombre": "LUCIANO CORBELLINI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49414",
+        "Nombre": "DIEGO GABRIEL HANDALIAN",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50222",
+        "Jug_Sale": "NAHUEL PERALTA",
+        "CarneEntra": "48896",
+        "Jug_Entra": "FACUNDO ALPUIN",
+        "camiseta": "65",
+        "minutos": "52"
+      },
+      {
+        "CarneSale": "51158",
+        "Jug_Sale": "LUCIANO CORBELLINI",
+        "CarneEntra": "49489",
+        "Jug_Entra": "PAOLO PARIANI",
+        "camiseta": "75",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "49414",
+        "Jug_Sale": "DIEGO GABRIEL HANDALIAN",
+        "CarneEntra": "53595",
+        "Jug_Entra": "CARLOS GONZALO DANERS",
+        "camiseta": "34",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49414",
+        "Nombre": "DIEGO GABRIEL HANDALIAN",
+        "minutos": "53",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51510",
+        "Nombre": "MARTIN GUZMAN PUENTES",
+        "minutos": "73",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GUZMAN PIANGELUA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "58110",
+        "Nombre": "JOAQUIN CABANELAS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "50877",
+        "Nombre": "LAUTARO NEMIÑA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "55392",
+        "Jug_Entra": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "77",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "50877",
+        "Jug_Sale": "LAUTARO NEMIÑA",
+        "CarneEntra": "52820",
+        "Jug_Entra": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "58110",
+        "Jug_Sale": "JOAQUIN CABANELAS",
+        "CarneEntra": "58078",
+        "Jug_Entra": "JUAN CORTABARRIA",
+        "camiseta": "31",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

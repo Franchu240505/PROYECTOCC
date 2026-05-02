@@ -1,0 +1,276 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20\"B\" COPA de ORO",
+  "fecha": "8",
+  "partido_id": "50865",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2016-10-01 13:25:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CRANDON UNIVERSITARIO",
+    "GV": "0",
+    "ID": "50865"
+  },
+  "detalles": {
+    "nro_partido": "318",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20\"B\" COPA de ORO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-10-01 15:15:00",
+    "Fecha_fin": "2016-10-01 15:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "CRANDON UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "37132",
+        "Jug_Entra": "GUILLERMO VAZQUEZ",
+        "camiseta": "78",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "45416",
+        "Jug_Entra": "HERNAN SOLARI",
+        "camiseta": "86",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40060",
+        "Jug_Sale": "MATEO LONG",
+        "CarneEntra": "41900",
+        "Jug_Entra": "TOMAS RODRIGUEZ",
+        "camiseta": "74",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40577",
+        "Jug_Sale": "JOAQUIN ARTAGAVEYTIA",
+        "CarneEntra": "37178",
+        "Jug_Entra": "FELIPE BUYSAN",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "minutos": "90",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JOAQUIN ARTAGAVEYTIA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45031",
+        "Nombre": "JOSE JAVIER AMONTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "45037",
+        "Nombre": "SEBASTIAN PIAZZA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "44402",
+        "Nombre": "SEBASTIAN RISSO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "39418",
+        "Nombre": "RODRIGO BONSIGNORE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "44082",
+        "Nombre": "GUILLERMO CASTRO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40627",
+        "Nombre": "ALVARO JAVIER AMORENA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "44086",
+        "Nombre": "GASTON NICOLAS PERE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39420",
+        "Nombre": "FELIPE GULLERMO MORATO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "41057",
+        "Nombre": "NICOLAS VALSECCHI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39055",
+        "Nombre": "LUCAS MARTIN CASTIGLIONI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44405",
+        "Nombre": "DIEGO NISKI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44402",
+        "Jug_Sale": "SEBASTIAN RISSO",
+        "CarneEntra": "39029",
+        "Jug_Entra": "FELIPE DIAZ ARNESTO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44086",
+        "Jug_Sale": "GASTON NICOLAS PERE",
+        "CarneEntra": "45035",
+        "Jug_Entra": "BRUNO BALBIANI",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40627",
+        "Jug_Sale": "ALVARO JAVIER AMORENA",
+        "CarneEntra": "41107",
+        "Jug_Entra": "MATIAS ANTONIO OXACELHAY",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39055",
+        "Jug_Sale": "LUCAS MARTIN CASTIGLIONI",
+        "CarneEntra": "36856",
+        "Jug_Entra": "FEDERICO MASSERA",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "SEBASTIAN RISSO"
+      }
+    ],
+    "expulsados": []
+  }
+}

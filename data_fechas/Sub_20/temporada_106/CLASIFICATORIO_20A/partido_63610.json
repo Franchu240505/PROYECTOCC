@@ -1,0 +1,313 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "8",
+  "partido_id": "63610",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2019-06-01 15:30:00",
+    "Cancha": "ELBIO FERNANDEZ",
+    "Locatario": "ELBIO FERNANDEZ",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "63610"
+  },
+  "detalles": {
+    "nro_partido": "64",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "ELBIO FERNANDEZ",
+    "Fecha_Inicio": "2019-06-01 17:29:00",
+    "Fecha_fin": "2019-06-01 17:29:00",
+    "Locatario": "ELBIO FERNANDEZ",
+    "goles_locatario": "3",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46814",
+        "Nombre": "FELIPE BONILLA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52043",
+        "Nombre": "FACUNDO OLIVERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52196",
+        "Nombre": "JOAQUIN ARTIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49428",
+        "Nombre": "MATIAS SIMON",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "51916",
+        "Nombre": "DANILO GUILLERMO BANGUESES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "52014",
+        "Nombre": "MARTIN SORIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51793",
+        "Nombre": "GERONIMO BREMERMANN",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50437",
+        "Nombre": "MARTIN ALEJANDRO COSTA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "52135",
+        "Nombre": "LUCAS FONTES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49215",
+        "Nombre": "FACUNDO ALAIN BERTON",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47449",
+        "Nombre": "MATIAS MAURICIO GEDANKE",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49215",
+        "Jug_Sale": "FACUNDO ALAIN BERTON",
+        "CarneEntra": "47454",
+        "Jug_Entra": "AGUSTIN INTROINI",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47449",
+        "Jug_Sale": "MATIAS MAURICIO GEDANKE",
+        "CarneEntra": "49215",
+        "Jug_Entra": "FACUNDO ALAIN BERTON",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "52043",
+        "Jug_Sale": "FACUNDO OLIVERA",
+        "CarneEntra": "47456",
+        "Jug_Entra": "MARTIN ITUÑO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49428",
+        "Jug_Sale": "MATIAS SIMON",
+        "CarneEntra": "47445",
+        "Jug_Entra": "EMILIANO MARTINEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "52196",
+        "Jug_Sale": "JOAQUIN ARTIA",
+        "CarneEntra": "52043",
+        "Jug_Entra": "FACUNDO OLIVERA",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50437",
+        "Nombre": "MARTIN ALEJANDRO COSTA",
+        "minutos": "60",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51793",
+        "Nombre": "GERONIMO BREMERMANN",
+        "minutos": "88",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51916",
+        "Nombre": "DANILO GUILLERMO BANGUESES",
+        "minutos": "89",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46266",
+        "Jug_Sale": "FRANCISCO MUSSIO",
+        "CarneEntra": "46776",
+        "Jug_Entra": "JUAN MANUEL PEREZ DEL CASTILLO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "47790",
+        "Jug_Entra": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "48430",
+        "Jug_Sale": "JUAN MARTIN FAVARO",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "53",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "57",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "77",
+        "EnContra": "1"
+      },
+      {
+        "carne": "51237",
+        "Nombre": "SANTIAGO RUETE",
+        "minutos": "88",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "7",
+  "partido_id": "63507",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2019-05-25 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "GV": "1",
+    "ID": "63507"
+  },
+  "detalles": {
+    "nro_partido": "50",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-05-25 17:30:00",
+    "Fecha_fin": "2019-05-25 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "46776",
+        "Jug_Entra": "JUAN MANUEL PEREZ DEL CASTILLO",
+        "camiseta": "25",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "42070",
+        "Jug_Entra": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "48430",
+        "Jug_Sale": "JUAN MARTIN FAVARO",
+        "CarneEntra": "46224",
+        "Jug_Entra": "MATIAS RUVIRA",
+        "camiseta": "10",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "17",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "20",
+        "EnContra": "0"
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "minutos": "58",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "49632",
+        "Nombre": "JUAN IGNACIO TOURNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48342",
+        "Nombre": "IGNACIO IHARA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "48005",
+        "Nombre": "SANTIAGO ADOLFO DONAMARI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40717",
+        "Nombre": "MATIAS DARSCHT",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "49633",
+        "Nombre": "SANTIAGO OLMEDO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43219",
+        "Nombre": "GUZMAN LORENZO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39007",
+        "Nombre": "IGNACIO ESTEVES",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46860",
+        "Nombre": "JUAN MANUEL MERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "43170",
+        "Nombre": "DIEGO LEANDRO PONS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49625",
+        "Nombre": "SEBASTIAN SAGASTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "46005",
+        "Nombre": "SANTIAGO DIAZ",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48342",
+        "Jug_Sale": "IGNACIO IHARA",
+        "CarneEntra": "49629",
+        "Jug_Entra": "MARIO SANTIAGO FALCHI",
+        "camiseta": "4",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "49633",
+        "Jug_Sale": "SANTIAGO OLMEDO",
+        "CarneEntra": "49626",
+        "Jug_Entra": "GUSTAVO RODRIGUEZ",
+        "camiseta": "22",
+        "minutos": "76"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43170",
+        "Nombre": "DIEGO LEANDRO PONS",
+        "minutos": "44",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "GUZMAN LORENZO"
+      },
+      {
+        "Nombre": "SANTIAGO ADOLFO DONAMARI"
+      },
+      {
+        "Nombre": "SEBASTIAN SAGASTI"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS DARSCHT",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "SANTIAGO DIAZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "PLAYA HONDA UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "12",
+      "PE": "2",
+      "PP": "1",
+      "GF": "42",
+      "GC": "15",
+      "Puntos": "38"
+    },
+    {
+      "Institucion": "E.L.F.",
+      "PJ": "15",
+      "PG": "12",
+      "PE": "1",
+      "PP": "2",
+      "GF": "36",
+      "GC": "16",
+      "Puntos": "37"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "15",
+      "PG": "10",
+      "PE": "1",
+      "PP": "4",
+      "GF": "26",
+      "GC": "15",
+      "Puntos": "31"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "3",
+      "PP": "3",
+      "GF": "38",
+      "GC": "18",
+      "Puntos": "30"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "1",
+      "PP": "5",
+      "GF": "35",
+      "GC": "20",
+      "Puntos": "28"
+    },
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "3",
+      "PP": "5",
+      "GF": "41",
+      "GC": "30",
+      "Puntos": "24"
+    },
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "2",
+      "PP": "6",
+      "GF": "27",
+      "GC": "22",
+      "Puntos": "23"
+    },
+    {
+      "Institucion": "J.M.L.M",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "2",
+      "PP": "6",
+      "GF": "29",
+      "GC": "27",
+      "Puntos": "23"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "15",
+      "PG": "5",
+      "PE": "5",
+      "PP": "5",
+      "GF": "20",
+      "GC": "20",
+      "Puntos": "20"
+    },
+    {
+      "Institucion": "CEIBOS CLUB",
+      "PJ": "15",
+      "PG": "5",
+      "PE": "3",
+      "PP": "7",
+      "GF": "24",
+      "GC": "30",
+      "Puntos": "18"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "7",
+      "PP": "5",
+      "GF": "17",
+      "GC": "30",
+      "Puntos": "16"
+    },
+    {
+      "Institucion": "SAN JUAN BAUTISTA",
+      "PJ": "15",
+      "PG": "4",
+      "PE": "3",
+      "PP": "8",
+      "GF": "21",
+      "GC": "34",
+      "Puntos": "15"
+    },
+    {
+      "Institucion": "URUNDAY UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "4",
+      "PE": "1",
+      "PP": "10",
+      "GF": "11",
+      "GC": "24",
+      "Puntos": "13"
+    },
+    {
+      "Institucion": "CRANDON UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "1",
+      "PE": "6",
+      "PP": "8",
+      "GF": "14",
+      "GC": "33",
+      "Puntos": "9"
+    },
+    {
+      "Institucion": "CIRCULO DE TENIS MONTEVIDEO",
+      "PJ": "15",
+      "PG": "2",
+      "PE": "1",
+      "PP": "12",
+      "GF": "16",
+      "GC": "39",
+      "Puntos": "7"
+    },
+    {
+      "Institucion": "SANTA ELENA LAGOMAR",
+      "PJ": "15",
+      "PG": "1",
+      "PE": "3",
+      "PP": "11",
+      "GF": "14",
+      "GC": "38",
+      "Puntos": "6"
+    }
+  ]
+}

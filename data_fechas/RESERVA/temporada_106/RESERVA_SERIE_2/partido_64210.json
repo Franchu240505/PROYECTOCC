@@ -1,0 +1,251 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "14",
+  "partido_id": "64210",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2019-07-20 11:15:00",
+    "Cancha": "CLUB ALEMAN",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "64210"
+  },
+  "detalles": {
+    "nro_partido": "228",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "CLUB ALEMAN",
+    "Fecha_Inicio": "2019-07-20 13:05:00",
+    "Fecha_fin": "2019-07-20 13:05:00",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "40708",
+        "Nombre": "MARTIN GABRIEL COURTOISIE",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "40978",
+        "Nombre": "FEDERICO TOMAS MARTINEZ",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "39715",
+        "Nombre": "FEDERICO ELBIO PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "27970",
+        "Nombre": "FELIPE GIRIBALDI",
+        "camiseta": "87",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37909",
+        "Nombre": "MAXIMILIANO GARCIA",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "27395",
+        "Nombre": "ERNESTO JULIO TRICOTTI",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "39803",
+        "Nombre": "TEO NICOLAS BUDAKER",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "28020",
+        "Nombre": "JOAQUIN JOSE CURA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "42681",
+        "Nombre": "SEBASTIAN ANTONIO CURA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "27930",
+        "Nombre": "SANTIAGO DE AZPITARTE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "40729",
+        "Nombre": "MARTIN ROBLEDO",
+        "camiseta": "98",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37909",
+        "Jug_Sale": "MAXIMILIANO GARCIA",
+        "CarneEntra": "40899",
+        "Jug_Entra": "JUAN MANUEL PERNAS",
+        "camiseta": "42",
+        "minutos": "75"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO DE AZPITARTE"
+      },
+      {
+        "Nombre": "FEDERICO ELBIO PEREZ"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "55",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "minutos": "53"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "minutos": "66",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

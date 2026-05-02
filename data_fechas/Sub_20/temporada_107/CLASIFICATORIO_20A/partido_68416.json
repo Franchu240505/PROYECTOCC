@@ -1,0 +1,313 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "10",
+  "partido_id": "68416",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2020-09-26 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "2",
+    "ID": "68416"
+  },
+  "detalles": {
+    "nro_partido": "77",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-09-26 17:30:00",
+    "Fecha_fin": "2020-09-26 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": " Juez rectifica gol en el equipo de Old Christians."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "47289",
+        "Nombre": "LUIS PEDRO PONCE DE LEON",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "47790",
+        "Nombre": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50852",
+        "Nombre": "MATEO SCIARRA",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50852",
+        "Jug_Sale": "MATEO SCIARRA",
+        "CarneEntra": "53976",
+        "Jug_Entra": "MATEO STORACE",
+        "camiseta": "14",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47289",
+        "Jug_Sale": "LUIS PEDRO PONCE DE LEON",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47790",
+        "Jug_Sale": "JUAN FRANCISCO PEREYRA",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "50316",
+        "Jug_Entra": "MANUEL IRULEGUY",
+        "camiseta": "11",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "46844",
+        "Jug_Entra": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "47792",
+        "Jug_Entra": "FRANCISCO JOSE LAPIDO",
+        "camiseta": "21",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "31",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "57",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "minutos": "70",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "40",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS ARROSPIDE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41005",
+        "Nombre": "NICOLAS RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49606",
+        "Nombre": "ALEJO MONTERROSO",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "46709",
+        "Nombre": "AGUSTIN MONTERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49443",
+        "Nombre": "JUAN SEGUNDO SUAREZ",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "46797",
+        "Nombre": "PIERO SCARONE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "44291",
+        "Nombre": "IGNACIO GEISINGER",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49610",
+        "Nombre": "MARTIN SUAYA",
+        "camiseta": "52",
+        "Capitan": ""
+      },
+      {
+        "carne": "44810",
+        "Nombre": "SANTIAGO GONZALEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "45118",
+        "Nombre": "LUCAS MARIA PEREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "41009",
+        "Nombre": "BRUNO NICOLAS RAVERA",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "47764",
+        "Nombre": "BRUNO ZEFFERINO",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45118",
+        "Jug_Sale": "LUCAS MARIA PEREIRA",
+        "CarneEntra": "48364",
+        "Jug_Entra": "JUAN FELIPE RUIZ",
+        "camiseta": "0",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49606",
+        "Jug_Sale": "ALEJO MONTERROSO",
+        "CarneEntra": "46795",
+        "Jug_Entra": "BRUNO ABBATE",
+        "camiseta": "73",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "49443",
+        "Jug_Sale": "JUAN SEGUNDO SUAREZ",
+        "CarneEntra": "44908",
+        "Jug_Entra": "EDUARDO ARTAGAVEYTIA",
+        "camiseta": "4",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44810",
+        "Nombre": "SANTIAGO GONZALEZ",
+        "minutos": "40",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46709",
+        "Nombre": "AGUSTIN MONTERO",
+        "minutos": "7",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS RAFFO"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO GONZALEZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

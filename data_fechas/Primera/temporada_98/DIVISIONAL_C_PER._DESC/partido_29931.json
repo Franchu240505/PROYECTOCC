@@ -1,0 +1,206 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. DESC.",
+  "fecha": "7",
+  "partido_id": "29931",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2011-12-04 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "GV": "3",
+    "ID": "29931"
+  },
+  "detalles": {
+    "nro_partido": "1606",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. DESC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-12-04 11:50:00",
+    "Fecha_fin": "2011-12-04 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "36751",
+        "Nombre": "JOSE MIGUEL MARTINEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28017",
+        "Nombre": "MATIAS ULISES PUIG",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "32479",
+        "Nombre": "AGUSTIN ARTEGOYTIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "32109",
+        "Nombre": "RODRIGO ANDRES PAGUAS",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "12682",
+        "Nombre": "PABLO DANIEL BURDIN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "13535",
+        "Nombre": "SERGIO MARCELO GALLO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35517",
+        "Nombre": "GONZALO GASTON CROSI",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "20659",
+        "Nombre": "YAMANDU NICOLAS SAMURIO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "29494",
+        "Nombre": "PABLO DANIEL ALVAREZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "19498",
+        "Nombre": "IGNACIO NICOLAS SILVA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27186",
+        "Nombre": "PABLO ESTEBAN FAGUNDEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "33096",
+        "Nombre": "DIEGO MARTIN ALOY",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "10045",
+        "Nombre": "ENRIQUE MARCELO LAPLAZOTTE",
+        "camiseta": "40",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "10045",
+        "Nombre": "ENRIQUE MARCELO LAPLAZOTTE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27186",
+        "Nombre": "PABLO ESTEBAN FAGUNDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33096",
+        "Nombre": "DIEGO MARTIN ALOY",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

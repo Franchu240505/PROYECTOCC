@@ -1,0 +1,272 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "6",
+  "partido_id": "63153",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2019-05-18 16:00:00",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "63153"
+  },
+  "detalles": {
+    "nro_partido": "47",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Fecha_Inicio": "2019-05-18 17:50:00",
+    "Fecha_fin": "2019-05-18 17:50:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44894",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41576",
+        "Nombre": "MARTIN JOSE IMHOF",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42685",
+        "Nombre": "FRANCISCO DECURNEX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42812",
+        "Nombre": "AGUSTIN WELTERS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "41063",
+        "Nombre": "PHILLIP TATTON",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "47515",
+        "Nombre": "JUAN MARIA SEIZER",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "48369",
+        "Nombre": "LUCA BERTINI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "41575",
+        "Nombre": "MANUEL TERRA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "45503",
+        "Nombre": "EMANUEL JULIO FUENTES",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "44133",
+        "Nombre": "TOMAS ALVARES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "42839",
+        "Nombre": "GERVASIO DE POSADAS",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44133",
+        "Jug_Sale": "TOMAS ALVARES",
+        "CarneEntra": "42816",
+        "Jug_Entra": "ANDRES BUERO",
+        "camiseta": "58",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41575",
+        "Jug_Sale": "MANUEL TERRA",
+        "CarneEntra": "43004",
+        "Jug_Entra": "LUCAS GIMENEZ",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45503",
+        "Jug_Sale": "EMANUEL JULIO FUENTES",
+        "CarneEntra": "50378",
+        "Jug_Entra": "FACUNDO OTERO",
+        "camiseta": "84",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41575",
+        "Jug_Sale": "MANUEL TERRA",
+        "CarneEntra": "45980",
+        "Jug_Entra": "ZENON CAPELLI",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "48369",
+        "Jug_Sale": "LUCA BERTINI",
+        "CarneEntra": "41575",
+        "Jug_Entra": "MANUEL TERRA",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "45503",
+        "Nombre": "EMANUEL JULIO FUENTES",
+        "minutos": "5",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MANUEL TERRA"
+      },
+      {
+        "Nombre": "MARTIN JOSE IMHOF"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "GERVASIO DE POSADAS",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "47120",
+        "Nombre": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49487",
+        "Nombre": "FACUNDO MARTIN CRUCE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "48430",
+        "Jug_Sale": "JUAN MARTIN FAVARO",
+        "CarneEntra": "42800",
+        "Jug_Entra": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47120",
+        "Jug_Sale": "TOBIAS FEDERICO HOUNIE",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "9",
+  "partido_id": "60678",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2018-10-27 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "OLD BRENDANS CLUB",
+    "GV": "0",
+    "ID": "60678"
+  },
+  "detalles": {
+    "nro_partido": "214",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-10-27 13:05:00",
+    "Fecha_fin": "2018-10-27 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD BRENDANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "73",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33117",
+        "Jug_Sale": "IGNACIO AGUSTIN KROGER",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "39427",
+        "Jug_Entra": "JUAN PEDRO CALANDRA",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "8",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "28",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "40",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40983",
+        "Nombre": "MATEO SEBASTIAN GARGANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "36517",
+        "Nombre": "MANUEL MATIAS GONZALEZ",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "39020",
+        "Nombre": "GASTON TRICARICO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "31684",
+        "Nombre": "GASTON CARLUCCIO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "50244",
+        "Nombre": "LEONARDO ALVAREZ",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "39027",
+        "Nombre": "BRUNO CICATIELLO",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24874",
+        "Nombre": "MARCELO ADRIAN CAMMARANO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39397",
+        "Nombre": "GERMAN VIERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33491",
+        "Nombre": "NICOLAS IRRAZABAL",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "40148",
+        "Nombre": "LUCCA FRANCCESCO CASTELLI",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "43885",
+        "Nombre": "SANTIAGO PEREYRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36517",
+        "Jug_Sale": "MANUEL MATIAS GONZALEZ",
+        "CarneEntra": "33492",
+        "Jug_Entra": "SANTIAGO JAUREGUI",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39027",
+        "Jug_Sale": "BRUNO CICATIELLO",
+        "CarneEntra": "33771",
+        "Jug_Entra": "MARTIN ANTONIO MARCHESANO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24874",
+        "Jug_Sale": "MARCELO ADRIAN CAMMARANO",
+        "CarneEntra": "39027",
+        "Jug_Entra": "BRUNO CICATIELLO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31684",
+        "Jug_Sale": "GASTON CARLUCCIO",
+        "CarneEntra": "36517",
+        "Jug_Entra": "MANUEL MATIAS GONZALEZ",
+        "camiseta": "36",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

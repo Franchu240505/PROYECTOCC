@@ -1,0 +1,262 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "6",
+  "partido_id": "16348",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2008-06-29 10:30:00",
+    "Cancha": "MVCC",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "16348"
+  },
+  "detalles": {
+    "nro_partido": "354",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2008-06-29 12:20:00",
+    "Fecha_fin": "2008-06-29 12:20:00",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27458",
+        "Nombre": "MATIAS JAVIER AMOROSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16308",
+        "Nombre": "JAVIER JORGE FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "23888",
+        "Nombre": "AGUSTIN BELL",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16359",
+        "Nombre": "RODOLFO MEZZERA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22016",
+        "Nombre": "JORGE RODRIGUEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21354",
+        "Nombre": "EDUARDO ADALBERTO BORGES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21351",
+        "Nombre": "EMILIANO GENTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "17068",
+        "Nombre": "RAFAEL FEDERICO MORATO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23885",
+        "Nombre": "MAURICIO DANIEL HERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19443",
+        "Nombre": "ADRIAN MAGALLANES",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16308",
+        "Jug_Sale": "JAVIER JORGE FERNANDEZ",
+        "CarneEntra": "14737",
+        "Jug_Entra": "JOSE MARIA GALLINAL",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22016",
+        "Jug_Sale": "JORGE RODRIGUEZ",
+        "CarneEntra": "16441",
+        "Jug_Entra": "ERNESTO VALENTIN CAMEJO",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21354",
+        "Jug_Sale": "EDUARDO ADALBERTO BORGES",
+        "CarneEntra": "23908",
+        "Jug_Entra": "CARLOS FABIAN HERNANDEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19443",
+        "Nombre": "ADRIAN MAGALLANES",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

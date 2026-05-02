@@ -1,0 +1,258 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"B\" PERMANENCIA",
+  "fecha": "1",
+  "partido_id": "46334",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2015-09-26 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "WANDERERS",
+    "GV": "0",
+    "ID": "46334"
+  },
+  "detalles": {
+    "nro_partido": "386",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"B\" PERMANENCIA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-09-26 15:30:00",
+    "Fecha_fin": "2015-09-26 15:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "WANDERERS",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39427",
+        "Jug_Entra": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39424",
+        "Jug_Sale": "JUAN MARTIN CALABUIG",
+        "CarneEntra": "42178",
+        "Jug_Entra": "JUAN MIGUEL ALVAREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "37180",
+        "Jug_Entra": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "61",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42273",
+        "Nombre": "RODRIGO SEBASTIAN BECERRA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "39694",
+        "Nombre": "LUCAS FABIAN VANZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "37235",
+        "Nombre": "FEDERICO TOMAS CASTRO",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38496",
+        "Nombre": "NICOLAS OTERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "34186",
+        "Nombre": "FRANCO BRUNO MUSITELLI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39475",
+        "Nombre": "GONZALO POU",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39468",
+        "Nombre": "GASTON MAÑKA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42780",
+        "Nombre": "IGNACIO DARWIN GONZALEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39692",
+        "Nombre": "SEBASTIAN DAVID IBARRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "37182",
+        "Nombre": "SANTIAGO MALLO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40688",
+        "Nombre": "FEDERICO TRAPOTE",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34186",
+        "Jug_Sale": "FRANCO BRUNO MUSITELLI",
+        "CarneEntra": "44196",
+        "Jug_Entra": "CAIA RODOLFO MORALES",
+        "camiseta": "41",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39692",
+        "Jug_Sale": "SEBASTIAN DAVID IBARRA",
+        "CarneEntra": "34186",
+        "Jug_Entra": "FRANCO BRUNO MUSITELLI",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39475",
+        "Jug_Sale": "GONZALO POU",
+        "CarneEntra": "39692",
+        "Jug_Entra": "SEBASTIAN DAVID IBARRA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

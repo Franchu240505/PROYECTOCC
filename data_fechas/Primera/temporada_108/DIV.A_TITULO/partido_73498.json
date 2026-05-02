@@ -1,0 +1,318 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "73498",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2021-10-24 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "3",
+    "ID": "73498"
+  },
+  "detalles": {
+    "nro_partido": "942",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-10-24 13:10:00",
+    "Fecha_fin": "2021-10-24 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulsado el preparador físico de Old Christians."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "92",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "minutos": "42",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "26",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "52",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN MANUEL VIGORITO"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO MARAFFI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30832",
+        "Nombre": "IGNACIO ODRIOZOLA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "23904",
+        "Nombre": "GASTON ANDRES SUAREZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37957",
+        "Nombre": "ANDRES CURBELO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "47872",
+        "Nombre": "HERNAN LORENZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40110",
+        "Nombre": "FABIAN ANDRES MACHADO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "38349",
+        "Nombre": "JUAN PABLO ECHEVERRIARZA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34528",
+        "Nombre": "JOAQUIN ANDRES AMOEDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "34818",
+        "Nombre": "JUAN MANUEL FRANZOSI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23905",
+        "Nombre": "IGNACIO RAFAEL D AVILA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "25286",
+        "Nombre": "MATIAS SOSA",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25286",
+        "Jug_Sale": "MATIAS SOSA",
+        "CarneEntra": "30998",
+        "Jug_Entra": "NICOLAS OYENARD",
+        "camiseta": "22",
+        "minutos": "17"
+      },
+      {
+        "CarneSale": "47872",
+        "Jug_Sale": "HERNAN LORENZO",
+        "CarneEntra": "40761",
+        "Jug_Entra": "MAXIMILIANO SIENRA",
+        "camiseta": "16",
+        "minutos": "17"
+      },
+      {
+        "CarneSale": "23904",
+        "Jug_Sale": "GASTON ANDRES SUAREZ",
+        "CarneEntra": "35020",
+        "Jug_Entra": "FEDERICO YANNUZZI",
+        "camiseta": "13",
+        "minutos": "17"
+      },
+      {
+        "CarneSale": "34818",
+        "Jug_Sale": "JUAN MANUEL FRANZOSI",
+        "CarneEntra": "39703",
+        "Jug_Entra": "GUILLERMO DANIEL TENCA",
+        "camiseta": "24",
+        "minutos": "28"
+      },
+      {
+        "CarneSale": "34528",
+        "Jug_Sale": "JOAQUIN ANDRES AMOEDO",
+        "CarneEntra": "45225",
+        "Jug_Entra": "LAUTARO PEREZ",
+        "camiseta": "20",
+        "minutos": "28"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "89",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37957",
+        "Nombre": "ANDRES CURBELO",
+        "minutos": "64",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "minutos": "83",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN MARTIN OYENARD"
+      }
+    ],
+    "expulsados": []
+  }
+}

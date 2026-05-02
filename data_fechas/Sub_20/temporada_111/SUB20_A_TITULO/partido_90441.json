@@ -1,0 +1,274 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"A\" TITULO",
+  "fecha": "2",
+  "partido_id": "90441",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2024-10-12 13:30:00",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "90441"
+  },
+  "detalles": {
+    "nro_partido": "381",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"A\" TITULO",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Fecha_Inicio": "2024-10-12 15:30:00",
+    "Fecha_fin": "2024-10-12 15:30:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "53382",
+        "Nombre": "RODRIGO XAVIER BAVA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "50886",
+        "Nombre": "PEDRO SANTIAGO TOVAGLIARE",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53624",
+        "Nombre": "MATEO OURTHE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "54739",
+        "Nombre": "IÑAKI LOPEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52811",
+        "Nombre": "FELIPE PERLA",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "52679",
+        "Nombre": "JUAN FRANCISCO GALLINAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "54738",
+        "Nombre": "THIAGO MORLAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53612",
+        "Nombre": "TOMAS BRANDO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "53372",
+        "Nombre": "JUAN MANUEL FERNANDEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "54737",
+        "Nombre": "LUCAS ALVAREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "54727",
+        "Nombre": "NICOLAS LUCA CALABOZO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53612",
+        "Jug_Sale": "TOMAS BRANDO",
+        "CarneEntra": "53375",
+        "Jug_Entra": "JUAN NICOLAS MARTINEZ",
+        "camiseta": "10",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "54738",
+        "Jug_Sale": "THIAGO MORLAN",
+        "CarneEntra": "56180",
+        "Jug_Entra": "SANTIAGO DE OLEA",
+        "camiseta": "13",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "56180",
+        "Jug_Sale": "SANTIAGO DE OLEA",
+        "CarneEntra": "54738",
+        "Jug_Entra": "THIAGO MORLAN",
+        "camiseta": "5",
+        "minutos": "90"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52608",
+        "Jug_Sale": "SANTIAGO MARCELO MACHADO",
+        "CarneEntra": "52606",
+        "Jug_Entra": "JUAN DIEGO CALABUIG",
+        "camiseta": "5",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "54053",
+        "Jug_Sale": "FRANCO BUYSAN",
+        "CarneEntra": "52623",
+        "Jug_Entra": "ALEJO PARODI",
+        "camiseta": "2",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "55609",
+        "Jug_Entra": "THEO CORTABARRIA",
+        "camiseta": "20",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "52966",
+        "Jug_Entra": "LUCAS FRANCISCO PRESSO",
+        "camiseta": "11",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "52331",
+        "Jug_Sale": "JOSE PEDRO PARODI",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "19",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "51134",
+        "Jug_Entra": "TOMAS LAFFITTE",
+        "camiseta": "17",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "minutos": "22",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "31",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

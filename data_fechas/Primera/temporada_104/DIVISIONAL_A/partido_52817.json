@@ -1,0 +1,296 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "3",
+  "partido_id": "52817",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2017-05-07 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "3",
+    "ID": "52817"
+  },
+  "detalles": {
+    "nro_partido": "143",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-05-07 00:00:00",
+    "Fecha_fin": "2017-05-07 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "66",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "15398",
+        "Jug_Sale": "PABLO CRISTOBO",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "18",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "14",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "0",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "89",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "minutos": "41",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN IGNACIO GORBARAN"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "MATEO LONG",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28362",
+        "Nombre": "JUAN PABLO MARSICANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29732",
+        "Nombre": "FERNANDO ARTOLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "25230",
+        "Nombre": "MATIAS FINOCCHIETTI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "22253",
+        "Nombre": "LUCAS MORISIO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "29072",
+        "Nombre": "BRUNO RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "28144",
+        "Nombre": "ANDRES ANTONIO BESIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20675",
+        "Nombre": "RODRIGO RAUL TURNES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28371",
+        "Nombre": "MAXIMILIANO JAVIER CRISTIANI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29653",
+        "Nombre": "MARTIN MUSETTI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28371",
+        "Jug_Sale": "MAXIMILIANO JAVIER CRISTIANI",
+        "CarneEntra": "30797",
+        "Jug_Entra": "SANTIAGO ROSENDE",
+        "camiseta": "25",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "30797",
+        "Jug_Sale": "SANTIAGO ROSENDE",
+        "CarneEntra": "35975",
+        "Jug_Entra": "RODRIGO SCHRAMM",
+        "camiseta": "57",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "20675",
+        "Jug_Sale": "RODRIGO RAUL TURNES",
+        "CarneEntra": "31878",
+        "Jug_Entra": "MAXIMILIANO SALA",
+        "camiseta": "41",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "28144",
+        "Jug_Sale": "ANDRES ANTONIO BESIO",
+        "CarneEntra": "31810",
+        "Jug_Entra": "JOSE TOMAS BENAS",
+        "camiseta": "15",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "minutos": "23",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "minutos": "65",
+        "EnContra": "1"
+      },
+      {
+        "carne": "29653",
+        "Nombre": "MARTIN MUSETTI",
+        "minutos": "89",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

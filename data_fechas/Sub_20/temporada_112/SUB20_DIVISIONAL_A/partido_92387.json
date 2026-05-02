@@ -1,0 +1,282 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "3",
+  "partido_id": "92387",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2025-04-26 15:30:00",
+    "Cancha": "COMPLEJO LAS CASUARINAS",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "GV": "0",
+    "ID": "92387"
+  },
+  "detalles": {
+    "nro_partido": "20",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO LAS CASUARINAS",
+    "Fecha_Inicio": "2025-04-26 17:30:00",
+    "Fecha_fin": "2025-04-26 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "56863",
+        "Nombre": "JUAN PEDRO TORRES",
+        "camiseta": "54",
+        "Capitan": ""
+      },
+      {
+        "carne": "56856",
+        "Nombre": "JOAQUIN FLEURQUIN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "55250",
+        "Nombre": "TOMAS PEREYRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56317",
+        "Nombre": "PABLO EZEQUIEL BARRETO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "55216",
+        "Nombre": "GASPAR HUGHES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "52688",
+        "Nombre": "FRANCO RAUL CORREA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "55609",
+        "Nombre": "THEO CORTABARRIA",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55216",
+        "Jug_Sale": "GASPAR HUGHES",
+        "CarneEntra": "64835",
+        "Jug_Entra": "FACUNDO MARQUEZ",
+        "camiseta": "23",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "56317",
+        "Jug_Sale": "PABLO EZEQUIEL BARRETO",
+        "CarneEntra": "55214",
+        "Jug_Entra": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "56856",
+        "Jug_Sale": "JOAQUIN FLEURQUIN",
+        "CarneEntra": "52697",
+        "Jug_Entra": "JOAQUIN DAVID LEAO",
+        "camiseta": "14",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "52688",
+        "Jug_Sale": "FRANCO RAUL CORREA",
+        "CarneEntra": "55219",
+        "Jug_Entra": "AGUSTIN REBAGLIATTI",
+        "camiseta": "11",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52688",
+        "Nombre": "FRANCO RAUL CORREA",
+        "minutos": "68",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55609",
+        "Nombre": "THEO CORTABARRIA",
+        "minutos": "94",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "56381",
+        "Nombre": "THIAGO NICOLAS ROMANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "60140",
+        "Nombre": "JOAN CLAVIJO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "64836",
+        "Nombre": "MARCOS FABIAN VIGNOLO",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "56412",
+        "Nombre": "SANTIAGO SEMPOLIS",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "59646",
+        "Nombre": "FABRICIO NICOLAS RAMOS",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "54698",
+        "Nombre": "SEBASTIAN MARCOS GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "64716",
+        "Nombre": "LAUTARO MORIN",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "56113",
+        "Nombre": "JUAN FRANCISCO VOMERO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "53888",
+        "Nombre": "JOAQUIN SOROKINS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "63734",
+        "Nombre": "BENJAMIN LABORDE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "64719",
+        "Nombre": "FELIPE CHECHILE",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56412",
+        "Jug_Sale": "SANTIAGO SEMPOLIS",
+        "CarneEntra": "58170",
+        "Jug_Entra": "EMILIANO NAHUEL PEREZ",
+        "camiseta": "26",
+        "minutos": "25"
+      },
+      {
+        "CarneSale": "56113",
+        "Jug_Sale": "JUAN FRANCISCO VOMERO",
+        "CarneEntra": "65694",
+        "Jug_Entra": "ALEJANDRO CAFFARO",
+        "camiseta": "19",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "53888",
+        "Jug_Sale": "JOAQUIN SOROKINS",
+        "CarneEntra": "56104",
+        "Jug_Entra": "TOMAS FERIA",
+        "camiseta": "77",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "60140",
+        "Jug_Sale": "JOAN CLAVIJO",
+        "CarneEntra": "56733",
+        "Jug_Entra": "MATEO SILVIO RODRIGUEZ",
+        "camiseta": "8",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "63734",
+        "Jug_Sale": "BENJAMIN LABORDE",
+        "CarneEntra": "56033",
+        "Jug_Entra": "ALEXIS DAVID FLORES",
+        "camiseta": "22",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "64719",
+        "Jug_Sale": "FELIPE CHECHILE",
+        "CarneEntra": "54696",
+        "Jug_Entra": "STEFANO MEIRELLES",
+        "camiseta": "21",
+        "minutos": "84"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

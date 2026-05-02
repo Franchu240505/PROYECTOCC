@@ -1,0 +1,278 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "6",
+  "partido_id": "27047",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2011-06-12 10:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "27047"
+  },
+  "detalles": {
+    "nro_partido": "392",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2011-06-12 11:48:00",
+    "Fecha_fin": "2011-06-12 11:48:00",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29730",
+        "Nombre": "FABIAN LEANDRO MAKOWSKI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "9604",
+        "Nombre": "ALBERTO LARROSA",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15321",
+        "Nombre": "SANTIAGO JOSE CABALLERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17505",
+        "Nombre": "JUAN PABLO PIGNATARO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28031",
+        "Nombre": "FEDERICO MAKOWSKI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24315",
+        "Nombre": "GABRIEL REBELLATO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33805",
+        "Nombre": "GUSTAVO REBELLATO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "27702",
+        "Nombre": "ESTEBAN MARCEL LEVRATTO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27656",
+        "Nombre": "NICOLAS ALEJANDRO MEYER",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "31235",
+        "Nombre": "LEONARDO OYHARZABAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "29772",
+        "Nombre": "ESTEBAN EDUARDO GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17505",
+        "Jug_Sale": "JUAN PABLO PIGNATARO",
+        "CarneEntra": "36107",
+        "Jug_Entra": "RODOLFO NICOLAS AVALOS",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27702",
+        "Jug_Sale": "ESTEBAN MARCEL LEVRATTO",
+        "CarneEntra": "28050",
+        "Jug_Entra": "GONZALO SEBASTIAN MACIAS",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27656",
+        "Jug_Sale": "NICOLAS ALEJANDRO MEYER",
+        "CarneEntra": "24504",
+        "Jug_Entra": "RUBEN DARIO CARLOS",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29772",
+        "Jug_Sale": "ESTEBAN EDUARDO GARCIA",
+        "CarneEntra": "29942",
+        "Jug_Entra": "FEDERICO ADRIAN RODRIGUEZ",
+        "camiseta": "29",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9604",
+        "Nombre": "ALBERTO LARROSA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "25062",
+        "Jug_Entra": "RODRIGO FERNANDO ARRIETA",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "23399",
+        "Jug_Entra": "FRANCISCO MARIA RUBIO",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS CROSTA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

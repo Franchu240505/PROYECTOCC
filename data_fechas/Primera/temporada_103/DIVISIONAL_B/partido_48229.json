@@ -1,0 +1,297 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "3",
+  "partido_id": "48229",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2016-05-22 11:15:00",
+    "Cancha": "RACING PARQUE UNIVERSITARIO",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "48229"
+  },
+  "detalles": {
+    "nro_partido": "155",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "RACING PARQUE UNIVERSITARIO",
+    "Fecha_Inicio": "2016-05-22 13:05:00",
+    "Fecha_fin": "2016-05-22 13:05:00",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "28016",
+        "Nombre": "BRUNO GAETANO LONGOBARDO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26675",
+        "Nombre": "MATIAS ALONSO",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "34883",
+        "Nombre": "SANTIAGO ANDRES GARELLI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40218",
+        "Nombre": "JOSE IGNACIO SAEZ",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "28020",
+        "Nombre": "JOAQUIN JOSE CURA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37377",
+        "Nombre": "JOAQUIN GRASSO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "40039",
+        "Nombre": "ANDRES FORTE",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "26521",
+        "Nombre": "SEBASTIAN DE AZPITARTE",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38064",
+        "Nombre": "TEOFILO SCHAICH",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "32273",
+        "Nombre": "NICOLAS SCHAICH",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38064",
+        "Jug_Sale": "TEOFILO SCHAICH",
+        "CarneEntra": "27930",
+        "Jug_Entra": "SANTIAGO DE AZPITARTE",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28020",
+        "Jug_Sale": "JOAQUIN JOSE CURA",
+        "CarneEntra": "23941",
+        "Jug_Entra": "JUAN MARTIN SISTO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26521",
+        "Jug_Sale": "SEBASTIAN DE AZPITARTE",
+        "CarneEntra": "27138",
+        "Jug_Entra": "MARTIN NICOLAS MAGGIOLO",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32273",
+        "Jug_Sale": "NICOLAS SCHAICH",
+        "CarneEntra": "27147",
+        "Jug_Entra": "JUAN IGNACIO LEONE",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS ALONSO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "14693",
+        "Nombre": "DIEGO JALMA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "76",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "67",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "63",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "22099",
+        "Jug_Entra": "IGNACIO MARIA PEREZ",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO LOPEZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "76139",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2022-05-21 15:30:00",
+    "Cancha": "COMPLEJO DUARTE",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "76139"
+  },
+  "detalles": {
+    "nro_partido": "45",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO DUARTE",
+    "Fecha_Inicio": "2022-05-21 17:30:00",
+    "Fecha_fin": "2022-05-21 17:30:00",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "50455",
+        "Nombre": "FRANCO GABRIEL VANELLI",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54888",
+        "Nombre": "ALAN TADEO RODRIGUEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "54868",
+        "Nombre": "MAXIMILIANO ROMAY",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "47675",
+        "Nombre": "MAURICIO DIEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "56383",
+        "Nombre": "FELIPE MIÑO",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "51163",
+        "Nombre": "MATIAS IVANCICH",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55299",
+        "Nombre": "AGUSTIN FERRARO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56391",
+        "Nombre": "FRANCO EZEQUIEL VIGNOLO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "56470",
+        "Nombre": "BRUNO AGUSTIN FANTONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "57123",
+        "Nombre": "PABLO FERREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "53475",
+        "Nombre": "IANN BRUCE COLET",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "54868",
+        "Nombre": "MAXIMILIANO ROMAY",
+        "minutos": "9",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56470",
+        "Nombre": "BRUNO AGUSTIN FANTONI",
+        "minutos": "28",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ALAN TADEO RODRIGUEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50877",
+        "Nombre": "LAUTARO NEMIÑA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "50848",
+        "Nombre": "PEDRO FEDERICO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "minutos": "65",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "minutos": "51",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

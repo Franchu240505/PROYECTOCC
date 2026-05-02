@@ -1,0 +1,322 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 4\"",
+  "fecha": "8",
+  "partido_id": "67943",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2020-09-12 11:30:00",
+    "Cancha": "LA MENNAIS",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "LA BLANQUEADA",
+    "GV": "0",
+    "ID": "67943"
+  },
+  "detalles": {
+    "nro_partido": "149",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 4\"",
+    "Cancha": "LA MENNAIS",
+    "Fecha_Inicio": "2020-09-12 13:20:00",
+    "Fecha_fin": "2020-09-12 13:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "LA BLANQUEADA",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulado DT Martin Batista por insultar.  "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "17323",
+        "Jug_Entra": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "minutos": "69",
+        "EnContra": "0"
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "minutos": "75",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "9",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN PEDRO BELO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50137",
+        "Nombre": "IGNACIO DAUFIN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45331",
+        "Nombre": "MICHELL ISMAEL CABEZAS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "51381",
+        "Nombre": "DIEGO MARTIN SUAREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "46423",
+        "Nombre": "GUILLERMO ANDRES ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "45050",
+        "Nombre": "NICOLAS HERNANDEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "51477",
+        "Nombre": "VICTOR VIERA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "49915",
+        "Nombre": "GASTON GUTIERREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "35220",
+        "Nombre": "LUCIANO LOPEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39880",
+        "Nombre": "JUAN MANUEL ARANDA",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42614",
+        "Nombre": "AGUSTIN THOMAS OCAMPO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "51525",
+        "Nombre": "FACUNDO MARTIN CASAVIEJA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35220",
+        "Jug_Sale": "LUCIANO LOPEZ",
+        "CarneEntra": "53153",
+        "Jug_Entra": "JIMY ALEXIS MACHADO",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39880",
+        "Jug_Sale": "JUAN MANUEL ARANDA",
+        "CarneEntra": "35213",
+        "Jug_Entra": "JAVIER GONZALO MORILLO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45331",
+        "Jug_Sale": "MICHELL ISMAEL CABEZAS",
+        "CarneEntra": "45940",
+        "Jug_Entra": "OMAR IGNACIO OSORIO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51477",
+        "Jug_Sale": "VICTOR VIERA",
+        "CarneEntra": "25112",
+        "Jug_Entra": "GUILHERME MIGUEL ABIB",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42614",
+        "Jug_Sale": "AGUSTIN THOMAS OCAMPO",
+        "CarneEntra": "53393",
+        "Jug_Entra": "FRANCO PEREIRA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51381",
+        "Jug_Sale": "DIEGO MARTIN SUAREZ",
+        "CarneEntra": "37987",
+        "Jug_Entra": "MAXIMILIANO LARRIONDA",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51525",
+        "Jug_Sale": "FACUNDO MARTIN CASAVIEJA",
+        "CarneEntra": "49357",
+        "Jug_Entra": "ANTONIO DANIEL MURES",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

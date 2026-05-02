@@ -1,0 +1,241 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "2",
+  "partido_id": "3747",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2004-05-09 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "LA PALOMA",
+    "GV": "0",
+    "ID": "3747"
+  },
+  "detalles": {
+    "nro_partido": "78",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2004-05-09 11:49:00",
+    "Fecha_fin": "2004-05-09 11:49:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "LA PALOMA",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "13582",
+        "Nombre": "LUIS ANDRES CHAHNAZAROFF",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22201",
+        "Nombre": "ALEJANDRO CASABO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "11433",
+        "Nombre": "GUILLERMO MARIA PONS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "11025",
+        "Nombre": "RODRIGO MUZIO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "11540",
+        "Nombre": "ANDRES GREGORIO PANTAZOGLU",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "14608",
+        "Nombre": "EDUARDO CASABO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "12950",
+        "Nombre": "SEBASTIAN SHAW",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "14185",
+        "Nombre": "NICOLAS ANDRES LOPEZ",
+        "camiseta": "85",
+        "Capitan": ""
+      },
+      {
+        "carne": "11819",
+        "Nombre": "FEDERICO REDIN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23890",
+        "Nombre": "NICOLAS ALBERTO OTEGUI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11180",
+        "Nombre": "JUAN MIGUEL OTEGUI",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23890",
+        "Jug_Sale": "NICOLAS ALBERTO OTEGUI",
+        "CarneEntra": "20973",
+        "Jug_Entra": "GONZALO MORALES",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11180",
+        "Jug_Sale": "JUAN MIGUEL OTEGUI",
+        "CarneEntra": "15128",
+        "Jug_Entra": "FERNANDO RICARDO BARRANDEGUY",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11819",
+        "Jug_Sale": "FEDERICO REDIN",
+        "CarneEntra": "19751",
+        "Jug_Entra": "JOSE IGNACIO OTEGUI",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "RODRIGO MUZIO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

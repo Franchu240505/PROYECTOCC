@@ -1,0 +1,291 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "15",
+  "partido_id": "65075",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2019-09-08 11:15:00",
+    "Cancha": "CLUB ALEMAN",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "65075"
+  },
+  "detalles": {
+    "nro_partido": "119",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "CLUB ALEMAN",
+    "Fecha_Inicio": "2019-09-08 13:10:00",
+    "Fecha_fin": "2019-09-08 13:10:00",
+    "Locatario": "ALEMAN UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "40708",
+        "Nombre": "MARTIN GABRIEL COURTOISIE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38064",
+        "Nombre": "TEOFILO SCHAICH",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "40629",
+        "Nombre": "GASTON WEIGEL",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23941",
+        "Nombre": "JUAN MARTIN SISTO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39853",
+        "Nombre": "MATEO MICHELIN SALOMON",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26675",
+        "Nombre": "MATIAS ALONSO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "40218",
+        "Nombre": "JOSE IGNACIO SAEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "40900",
+        "Nombre": "NICOLAS SAGASTI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "39089",
+        "Nombre": "GONZALO PASQUET",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39836",
+        "Nombre": "NICOLAS ALEJANDRO BORDAGORRI",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29507",
+        "Jug_Sale": "ANTONIO SOTO",
+        "CarneEntra": "39863",
+        "Jug_Entra": "DIEGO SIMONET",
+        "camiseta": "17",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "23941",
+        "Jug_Sale": "JUAN MARTIN SISTO",
+        "CarneEntra": "40714",
+        "Jug_Entra": "PIERRE WYAUX",
+        "camiseta": "39",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "38064",
+        "Jug_Sale": "TEOFILO SCHAICH",
+        "CarneEntra": "27961",
+        "Jug_Entra": "JUAN MANUEL SCHAICH",
+        "camiseta": "4",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "40218",
+        "Jug_Sale": "JOSE IGNACIO SAEZ",
+        "CarneEntra": "26521",
+        "Jug_Entra": "SEBASTIAN DE AZPITARTE",
+        "camiseta": "10",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "40900",
+        "Jug_Sale": "NICOLAS SAGASTI",
+        "CarneEntra": "27399",
+        "Jug_Entra": "JOAQUIN PASQUET",
+        "camiseta": "77",
+        "minutos": "69"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26521",
+        "Nombre": "SEBASTIAN DE AZPITARTE",
+        "minutos": "72",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29507",
+        "Nombre": "ANTONIO SOTO",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43345",
+        "Jug_Sale": "SANTIAGO PALLARES",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "14",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "26",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "20",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "44",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

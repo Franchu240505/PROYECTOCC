@@ -1,0 +1,310 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "9",
+  "partido_id": "68191",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2020-09-19 15:50:00",
+    "Cancha": "COMPLEJO DUARTE",
+    "Locatario": "SAN PABLO UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "68191"
+  },
+  "detalles": {
+    "nro_partido": "68",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMPLEJO DUARTE",
+    "Fecha_Inicio": "2020-09-19 17:30:00",
+    "Fecha_fin": "2020-09-19 17:30:00",
+    "Locatario": "SAN PABLO UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51330",
+        "Nombre": "BRUNO NAHUEL GONZALEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "48971",
+        "Nombre": "AGUSTIN SILVA",
+        "camiseta": "72",
+        "Capitan": ""
+      },
+      {
+        "carne": "51857",
+        "Nombre": "FACUNDO MEDINA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "50478",
+        "Nombre": "IGNACIO PARODI",
+        "camiseta": "45",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51332",
+        "Nombre": "RENZO ROVEGNO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46239",
+        "Nombre": "AGUSTIN MARTINEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "49707",
+        "Nombre": "FACUNDO DIAZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51329",
+        "Nombre": "MARTIN CHAVES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51861",
+        "Nombre": "FRANCO CHIAZZARO",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "49881",
+        "Nombre": "GONZALO SEBASTIAN FERNANDEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51326",
+        "Nombre": "IGNACIO ROSSI",
+        "camiseta": "31",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51861",
+        "Jug_Sale": "FRANCO CHIAZZARO",
+        "CarneEntra": "54060",
+        "Jug_Entra": "DIEGO NAHUEL SORIA",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49881",
+        "Jug_Sale": "GONZALO SEBASTIAN FERNANDEZ",
+        "CarneEntra": "51069",
+        "Jug_Entra": "MATEO SARAVIA",
+        "camiseta": "6",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "51326",
+        "Jug_Sale": "IGNACIO ROSSI",
+        "CarneEntra": "51080",
+        "Jug_Entra": "AUGUSTO SECCO",
+        "camiseta": "24",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "51329",
+        "Jug_Sale": "MARTIN CHAVES",
+        "CarneEntra": "51334",
+        "Jug_Entra": "FRANCISCO ENRIQUE TRIAY",
+        "camiseta": "27",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49707",
+        "Nombre": "FACUNDO DIAZ",
+        "minutos": "7",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51330",
+        "Nombre": "BRUNO NAHUEL GONZALEZ",
+        "minutos": "83",
+        "EnContra": "0"
+      },
+      {
+        "carne": "54060",
+        "Nombre": "DIEGO NAHUEL SORIA",
+        "minutos": "65",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "AGUSTIN SILVA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47790",
+        "Nombre": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "50852",
+        "Nombre": "MATEO SCIARRA",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47289",
+        "Nombre": "LUIS PEDRO PONCE DE LEON",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50852",
+        "Jug_Sale": "MATEO SCIARRA",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "minutos": "31"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "51222",
+        "Jug_Entra": "FRANCISCO JAVIER ARMAS",
+        "camiseta": "19",
+        "minutos": "8"
+      },
+      {
+        "CarneSale": "47289",
+        "Jug_Sale": "LUIS PEDRO PONCE DE LEON",
+        "CarneEntra": "50316",
+        "Jug_Entra": "MANUEL IRULEGUY",
+        "camiseta": "11",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "47790",
+        "Jug_Sale": "JUAN FRANCISCO PEREYRA",
+        "CarneEntra": "53976",
+        "Jug_Entra": "MATEO STORACE",
+        "camiseta": "14",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "51223",
+        "Jug_Entra": "ALFONSO CALANDRA",
+        "camiseta": "20",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "42911",
+        "Jug_Sale": "SANTIAGO BELDERRAIN",
+        "CarneEntra": "47792",
+        "Jug_Entra": "FRANCISCO JOSE LAPIDO",
+        "camiseta": "21",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "25",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "56",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LUIS PEDRO PONCE DE LEON"
+      }
+    ],
+    "expulsados": []
+  }
+}

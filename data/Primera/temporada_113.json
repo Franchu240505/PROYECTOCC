@@ -1,0 +1,168 @@
+{
+  "temporada": "113",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "2",
+      "PG": "2",
+      "PE": "0",
+      "PP": "0",
+      "GF": "4",
+      "GC": "0",
+      "Puntos": "6"
+    },
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "2",
+      "PG": "2",
+      "PE": "0",
+      "PP": "0",
+      "GF": "4",
+      "GC": "0",
+      "Puntos": "6"
+    },
+    {
+      "Institucion": "URUNDAY UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "4",
+      "GC": "3",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "4",
+      "GC": "1",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "SANTA ELENA LAGOMAR",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "4",
+      "GC": "2",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "2",
+      "GC": "3",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "TAPE",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "2",
+      "GC": "4",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "3",
+      "GC": "3",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "2",
+      "GC": "4",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "JUAN XXIII",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "2",
+      "PP": "0",
+      "GF": "2",
+      "GC": "2",
+      "Puntos": "2"
+    },
+    {
+      "Institucion": "OLD IVY",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "2",
+      "PP": "0",
+      "GF": "1",
+      "GC": "1",
+      "Puntos": "2"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "0",
+      "GC": "2",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "CARRASCO POLO CLUB",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "1",
+      "GC": "0",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "HEBRAICA UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "2",
+      "GC": "3",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "PLAYA HONDA UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "0",
+      "PP": "2",
+      "GF": "0",
+      "GC": "4",
+      "Puntos": "0"
+    },
+    {
+      "Institucion": "E.L.F.",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "0",
+      "PP": "2",
+      "GF": "3",
+      "GC": "6",
+      "Puntos": "0"
+    }
+  ]
+}

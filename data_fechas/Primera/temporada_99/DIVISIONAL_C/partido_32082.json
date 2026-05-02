@@ -1,0 +1,270 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "10",
+  "partido_id": "32082",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2012-09-02 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CARRASCO POLO CLUB",
+    "GV": "2",
+    "ID": "32082"
+  },
+  "detalles": {
+    "nro_partido": "703",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-09-02 11:50:00",
+    "Fecha_fin": "2012-09-02 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "CARRASCO POLO CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28017",
+        "Nombre": "MATIAS ULISES PUIG",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "38015",
+        "Nombre": "ALFONSO BARRAGAN",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "26433",
+        "Jug_Entra": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38015",
+        "Jug_Sale": "ALFONSO BARRAGAN",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29796",
+        "Jug_Sale": "JUAN IGNACIO PUPPO",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28017",
+        "Jug_Sale": "MATIAS ULISES PUIG",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "35280",
+        "Jug_Entra": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "RAFAEL MARASCIO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "31372",
+        "Nombre": "JUAN NICOLAS MOSCOSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29697",
+        "Nombre": "DIEGO LACURCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20707",
+        "Nombre": "FERNANDO SILVEIRA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19887",
+        "Nombre": "ANDRES DANIEL MENDIZABAL",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "25200",
+        "Nombre": "SANTIAGO TORRES",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24978",
+        "Nombre": "ALEJANDRO BRUSONI",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23526",
+        "Nombre": "WALTER ANDRES JISDONIAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "14905",
+        "Nombre": "CLAUDIO JOSE GONZALEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "23004",
+        "Nombre": "ANGEL URRABURU",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26392",
+        "Nombre": "BRUNO PABLO BRIOZZO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "14973",
+        "Nombre": "MARTIN LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23004",
+        "Jug_Sale": "ANGEL URRABURU",
+        "CarneEntra": "18578",
+        "Jug_Entra": "MARTIN SEBASTIAN VIDAL",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19887",
+        "Jug_Sale": "ANDRES DANIEL MENDIZABAL",
+        "CarneEntra": "31020",
+        "Jug_Entra": "MARTIN CONTRERAS",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24978",
+        "Nombre": "ALEJANDRO BRUSONI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24978",
+        "Nombre": "ALEJANDRO BRUSONI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "6",
+  "partido_id": "7101",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2005-07-31 10:30:00",
+    "Cancha": "MVCC",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "7101"
+  },
+  "detalles": {
+    "nro_partido": "334",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2005-07-31 12:35:00",
+    "Fecha_fin": "2005-07-31 12:35:00",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "13560",
+        "Nombre": "MIGUEL ANGEL SUAREZ",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11121",
+        "Nombre": "PAUL ALFRED MARTIN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19910",
+        "Nombre": "SEBASTIAN OSCAR ESTEVEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16308",
+        "Nombre": "JAVIER JORGE FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "16441",
+        "Nombre": "ERNESTO VALENTIN CAMEJO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18911",
+        "Nombre": "MARCELO ANDRES DREWS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "14737",
+        "Nombre": "JOSE MARIA GALLINAL",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16427",
+        "Nombre": "FEDERICO MARCOS DEAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "11553",
+        "Nombre": "NICOLAS CARLOS RESTUCCIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "11303",
+        "Nombre": "MARCO RAFAEL BADANO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "25387",
+        "Nombre": "MARTIN DANIEL DREWS",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "11303",
+        "Jug_Sale": "MARCO RAFAEL BADANO",
+        "CarneEntra": "12790",
+        "Jug_Entra": "DIEGO BENSION",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25387",
+        "Jug_Sale": "MARTIN DANIEL DREWS",
+        "CarneEntra": "16359",
+        "Jug_Entra": "RODOLFO MEZZERA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11553",
+        "Jug_Sale": "NICOLAS CARLOS RESTUCCIA",
+        "CarneEntra": "18057",
+        "Jug_Entra": "GUSTAVO CHIARINO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18911",
+        "Jug_Sale": "MARCELO ANDRES DREWS",
+        "CarneEntra": "11553",
+        "Jug_Entra": "NICOLAS CARLOS RESTUCCIA",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16427",
+        "Nombre": "FEDERICO MARCOS DEAL",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

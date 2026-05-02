@@ -1,0 +1,299 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIV.\"A\" PERMANENCIA",
+  "fecha": "6",
+  "partido_id": "74707",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2021-11-27 14:00:00",
+    "Cancha": "ELBIO FERNANDEZ",
+    "Locatario": "ELBIO FERNANDEZ",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "74707"
+  },
+  "detalles": {
+    "nro_partido": "409",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 DIV.\"A\" PERMANENCIA",
+    "Cancha": "ELBIO FERNANDEZ",
+    "Fecha_Inicio": "2021-11-27 15:50:00",
+    "Fecha_fin": "2021-11-27 15:50:00",
+    "Locatario": "ELBIO FERNANDEZ",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55768",
+        "Nombre": "MAURICIO SOSA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "55769",
+        "Nombre": "GIULIANO CATALANO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55607",
+        "Nombre": "MARCOS VARTAN GABADIAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47453",
+        "Nombre": "FEDERICO IZA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49785",
+        "Nombre": "ENZO JOSE DE LEON",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "55606",
+        "Nombre": "GONZALO CHIESA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "55766",
+        "Nombre": "JOEL MATHIAS DE RUGERIS",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "46891",
+        "Nombre": "SANTIAGO ALVAREZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55962",
+        "Nombre": "FACUNDO NAHUEL LAVIANO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "48942",
+        "Nombre": "NAHUEL ALEXANDER MODERNELL",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "53458",
+        "Nombre": "SANTIAGO SPARKOV",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55766",
+        "Jug_Sale": "JOEL MATHIAS DE RUGERIS",
+        "CarneEntra": "40793",
+        "Jug_Entra": "FERNANDO ABDO",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47453",
+        "Jug_Sale": "FEDERICO IZA",
+        "CarneEntra": "51785",
+        "Jug_Entra": "SEBASTIAN VIGIL",
+        "camiseta": "25",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "46891",
+        "Jug_Sale": "SANTIAGO ALVAREZ",
+        "CarneEntra": "55766",
+        "Jug_Entra": "JOEL MATHIAS DE RUGERIS",
+        "camiseta": "31",
+        "minutos": "66"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46891",
+        "Nombre": "SANTIAGO ALVAREZ",
+        "minutos": "61",
+        "EnContra": "0"
+      },
+      {
+        "carne": "48942",
+        "Nombre": "NAHUEL ALEXANDER MODERNELL",
+        "minutos": "17",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55606",
+        "Nombre": "GONZALO CHIESA",
+        "minutos": "11",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51223",
+        "Nombre": "ALFONSO CALANDRA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "48918",
+        "Nombre": "JUAN IGNACIO ROSPIDE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "54879",
+        "Nombre": "MARCOS VALDES",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "46845",
+        "Nombre": "BAUTISTA VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51736",
+        "Nombre": "PEDRO HINSCH",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "49018",
+        "Nombre": "IGNACIO GARCIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "55507",
+        "Nombre": "IGNACIO FERRES",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "54058",
+        "Nombre": "JOAQUIN TUPAC ALGORTA",
+        "camiseta": "69",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55507",
+        "Jug_Sale": "IGNACIO FERRES",
+        "CarneEntra": "54878",
+        "Jug_Entra": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "54058",
+        "Jug_Sale": "JOAQUIN TUPAC ALGORTA",
+        "CarneEntra": "51219",
+        "Jug_Entra": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49018",
+        "Jug_Sale": "IGNACIO GARCIA",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "55392",
+        "Jug_Sale": "SANTIAGO COSTA",
+        "CarneEntra": "46366",
+        "Jug_Entra": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46845",
+        "Jug_Sale": "BAUTISTA VINCENT",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "51223",
+        "Jug_Sale": "ALFONSO CALANDRA",
+        "CarneEntra": "52248",
+        "Jug_Entra": "SANTIAGO GUARCH",
+        "camiseta": "23",
+        "minutos": "55"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "minutos": "47",
+        "EnContra": "1"
+      },
+      {
+        "carne": "54879",
+        "Nombre": "MARCOS VALDES",
+        "minutos": "75",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "minutos": "68",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

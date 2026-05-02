@@ -1,0 +1,285 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub-20 B Camp. y Ascen.",
+  "fecha": "6",
+  "partido_id": "11687",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2006-11-04 17:00:00",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "11687"
+  },
+  "detalles": {
+    "nro_partido": "450",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "Sub-20 B Camp. y Ascen.",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Fecha_Inicio": "2006-11-04 18:50:00",
+    "Fecha_fin": "2006-11-04 18:50:00",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21627",
+        "Nombre": "MARTIN CURZIO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22662",
+        "Nombre": "FABIAN OCCHIUZZI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21624",
+        "Nombre": "FABIAN MARCELO GUERRERO",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20297",
+        "Nombre": "BRUNO AICARDO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22535",
+        "Nombre": "MARTIN HORACIO BELTRAMELLI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22613",
+        "Nombre": "MARTIN EDUARDO OTERO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21504",
+        "Nombre": "FEDERICO LAMBACH",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22605",
+        "Nombre": "ALEJANDRO NUÑEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22602",
+        "Nombre": "MATIAS BARRIOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25825",
+        "Nombre": "RODRIGO MARTIN ALEJANDRO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "26615",
+        "Nombre": "GERMAN PEQUERA",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22535",
+        "Jug_Sale": "MARTIN HORACIO BELTRAMELLI",
+        "CarneEntra": "24121",
+        "Jug_Entra": "JAVIER CASTAGNINO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22613",
+        "Jug_Sale": "MARTIN EDUARDO OTERO",
+        "CarneEntra": "27071",
+        "Jug_Entra": "MAURICIO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25825",
+        "Jug_Sale": "RODRIGO MARTIN ALEJANDRO",
+        "CarneEntra": "27071",
+        "Jug_Entra": "MAURICIO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22602",
+        "Jug_Sale": "MATIAS BARRIOS",
+        "CarneEntra": "21851",
+        "Jug_Entra": "ALEJANDRO DANIEL HORNE",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21624",
+        "Nombre": "FABIAN MARCELO GUERRERO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22602",
+        "Nombre": "MATIAS BARRIOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22662",
+        "Nombre": "FABIAN OCCHIUZZI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26615",
+        "Nombre": "GERMAN PEQUERA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "23981",
+        "Jug_Entra": "NICOLAS NAYA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "26975",
+        "Jug_Entra": "ALEJO BORDABERRY",
+        "camiseta": "41",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

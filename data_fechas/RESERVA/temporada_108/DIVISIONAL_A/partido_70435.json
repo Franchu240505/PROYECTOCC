@@ -1,0 +1,283 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "15",
+  "partido_id": "70435",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2021-07-10 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "5",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "0",
+    "ID": "70435"
+  },
+  "detalles": {
+    "nro_partido": "115",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-07-10 13:00:00",
+    "Fecha_fin": "2021-07-10 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "52396",
+        "Nombre": "TOMAS DI LORENZO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "37322",
+        "Jug_Entra": "ANDRES ENRIQUE URIOSTE",
+        "camiseta": "7",
+        "minutos": "22"
+      },
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "12",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "17",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "37322",
+        "Jug_Sale": "ANDRES ENRIQUE URIOSTE",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "minutos": "73"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "12",
+        "EnContra": "0"
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "28",
+        "EnContra": "0"
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "48",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "60",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "68",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN IGNACIO GORBARAN"
+      },
+      {
+        "Nombre": "SANTIAGO NICOLAS NOGUERA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "49547",
+        "Nombre": "PAOLO DUCE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "31298",
+        "Nombre": "SANTIAGO OMAR TORIJA",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "33775",
+        "Nombre": "BRUNO FRANCO PASTORINO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "51371",
+        "Nombre": "JUAN LUCAS PIASTRI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "40720",
+        "Nombre": "RAMIRO JOSE MARTINEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "34504",
+        "Nombre": "JUAN SEBASTIAN DINI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "37578",
+        "Nombre": "GABRIEL TELIZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "44862",
+        "Nombre": "HERNAN ALEGRE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39776",
+        "Nombre": "HERNAN ZORRILLA DE SAN MART",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37926",
+        "Nombre": "FRANCO NICOLAS CORROCHANO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "42381",
+        "Nombre": "CRISTIAN JOEL VIERA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39776",
+        "Jug_Sale": "HERNAN ZORRILLA DE SAN MART",
+        "CarneEntra": "40693",
+        "Jug_Entra": "DIEGO ADRIAN ROMERO",
+        "camiseta": "11",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51371",
+        "Jug_Sale": "JUAN LUCAS PIASTRI",
+        "CarneEntra": "39099",
+        "Jug_Entra": "MATHIAS ENRIQUE BOZZOLASCO",
+        "camiseta": "23",
+        "minutos": "66"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

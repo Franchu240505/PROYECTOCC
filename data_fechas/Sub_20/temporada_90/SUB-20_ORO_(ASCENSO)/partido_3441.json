@@ -1,0 +1,218 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"ORO\" (ASCENSO)",
+  "fecha": "3",
+  "partido_id": "3441",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2003-11-20 20:05:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "ELBIO FERNANDEZ",
+    "GV": "1",
+    "ID": "3441"
+  },
+  "detalles": {
+    "nro_partido": "360",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "3",
+    "Divisional": "SUB-20 \"ORO\" (ASCENSO)",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2003-11-20 21:55:00",
+    "Fecha_fin": "2003-11-20 21:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "ELBIO FERNANDEZ",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22212",
+        "Nombre": "IGNACIO ALEJANDRO ALGORTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22124",
+        "Nombre": "DOMINGO ZAFFARONI",
+        "camiseta": "55",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "17771",
+        "Nombre": "AGUSTIN ARDOINO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22212",
+        "Jug_Sale": "IGNACIO ALEJANDRO ALGORTA",
+        "CarneEntra": "17772",
+        "Jug_Entra": "GONZALO MARTIN MENAFRA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "22652",
+        "Jug_Entra": "JUAN CARLOS PEREZ",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20427",
+        "Nombre": "MATIAS NICOLAS GONZALEZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21602",
+        "Nombre": "SEBASTIAN ARTIGAS",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22343",
+        "Nombre": "GONZALO AGUSTIN DUTOUR",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "20401",
+        "Nombre": "JUAN PEDRO QUAGLIATA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19615",
+        "Nombre": "FEDERICO ARTIGAS",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "19595",
+        "Nombre": "MATEO D ALFONSO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22193",
+        "Nombre": "DIEGO DOLCEY PEREZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "21005",
+        "Nombre": "LUIS IGNACIO GONZALEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "21589",
+        "Nombre": "FERNANDO LEANDRO CARRICART",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18624",
+        "Nombre": "JAVIER AGUSTIN ALAGIA",
+        "camiseta": "0",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "21005",
+        "Nombre": "LUIS IGNACIO GONZALEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

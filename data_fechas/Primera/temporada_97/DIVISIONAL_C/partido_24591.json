@@ -1,0 +1,284 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "15",
+  "partido_id": "24591",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2010-10-06 22:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "TACUAREMBO UNIVERSITARIO",
+    "GV": "3",
+    "ID": "24591"
+  },
+  "detalles": {
+    "nro_partido": "1045",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-10-06 23:50:00",
+    "Fecha_fin": "2010-10-06 23:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "TACUAREMBO UNIVERSITARIO",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "102",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "24993",
+        "Jug_Entra": "CARLOS MARIA ALGORTA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO NOGUEIRA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25753",
+        "Nombre": "JHON MICHAEL MANZZI",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22228",
+        "Nombre": "DIEGO EDGARDO SOSA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23225",
+        "Nombre": "GONZALO ALEXIS RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "33656",
+        "Nombre": "CESAR SEBASTIAN PEREIRA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20705",
+        "Nombre": "FERNANDO ARIEL FALCON",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "29709",
+        "Nombre": "MILTON DANIEL MALDEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "27790",
+        "Nombre": "DIEGO ERNESTO CORREA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "30999",
+        "Nombre": "DIEGO ABEL BEVC",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22013",
+        "Nombre": "RUBEN HUERTAS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "31225",
+        "Nombre": "LUIS EDUARDO LAGOS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20871",
+        "Nombre": "GONZALO SEBASTIAN TEXIDOR",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20705",
+        "Jug_Sale": "FERNANDO ARIEL FALCON",
+        "CarneEntra": "25573",
+        "Jug_Entra": "CRISTIAN MICHAEL SENA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30999",
+        "Jug_Sale": "DIEGO ABEL BEVC",
+        "CarneEntra": "21704",
+        "Jug_Entra": "GERARDO HUGO GONZALEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31225",
+        "Jug_Sale": "LUIS EDUARDO LAGOS",
+        "CarneEntra": "34529",
+        "Jug_Entra": "GIANCARLO ECHEVESTE",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20871",
+        "Nombre": "GONZALO SEBASTIAN TEXIDOR",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20871",
+        "Nombre": "GONZALO SEBASTIAN TEXIDOR",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27790",
+        "Nombre": "DIEGO ERNESTO CORREA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

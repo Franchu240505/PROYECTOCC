@@ -1,0 +1,53 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "7",
+  "partido_id": "71585",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2021-08-21 00:05:00",
+    "Cancha": "NO SE JUEGA",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "GV": "0",
+    "ID": "71585"
+  },
+  "detalles": {
+    "nro_partido": "55",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "NO SE JUEGA",
+    "Fecha_Inicio": "2021-08-21 00:05:00",
+    "Fecha_fin": "2021-08-21 00:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "1",
+    "observaciones": " No se presenta el equipo de Hebraica, ganando Old Christians por W.O."
+  },
+  "locatario": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

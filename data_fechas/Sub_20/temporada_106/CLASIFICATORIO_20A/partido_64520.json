@@ -1,0 +1,249 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "10",
+  "partido_id": "64520",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2019-08-03 15:46:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "E.L.F.",
+    "GV": "0",
+    "ID": "64520"
+  },
+  "detalles": {
+    "nro_partido": "80",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-08-03 17:35:00",
+    "Fecha_fin": "2019-08-03 17:35:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "E.L.F.",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49487",
+        "Nombre": "FACUNDO MARTIN CRUCE",
+        "camiseta": "98",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48430",
+        "Jug_Sale": "JUAN MARTIN FAVARO",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO  IGNACIO HERMIDA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39321",
+        "Nombre": "JUAN ESTEBAN LUKETICH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44979",
+        "Nombre": "JUAN ANDRES VANRELL",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "41367",
+        "Nombre": "FRANCISCO BARTESAGHI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "46978",
+        "Nombre": "IGNACIO TASSANI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "41928",
+        "Nombre": "LUCAS MACHADO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "49458",
+        "Nombre": "GUZMAN RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43672",
+        "Nombre": "ALEJO CORRADI",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43958",
+        "Nombre": "JUAN MARTIN STARICCO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46858",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "43800",
+        "Nombre": "JUAN SEBASTIAN STELLA",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "44457",
+        "Nombre": "BRUNO GIORDANO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49458",
+        "Jug_Sale": "GUZMAN RODRIGUEZ",
+        "CarneEntra": "47497",
+        "Jug_Entra": "FEDERICO TUZMAN",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46858",
+        "Jug_Sale": "SANTIAGO RODRIGUEZ",
+        "CarneEntra": "48949",
+        "Jug_Entra": "IGNACIO JOSE PALLAS",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46978",
+        "Jug_Sale": "IGNACIO TASSANI",
+        "CarneEntra": "52276",
+        "Jug_Entra": "SANTIAGO CARAVIA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43800",
+        "Jug_Sale": "JUAN SEBASTIAN STELLA",
+        "CarneEntra": "52274",
+        "Jug_Entra": "NICOLAS TRULLEN",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

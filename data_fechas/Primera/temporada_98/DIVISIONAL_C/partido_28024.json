@@ -1,0 +1,306 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "11",
+  "partido_id": "28024",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2011-09-11 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD IVY",
+    "GV": "3",
+    "ID": "28024"
+  },
+  "detalles": {
+    "nro_partido": "767",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-09-11 11:49:00",
+    "Fecha_fin": "2011-09-11 11:49:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD IVY",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "28017",
+        "Nombre": "MATIAS ULISES PUIG",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28045",
+        "Nombre": "FELIPE TOCHETTI",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25307",
+        "Jug_Sale": "RAFAEL MARASCIO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "25062",
+        "Jug_Entra": "RODRIGO FERNANDO ARRIETA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11987",
+        "Jug_Sale": "JUAN MANUEL ARROSPIDE",
+        "CarneEntra": "18031",
+        "Jug_Entra": "GASTON DANIEL GONZALEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25062",
+        "Nombre": "RODRIGO FERNANDO ARRIETA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS ULISES PUIG",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24571",
+        "Nombre": "IGNACIO DIEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20067",
+        "Nombre": "ALFONSO GARCIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18146",
+        "Nombre": "GERARDO LECUEDER",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26626",
+        "Nombre": "JUAN MARTIN GALLINAL",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18671",
+        "Nombre": "SANTIAGO COTELO",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24655",
+        "Nombre": "MARCELO GARCIA PINTOS",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "18177",
+        "Nombre": "RODRIGO ECHEVERRIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "14168",
+        "Nombre": "MIGUEL REGUSCI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20291",
+        "Nombre": "JUAN MANUEL FERRES",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "23240",
+        "Nombre": "RUBEN DARIO NAVARRO",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18177",
+        "Jug_Sale": "RODRIGO ECHEVERRIA",
+        "CarneEntra": "21327",
+        "Jug_Entra": "FELIPE LECUEDER",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18671",
+        "Jug_Sale": "SANTIAGO COTELO",
+        "CarneEntra": "22585",
+        "Jug_Entra": "FRANCISCO BOSCH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20291",
+        "Jug_Sale": "JUAN MANUEL FERRES",
+        "CarneEntra": "25149",
+        "Jug_Entra": "AGUSTIN GIMENO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18146",
+        "Jug_Sale": "GERARDO LECUEDER",
+        "CarneEntra": "25290",
+        "Jug_Entra": "ALEJANDRO LECUEDER",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21327",
+        "Jug_Sale": "FELIPE LECUEDER",
+        "CarneEntra": "25151",
+        "Jug_Entra": "SEBASTIAN JIMENEZ DE ARECHAGA",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20291",
+        "Nombre": "JUAN MANUEL FERRES",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23240",
+        "Nombre": "RUBEN DARIO NAVARRO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

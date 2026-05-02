@@ -1,0 +1,263 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "2",
+  "partido_id": "6503",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2005-05-29 10:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "6503"
+  },
+  "detalles": {
+    "nro_partido": "74",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2005-05-29 11:50:00",
+    "Fecha_fin": "2005-05-29 11:50:00",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16594",
+        "Nombre": "GUSTAVO ZUNIN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "8478",
+        "Nombre": "LUIS IGNACIO STARICCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18605",
+        "Nombre": "PABLO ANDRES BANACORE",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "14395",
+        "Nombre": "WASHINGTON MARTIN OGGIANI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17505",
+        "Nombre": "JUAN PABLO PIGNATARO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15747",
+        "Nombre": "JORGE PABLO DOMINGUEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21904",
+        "Nombre": "GONZALO YAURRECHY",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "8263",
+        "Nombre": "MARCELO ESTAPE",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20261",
+        "Nombre": "NICOLAS RAFAEL FLORES",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "9516",
+        "Nombre": "JULIO ALEJANDRO JAKOB",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17005",
+        "Nombre": "RAFAEL STARICCO",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "8263",
+        "Jug_Sale": "MARCELO ESTAPE",
+        "CarneEntra": "25620",
+        "Jug_Entra": "PAOLO PINOTTI",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17005",
+        "Jug_Sale": "RAFAEL STARICCO",
+        "CarneEntra": "12758",
+        "Jug_Entra": "GIANNI FILOSI",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17005",
+        "Nombre": "RAFAEL STARICCO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20261",
+        "Nombre": "NICOLAS RAFAEL FLORES",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20261",
+        "Nombre": "NICOLAS RAFAEL FLORES",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "10800",
+        "Jug_Entra": "FEDERICO PINTOS",
+        "camiseta": "30",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "1",
+  "partido_id": "91954",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2025-03-30 11:15:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "91954"
+  },
+  "detalles": {
+    "nro_partido": "7",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2025-03-30 13:15:00",
+    "Fecha_fin": "2025-03-30 13:15:00",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "53476",
+        "Nombre": "LUCAS EZEQUIEL SCHANZLIN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53796",
+        "Nombre": "JUAN DIEGO FERNANDEZ",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "51840",
+        "Nombre": "AGUSTIN CABALLERO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "45391",
+        "Nombre": "FELIPE MOROSOFF",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51200",
+        "Nombre": "LUCAS EXEQUIEL GUERRERO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "51214",
+        "Nombre": "FACUNDO MIRANDA",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "56810",
+        "Nombre": "JUAN IGNACIO ABATE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "49615",
+        "Nombre": "EMILIANO SALDAÑA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "50934",
+        "Nombre": "JUAN IGNACIO MOLFINO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "44462",
+        "Nombre": "SANTIAGO LAMANNA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52600",
+        "Nombre": "MATEO SILVA",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53796",
+        "Jug_Sale": "JUAN DIEGO FERNANDEZ",
+        "CarneEntra": "42648",
+        "Jug_Entra": "AGUSTIN JOSE PODESTA",
+        "camiseta": "20",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "56810",
+        "Jug_Sale": "JUAN IGNACIO ABATE",
+        "CarneEntra": "42509",
+        "Jug_Entra": "JUAN PABLO MUÑOZ",
+        "camiseta": "8",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "52600",
+        "Jug_Sale": "MATEO SILVA",
+        "CarneEntra": "56731",
+        "Jug_Entra": "JOAQUIN MAYER",
+        "camiseta": "9",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "50934",
+        "Jug_Sale": "JUAN IGNACIO MOLFINO",
+        "CarneEntra": "50858",
+        "Jug_Entra": "TOMAS  JOAQUIN IBARRA",
+        "camiseta": "25",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "51840",
+        "Jug_Sale": "AGUSTIN CABALLERO",
+        "CarneEntra": "56653",
+        "Jug_Entra": "JOAQUIN CUBON",
+        "camiseta": "7",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "51214",
+        "Jug_Sale": "FACUNDO MIRANDA",
+        "CarneEntra": "56290",
+        "Jug_Entra": "DENIS RODRIGO RAMA",
+        "camiseta": "23",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52600",
+        "Nombre": "MATEO SILVA",
+        "minutos": "28",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO LAMANNA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33846",
+        "Nombre": "MANUEL MARTIN BLENGIO",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33846",
+        "Jug_Sale": "MANUEL MARTIN BLENGIO",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "21",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "5",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "46070",
+        "Jug_Sale": "DANIEL GONZALO PEREZ",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "19",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "79",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

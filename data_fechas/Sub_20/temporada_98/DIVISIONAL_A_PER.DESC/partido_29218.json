@@ -1,0 +1,255 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\" PER.DESC.",
+  "fecha": "3",
+  "partido_id": "29218",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2011-11-05 17:30:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "LA BLANQUEADA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "29218"
+  },
+  "detalles": {
+    "nro_partido": "406",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" PER.DESC.",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2011-11-05 18:15:00",
+    "Fecha_fin": "2011-11-05 18:15:00",
+    "Locatario": "LA BLANQUEADA",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33302",
+        "Nombre": "EMILIANO MARTINS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33307",
+        "Nombre": "NICOLAS SILVERA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "32792",
+        "Nombre": "RODRIGO RISSOTTO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "30157",
+        "Nombre": "GASTON ALEJANDRO FRANCO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "27090",
+        "Nombre": "FEDERICO MATIAS PELUFFO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35629",
+        "Nombre": "ROSMAN SEBASTIAN SILVA",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28715",
+        "Nombre": "GUILLERMO SPALVIER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "25112",
+        "Nombre": "GUILHERME MIGUEL ABIB",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33312",
+        "Nombre": "HERNAN RUMBO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "27597",
+        "Nombre": "SANTIAGO LOPEZ PINTOS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "27105",
+        "Nombre": "CESAR LEANDRO RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27105",
+        "Jug_Sale": "CESAR LEANDRO RODRIGUEZ",
+        "CarneEntra": "35298",
+        "Jug_Entra": "JUAN LEON CUNHA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27090",
+        "Jug_Sale": "FEDERICO MATIAS PELUFFO",
+        "CarneEntra": "32781",
+        "Jug_Entra": "MARTIN SEBASTIAN SALAMO",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27597",
+        "Nombre": "SANTIAGO LOPEZ PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32792",
+        "Nombre": "RODRIGO RISSOTTO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33261",
+        "Nombre": "JOAQUIN PONCE DE LEON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30216",
+        "Jug_Sale": "JOAQUIN MARQUES",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33261",
+        "Jug_Sale": "JOAQUIN PONCE DE LEON",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" TIT. ASC.",
+  "fecha": "6",
+  "partido_id": "33898",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2012-11-29 21:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "GV": "4",
+    "ID": "33898"
+  },
+  "detalles": {
+    "nro_partido": "1529",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" TIT. ASC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-11-29 22:47:00",
+    "Fecha_fin": "2012-11-29 22:47:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "38015",
+        "Nombre": "ALFONSO BARRAGAN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "31",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "35280",
+        "Jug_Entra": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "28042",
+        "Jug_Entra": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32417",
+        "Jug_Sale": "ALBERTO ANDRES LECUEDER",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25307",
+        "Jug_Sale": "RAFAEL MARASCIO",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "38450",
+        "Jug_Entra": "HAROLDO GIANOLI",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "14354",
+        "Nombre": "PEDRO CASTAGNETTO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31089",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "12682",
+        "Nombre": "PABLO DANIEL BURDIN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "32109",
+        "Nombre": "RODRIGO ANDRES PAGUAS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37675",
+        "Nombre": "JUAN MANUEL DENIS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "31778",
+        "Nombre": "LUIS ANDRES LOPEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "23766",
+        "Nombre": "SEBASTIAN DE MARTINO",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "14545",
+        "Nombre": "MAURO EDUARDO COSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "32161",
+        "Nombre": "DIEGO SEBASTIAN ROSSI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "38413",
+        "Nombre": "ANIBAL OMAR ALVAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33096",
+        "Nombre": "DIEGO MARTIN ALOY",
+        "camiseta": "47",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33096",
+        "Jug_Sale": "DIEGO MARTIN ALOY",
+        "CarneEntra": "30416",
+        "Jug_Entra": "MANOEL CASTRO",
+        "camiseta": "47",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12682",
+        "Jug_Sale": "PABLO DANIEL BURDIN",
+        "CarneEntra": "29494",
+        "Jug_Entra": "PABLO DANIEL ALVAREZ",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29494",
+        "Jug_Sale": "PABLO DANIEL ALVAREZ",
+        "CarneEntra": "33096",
+        "Jug_Entra": "DIEGO MARTIN ALOY",
+        "camiseta": "47",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14545",
+        "Jug_Sale": "MAURO EDUARDO COSTA",
+        "CarneEntra": "12682",
+        "Jug_Entra": "PABLO DANIEL BURDIN",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14545",
+        "Nombre": "MAURO EDUARDO COSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "31089",
+        "Nombre": "SANTIAGO MOREIRA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33096",
+        "Nombre": "DIEGO MARTIN ALOY",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33096",
+        "Nombre": "DIEGO MARTIN ALOY",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

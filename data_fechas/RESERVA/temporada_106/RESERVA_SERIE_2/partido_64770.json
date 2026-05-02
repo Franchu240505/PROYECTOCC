@@ -1,0 +1,302 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "15",
+  "partido_id": "64770",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2019-08-31 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "4",
+    "ID": "64770"
+  },
+  "detalles": {
+    "nro_partido": "237",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-08-31 13:04:00",
+    "Fecha_fin": "2019-08-31 13:04:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "0",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "38310",
+        "Jug_Entra": "FEDERICO PONTE",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41003",
+        "Jug_Sale": "FEDERICO BARRIOS",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "55",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "minutos": "69",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47215",
+        "Nombre": "GASTON GERMAN QUINTANA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "22994",
+        "Nombre": "DIEGO LIGRONE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "45360",
+        "Nombre": "IVO THIAGO PEREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "29833",
+        "Nombre": "IGNACIO SENATORE",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "51213",
+        "Nombre": "ALDO NAHUEL RODRIGUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "29888",
+        "Nombre": "ANDRES RAPETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "45342",
+        "Nombre": "FELIPE SOTO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "34367",
+        "Nombre": "JUAN MARTIN LEMA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21386",
+        "Nombre": "EMILIANO PEDRAGOSA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40073",
+        "Nombre": "JOAQUIN AVEDISIAN",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23863",
+        "Nombre": "DIEGO LASALVIA",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51213",
+        "Jug_Sale": "ALDO NAHUEL RODRIGUEZ",
+        "CarneEntra": "36240",
+        "Jug_Entra": "ANDRES BOSDANDJIAN",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45342",
+        "Jug_Sale": "FELIPE SOTO",
+        "CarneEntra": "49380",
+        "Jug_Entra": "MATEO JOÃO GUTIERREZ",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22994",
+        "Jug_Sale": "DIEGO LIGRONE",
+        "CarneEntra": "51609",
+        "Jug_Entra": "ALEM OTORMIN",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21386",
+        "Jug_Sale": "EMILIANO PEDRAGOSA",
+        "CarneEntra": "42637",
+        "Jug_Entra": "SANTIAGO MATIAS FIORITTI",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21386",
+        "Nombre": "EMILIANO PEDRAGOSA",
+        "minutos": "32",
+        "EnContra": "1"
+      },
+      {
+        "carne": "34367",
+        "Nombre": "JUAN MARTIN LEMA",
+        "minutos": "5",
+        "EnContra": "1"
+      },
+      {
+        "carne": "36240",
+        "Nombre": "ANDRES BOSDANDJIAN",
+        "minutos": "79",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42637",
+        "Nombre": "SANTIAGO MATIAS FIORITTI",
+        "minutos": "91",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "GASTON GERMAN QUINTANA"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIV.\"C\" CAMP.y ASC.",
+  "fecha": "3",
+  "partido_id": "33033",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2012-10-20 17:00:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "UT SERVIAM",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "33033"
+  },
+  "detalles": {
+    "nro_partido": "340",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" CAMP.y ASC.",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2012-10-20 19:00:00",
+    "Fecha_fin": "2012-10-20 19:00:00",
+    "Locatario": "UT SERVIAM",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35848",
+        "Nombre": "SANTIAGO CARRIQUIRY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28851",
+        "Nombre": "GUILLERMO MUTAY",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37920",
+        "Nombre": "RODRIGO ARCOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "27245",
+        "Nombre": "FELIPE SPOSARO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "31636",
+        "Nombre": "GABRIEL JOSE OLIVERA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28055",
+        "Nombre": "SANTIAGO MARIA IGLESIAS",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33873",
+        "Nombre": "JOSE IGNACIO DALLORSO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37854",
+        "Nombre": "JUAN GERARDO PERGOLA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "33228",
+        "Nombre": "FELIPE RAMIREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "30385",
+        "Nombre": "IGNACIO CURUCHAGA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "32775",
+        "Nombre": "MARTIN RAUL CAMACHO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37854",
+        "Jug_Sale": "JUAN GERARDO PERGOLA",
+        "CarneEntra": "37998",
+        "Jug_Entra": "JORGE MUÑOZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33873",
+        "Jug_Sale": "JOSE IGNACIO DALLORSO",
+        "CarneEntra": "36576",
+        "Jug_Entra": "ELIAS FELIX REGULES",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FELIPE SPOSARO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "38414",
+        "Nombre": "ALEJO APARICIO DURAN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32278",
+        "Jug_Sale": "JAVIER LUSSICH",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32809",
+        "Jug_Sale": "NICOLAS PENA",
+        "CarneEntra": "33182",
+        "Jug_Entra": "EDUARDO BLENGIO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33182",
+        "Jug_Sale": "EDUARDO BLENGIO",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30908",
+        "Jug_Sale": "DIEGO CLAVERA",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33182",
+        "Nombre": "EDUARDO BLENGIO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

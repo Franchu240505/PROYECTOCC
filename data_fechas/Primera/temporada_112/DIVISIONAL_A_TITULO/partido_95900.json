@@ -1,0 +1,309 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "95900",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2025-09-14 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "TAPE",
+    "GV": "0",
+    "ID": "95900"
+  },
+  "detalles": {
+    "nro_partido": "859",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-09-14 13:15:00",
+    "Fecha_fin": "2025-09-14 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "TAPE",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "77",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "93",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "20",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "34",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "30",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "minutos": "18",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "58443",
+        "Nombre": "ALFONSO PFEIFF",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "61063",
+        "Nombre": "NICOLAS DORAO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49591",
+        "Nombre": "YONATAN GONZALEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "46872",
+        "Nombre": "SANTIAGO JOSE TAFERNABERRY",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "56344",
+        "Nombre": "JUAN PEDRO ECHEGUIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "56348",
+        "Nombre": "FELIPE SICALO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "60720",
+        "Nombre": "MATEO FERRERE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "58984",
+        "Nombre": "NICOLAS LIBONATTI",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "52213",
+        "Nombre": "NICOLAS JAVIER PRATES",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "63592",
+        "Nombre": "JUAN ANDRES ERRANONDEA",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56344",
+        "Jug_Sale": "JUAN PEDRO ECHEGUIA",
+        "CarneEntra": "44145",
+        "Jug_Entra": "JERONIMO QUINTELA",
+        "camiseta": "26",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "51930",
+        "Jug_Entra": "TOMAS PEREZ",
+        "camiseta": "11",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "63592",
+        "Jug_Sale": "JUAN ANDRES ERRANONDEA",
+        "CarneEntra": "47797",
+        "Jug_Entra": "DOMINGO MAYOBRE",
+        "camiseta": "13",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "61063",
+        "Jug_Sale": "NICOLAS DORAO",
+        "CarneEntra": "53410",
+        "Jug_Entra": "SANTIAGO FEDERICO CAETANO",
+        "camiseta": "3",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "60720",
+        "Jug_Sale": "MATEO FERRERE",
+        "CarneEntra": "65012",
+        "Jug_Entra": "JUAN MARTIN IFRAN",
+        "camiseta": "20",
+        "minutos": "88"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS LIBONATTI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "1",
+  "partido_id": "25983",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2011-05-07 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "2",
+    "ID": "25983"
+  },
+  "detalles": {
+    "nro_partido": "3",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-05-07 00:00:00",
+    "Fecha_fin": "2011-05-07 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "30140",
+        "Nombre": "GUZMAN JOSE ALFONSO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30216",
+        "Jug_Sale": "JOAQUIN MARQUES",
+        "CarneEntra": "35525",
+        "Jug_Entra": "JORGE SANTIAGO PACHECO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30140",
+        "Jug_Sale": "GUZMAN JOSE ALFONSO",
+        "CarneEntra": "28421",
+        "Jug_Entra": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28996",
+        "Jug_Sale": "FRANCISCO INCIARTE",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26743",
+        "Nombre": "MARTIN OCAMPO",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "32501",
+        "Nombre": "CHRISTIAN GIBBS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26689",
+        "Nombre": "MATIAS PEREIRO",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29739",
+        "Nombre": "CAMILO GERMAN ACOSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26688",
+        "Nombre": "MATEO PEREIRO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "29996",
+        "Nombre": "MATIAS MARTINELLI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "29635",
+        "Nombre": "SEBASTIAN BACHINO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28491",
+        "Nombre": "MAURICIO DANIEL DEVOTO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34237",
+        "Nombre": "AUGUSTO LAURITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26329",
+        "Nombre": "SANTIAGO JORGE MENDEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "29905",
+        "Nombre": "FELIPE SURRACO",
+        "camiseta": "70",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28491",
+        "Jug_Sale": "MAURICIO DANIEL DEVOTO",
+        "CarneEntra": "31342",
+        "Jug_Entra": "GONZALO ANDRES DELGADO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34237",
+        "Jug_Sale": "AUGUSTO LAURITO",
+        "CarneEntra": "29650",
+        "Jug_Entra": "MARCOS GONZALO IFRAN",
+        "camiseta": "61",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29905",
+        "Jug_Sale": "FELIPE SURRACO",
+        "CarneEntra": "30173",
+        "Jug_Entra": "AGUSTIN CHERTKOFF",
+        "camiseta": "93",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29996",
+        "Jug_Sale": "MATIAS MARTINELLI",
+        "CarneEntra": "35573",
+        "Jug_Entra": "MARTIN DEUS",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26329",
+        "Nombre": "SANTIAGO JORGE MENDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26688",
+        "Nombre": "MATEO PEREIRO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SEBASTIAN BACHINO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "CHRISTIAN GIBBS",
+        "observaciones": ""
+      }
+    ]
+  }
+}

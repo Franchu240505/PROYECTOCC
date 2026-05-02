@@ -1,0 +1,249 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" A \"",
+  "fecha": "14",
+  "partido_id": "14128",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2007-09-09 10:00:00",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "14128"
+  },
+  "detalles": {
+    "nro_partido": "889",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" A \"",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Fecha_Inicio": "2007-09-09 11:50:00",
+    "Fecha_fin": "2007-09-09 11:50:00",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27616",
+        "Nombre": "FEDERICO ANDRES LANZA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "19419",
+        "Nombre": "RODRIGO NICOLAS DE LAZZARI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22605",
+        "Nombre": "ALEJANDRO NUÑEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "27583",
+        "Nombre": "ESTEBAN DAVID ZAPATA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26615",
+        "Nombre": "GERMAN PEQUERA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "16181",
+        "Nombre": "PABLO ANGERIZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20441",
+        "Nombre": "MARTIN PEDRANA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17677",
+        "Nombre": "NICOLAS ARTEMOV",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21624",
+        "Nombre": "FABIAN MARCELO GUERRERO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23782",
+        "Nombre": "MATHIAS IVAN BARICEVICH",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18991",
+        "Nombre": "VARTAN AGHASI SANTURIAN",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19419",
+        "Jug_Sale": "RODRIGO NICOLAS DE LAZZARI",
+        "CarneEntra": "22804",
+        "Jug_Entra": "JUAN FERNANDO SORAVILLA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22605",
+        "Jug_Sale": "ALEJANDRO NUÑEZ",
+        "CarneEntra": "25632",
+        "Jug_Entra": "CHRISTIAN GABRIEL MALDONADO",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22804",
+        "Nombre": "JUAN FERNANDO SORAVILLA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "27583",
+        "Nombre": "ESTEBAN DAVID ZAPATA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "4699",
+        "Jug_Entra": "EDUARDO JORGE FAVARO",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

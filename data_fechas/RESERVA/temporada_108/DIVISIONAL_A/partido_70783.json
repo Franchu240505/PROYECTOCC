@@ -1,0 +1,304 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "4",
+  "partido_id": "70783",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2021-07-31 11:15:00",
+    "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "UT SERVIAM",
+    "GV": "1",
+    "ID": "70783"
+  },
+  "detalles": {
+    "nro_partido": "25",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+    "Fecha_Inicio": "2021-07-31 13:30:00",
+    "Fecha_fin": "2021-07-31 13:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "UT SERVIAM",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52396",
+        "Nombre": "TOMAS DI LORENZO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "1",
+        "minutos": "41"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "7",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "52396",
+        "Jug_Sale": "TOMAS DI LORENZO",
+        "CarneEntra": "37322",
+        "Jug_Entra": "ANDRES ENRIQUE URIOSTE",
+        "camiseta": "22",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "10",
+        "EnContra": "0"
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "61",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51592",
+        "Nombre": "ALEJO TRIAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41820",
+        "Nombre": "FEDERICO PELUFFO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "39586",
+        "Nombre": "NICOLAS BENEDETTI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35677",
+        "Nombre": "MIGUEL MARCOS PUGLIESE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "31891",
+        "Nombre": "JUAN FRANCISCO IRRAZABAL",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40056",
+        "Nombre": "MARTIN ENRIQUE FERNANDEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31636",
+        "Nombre": "GABRIEL JOSE OLIVERA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "36862",
+        "Nombre": "ANDRES EDUARDO CAMPON",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "51595",
+        "Nombre": "MATIAS TORRE",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "31601",
+        "Nombre": "JOAQUIN BERTELLI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "40335",
+        "Nombre": "IÑAKI OSPITALETCHE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31601",
+        "Jug_Sale": "JOAQUIN BERTELLI",
+        "CarneEntra": "37224",
+        "Jug_Entra": "AGUSTIN VIDAL",
+        "camiseta": "30",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "31636",
+        "Jug_Sale": "GABRIEL JOSE OLIVERA",
+        "CarneEntra": "40139",
+        "Jug_Entra": "JUAN IGNACIO RADICCIONI",
+        "camiseta": "36",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "51595",
+        "Jug_Sale": "MATIAS TORRE",
+        "CarneEntra": "44843",
+        "Jug_Entra": "LEONARDO XIMENO",
+        "camiseta": "32",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "41820",
+        "Jug_Sale": "FEDERICO PELUFFO",
+        "CarneEntra": "40317",
+        "Jug_Entra": "GUILLERMO WILLIAMSON",
+        "camiseta": "23",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "36862",
+        "Jug_Sale": "ANDRES EDUARDO CAMPON",
+        "CarneEntra": "52000",
+        "Jug_Entra": "FRANCISCO VIGNALE",
+        "camiseta": "20",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "35677",
+        "Jug_Sale": "MIGUEL MARCOS PUGLIESE",
+        "CarneEntra": "46789",
+        "Jug_Entra": "IGNACIO MURISSICH",
+        "camiseta": "3",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39586",
+        "Nombre": "NICOLAS BENEDETTI",
+        "minutos": "6",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ANDRES EDUARDO CAMPON"
+      },
+      {
+        "Nombre": "FEDERICO PELUFFO"
+      }
+    ],
+    "expulsados": []
+  }
+}

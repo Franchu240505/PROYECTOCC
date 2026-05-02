@@ -1,0 +1,307 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "90697",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2024-10-19 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GV": "1",
+    "ID": "90697"
+  },
+  "detalles": {
+    "nro_partido": "501",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-10-19 13:05:00",
+    "Fecha_fin": "2024-10-19 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "23",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "51504",
+        "Jug_Entra": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "57",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "49493",
+        "Nombre": "LUCAS MARTINEZ",
+        "camiseta": "74",
+        "Capitan": ""
+      },
+      {
+        "carne": "45854",
+        "Nombre": "JULIAN VELAZQUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "47166",
+        "Nombre": "ISMAEL NICOLAS BENITEZ",
+        "camiseta": "75",
+        "Capitan": ""
+      },
+      {
+        "carne": "55634",
+        "Nombre": "SANTIAGO EMANUEL OJEDA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53245",
+        "Nombre": "JOAQUIN BRUNO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "59766",
+        "Nombre": "JOSE ANDRES MARQUEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "54663",
+        "Nombre": "ESTEBAN SANTIAGO LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "48803",
+        "Nombre": "MATIAS REVELLO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55636",
+        "Nombre": "IGNACIO IRISARRI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "45562",
+        "Nombre": "FRANCO MÜLLER",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "61319",
+        "Nombre": "SEBASTIAN SEGAL",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53245",
+        "Jug_Sale": "JOAQUIN BRUNO",
+        "CarneEntra": "53676",
+        "Jug_Entra": "STEFANO BACCINO",
+        "camiseta": "12",
+        "minutos": "33"
+      },
+      {
+        "CarneSale": "47166",
+        "Jug_Sale": "ISMAEL NICOLAS BENITEZ",
+        "CarneEntra": "63138",
+        "Jug_Entra": "MATIAS RAFAEL CORREA",
+        "camiseta": "31",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "45854",
+        "Jug_Sale": "JULIAN VELAZQUEZ",
+        "CarneEntra": "53130",
+        "Jug_Entra": "JUAN IGNACIO AISCAR",
+        "camiseta": "33",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "48803",
+        "Jug_Sale": "MATIAS REVELLO",
+        "CarneEntra": "53121",
+        "Jug_Entra": "ANDRES RUGGIERO",
+        "camiseta": "23",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "54663",
+        "Jug_Sale": "ESTEBAN SANTIAGO LOPEZ",
+        "CarneEntra": "56233",
+        "Jug_Entra": "AGUSTIN RAMIREZ",
+        "camiseta": "8",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "45562",
+        "Jug_Sale": "FRANCO MÜLLER",
+        "CarneEntra": "49888",
+        "Jug_Entra": "MANUEL DOGLIO",
+        "camiseta": "80",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "61319",
+        "Nombre": "SEBASTIAN SEGAL",
+        "minutos": "48",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

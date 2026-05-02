@@ -1,0 +1,306 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "3",
+  "partido_id": "57668",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2018-05-06 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "1",
+    "ID": "57668"
+  },
+  "detalles": {
+    "nro_partido": "23",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-05-06 13:20:00",
+    "Fecha_fin": "2018-05-06 13:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37170",
+        "Jug_Sale": "SEBASTIAN REGULES",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "41",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "35640",
+        "Jug_Sale": "JUAN MANUEL ALONSO",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "14",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "minutos": "13",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "75",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE JUAN URIOSTE"
+      },
+      {
+        "Nombre": "JUAN IGNACIO GORBARAN"
+      },
+      {
+        "Nombre": "THOMAS SCHIMDT"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "38506",
+        "Nombre": "SEBASTIAN GALLEGO",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "32123",
+        "Nombre": "AGUSTIN ANANIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22901",
+        "Nombre": "JUAN IGNACIO LOZANO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26209",
+        "Nombre": "FEDERICO ISMAEL OLIVERA",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "22994",
+        "Nombre": "DIEGO LIGRONE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "41486",
+        "Nombre": "MATIAS GABRIEL PRADO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "29449",
+        "Nombre": "JAVIER MAGNONE",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42626",
+        "Nombre": "FRANCISCO DOS SANTOS ALVEZ",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "33479",
+        "Nombre": "GONZALO CURBELO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "31869",
+        "Nombre": "JUAN ANDRES NIN",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "24833",
+        "Nombre": "PABLO SASIAIN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22994",
+        "Jug_Sale": "DIEGO LIGRONE",
+        "CarneEntra": "27037",
+        "Jug_Entra": "PABLO FRANCISCO CROCE",
+        "camiseta": "21",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "31869",
+        "Jug_Sale": "JUAN ANDRES NIN",
+        "CarneEntra": "41326",
+        "Jug_Entra": "FRANCO POLACCHINI",
+        "camiseta": "19",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "26209",
+        "Jug_Sale": "FEDERICO ISMAEL OLIVERA",
+        "CarneEntra": "49380",
+        "Jug_Entra": "MATEO JOÃO GUTIERREZ",
+        "camiseta": "10",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "33479",
+        "Jug_Sale": "GONZALO CURBELO",
+        "CarneEntra": "31736",
+        "Jug_Entra": "JOSE PEDRO LOZANO",
+        "camiseta": "16",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "42626",
+        "Jug_Sale": "FRANCISCO DOS SANTOS ALVEZ",
+        "CarneEntra": "33634",
+        "Jug_Entra": "SEBASTIAN SOSA",
+        "camiseta": "8",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29449",
+        "Nombre": "JAVIER MAGNONE",
+        "minutos": "65",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JAVIER MAGNONE"
+      },
+      {
+        "Nombre": "SEBASTIAN GALLEGO"
+      }
+    ],
+    "expulsados": []
+  }
+}

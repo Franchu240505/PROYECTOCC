@@ -1,0 +1,273 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "10",
+  "partido_id": "82228",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2023-06-24 11:15:00",
+    "Cancha": "CITY PARK",
+    "Locatario": "CITY PARK",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "82228"
+  },
+  "detalles": {
+    "nro_partido": "80",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "CITY PARK",
+    "Fecha_Inicio": "2023-06-24 13:15:00",
+    "Fecha_fin": "2023-06-24 13:15:00",
+    "Locatario": "CITY PARK",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39513",
+        "Nombre": "AGUSTIN BETANCOR",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "46985",
+        "Nombre": "FEDERICO ANDRES VIOLA",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "45008",
+        "Nombre": "GASTON ANTUNEZ",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "44208",
+        "Nombre": "MANUEL AGUSTIN TRAVERSO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "33967",
+        "Nombre": "ANDRES YAFFE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "49901",
+        "Nombre": "LEANDRO JAVIER PEREZ",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "42966",
+        "Nombre": "LEONARDO MARTIN SAMPEREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "31538",
+        "Nombre": "MAURICIO BELLORA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "51543",
+        "Nombre": "CAIO SEQUEIRA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "46234",
+        "Nombre": "NICOLAS DIAZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "45537",
+        "Nombre": "SEBASTIAN DUTRA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46985",
+        "Jug_Sale": "FEDERICO ANDRES VIOLA",
+        "CarneEntra": "37077",
+        "Jug_Entra": "MATEO RODRIGUEZ",
+        "camiseta": "33",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "42966",
+        "Jug_Sale": "LEONARDO MARTIN SAMPEREZ",
+        "CarneEntra": "58113",
+        "Jug_Entra": "BRUNO AGUSTIN ACOSTA",
+        "camiseta": "22",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "31538",
+        "Jug_Sale": "MAURICIO BELLORA",
+        "CarneEntra": "41795",
+        "Jug_Entra": "LORENZO BONINO",
+        "camiseta": "34",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "46234",
+        "Jug_Sale": "NICOLAS DIAZ",
+        "CarneEntra": "54953",
+        "Jug_Entra": "LUCIANO MANUEL DEAUTA",
+        "camiseta": "81",
+        "minutos": "75"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GASTON ANTUNEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26806",
+        "Nombre": "JULIO MANUEL LESTIDO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "99",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "42263",
+        "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "26806",
+        "Jug_Sale": "JULIO MANUEL LESTIDO",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "90"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "51",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "14",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "63",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

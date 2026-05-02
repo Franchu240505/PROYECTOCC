@@ -1,0 +1,292 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "8",
+  "partido_id": "16588",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2008-07-13 10:00:00",
+    "Cancha": "CENTRO MELILLA",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "16588"
+  },
+  "detalles": {
+    "nro_partido": "492",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "CENTRO MELILLA",
+    "Fecha_Inicio": "2008-07-13 11:50:00",
+    "Fecha_fin": "2008-07-13 11:50:00",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20902",
+        "Nombre": "WALTER JAVIER PEREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "15464",
+        "Nombre": "JULIO RICHLY",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15707",
+        "Nombre": "GABRIEL MARTIN DIAZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "25737",
+        "Nombre": "SEBASTIAN ANTONIO CASTRO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18665",
+        "Nombre": "JAVIER MINHONDO",
+        "camiseta": "65",
+        "Capitan": ""
+      },
+      {
+        "carne": "22373",
+        "Nombre": "WALTER LEANDRO BLARDONI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23734",
+        "Nombre": "RAMIRO DAMIAN SILVEIRA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "12600",
+        "Nombre": "DARIO MATA",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21795",
+        "Nombre": "MAXIMILIANO PEREZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19076",
+        "Nombre": "RODRIGO JAVIER PEREZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "14773",
+        "Nombre": "ROBERTO MARTIN LAXALT",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25737",
+        "Jug_Sale": "SEBASTIAN ANTONIO CASTRO",
+        "CarneEntra": "26559",
+        "Jug_Entra": "ALEJANDRO JAVIER GONZALEZ",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19076",
+        "Jug_Sale": "RODRIGO JAVIER PEREZ",
+        "CarneEntra": "16057",
+        "Jug_Entra": "VICTOR MARTIN BRINDISI",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14773",
+        "Jug_Sale": "ROBERTO MARTIN LAXALT",
+        "CarneEntra": "24590",
+        "Jug_Entra": "MATEO ESPASANDIN",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15464",
+        "Jug_Sale": "JULIO RICHLY",
+        "CarneEntra": "20748",
+        "Jug_Entra": "BRAULIO PIRIZ",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18665",
+        "Jug_Sale": "JAVIER MINHONDO",
+        "CarneEntra": "15742",
+        "Jug_Entra": "PABLO JAVIER SICA",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21795",
+        "Nombre": "MAXIMILIANO PEREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26559",
+        "Nombre": "ALEJANDRO JAVIER GONZALEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "WALTER JAVIER PEREZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "11987",
+        "Jug_Sale": "JUAN MANUEL ARROSPIDE",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "13",
+  "partido_id": "36851",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2013-09-22 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "7",
+    "Visitante": "GOMENSORO",
+    "GV": "0",
+    "ID": "36851"
+  },
+  "detalles": {
+    "nro_partido": "899",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2013-09-22 11:00:00",
+    "Fecha_fin": "2013-09-22 11:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "7",
+    "puntos_locatario": "3",
+    "Visitante": "GOMENSORO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "El equipo de Gomensoro sufrió la lesión de tres jugadores, por lo cual el partido se dio por finalizado en ese momento."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "38450",
+        "Jug_Entra": "HAROLDO GIANOLI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "22652",
+        "Jug_Entra": "JUAN CARLOS PEREZ",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "15340",
+        "Nombre": "SANTIAGO MONTERO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35001",
+        "Nombre": "DARIO ANDRES CAETANO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "28782",
+        "Nombre": "MATIAS ALEXANDER CERDEIRA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "29172",
+        "Nombre": "DIEGO ALFONSO BRUN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "7072",
+        "Nombre": "LEONARDO MIGUEL NISKI",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15346",
+        "Nombre": "JOAQUIN MONTERO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22801",
+        "Nombre": "FERNANDO RIENZI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "14231",
+        "Nombre": "RODRIGO RECOBA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "11948",
+        "Nombre": "SERGIO ANTONIO MONCHIETTI",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

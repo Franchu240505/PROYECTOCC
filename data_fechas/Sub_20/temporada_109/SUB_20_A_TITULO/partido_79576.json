@@ -1,0 +1,252 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "6",
+  "partido_id": "79576",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2022-10-01 15:30:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "79576"
+  },
+  "detalles": {
+    "nro_partido": "353",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2022-10-01 00:00:00",
+    "Fecha_fin": "2022-10-01 00:00:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "58042",
+        "Nombre": "DIEGO BAUTISTA CABRERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "47505",
+        "Nombre": "NICOLAS MARTIN DECKER",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47506",
+        "Nombre": "ANDREW RONALD COOPER",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "53929",
+        "Nombre": "PEDRO APARICIO DE POSADAS",
+        "camiseta": "82",
+        "Capitan": ""
+      },
+      {
+        "carne": "53596",
+        "Nombre": "TIAGO GARCIA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "47503",
+        "Nombre": "FRANCO CHIAPPARA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47515",
+        "Nombre": "JUAN MARIA SEIZER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49027",
+        "Nombre": "BENJAMIN LOPEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "55702",
+        "Nombre": "FRANCISCO APARICIO BUSTILLO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "49786",
+        "Nombre": "JUAN IGNACIO HARDOY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47508",
+        "Nombre": "HERNAN HARDOY",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55702",
+        "Jug_Sale": "FRANCISCO APARICIO BUSTILLO",
+        "CarneEntra": "53930",
+        "Jug_Entra": "MAXIMO RICARDO SEIZER",
+        "camiseta": "91",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "47506",
+        "Jug_Sale": "ANDREW RONALD COOPER",
+        "CarneEntra": "51653",
+        "Jug_Entra": "JOSE MARIA TEJERA",
+        "camiseta": "80",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "47508",
+        "Jug_Sale": "HERNAN HARDOY",
+        "CarneEntra": "49032",
+        "Jug_Entra": "LUIS GONZALO VARGAS",
+        "camiseta": "7",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "49027",
+        "Jug_Sale": "BENJAMIN LOPEZ",
+        "CarneEntra": "51137",
+        "Jug_Entra": "JULIO FERMIN BLANCO",
+        "camiseta": "20",
+        "minutos": "87"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "46842",
+        "Jug_Entra": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "minutos": "18"
+      },
+      {
+        "CarneSale": "52602",
+        "Jug_Sale": "JUAN DIEGO DE CASTRO",
+        "CarneEntra": "55125",
+        "Jug_Entra": "JUAN GURMENDEZ",
+        "camiseta": "17",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "53219",
+        "Jug_Sale": "JOAQUIN LARRAECHA",
+        "CarneEntra": "58110",
+        "Jug_Entra": "JOAQUIN CABANELAS",
+        "camiseta": "14",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "minutos": "85",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

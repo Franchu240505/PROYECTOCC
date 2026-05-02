@@ -1,0 +1,259 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "12",
+  "partido_id": "5201",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2004-08-10 10:15:00",
+    "Cancha": "HARAS CUC",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "5201"
+  },
+  "detalles": {
+    "nro_partido": "725",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "HARAS CUC",
+    "Fecha_Inicio": "2004-08-10 12:05:00",
+    "Fecha_fin": "2004-08-10 12:05:00",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18084",
+        "Nombre": "GERMAN ALFREDO MOROSOLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "12954",
+        "Nombre": "IGNACIO ZUASNABAR",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18909",
+        "Nombre": "HECTOR DANIEL EROSA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "14681",
+        "Nombre": "DIEGO ROBINO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "14297",
+        "Nombre": "MILTON ARIEL MENDIETA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "17964",
+        "Nombre": "MARTIN ACOSTA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "11814",
+        "Nombre": "ALFONSO DE CASTRO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "13676",
+        "Nombre": "IGNACIO GALEANO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "13351",
+        "Nombre": "JULIO HERRERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22363",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "10887",
+        "Nombre": "HECTOR ALEJANDRO DEUS",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "13351",
+        "Jug_Sale": "JULIO HERRERA",
+        "CarneEntra": "18947",
+        "Jug_Entra": "ALEXANDER SHINGO TANAKA",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11814",
+        "Jug_Sale": "ALFONSO DE CASTRO",
+        "CarneEntra": "20242",
+        "Jug_Entra": "MATIAS LUIS ARAUJO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22363",
+        "Jug_Sale": "FEDERICO FERNANDEZ",
+        "CarneEntra": "21695",
+        "Jug_Entra": "DIEGO IGNACIO BORBA",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13676",
+        "Jug_Sale": "IGNACIO GALEANO",
+        "CarneEntra": "17919",
+        "Jug_Entra": "PEDRO MUSLERA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "11814",
+        "Nombre": "ALFONSO DE CASTRO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "13864",
+        "Nombre": "JUAN PABLO JUTGLA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13864",
+        "Jug_Sale": "JUAN PABLO JUTGLA",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

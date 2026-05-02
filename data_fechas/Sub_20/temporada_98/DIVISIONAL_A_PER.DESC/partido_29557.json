@@ -1,0 +1,275 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\" PER.DESC.",
+  "fecha": "5",
+  "partido_id": "29557",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2011-11-19 17:30:00",
+    "Cancha": "CENTRO MELILLA",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "29557"
+  },
+  "detalles": {
+    "nro_partido": "453",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" PER.DESC.",
+    "Cancha": "CENTRO MELILLA",
+    "Fecha_Inicio": "2011-11-19 19:15:00",
+    "Fecha_fin": "2011-11-19 19:15:00",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34406",
+        "Nombre": "FRANCO ANTONIO RICARDI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "35502",
+        "Nombre": "AGUSTIN DRUILLET",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "35106",
+        "Nombre": "AGUSTIN CURBELO",
+        "camiseta": "52",
+        "Capitan": ""
+      },
+      {
+        "carne": "33168",
+        "Nombre": "JOAQUIN IGLESIAS",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "35144",
+        "Nombre": "SEBASTIAN FONTES",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "36313",
+        "Nombre": "JOSE MATHIAS ALONSO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35202",
+        "Nombre": "SANTIAGO BELLO",
+        "camiseta": "49",
+        "Capitan": ""
+      },
+      {
+        "carne": "35162",
+        "Nombre": "FRANCO JUAREZ",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "35501",
+        "Nombre": "SEBASTIAN DRUILLET",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "29950",
+        "Nombre": "DIEGO MUJICA",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "29861",
+        "Nombre": "SANTIAGO JOSE PEREZ",
+        "camiseta": "43",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35144",
+        "Jug_Sale": "SEBASTIAN FONTES",
+        "CarneEntra": "24796",
+        "Jug_Entra": "SANTIAGO ROSSI",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35202",
+        "Jug_Sale": "SANTIAGO BELLO",
+        "CarneEntra": "23446",
+        "Jug_Entra": "DIEGO GIMENEZ",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35501",
+        "Jug_Sale": "SEBASTIAN DRUILLET",
+        "CarneEntra": "31617",
+        "Jug_Entra": "SANTIAGO MATO",
+        "camiseta": "37",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35162",
+        "Jug_Sale": "FRANCO JUAREZ",
+        "CarneEntra": "36693",
+        "Jug_Entra": "JUAN PABLO BANCHERO",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33168",
+        "Jug_Sale": "JOAQUIN IGLESIAS",
+        "CarneEntra": "28540",
+        "Jug_Entra": "JUAN ANDRES SILVA",
+        "camiseta": "35",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29950",
+        "Nombre": "DIEGO MUJICA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29950",
+        "Nombre": "DIEGO MUJICA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOSE MATHIAS ALONSO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35525",
+        "Nombre": "JORGE SANTIAGO PACHECO",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "28240",
+        "Nombre": "ALBERTO JUAN BOCKING",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32417",
+        "Nombre": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28240",
+        "Jug_Sale": "ALBERTO JUAN BOCKING",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "4",
+  "partido_id": "1389",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2003-06-01 10:00:00",
+    "Cancha": "MVCC",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "1389"
+  },
+  "detalles": {
+    "nro_partido": "195",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2003-06-01 12:00:00",
+    "Fecha_fin": "2003-06-01 12:00:00",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16345",
+        "Nombre": "HEBERT JOEL PLACERES",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "8989",
+        "Nombre": "GABRIEL GERARDO GRECCO",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "19910",
+        "Nombre": "SEBASTIAN OSCAR ESTEVEZ",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "18409",
+        "Nombre": "DIEGO FERNANDO CASTRILLEJO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19251",
+        "Nombre": "JUAN MARTIN IRIGOYEN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "17068",
+        "Nombre": "RAFAEL FEDERICO MORATO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18413",
+        "Nombre": "GABRIEL MARCELO DREWS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "15616",
+        "Nombre": "SEBASTIAN DOMINGO ETCHEVERRY",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "12833",
+        "Nombre": "JORGE PABLO CORREA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "12790",
+        "Nombre": "DIEGO BENSION",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "8989",
+        "Jug_Sale": "GABRIEL GERARDO GRECCO",
+        "CarneEntra": "11121",
+        "Jug_Entra": "PAUL ALFRED MARTIN",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20289",
+        "Jug_Sale": "CARLOS ARMANDO ROTTONDO",
+        "CarneEntra": "18911",
+        "Jug_Entra": "MARCELO ANDRES DREWS",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15616",
+        "Jug_Sale": "SEBASTIAN DOMINGO ETCHEVERRY",
+        "CarneEntra": "19634",
+        "Jug_Entra": "ANDRES FERNANDO LADANYI",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12790",
+        "Jug_Sale": "DIEGO BENSION",
+        "CarneEntra": "18057",
+        "Jug_Entra": "GUSTAVO CHIARINO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19910",
+        "Jug_Sale": "SEBASTIAN OSCAR ESTEVEZ",
+        "CarneEntra": "16325",
+        "Jug_Entra": "JUAN ANDRES FLORES",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18057",
+        "Nombre": "GUSTAVO CHIARINO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JORGE PABLO CORREA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9067",
+        "Nombre": "DIEGO ANTONIO KENNY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19838",
+        "Nombre": "DIEGO SCASSO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "10626",
+        "Jug_Entra": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "17309",
+        "Jug_Entra": "GUSTAVO FERRES",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "11147",
+        "Jug_Entra": "DIEGO RODOLFO PEREZ",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ANDRES SUPERVIELLE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

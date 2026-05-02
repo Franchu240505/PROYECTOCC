@@ -1,0 +1,282 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"C\" TITULO y ASCENSO",
+  "fecha": "7",
+  "partido_id": "38068",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2013-11-17 11:00:00",
+    "Cancha": "ELBIO FERNANDEZ",
+    "Locatario": "ELBIO FERNANDEZ",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "38068"
+  },
+  "detalles": {
+    "nro_partido": "1584",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" TITULO y ASCENSO",
+    "Cancha": "ELBIO FERNANDEZ",
+    "Fecha_Inicio": "2013-11-17 12:50:00",
+    "Fecha_fin": "2013-11-17 12:50:00",
+    "Locatario": "ELBIO FERNANDEZ",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "36115",
+        "Nombre": "MAURICIO ANDRES PEÑA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24211",
+        "Nombre": "DIEGO QUIJANO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21641",
+        "Nombre": "ALVARO ANDRES MILA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "22193",
+        "Nombre": "DIEGO DOLCEY PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24954",
+        "Nombre": "FELIPE CARLOS MODERNELL",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22112",
+        "Nombre": "GUSTAVO PEDRO GALLINO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "31883",
+        "Nombre": "ANDONI JAVIER GOICOCHEA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26822",
+        "Nombre": "RAFAEL ALEJANDRO DAVYT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28083",
+        "Nombre": "JUAN PEDRO BALBI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "38674",
+        "Nombre": "RODRIGO MANUEL NOGUEIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19837",
+        "Nombre": "ANDRES ENRIQUE MESA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22112",
+        "Jug_Sale": "GUSTAVO PEDRO GALLINO",
+        "CarneEntra": "26332",
+        "Jug_Entra": "SEBASTIAN CARDOZO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24211",
+        "Jug_Sale": "DIEGO QUIJANO",
+        "CarneEntra": "27042",
+        "Jug_Entra": "MAXIMILIANO ALBERTO CHIRIBAO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31883",
+        "Jug_Sale": "ANDONI JAVIER GOICOCHEA",
+        "CarneEntra": "21798",
+        "Jug_Entra": "WALTER MARCELO SOSA",
+        "camiseta": "81",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28083",
+        "Jug_Sale": "JUAN PEDRO BALBI",
+        "CarneEntra": "22069",
+        "Jug_Entra": "MAURO DANIEL MASTRANGELO",
+        "camiseta": "81",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26822",
+        "Jug_Sale": "RAFAEL ALEJANDRO DAVYT",
+        "CarneEntra": "25260",
+        "Jug_Entra": "DIEGO THEODOSOPOULOS",
+        "camiseta": "77",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "23399",
+        "Jug_Entra": "FRANCISCO MARIA RUBIO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "35280",
+        "Jug_Entra": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

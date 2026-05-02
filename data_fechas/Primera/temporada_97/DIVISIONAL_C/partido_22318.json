@@ -1,0 +1,280 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "1",
+  "partido_id": "22318",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2010-04-25 10:00:00",
+    "Cancha": "HARAS DEL RINCON",
+    "Locatario": "DEPORTIVO DURBAN",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "22318"
+  },
+  "detalles": {
+    "nro_partido": "20",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "HARAS DEL RINCON",
+    "Fecha_Inicio": "2010-04-25 12:00:00",
+    "Fecha_fin": "2010-04-25 12:00:00",
+    "Locatario": "DEPORTIVO DURBAN",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "19813",
+        "Nombre": "PABLO ALFREDO CASSARINO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21425",
+        "Nombre": "JUAN IGNACIO FERNANDEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "17180",
+        "Nombre": "JUAN PABLO DECIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21427",
+        "Nombre": "ANDRES TILVE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33619",
+        "Nombre": "VICTOR ANDRES FUICA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20183",
+        "Nombre": "PABLO BRUGNINI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22966",
+        "Nombre": "ANIBAL IGNACIO DURAN",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22221",
+        "Nombre": "EDUARDO ALBISTUR",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16311",
+        "Nombre": "GASTON CAMBRE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "32363",
+        "Nombre": "FACUNDO JOAQUIN FRATELLI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23170",
+        "Nombre": "GUILLERMO PASSOS",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23170",
+        "Jug_Sale": "GUILLERMO PASSOS",
+        "CarneEntra": "31656",
+        "Jug_Entra": "RODRIGO MATIAS FRATELLI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22221",
+        "Jug_Sale": "EDUARDO ALBISTUR",
+        "CarneEntra": "13778",
+        "Jug_Entra": "MARCELO SERGIO ICASURIAGA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22966",
+        "Jug_Sale": "ANIBAL IGNACIO DURAN",
+        "CarneEntra": "22145",
+        "Jug_Entra": "GONZALO ALBERTO LARRAURI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17180",
+        "Jug_Sale": "JUAN PABLO DECIA",
+        "CarneEntra": "23170",
+        "Jug_Entra": "GUILLERMO PASSOS",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22221",
+        "Nombre": "EDUARDO ALBISTUR",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ANDRES TILVE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "27417",
+        "Jug_Entra": "RAFAEL UBILLA",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

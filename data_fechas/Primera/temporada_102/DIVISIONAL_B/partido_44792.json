@@ -1,0 +1,273 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "11",
+  "partido_id": "44792",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2015-07-12 09:00:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "LA BLANQUEADA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "44792"
+  },
+  "detalles": {
+    "nro_partido": "719",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2015-07-12 11:00:00",
+    "Fecha_fin": "2015-07-12 11:00:00",
+    "Locatario": "LA BLANQUEADA",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23480",
+        "Nombre": "IGNACIO GASTON BIDEGAIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31731",
+        "Nombre": "FABIAN LOMBARDO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "37987",
+        "Nombre": "MAXIMILIANO LARRIONDA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "37362",
+        "Nombre": "HORACIO REYNOSO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33307",
+        "Nombre": "NICOLAS SILVERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25090",
+        "Nombre": "DARIO MACEDO",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "21301",
+        "Nombre": "ANDRES BRUM",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33289",
+        "Nombre": "RENZO BADARACCO",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "27597",
+        "Nombre": "SANTIAGO LOPEZ PINTOS",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "18631",
+        "Nombre": "ALVARO PINO",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19194",
+        "Nombre": "AGUSTIN FARACHIO",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27597",
+        "Jug_Sale": "SANTIAGO LOPEZ PINTOS",
+        "CarneEntra": "30432",
+        "Jug_Entra": "IGNACIO OLIVERA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33289",
+        "Jug_Sale": "RENZO BADARACCO",
+        "CarneEntra": "39879",
+        "Jug_Entra": "IGNACIO ADINOLFI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33307",
+        "Jug_Sale": "NICOLAS SILVERA",
+        "CarneEntra": "33288",
+        "Jug_Entra": "RODRIGO GUSTAVO FERNANDEZ",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31731",
+        "Jug_Sale": "FABIAN LOMBARDO",
+        "CarneEntra": "38026",
+        "Jug_Entra": "GERARDO MURES",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21301",
+        "Jug_Sale": "ANDRES BRUM",
+        "CarneEntra": "26415",
+        "Jug_Entra": "MARTIN GABRIEL MORILLO",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19194",
+        "Nombre": "AGUSTIN FARACHIO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33289",
+        "Nombre": "RENZO BADARACCO",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29796",
+        "Jug_Sale": "JUAN IGNACIO PUPPO",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "34",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "74191",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2021-11-14 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "5",
+    "Visitante": "J.M.L.M",
+    "GV": "1",
+    "ID": "74191"
+  },
+  "detalles": {
+    "nro_partido": "956",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-11-14 13:00:00",
+    "Fecha_fin": "2021-11-14 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "20"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "99",
+        "minutos": "81"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "minutos": "68",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "44",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "84",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "87",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "66",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "IGNACIO MACHADO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45776",
+        "Nombre": "NICOLAS DOMINGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "32469",
+        "Nombre": "LUIS EMILIO MOREIRA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "46705",
+        "Nombre": "JUAN PABLO GONZALEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "27261",
+        "Nombre": "DIEGO MATIAS RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "47375",
+        "Nombre": "JOAQUIN MARQUEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46862",
+        "Nombre": "JUAN IGNACIO GARCIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "43859",
+        "Nombre": "AGUSTIN MOREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "47184",
+        "Nombre": "NICOLAS FLEGINSKY",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24053",
+        "Nombre": "JUAN IGNACIO MORO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "31667",
+        "Nombre": "DIEGO MARTIN BONAUDI",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46431",
+        "Nombre": "RAFAEL MORON",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27261",
+        "Jug_Sale": "DIEGO MATIAS RODRIGUEZ",
+        "CarneEntra": "42577",
+        "Jug_Entra": "IGNACIO CHRISTOPHERSEN",
+        "camiseta": "18",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "32469",
+        "Jug_Sale": "LUIS EMILIO MOREIRA",
+        "CarneEntra": "38900",
+        "Jug_Entra": "GONZALO SCHIAFFARINO",
+        "camiseta": "7",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "47184",
+        "Jug_Sale": "NICOLAS FLEGINSKY",
+        "CarneEntra": "47379",
+        "Jug_Entra": "FEDERICO DANIEL GONZALEZ",
+        "camiseta": "19",
+        "minutos": "69"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46705",
+        "Nombre": "JUAN PABLO GONZALEZ",
+        "minutos": "18",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "14",
+  "partido_id": "28653",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2011-10-05 21:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "A.E.B.U",
+    "GV": "4",
+    "ID": "28653"
+  },
+  "detalles": {
+    "nro_partido": "309",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-10-05 23:15:00",
+    "Fecha_fin": "2011-10-05 23:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "A.E.B.U",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26731",
+        "Nombre": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "35525",
+        "Nombre": "JORGE SANTIAGO PACHECO",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35525",
+        "Jug_Sale": "JORGE SANTIAGO PACHECO",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30216",
+        "Jug_Sale": "JOAQUIN MARQUES",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "33261",
+        "Jug_Entra": "JOAQUIN PONCE DE LEON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24998",
+        "Nombre": "PABLO ANDRES ERRAZOLA",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26539",
+        "Nombre": "JUAN IGNACIO RAMOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28706",
+        "Nombre": "GONZALO DE PENA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26213",
+        "Nombre": "IVAN BOUISSA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26985",
+        "Nombre": "JUAN PABLO DE BAEREMAECKER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26296",
+        "Nombre": "MARTIN GUSTAVO VIGGIANO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "31386",
+        "Nombre": "IGNACIO MORATORIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "29541",
+        "Nombre": "DIEGO GUTIERREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "28038",
+        "Nombre": "MAXIMILIANO CHIAPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28272",
+        "Nombre": "SERGIO IGNACIO VICO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26540",
+        "Nombre": "SEBASTIAN CALDERON",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26296",
+        "Jug_Sale": "MARTIN GUSTAVO VIGGIANO",
+        "CarneEntra": "26207",
+        "Jug_Entra": "MAURO PEREZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24998",
+        "Jug_Sale": "PABLO ANDRES ERRAZOLA",
+        "CarneEntra": "34287",
+        "Jug_Entra": "PABLO HEBERLING",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26985",
+        "Jug_Sale": "JUAN PABLO DE BAEREMAECKER",
+        "CarneEntra": "26296",
+        "Jug_Entra": "MARTIN GUSTAVO VIGGIANO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29541",
+        "Jug_Sale": "DIEGO GUTIERREZ",
+        "CarneEntra": "26985",
+        "Jug_Entra": "JUAN PABLO DE BAEREMAECKER",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28706",
+        "Jug_Sale": "GONZALO DE PENA",
+        "CarneEntra": "29541",
+        "Jug_Entra": "DIEGO GUTIERREZ",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26213",
+        "Nombre": "IVAN BOUISSA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28706",
+        "Nombre": "GONZALO DE PENA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28706",
+        "Nombre": "GONZALO DE PENA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28706",
+        "Nombre": "GONZALO DE PENA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

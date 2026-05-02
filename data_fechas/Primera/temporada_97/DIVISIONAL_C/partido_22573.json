@@ -1,0 +1,287 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "3",
+  "partido_id": "22573",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2010-05-16 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "RANGERS",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "22573"
+  },
+  "detalles": {
+    "nro_partido": "166",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-05-16 12:00:00",
+    "Fecha_fin": "2010-05-16 12:00:00",
+    "Locatario": "RANGERS",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33323",
+        "Nombre": "RICARDO NICOLAS FACAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "19015",
+        "Nombre": "PABLO ANDRES ALDAYA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29589",
+        "Nombre": "FLAVIO JUNIOR PRICOLI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18229",
+        "Nombre": "GERMAN ANDRES CRAPUCHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23622",
+        "Nombre": "NICOLAS BYK",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18823",
+        "Nombre": "SANTIAGO ADOLFO DIAZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33861",
+        "Nombre": "RODRIGO ACOSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21494",
+        "Nombre": "PABLO DANIEL LAMELA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22559",
+        "Nombre": "MARTIN RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32917",
+        "Nombre": "SEBASTIAN JOURDAN",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28654",
+        "Nombre": "FEDERICO ISLAS",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21494",
+        "Jug_Sale": "PABLO DANIEL LAMELA",
+        "CarneEntra": "32693",
+        "Jug_Entra": "AGUSTIN JOURDAN",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28654",
+        "Jug_Sale": "FEDERICO ISLAS",
+        "CarneEntra": "21386",
+        "Jug_Entra": "EMILIANO PEDRAGOSA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23622",
+        "Jug_Sale": "NICOLAS BYK",
+        "CarneEntra": "32734",
+        "Jug_Entra": "CHRISTIAN ADAN ARRIOLA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18823",
+        "Jug_Sale": "SANTIAGO ADOLFO DIAZ",
+        "CarneEntra": "18847",
+        "Jug_Entra": "SEBASTIAN ALEJANDRO GARBORA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18823",
+        "Jug_Sale": "SANTIAGO ADOLFO DIAZ",
+        "CarneEntra": "32211",
+        "Jug_Entra": "JOAQUIN JOURDAN",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "PABLO ANDRES ALDAYA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

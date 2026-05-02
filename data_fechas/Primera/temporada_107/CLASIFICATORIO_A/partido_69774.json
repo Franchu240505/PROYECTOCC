@@ -1,0 +1,291 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "7",
+  "partido_id": "69774",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2020-11-15 09:00:00",
+    "Cancha": "CARRASCO LAWN TENIS (KM 23)",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "69774"
+  },
+  "detalles": {
+    "nro_partido": "52",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "CARRASCO LAWN TENIS (KM 23)",
+    "Fecha_Inicio": "2020-11-15 10:50:00",
+    "Fecha_fin": "2020-11-15 10:50:00",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "28362",
+        "Nombre": "JUAN PABLO MARSICANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29732",
+        "Nombre": "FERNANDO ARTOLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "29072",
+        "Nombre": "BRUNO RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "31952",
+        "Nombre": "JOAQUIN REBELLATO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "37605",
+        "Nombre": "FELIPE DORNELES",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "28371",
+        "Nombre": "MAXIMILIANO JAVIER CRISTIANI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26011",
+        "Nombre": "MAURO GIAMMARCHI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "41007",
+        "Nombre": "GERARDO SACCO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "50239",
+        "Nombre": "FRANCISCO AGUSTIN PERTUSSO",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26011",
+        "Jug_Sale": "MAURO GIAMMARCHI",
+        "CarneEntra": "23708",
+        "Jug_Entra": "LEANDRO JOSE FERNANDEZ",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "29072",
+        "Jug_Sale": "BRUNO RODRIGUEZ",
+        "CarneEntra": "34065",
+        "Jug_Entra": "GABRIEL PFEFFER",
+        "camiseta": "45",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "28371",
+        "Jug_Sale": "MAXIMILIANO JAVIER CRISTIANI",
+        "CarneEntra": "26719",
+        "Jug_Entra": "MARTIN JOSE CRISTIANI",
+        "camiseta": "17",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "41007",
+        "Jug_Sale": "GERARDO SACCO",
+        "CarneEntra": "46250",
+        "Jug_Entra": "GUILLERMO JAVIER BECCHIO",
+        "camiseta": "31",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "19944",
+        "Jug_Sale": "MAURICIO JAVIER GENINAZZI",
+        "CarneEntra": "20675",
+        "Jug_Entra": "RODRIGO RAUL TURNES",
+        "camiseta": "56",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "29732",
+        "Jug_Sale": "FERNANDO ARTOLA",
+        "CarneEntra": "35444",
+        "Jug_Entra": "AXEL APRAHAMIAN",
+        "camiseta": "23",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "minutos": "63",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE DORNELES"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "34"
+      },
+      {
+        "CarneSale": "51504",
+        "Jug_Sale": "JUAN PEDRO TITO",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "81"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "85",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "30",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "77",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

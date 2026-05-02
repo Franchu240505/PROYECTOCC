@@ -1,0 +1,168 @@
+{
+  "temporada": "113",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "2",
+      "PG": "2",
+      "PE": "0",
+      "PP": "0",
+      "GF": "6",
+      "GC": "3",
+      "Puntos": "6"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "2",
+      "PG": "2",
+      "PE": "0",
+      "PP": "0",
+      "GF": "3",
+      "GC": "0",
+      "Puntos": "6"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "4",
+      "GC": "2",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "1",
+      "GC": "0",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "SAGRADA FAMILIA UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "2",
+      "GC": "1",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "TAPE",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "2",
+      "GC": "2",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "1",
+      "GC": "1",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "PLAYA HONDA UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "2",
+      "GC": "2",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "2",
+      "GC": "5",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS AZUL",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "7",
+      "GC": "3",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "4",
+      "GC": "2",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "CEIBOS CLUB",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "0",
+      "GC": "1",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "2",
+      "GC": "3",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "CARRASCO POLO CLUB",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "1",
+      "GC": "2",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "ALEMAN UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "0",
+      "PP": "2",
+      "GF": "3",
+      "GC": "7",
+      "Puntos": "0"
+    },
+    {
+      "Institucion": "OBC AZULGRANA.",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "0",
+      "PP": "2",
+      "GF": "0",
+      "GC": "6",
+      "Puntos": "0"
+    }
+  ]
+}

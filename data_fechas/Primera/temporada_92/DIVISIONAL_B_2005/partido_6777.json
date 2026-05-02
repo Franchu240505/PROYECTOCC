@@ -1,0 +1,286 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "4",
+  "partido_id": "6777",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2005-07-10 10:00:00",
+    "Cancha": "CHAMPAGNAT (15)",
+    "Locatario": "ESTUDIANTES ESPAÑOLES",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "6777"
+  },
+  "detalles": {
+    "nro_partido": "204",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "CHAMPAGNAT (15)",
+    "Fecha_Inicio": "2005-07-10 11:45:00",
+    "Fecha_fin": "2005-07-10 11:45:00",
+    "Locatario": "ESTUDIANTES ESPAÑOLES",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12923",
+        "Nombre": "CLAUDIO CESAR CABRERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "19723",
+        "Nombre": "FEDERICO JAVIER GEDANKE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "15713",
+        "Nombre": "MARCOS JAVIER ROSSI",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15086",
+        "Nombre": "LEONARDO FALKIN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22315",
+        "Nombre": "GONZALO CESAR ROMERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20673",
+        "Nombre": "MARCELO ASUAGA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23812",
+        "Nombre": "YAMANDU DELGADO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17934",
+        "Nombre": "MARTIN GONZALO PERERA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16963",
+        "Nombre": "FABRIZIO DEMARCO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "13307",
+        "Nombre": "EDUARDO ANDRES MEKINZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "12992",
+        "Nombre": "RAUL IGNACIO BENITEZ",
+        "camiseta": "92",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16963",
+        "Jug_Sale": "FABRIZIO DEMARCO",
+        "CarneEntra": "25120",
+        "Jug_Entra": "LUIS ALBERTO NASTASI",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23812",
+        "Jug_Sale": "YAMANDU DELGADO",
+        "CarneEntra": "25545",
+        "Jug_Entra": "ALEJANDRO ANTONIO NASTASI",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17934",
+        "Jug_Sale": "MARTIN GONZALO PERERA",
+        "CarneEntra": "19746",
+        "Jug_Entra": "RODRIGO RISSO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13307",
+        "Jug_Sale": "EDUARDO ANDRES MEKINZ",
+        "CarneEntra": "12195",
+        "Jug_Entra": "ALEJANDRO ANDRES GEDANKE",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "12195",
+        "Nombre": "ALEJANDRO ANDRES GEDANKE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "12923",
+        "Nombre": "CLAUDIO CESAR CABRERA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "CLAUDIO CESAR CABRERA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "37",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

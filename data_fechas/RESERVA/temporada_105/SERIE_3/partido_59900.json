@@ -1,0 +1,342 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "4",
+  "partido_id": "59900",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2018-09-22 11:20:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "14",
+    "Visitante": "SAN AGUSTIN",
+    "GV": "0",
+    "ID": "59900"
+  },
+  "detalles": {
+    "nro_partido": "196",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-09-22 13:05:00",
+    "Fecha_fin": "2018-09-22 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "14",
+    "puntos_locatario": "3",
+    "Visitante": "SAN AGUSTIN",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35673",
+        "Jug_Sale": "ALBERTO JERONIMO NOGUERA",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "0",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33117",
+        "Jug_Sale": "IGNACIO AGUSTIN KROGER",
+        "CarneEntra": "39427",
+        "Jug_Entra": "JUAN PEDRO CALANDRA",
+        "camiseta": "71",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "0",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "39604",
+        "Jug_Entra": "ALFONSO ENRIQUE FAVARO",
+        "camiseta": "7",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "37174",
+        "Jug_Entra": "IGNACIO FITIPALDO",
+        "camiseta": "24",
+        "minutos": "66"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "28",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "82",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "52",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "68",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "15",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "22",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "50",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "53",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "57",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "64",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "minutos": "71",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "minutos": "84",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "minutos": "72",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "43942",
+        "Nombre": "PABLO MONES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "43857",
+        "Nombre": "JOAQUIN CARRAU",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "47646",
+        "Nombre": "JUAN ANDRES NERVI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "46996",
+        "Nombre": "MATIAS MANUEL ACOSTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "44249",
+        "Nombre": "JUAN PABLO BAGOT",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "41699",
+        "Nombre": "FEDERICO AGUSTIN CORES",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "43861",
+        "Nombre": "RAFAEL ALEJANDRO BELLOCQ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "43948",
+        "Nombre": "JUAN IGNACIO VIDAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33875",
+        "Nombre": "ENRIQUE LEGARIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "41128",
+        "Nombre": "NICOLAS QUEIROLO",
+        "camiseta": "24",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33237",
+        "Nombre": "CARLOS LUIS MUSSO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33237",
+        "Jug_Sale": "CARLOS LUIS MUSSO",
+        "CarneEntra": "47315",
+        "Jug_Entra": "FRANCO BOTTERO",
+        "camiseta": "26",
+        "minutos": "33"
+      },
+      {
+        "CarneSale": "44249",
+        "Jug_Sale": "JUAN PABLO BAGOT",
+        "CarneEntra": "33234",
+        "Jug_Entra": "IGNACIO SOSA",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46996",
+        "Jug_Sale": "MATIAS MANUEL ACOSTA",
+        "CarneEntra": "44249",
+        "Jug_Entra": "JUAN PABLO BAGOT",
+        "camiseta": "3",
+        "minutos": "61"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO AGUSTIN CORES"
+      }
+    ],
+    "expulsados": []
+  }
+}

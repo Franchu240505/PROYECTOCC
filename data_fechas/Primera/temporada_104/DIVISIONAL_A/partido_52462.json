@@ -1,0 +1,278 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "1",
+  "partido_id": "52462",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2017-04-23 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "GV": "1",
+    "ID": "52462"
+  },
+  "detalles": {
+    "nro_partido": "5",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-04-23 13:04:00",
+    "Fecha_fin": "2017-04-23 13:04:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "66",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "18",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "97",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "91",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "24",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "PABLO CRISTOBO"
+      },
+      {
+        "Nombre": "FELIPE JUAN URIOSTE"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "32644",
+        "Nombre": "JOSE IGNACIO STRATTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33102",
+        "Nombre": "NICOLAS EMILIO LASSERRA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "43591",
+        "Nombre": "BRUNO LENZUE",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "33775",
+        "Nombre": "BRUNO FRANCO PASTORINO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33533",
+        "Nombre": "GUILLERMO GONZALO DE ARMAS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40527",
+        "Nombre": "SANTIAGO LARRALDE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "29926",
+        "Nombre": "JOAQUIN TEJERIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43407",
+        "Nombre": "LAUTARO GALINIANES",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "33101",
+        "Nombre": "LEONARDO SEBASTIAN VIDALIN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33056",
+        "Nombre": "PABLO PANTIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32028",
+        "Nombre": "FACUNDO RODRIGUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33775",
+        "Jug_Sale": "BRUNO FRANCO PASTORINO",
+        "CarneEntra": "38777",
+        "Jug_Entra": "LADARIO MARCELO DA ROSA",
+        "camiseta": "21",
+        "minutos": "12"
+      },
+      {
+        "CarneSale": "33056",
+        "Jug_Sale": "PABLO PANTIN",
+        "CarneEntra": "32503",
+        "Jug_Entra": "SANTIAGO ESTEBAN GONZALEZ",
+        "camiseta": "7",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "29926",
+        "Jug_Sale": "JOAQUIN TEJERIA",
+        "CarneEntra": "34504",
+        "Jug_Entra": "JUAN SEBASTIAN DINI",
+        "camiseta": "25",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "33101",
+        "Jug_Sale": "LEONARDO SEBASTIAN VIDALIN",
+        "CarneEntra": "43708",
+        "Jug_Entra": "FERNANDO ANDRES VITABAR",
+        "camiseta": "23",
+        "minutos": "91"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32028",
+        "Nombre": "FACUNDO RODRIGUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO LARRALDE"
+      }
+    ],
+    "expulsados": []
+  }
+}

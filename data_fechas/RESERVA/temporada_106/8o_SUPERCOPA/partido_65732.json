@@ -1,0 +1,290 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "8º SUPERCOPA",
+  "fecha": "2",
+  "partido_id": "65732",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2019-09-28 11:15:00",
+    "Cancha": "CITY PARK",
+    "Locatario": "CITY PARK",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "65732"
+  },
+  "detalles": {
+    "nro_partido": "252",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "8º SUPERCOPA",
+    "Cancha": "CITY PARK",
+    "Fecha_Inicio": "2019-09-28 13:30:00",
+    "Fecha_fin": "2019-09-28 13:30:00",
+    "Locatario": "CITY PARK",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51668",
+        "Nombre": "AGUSTIN EDUARDO JARA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37402",
+        "Nombre": "EDUARDO TORRES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51671",
+        "Nombre": "JUAN IGNACIO IBARRA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44208",
+        "Nombre": "MANUEL AGUSTIN TRAVERSO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "35490",
+        "Nombre": "MATHIAS RODRIGUEZ",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "42749",
+        "Nombre": "LUCAS BAEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "49901",
+        "Nombre": "LEANDRO JAVIER PEREZ",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44608",
+        "Nombre": "PABLO MATIAS STRATA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "33967",
+        "Nombre": "ANDRES YAFFE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37347",
+        "Nombre": "NICOLAS GONZALEZ",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "41877",
+        "Nombre": "MAURO SEBASTIAN DE SOUZA LEAL",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37402",
+        "Jug_Sale": "EDUARDO TORRES",
+        "CarneEntra": "42702",
+        "Jug_Entra": "JONATHAN NERY MARTINEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49901",
+        "Jug_Sale": "LEANDRO JAVIER PEREZ",
+        "CarneEntra": "30486",
+        "Jug_Entra": "SANTIAGO IVAN DE FREITAS",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41877",
+        "Jug_Sale": "MAURO SEBASTIAN DE SOUZA LEAL",
+        "CarneEntra": "38503",
+        "Jug_Entra": "SEBASTIAN RISSOTTO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44608",
+        "Jug_Sale": "PABLO MATIAS STRATA",
+        "CarneEntra": "42966",
+        "Jug_Entra": "LEONARDO MARTIN SAMPEREZ",
+        "camiseta": "77",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51671",
+        "Jug_Sale": "JUAN IGNACIO IBARRA",
+        "CarneEntra": "50272",
+        "Jug_Entra": "KEVIN EDUARDO JAVIER",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "4",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "95",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "EDUARDO GABRIEL PEIRANO"
+      },
+      {
+        "Nombre": "LUIS IGNACIO RAFFO"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO MARAFFI",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JUAN PEDRO BELO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

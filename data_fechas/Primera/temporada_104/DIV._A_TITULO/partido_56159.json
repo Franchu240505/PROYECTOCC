@@ -1,0 +1,277 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "56159",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2017-11-03 20:30:00",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "56159"
+  },
+  "detalles": {
+    "nro_partido": "1190",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"A\" TITULO",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Fecha_Inicio": "2017-11-03 22:19:00",
+    "Fecha_fin": "2017-11-03 22:19:00",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "28362",
+        "Nombre": "JUAN PABLO MARSICANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "27195",
+        "Nombre": "MATIAS NICOLAS RODRIGUEZ",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "22253",
+        "Nombre": "LUCAS MORISIO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "43969",
+        "Nombre": "MAURO DONNANGELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38065",
+        "Nombre": "JOAQUIN ARRETCHE",
+        "camiseta": "52",
+        "Capitan": ""
+      },
+      {
+        "carne": "28144",
+        "Nombre": "ANDRES ANTONIO BESIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "29072",
+        "Nombre": "BRUNO RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20675",
+        "Nombre": "RODRIGO RAUL TURNES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26011",
+        "Nombre": "MAURO GIAMMARCHI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35975",
+        "Nombre": "RODRIGO SCHRAMM",
+        "camiseta": "47",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35975",
+        "Jug_Sale": "RODRIGO SCHRAMM",
+        "CarneEntra": "46922",
+        "Jug_Entra": "FRANCO NICOLA",
+        "camiseta": "54",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "20675",
+        "Jug_Sale": "RODRIGO RAUL TURNES",
+        "CarneEntra": "44291",
+        "Jug_Entra": "IGNACIO GEISINGER",
+        "camiseta": "83",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22253",
+        "Nombre": "LUCAS MORISIO",
+        "minutos": "60",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26011",
+        "Nombre": "MAURO GIAMMARCHI",
+        "minutos": "21",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35975",
+        "Nombre": "RODRIGO SCHRAMM",
+        "minutos": "78",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34230",
+        "Nombre": "ENRIQUE BELO",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40060",
+        "Jug_Sale": "MATEO LONG",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "34230",
+        "Jug_Sale": "ENRIQUE BELO",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "9",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "minutos": "81"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "68",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "minutos": "18",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

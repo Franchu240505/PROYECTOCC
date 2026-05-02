@@ -1,0 +1,265 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "1",
+  "partido_id": "70350",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2021-07-10 13:30:00",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "70350"
+  },
+  "detalles": {
+    "nro_partido": "1",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Fecha_Inicio": "2021-07-10 15:15:00",
+    "Fecha_fin": "2021-07-10 15:15:00",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48915",
+        "Nombre": "FACUNDO CURT GEISINGER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46708",
+        "Nombre": "AGUSTIN RAUL RODRIGUEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "48826",
+        "Nombre": "JOAQUIN PODESTA",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "44908",
+        "Nombre": "EDUARDO ARTAGAVEYTIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "46797",
+        "Nombre": "PIERO SCARONE",
+        "camiseta": "42",
+        "Capitan": ""
+      },
+      {
+        "carne": "44291",
+        "Nombre": "IGNACIO GEISINGER",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47761",
+        "Nombre": "JUAN IGNACIO POTRIE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "44899",
+        "Nombre": "JUAN MARTIN DEFFEMINIS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "48917",
+        "Nombre": "FRANCISCO ALGORTA",
+        "camiseta": "74",
+        "Capitan": ""
+      },
+      {
+        "carne": "48364",
+        "Nombre": "JUAN FELIPE RUIZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46795",
+        "Nombre": "BRUNO ABBATE",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47761",
+        "Jug_Sale": "JUAN IGNACIO POTRIE",
+        "CarneEntra": "47764",
+        "Jug_Entra": "BRUNO ZEFFERINO",
+        "camiseta": "11",
+        "minutos": "47"
+      },
+      {
+        "CarneSale": "48826",
+        "Jug_Sale": "JOAQUIN PODESTA",
+        "CarneEntra": "45118",
+        "Jug_Entra": "LUCAS MARIA PEREIRA",
+        "camiseta": "40",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "48917",
+        "Jug_Sale": "FRANCISCO ALGORTA",
+        "CarneEntra": "49606",
+        "Jug_Entra": "ALEJO MONTERROSO",
+        "camiseta": "88",
+        "minutos": "84"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "BRUNO ABBATE"
+      },
+      {
+        "Nombre": "JUAN IGNACIO POTRIE"
+      },
+      {
+        "Nombre": "FRANCISCO ALGORTA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51222",
+        "Nombre": "FRANCISCO JAVIER ARMAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "39",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46366",
+        "Jug_Sale": "IGNACIO MESIAS",
+        "CarneEntra": "46842",
+        "Jug_Entra": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "49018",
+        "Jug_Entra": "IGNACIO GARCIA",
+        "camiseta": "18",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "65",
+        "EnContra": "1"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "70",
+        "EnContra": "1"
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "minutos": "92",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JOAQUIN BLANCO"
+      },
+      {
+        "Nombre": "MANUEL IRULEGUY"
+      }
+    ],
+    "expulsados": []
+  }
+}

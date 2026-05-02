@@ -1,0 +1,295 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "9",
+  "partido_id": "19996",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2009-08-02 10:00:00",
+    "Cancha": "COMPLEJO DE LEÓN",
+    "Locatario": "LA PALOMA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "19996"
+  },
+  "detalles": {
+    "nro_partido": "591",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "COMPLEJO DE LEÓN",
+    "Fecha_Inicio": "2009-08-02 11:45:00",
+    "Fecha_fin": "2009-08-02 11:45:00",
+    "Locatario": "LA PALOMA",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "17812",
+        "Nombre": "DANIEL HUGO GUTIERREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "31082",
+        "Nombre": "JUAN RAMON YANES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20467",
+        "Nombre": "ALEX RICHARD RAMOS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "31175",
+        "Nombre": "MATHIAS VIERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22201",
+        "Nombre": "ALEJANDRO CASABO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "17553",
+        "Nombre": "MARCOS ADRIAN SARAVIA",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20973",
+        "Nombre": "GONZALO MORALES",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "29923",
+        "Nombre": "JULIO ANDRES GASTELUMENDI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "12950",
+        "Nombre": "SEBASTIAN SHAW",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "30491",
+        "Nombre": "LUIS ENRIQUE DURANTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26151",
+        "Nombre": "CARLOS ALBERTO FRANCO",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30491",
+        "Jug_Sale": "LUIS ENRIQUE DURANTE",
+        "CarneEntra": "26469",
+        "Jug_Entra": "OSCAR MARTIN BADALA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31175",
+        "Jug_Sale": "MATHIAS VIERA",
+        "CarneEntra": "22461",
+        "Jug_Entra": "PABLO DANIEL ORIBE",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20973",
+        "Jug_Sale": "GONZALO MORALES",
+        "CarneEntra": "29800",
+        "Jug_Entra": "BRUNO GASTON LAGUNA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29923",
+        "Jug_Sale": "JULIO ANDRES GASTELUMENDI",
+        "CarneEntra": "31967",
+        "Jug_Entra": "HUGO ROUSSERIE",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26151",
+        "Jug_Sale": "CARLOS ALBERTO FRANCO",
+        "CarneEntra": "29790",
+        "Jug_Entra": "DIEGO ANDRES BELLINI",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "12950",
+        "Nombre": "SEBASTIAN SHAW",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31175",
+        "Nombre": "MATHIAS VIERA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "19554",
+        "Jug_Entra": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "27",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

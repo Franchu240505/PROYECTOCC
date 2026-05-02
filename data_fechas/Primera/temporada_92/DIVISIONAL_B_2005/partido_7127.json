@@ -1,0 +1,257 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "7",
+  "partido_id": "7127",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2005-08-07 10:05:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "RANGERS",
+    "GV": "1",
+    "ID": "7127"
+  },
+  "detalles": {
+    "nro_partido": "399",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-08-07 11:55:00",
+    "Fecha_fin": "2005-08-07 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "RANGERS",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "PABLO MARIA PALADINO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19857",
+        "Nombre": "RODRIGO DANIEL ACOSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "15675",
+        "Nombre": "GASTON DEMORO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "19869",
+        "Nombre": "LEONARDO CARLOS RODRIGUEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "15867",
+        "Nombre": "CAMILO CHA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "19229",
+        "Nombre": "DIEGO ANDRES INOCENTE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24828",
+        "Nombre": "FABIAN SOSA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19228",
+        "Nombre": "MARCEL MAISSONAVE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "15990",
+        "Nombre": "GERMAN DIEGO LOPEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "12346",
+        "Nombre": "MARTIN JAVIER TIERRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "14905",
+        "Nombre": "CLAUDIO JOSE GONZALEZ",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21284",
+        "Nombre": "GUILLERMO ANGEL ARIOLI",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "15990",
+        "Jug_Sale": "GERMAN DIEGO LOPEZ",
+        "CarneEntra": "20805",
+        "Jug_Entra": "FACUNDO PEREIRA",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19869",
+        "Jug_Sale": "LEONARDO CARLOS RODRIGUEZ",
+        "CarneEntra": "13502",
+        "Jug_Entra": "PABLO VESCOVI",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19228",
+        "Jug_Sale": "MARCEL MAISSONAVE",
+        "CarneEntra": "23004",
+        "Jug_Entra": "ANGEL URRABURU",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12346",
+        "Jug_Sale": "MARTIN JAVIER TIERRA",
+        "CarneEntra": "18823",
+        "Jug_Entra": "SANTIAGO ADOLFO DIAZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21284",
+        "Jug_Sale": "GUILLERMO ANGEL ARIOLI",
+        "CarneEntra": "23004",
+        "Jug_Entra": "ANGEL URRABURU",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24828",
+        "Nombre": "FABIAN SOSA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

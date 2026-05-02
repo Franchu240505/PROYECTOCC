@@ -1,0 +1,300 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "6",
+  "partido_id": "63113",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2019-05-18 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD BRENDANS CLUB",
+    "GV": "1",
+    "ID": "63113"
+  },
+  "detalles": {
+    "nro_partido": "162",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-05-18 13:00:00",
+    "Fecha_fin": "2019-05-18 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD BRENDANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "40",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41003",
+        "Jug_Sale": "FEDERICO BARRIOS",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "59",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "minutos": "26",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATEO DI LORENZO"
+      },
+      {
+        "Nombre": "JUAN PEDRO BELO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40983",
+        "Nombre": "MATEO SEBASTIAN GARGANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42723",
+        "Nombre": "JOAQUIN ANDRES VIDAL",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "44073",
+        "Nombre": "FRANCO SOLANO",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "37508",
+        "Nombre": "JAVIER TOCAR",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45306",
+        "Nombre": "JUAN PEDRO TERRENO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40148",
+        "Nombre": "LUCCA FRANCCESCO CASTELLI",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "47263",
+        "Nombre": "FELIPE CASAL",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "39020",
+        "Nombre": "GASTON TRICARICO",
+        "camiseta": "0",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42722",
+        "Nombre": "LUCAS MORONI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "47799",
+        "Nombre": "CRISTIAN ROBERTO SAN MARTIN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33066",
+        "Nombre": "RAFAEL ESTEBAN GIMENEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42723",
+        "Jug_Sale": "JOAQUIN ANDRES VIDAL",
+        "CarneEntra": "23764",
+        "Jug_Entra": "JUAN MANUEL OTERO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33066",
+        "Jug_Sale": "RAFAEL ESTEBAN GIMENEZ",
+        "CarneEntra": "39018",
+        "Jug_Entra": "MAURO KARABELNIK",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47799",
+        "Jug_Sale": "CRISTIAN ROBERTO SAN MARTIN",
+        "CarneEntra": "40709",
+        "Jug_Entra": "NICOLAS MARCHESE",
+        "camiseta": "58",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39020",
+        "Jug_Sale": "GASTON TRICARICO",
+        "CarneEntra": "43891",
+        "Jug_Entra": "DIEGO LOPEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44073",
+        "Jug_Sale": "FRANCO SOLANO",
+        "CarneEntra": "51437",
+        "Jug_Entra": "FRANCISCO JOSE GARCHITORENA",
+        "camiseta": "40",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44073",
+        "Nombre": "FRANCO SOLANO",
+        "minutos": "16",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FRANCO SOLANO"
+      }
+    ],
+    "expulsados": []
+  }
+}

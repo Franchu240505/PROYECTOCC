@@ -1,0 +1,273 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "56454",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2017-11-12 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "PLAYA HONDA UNIVERSITARIO",
+    "GV": "2",
+    "ID": "56454"
+  },
+  "detalles": {
+    "nro_partido": "1250",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-11-12 13:15:00",
+    "Fecha_fin": "2017-11-12 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "PLAYA HONDA UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "34230",
+        "Nombre": "ENRIQUE BELO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34230",
+        "Jug_Sale": "ENRIQUE BELO",
+        "CarneEntra": "15398",
+        "Jug_Entra": "PABLO CRISTOBO",
+        "camiseta": "16",
+        "minutos": "48"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "19",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "3",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "11",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "21",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "44",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "40183",
+        "Nombre": "FERNANDO MICHEL CHACON",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "27601",
+        "Nombre": "PAOLO VANERIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42491",
+        "Nombre": "JORGE SEBASTIAN BRUSADIN",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "26828",
+        "Nombre": "JUAN IGNACIO MANERA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42744",
+        "Nombre": "MATHIAS ALVAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21624",
+        "Nombre": "FABIAN MARCELO GUERRERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22166",
+        "Nombre": "FEDERICO PUA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "46832",
+        "Nombre": "EMILIANO DANTAZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "27229",
+        "Nombre": "MARTIN HEBER GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46832",
+        "Jug_Sale": "EMILIANO DANTAZ",
+        "CarneEntra": "36095",
+        "Jug_Entra": "FRANCISCO INNELLA",
+        "camiseta": "33",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "27229",
+        "Jug_Sale": "MARTIN HEBER GARCIA",
+        "CarneEntra": "20292",
+        "Jug_Entra": "FRANCISCO FORNELLA",
+        "camiseta": "18",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "42744",
+        "Jug_Sale": "MATHIAS ALVAREZ",
+        "CarneEntra": "38334",
+        "Jug_Entra": "DIEGO VAZQUEZ",
+        "camiseta": "23",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22166",
+        "Nombre": "FEDERICO PUA",
+        "minutos": "3",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27229",
+        "Nombre": "MARTIN HEBER GARCIA",
+        "minutos": "37",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

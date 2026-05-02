@@ -1,0 +1,266 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "13",
+  "partido_id": "64832",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2019-09-01 09:00:00",
+    "Cancha": "Comp. \"LA REP. DE LIVERPOOL\"",
+    "Locatario": "LIVERPOOL UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "64832"
+  },
+  "detalles": {
+    "nro_partido": "102",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "Comp. \"LA REP. DE LIVERPOOL\"",
+    "Fecha_Inicio": "2019-09-01 10:50:00",
+    "Fecha_fin": "2019-09-01 10:50:00",
+    "Locatario": "LIVERPOOL UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25937",
+        "Nombre": "GABRIEL ANDRES MARTINEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38423",
+        "Nombre": "OCTAVIO OSVALDO CAZZOLA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "33231",
+        "Nombre": "SANTIAGO ANTUNEZ",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "48888",
+        "Nombre": "BRUNO GONZALEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42288",
+        "Nombre": "MATIAS EMANUEL BERNAT",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42668",
+        "Nombre": "MARCIO PEREZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "45065",
+        "Nombre": "MARCO ANDRES MANSULINO",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31175",
+        "Nombre": "MATHIAS VIERA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "31838",
+        "Nombre": "BAYROL MARTIN ALMADA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40586",
+        "Nombre": "BIAGIO MONZILLO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46516",
+        "Nombre": "HUGO ALEJANDRO CASTRO",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42668",
+        "Jug_Sale": "MARCIO PEREZ",
+        "CarneEntra": "42429",
+        "Jug_Entra": "DELIO AGUSTIN YAUZA",
+        "camiseta": "4",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "31838",
+        "Jug_Sale": "BAYROL MARTIN ALMADA",
+        "CarneEntra": "33418",
+        "Jug_Entra": "DIEGO MARTIN BESSONART",
+        "camiseta": "25",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "42288",
+        "Jug_Sale": "MATIAS EMANUEL BERNAT",
+        "CarneEntra": "30602",
+        "Jug_Entra": "JHOSIN MARCOS SENA",
+        "camiseta": "14",
+        "minutos": "90"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "32",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "14",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "79",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "18",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

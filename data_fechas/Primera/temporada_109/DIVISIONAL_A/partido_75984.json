@@ -1,0 +1,221 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "4",
+  "partido_id": "75984",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2022-05-15 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "GV": "1",
+    "ID": "75984"
+  },
+  "detalles": {
+    "nro_partido": "27",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-05-15 13:15:00",
+    "Fecha_fin": "2022-05-15 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "66"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "89",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "65",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS HAM",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35658",
+        "Nombre": "JOAQUIN ZEINAL",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "35085",
+        "Nombre": "IONATAN ISZAKOVITS",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "43323",
+        "Nombre": "MATIAS LIJTENSTEIN",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "29775",
+        "Nombre": "DIEGO MARTINEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "37385",
+        "Nombre": "FEDERICO BRENER",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "30179",
+        "Nombre": "ALEJANDRO JAVIER DULCINI",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "28319",
+        "Nombre": "MIKAEL LIJTENSTEIN",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39124",
+        "Nombre": "DARIO SZTERMAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35104",
+        "Nombre": "MARTIN OPPENHEIMER",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "34651",
+        "Nombre": "MARCEL POZIOMEK",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35092",
+        "Nombre": "NICOLAS POZIOMEK",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "34651",
+        "Nombre": "MARCEL POZIOMEK",
+        "minutos": "69",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

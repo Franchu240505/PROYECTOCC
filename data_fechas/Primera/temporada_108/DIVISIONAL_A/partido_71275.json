@@ -1,0 +1,285 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "71275",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2021-08-15 09:00:00",
+    "Cancha": "CARRASCO POLO",
+    "Locatario": "CARRASCO POLO CLUB",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "71275"
+  },
+  "detalles": {
+    "nro_partido": "44",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "CARRASCO POLO",
+    "Fecha_Inicio": "2021-08-15 10:50:00",
+    "Fecha_fin": "2021-08-15 10:50:00",
+    "Locatario": "CARRASCO POLO CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "40866",
+        "Nombre": "FACUNDO ROMANELLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53597",
+        "Nombre": "BAUTISTA DE LUCA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "29697",
+        "Nombre": "DIEGO LACURCIA",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "36092",
+        "Nombre": "ANDRES GABRIEL DIPOLITO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44449",
+        "Nombre": "MARTIN PIANGELUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44181",
+        "Nombre": "FRANCISCO LABAT",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "54361",
+        "Nombre": "FACUNDO TACUABE DE AVILA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33960",
+        "Nombre": "JOAQUIN VIRSAUSKAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "41650",
+        "Nombre": "FELIPE ZAS",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35206",
+        "Nombre": "FEDERICO LACURCIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39329",
+        "Nombre": "SANTIAGO ANTONINI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36092",
+        "Jug_Sale": "ANDRES GABRIEL DIPOLITO",
+        "CarneEntra": "24796",
+        "Jug_Entra": "SANTIAGO ROSSI",
+        "camiseta": "11",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33960",
+        "Jug_Sale": "JOAQUIN VIRSAUSKAS",
+        "CarneEntra": "35238",
+        "Jug_Entra": "JUAN MANUEL AVE",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41650",
+        "Jug_Sale": "FELIPE ZAS",
+        "CarneEntra": "44177",
+        "Jug_Entra": "JUAN MANUEL VERGA",
+        "camiseta": "7",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "39329",
+        "Jug_Sale": "SANTIAGO ANTONINI",
+        "CarneEntra": "45501",
+        "Jug_Entra": "IVAN AMADEO",
+        "camiseta": "3",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "35206",
+        "Jug_Sale": "FEDERICO LACURCIA",
+        "CarneEntra": "40864",
+        "Jug_Entra": "EZEQUIEL CAPOTE",
+        "camiseta": "10",
+        "minutos": "95"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35206",
+        "Nombre": "FEDERICO LACURCIA",
+        "minutos": "25",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53597",
+        "Nombre": "BAUTISTA DE LUCA",
+        "minutos": "94",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ANDRES GABRIEL DIPOLITO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32400",
+        "Jug_Sale": "MATIAS DANIEL RIOS",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "21",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "16",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "15",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "55",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

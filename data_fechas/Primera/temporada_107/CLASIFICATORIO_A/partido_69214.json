@@ -1,0 +1,261 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "14",
+  "partido_id": "69214",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2020-10-25 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CIRCULO DE TENIS MONTEVIDEO",
+    "GV": "0",
+    "ID": "69214"
+  },
+  "detalles": {
+    "nro_partido": "106",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-10-25 13:05:00",
+    "Fecha_fin": "2020-10-25 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "51504",
+        "Jug_Sale": "JUAN PEDRO TITO",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "16336",
+        "Jug_Entra": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "13",
+        "minutos": "85"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41112",
+        "Nombre": "AGUSTIN MIGUEL CORRADI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52471",
+        "Nombre": "NICOLAS PAWLACZYK",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "31382",
+        "Nombre": "NICOLAS VICENTE DE TORO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "23446",
+        "Nombre": "DIEGO GIMENEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "46367",
+        "Nombre": "CHRISTIAN CHABAY",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42648",
+        "Nombre": "AGUSTIN JOSE PODESTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "30612",
+        "Nombre": "SANTIAGO GERMAN FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39946",
+        "Nombre": "MAURO OSORIO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "29950",
+        "Nombre": "DIEGO MUJICA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "44462",
+        "Nombre": "SANTIAGO LAMANNA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23919",
+        "Nombre": "IGNACIO SALGUES",
+        "camiseta": "29",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42648",
+        "Jug_Sale": "AGUSTIN JOSE PODESTA",
+        "CarneEntra": "51430",
+        "Jug_Entra": "FACUNDO BRAVO",
+        "camiseta": "33",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "23919",
+        "Jug_Sale": "IGNACIO SALGUES",
+        "CarneEntra": "29826",
+        "Jug_Entra": "SANTIAGO GERMAN SILVA",
+        "camiseta": "92",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "30612",
+        "Jug_Sale": "SANTIAGO GERMAN FERNANDEZ",
+        "CarneEntra": "21536",
+        "Jug_Entra": "FRANCISCO SEBASTIAN FRONTINI",
+        "camiseta": "5",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "39946",
+        "Jug_Sale": "MAURO OSORIO",
+        "CarneEntra": "33773",
+        "Jug_Entra": "JUAN ANDRES MOROSOFF",
+        "camiseta": "80",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "29950",
+        "Jug_Sale": "DIEGO MUJICA",
+        "CarneEntra": "34891",
+        "Jug_Entra": "NICOLAS CHAIA",
+        "camiseta": "14",
+        "minutos": "85"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RES. DIV. \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "74810",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2021-12-04 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "1",
+    "ID": "74810"
+  },
+  "detalles": {
+    "nro_partido": "417",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RES. DIV. \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-12-04 10:52:00",
+    "Fecha_fin": "2021-12-04 10:52:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "91",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32400",
+        "Jug_Sale": "MATIAS DANIEL RIOS",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "7",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "99",
+        "minutos": "83"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "31265",
+        "Nombre": "AGUSTIN STANHAM",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42812",
+        "Nombre": "AGUSTIN WELTERS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "33448",
+        "Nombre": "IGNACIO ELORZA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "27314",
+        "Nombre": "ALEJO MORALES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "38391",
+        "Nombre": "NICOLAS MARIA RODRIGUEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "42839",
+        "Nombre": "GERVASIO DE POSADAS",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "32038",
+        "Nombre": "LUCAS MARIA GARCIA",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42816",
+        "Nombre": "ANDRES BUERO",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "43471",
+        "Nombre": "GERONIMO IRULEGUY",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "43472",
+        "Nombre": "JUAN PEDRO VARGAS",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "40049",
+        "Nombre": "SEBASTIAN JOSE FREYRE",
+        "camiseta": "74",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40049",
+        "Jug_Sale": "SEBASTIAN JOSE FREYRE",
+        "CarneEntra": "31896",
+        "Jug_Entra": "ALFONSO GUZMAN GALLO",
+        "camiseta": "32",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "38391",
+        "Jug_Sale": "NICOLAS MARIA RODRIGUEZ",
+        "CarneEntra": "34990",
+        "Jug_Entra": "MARTIN SORONDO",
+        "camiseta": "18",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "43471",
+        "Jug_Sale": "GERONIMO IRULEGUY",
+        "CarneEntra": "44133",
+        "Jug_Entra": "TOMAS ALVARES",
+        "camiseta": "99",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "33448",
+        "Jug_Sale": "IGNACIO ELORZA",
+        "CarneEntra": "39045",
+        "Jug_Entra": "SANTIAGO ASTIGARRAGA",
+        "camiseta": "44",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34990",
+        "Nombre": "MARTIN SORONDO",
+        "minutos": "70",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

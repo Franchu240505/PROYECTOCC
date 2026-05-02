@@ -1,0 +1,276 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL B \" TITUL-ASC\"",
+  "fecha": "1",
+  "partido_id": "5390",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2004-09-12 10:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "ASMEDIA",
+    "GV": "3",
+    "ID": "5390"
+  },
+  "detalles": {
+    "nro_partido": "985",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL B \" TITUL-ASC\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2004-09-12 12:06:00",
+    "Fecha_fin": "2004-09-12 12:06:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "ASMEDIA",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "18920",
+        "Jug_Entra": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "17489",
+        "Nombre": "SEBASTIAN NICOLAS BAS",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "14701",
+        "Nombre": "PABLO SANTIAGO CASTRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18856",
+        "Nombre": "LEONARDO HIERRO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "17563",
+        "Nombre": "JOSE LUIS SALVO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24641",
+        "Nombre": "FERNANDO CARLOS GAMARRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "15728",
+        "Nombre": "DIEGO SEBASTIAN FUENTES",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23466",
+        "Nombre": "DIEGO FERNANDO PASTORIZA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21022",
+        "Nombre": "NICOLAS BIASCO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "15813",
+        "Nombre": "JUAN MARCELO RIOS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23569",
+        "Nombre": "GUSTAVO NICOLAS FERNANDEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20943",
+        "Nombre": "MATIAS SEBASTIAN CORBO",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20943",
+        "Jug_Sale": "MATIAS SEBASTIAN CORBO",
+        "CarneEntra": "15716",
+        "Jug_Entra": "EDISON ALEJANDRO MARQUEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21022",
+        "Jug_Sale": "NICOLAS BIASCO",
+        "CarneEntra": "20943",
+        "Jug_Entra": "MATIAS SEBASTIAN CORBO",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21022",
+        "Nombre": "NICOLAS BIASCO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23569",
+        "Nombre": "GUSTAVO NICOLAS FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23569",
+        "Nombre": "GUSTAVO NICOLAS FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

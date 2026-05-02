@@ -1,0 +1,293 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "13",
+  "partido_id": "82942",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2023-07-29 11:15:00",
+    "Cancha": "OLD IVY",
+    "Locatario": "OLD IVY",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "82942"
+  },
+  "detalles": {
+    "nro_partido": "98",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD IVY",
+    "Fecha_Inicio": "2023-07-29 13:05:00",
+    "Fecha_fin": "2023-07-29 13:05:00",
+    "Locatario": "OLD IVY",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43339",
+        "Nombre": "THIAGO MAHIA",
+        "camiseta": "26",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45601",
+        "Nombre": "JUAN BAUTISTA VILLARONGA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "47939",
+        "Nombre": "JUAN FRANCISCO DE LOS SANTOS",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "42664",
+        "Nombre": "LUIS EDUARDO TOPOLANSKY",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "54916",
+        "Nombre": "FELIPE VILLARONGA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46457",
+        "Nombre": "MARCOS TOPOLANSKY",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "42665",
+        "Nombre": "ALFONSO ANGENSCHEIDT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49105",
+        "Nombre": "NICOLAS CASAMAYOU",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "41122",
+        "Nombre": "MANUEL DELFINO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "34996",
+        "Nombre": "GASTON VAREIKA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35865",
+        "Nombre": "SEBASTIAN MENGOT",
+        "camiseta": "99",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46457",
+        "Jug_Sale": "MARCOS TOPOLANSKY",
+        "CarneEntra": "53694",
+        "Jug_Entra": "FELIPE SEGUNDO VARELA",
+        "camiseta": "28",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "42665",
+        "Jug_Sale": "ALFONSO ANGENSCHEIDT",
+        "CarneEntra": "39134",
+        "Jug_Entra": "MATIAS ORSI",
+        "camiseta": "12",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "41122",
+        "Jug_Sale": "MANUEL DELFINO",
+        "CarneEntra": "41143",
+        "Jug_Entra": "JUAN PABLO FOLONIER",
+        "camiseta": "21",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34996",
+        "Nombre": "GASTON VAREIKA",
+        "minutos": "27",
+        "EnContra": "0"
+      },
+      {
+        "carne": "47939",
+        "Nombre": "JUAN FRANCISCO DE LOS SANTOS",
+        "minutos": "60",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "51",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "23",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "76",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "40",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "49",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

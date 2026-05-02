@@ -1,0 +1,308 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "COPA DE PLATA",
+  "fecha": "1",
+  "partido_id": "68885",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2020-10-17 11:15:00",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "68885"
+  },
+  "detalles": {
+    "nro_partido": "183",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "COPA DE PLATA",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Fecha_Inicio": "2020-10-17 13:00:00",
+    "Fecha_fin": "2020-10-17 13:00:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "49624",
+        "Nombre": "FACUNDO ECHICHURRE",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "42290",
+        "Nombre": "PABLO JOAQUIN PARADO",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "37108",
+        "Nombre": "RODRIGO GUERRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "35358",
+        "Nombre": "GONZALO MARTIN RUSSO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44131",
+        "Nombre": "NAHUEL DE GIOBBI",
+        "camiseta": "65",
+        "Capitan": ""
+      },
+      {
+        "carne": "52644",
+        "Nombre": "ALEXIS TERRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45771",
+        "Nombre": "FACUNDO DARIO MEDEIROS",
+        "camiseta": "43",
+        "Capitan": ""
+      },
+      {
+        "carne": "40716",
+        "Nombre": "JOAQUIN NICOLAS LESSA",
+        "camiseta": "62",
+        "Capitan": ""
+      },
+      {
+        "carne": "43856",
+        "Nombre": "AGUSTIN NOVELLI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42191",
+        "Nombre": "SANTIAGO ARIEL BELTRAME",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "53527",
+        "Nombre": "GERARDO ANDRES RABAJDA",
+        "camiseta": "53",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40716",
+        "Jug_Sale": "JOAQUIN NICOLAS LESSA",
+        "CarneEntra": "26057",
+        "Jug_Entra": "MARTIN MATHIAS PRIETO",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45771",
+        "Jug_Sale": "FACUNDO DARIO MEDEIROS",
+        "CarneEntra": "43284",
+        "Jug_Entra": "JOAQUIN RAUL HERRERO",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43856",
+        "Jug_Sale": "AGUSTIN NOVELLI",
+        "CarneEntra": "41115",
+        "Jug_Entra": "RODRIGO CAMARGO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42191",
+        "Jug_Sale": "SANTIAGO ARIEL BELTRAME",
+        "CarneEntra": "40755",
+        "Jug_Entra": "AGUSTIN JORGE LOPEZ",
+        "camiseta": "58",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "53527",
+        "Jug_Sale": "GERARDO ANDRES RABAJDA",
+        "CarneEntra": "43858",
+        "Jug_Entra": "DIEGO OMAR MOREIRA",
+        "camiseta": "53",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26057",
+        "Nombre": "MARTIN MATHIAS PRIETO",
+        "minutos": "59",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37108",
+        "Nombre": "RODRIGO GUERRA",
+        "minutos": "18",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43856",
+        "Nombre": "AGUSTIN NOVELLI",
+        "minutos": "79",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "17323",
+        "Nombre": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17323",
+        "Jug_Sale": "PAUL NICHOLAS ELLIS",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "61",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO RICARDO MOLINS"
+      }
+    ],
+    "expulsados": []
+  }
+}

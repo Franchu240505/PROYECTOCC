@@ -1,0 +1,274 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "11",
+  "partido_id": "72283",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2021-09-19 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "1",
+    "ID": "72283"
+  },
+  "detalles": {
+    "nro_partido": "83",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-09-19 13:10:00",
+    "Fecha_fin": "2021-09-19 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40060",
+        "Jug_Sale": "MATEO LONG",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "19"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "32400",
+        "Jug_Entra": "MATIAS DANIEL RIOS",
+        "camiseta": "40",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "minutos": "5",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO LOPEZ"
+      },
+      {
+        "Nombre": "EMILIANO GIOIA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28362",
+        "Nombre": "JUAN PABLO MARSICANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39903",
+        "Nombre": "MANUEL FERNANDEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "43969",
+        "Nombre": "MAURO DONNANGELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44899",
+        "Nombre": "JUAN MARTIN DEFFEMINIS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37376",
+        "Nombre": "MARTIN GENNARO SIMEONE",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "28619",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44809",
+        "Nombre": "TOMAS JOSE SANZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44810",
+        "Nombre": "SANTIAGO GONZALEZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "23708",
+        "Nombre": "LEANDRO JOSE FERNANDEZ",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "48364",
+        "Nombre": "JUAN FELIPE RUIZ",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39903",
+        "Jug_Sale": "MANUEL FERNANDEZ",
+        "CarneEntra": "40246",
+        "Jug_Entra": "LUCAS NERY CALCAGNO",
+        "camiseta": "77",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "44809",
+        "Jug_Sale": "TOMAS JOSE SANZ",
+        "CarneEntra": "44291",
+        "Jug_Entra": "IGNACIO GEISINGER",
+        "camiseta": "50",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "48364",
+        "Jug_Sale": "JUAN FELIPE RUIZ",
+        "CarneEntra": "49620",
+        "Jug_Entra": "ALEJO ZEFFERINO",
+        "camiseta": "87",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "37376",
+        "Jug_Sale": "MARTIN GENNARO SIMEONE",
+        "CarneEntra": "46795",
+        "Jug_Entra": "BRUNO ABBATE",
+        "camiseta": "57",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23708",
+        "Nombre": "LEANDRO JOSE FERNANDEZ",
+        "minutos": "12",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

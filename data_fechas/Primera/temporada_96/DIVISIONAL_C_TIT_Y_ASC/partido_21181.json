@@ -1,0 +1,278 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" TIT Y ASC",
+  "fecha": "1",
+  "partido_id": "21181",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2009-10-18 11:00:00",
+    "Cancha": "SAGRADA FAMILIA",
+    "Locatario": "TROUVILLE UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "21181"
+  },
+  "detalles": {
+    "nro_partido": "1090",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" TIT Y ASC",
+    "Cancha": "SAGRADA FAMILIA",
+    "Fecha_Inicio": "2009-10-18 12:45:00",
+    "Fecha_fin": "2009-10-18 12:45:00",
+    "Locatario": "TROUVILLE UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21253",
+        "Nombre": "IGNACIO DOMINGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29370",
+        "Nombre": "SERGIO NAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "14839",
+        "Nombre": "DIEGO ANTUÑA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21568",
+        "Nombre": "MARCOS QUAGLIOTTI",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19643",
+        "Nombre": "MATIAS TESTA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17295",
+        "Nombre": "ALVARO CONDON",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21976",
+        "Nombre": "MATIAS CARLOS TAGLIORETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23252",
+        "Nombre": "MARCOS ALBERTO RAMOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "28435",
+        "Nombre": "EMILIO VALENTIN ROSSO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "31754",
+        "Nombre": "SEBASTIAN ANDRES DOS SANTOS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19456",
+        "Nombre": "MATIAS ERNESTO PALAUS",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19456",
+        "Jug_Sale": "MATIAS ERNESTO PALAUS",
+        "CarneEntra": "13226",
+        "Jug_Entra": "GUZMAN ORTIZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13226",
+        "Jug_Sale": "GUZMAN ORTIZ",
+        "CarneEntra": "30384",
+        "Jug_Entra": "MAURO ANDRES MOSQUEIRA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29370",
+        "Jug_Sale": "SERGIO NAN",
+        "CarneEntra": "25538",
+        "Jug_Entra": "PABLO DANIEL MARTINEZ",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28435",
+        "Nombre": "EMILIO VALENTIN ROSSO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31754",
+        "Nombre": "SEBASTIAN ANDRES DOS SANTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "EMILIO VALENTIN ROSSO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "32615",
+        "Nombre": "HORACIO FERNANDEZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "18307",
+        "Jug_Entra": "FACUNDO MARIA PALADINO",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

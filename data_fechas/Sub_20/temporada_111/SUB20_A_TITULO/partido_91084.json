@@ -1,0 +1,263 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "91084",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2024-11-02 14:30:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "91084"
+  },
+  "detalles": {
+    "nro_partido": "389",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"A\" TITULO",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2024-11-02 16:21:00",
+    "Fecha_fin": "2024-11-02 16:21:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "59008",
+        "Nombre": "GERONIMO FEDERICO ALONSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "54577",
+        "Nombre": "JUSTINO COSTA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "57032",
+        "Nombre": "VITTORIO VIGNOLI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "57010",
+        "Nombre": "FELIPE SUAREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "54579",
+        "Nombre": "JAVIER CIVETTA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "51827",
+        "Nombre": "PHILIPPE JUDE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "54585",
+        "Nombre": "TOMAS CABRAL",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "53929",
+        "Nombre": "PEDRO APARICIO DE POSADAS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "55702",
+        "Nombre": "FRANCISCO APARICIO BUSTILLO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "53930",
+        "Nombre": "MAXIMO RICARDO SEIZER",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "57010",
+        "Jug_Sale": "FELIPE SUAREZ",
+        "CarneEntra": "51653",
+        "Jug_Entra": "JOSE MARIA TEJERA",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "55702",
+        "Jug_Sale": "FRANCISCO APARICIO BUSTILLO",
+        "CarneEntra": "62664",
+        "Jug_Entra": "JUAN MARTIN MUÑOZ",
+        "camiseta": "20",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "54585",
+        "Jug_Sale": "TOMAS CABRAL",
+        "CarneEntra": "54590",
+        "Jug_Entra": "ALFONSO MAILHOS",
+        "camiseta": "30",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "59008",
+        "Nombre": "GERONIMO FEDERICO ALONSO",
+        "minutos": "19",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUSTINO COSTA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "52606",
+        "Nombre": "JUAN DIEGO CALABUIG",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51050",
+        "Jug_Sale": "IGNACIO PIRAS",
+        "CarneEntra": "52623",
+        "Jug_Entra": "ALEJO PARODI",
+        "camiseta": "2",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "52331",
+        "Jug_Sale": "JOSE PEDRO PARODI",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "19",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "55214",
+        "Jug_Entra": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "52602",
+        "Jug_Sale": "JUAN DIEGO DE CASTRO",
+        "CarneEntra": "55223",
+        "Jug_Entra": "SANTINO LAVENTURE",
+        "camiseta": "3",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "34",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "29",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "80",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GUILLERMO HOUNIE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" A \"",
+  "fecha": "12",
+  "partido_id": "13878",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2007-08-23 21:00:00",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "13878"
+  },
+  "detalles": {
+    "nro_partido": "752",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" A \"",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Fecha_Inicio": "2007-08-23 22:50:00",
+    "Fecha_fin": "2007-08-23 22:50:00",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18068",
+        "Nombre": "DIEGO BERCIANOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "12621",
+        "Nombre": "CHAHIN ANDRES TCHAKIRIAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "13676",
+        "Nombre": "IGNACIO GALEANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16228",
+        "Nombre": "MAURIZIO GERMAN SCAMPINI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18055",
+        "Nombre": "AUGUSTO RODRIGUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20483",
+        "Nombre": "NICOLAS KARDJIAN",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24212",
+        "Nombre": "LUIGI PAOLO CONTIN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19620",
+        "Nombre": "SAUL MARKOWICZ",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "14036",
+        "Nombre": "DIEGO ITURBURU",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27102",
+        "Nombre": "SALVADOR VICTOR SASSON",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14036",
+        "Jug_Sale": "DIEGO ITURBURU",
+        "CarneEntra": "19268",
+        "Jug_Entra": "ANDRES WALTER AIRALDI",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19944",
+        "Jug_Sale": "MAURICIO JAVIER GENINAZZI",
+        "CarneEntra": "19098",
+        "Jug_Entra": "GUIDO STUMBO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13676",
+        "Jug_Sale": "IGNACIO GALEANO",
+        "CarneEntra": "26011",
+        "Jug_Entra": "MAURO GIAMMARCHI",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16228",
+        "Nombre": "MAURIZIO GERMAN SCAMPINI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

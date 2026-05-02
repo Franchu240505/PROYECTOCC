@@ -1,0 +1,264 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "6",
+  "partido_id": "60067",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2018-10-06 11:15:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "60067"
+  },
+  "detalles": {
+    "nro_partido": "204",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2018-10-06 13:15:00",
+    "Fecha_fin": "2018-10-06 13:15:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43193",
+        "Nombre": "MATHIAS ADINOLFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "38029",
+        "Nombre": "NICOLAS AMOEDO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "34817",
+        "Nombre": "DARIO DANIEL GARCIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "47144",
+        "Nombre": "MATIAS SANTANA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "35037",
+        "Nombre": "FEDERICO CARSIN",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "37081",
+        "Nombre": "SANTIAGO LAGO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39701",
+        "Nombre": "ALEN CEDES",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "34816",
+        "Nombre": "FELIPE CAPUTO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "36073",
+        "Nombre": "FRANCISCO AVELLANAL",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "34812",
+        "Nombre": "FELIPE MOTTA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34814",
+        "Nombre": "IGNACIO CARSIN",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36073",
+        "Jug_Sale": "FRANCISCO AVELLANAL",
+        "CarneEntra": "23869",
+        "Jug_Entra": "SANTIAGO ESTEVEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47144",
+        "Jug_Sale": "MATIAS SANTANA",
+        "CarneEntra": "38349",
+        "Jug_Entra": "JUAN PABLO ECHEVERRIARZA",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34816",
+        "Jug_Sale": "FELIPE CAPUTO",
+        "CarneEntra": "38988",
+        "Jug_Entra": "MATIAS NICOLAS GONZALEZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34816",
+        "Jug_Sale": "FELIPE CAPUTO",
+        "CarneEntra": "38988",
+        "Jug_Entra": "MATIAS NICOLAS GONZALEZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35037",
+        "Jug_Sale": "FEDERICO CARSIN",
+        "CarneEntra": "34815",
+        "Jug_Entra": "IGNACIO MEDERO",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "39427",
+        "Jug_Entra": "JUAN PEDRO CALANDRA",
+        "camiseta": "11",
+        "minutos": "1"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "37180",
+        "Jug_Entra": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "80",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "IGNACIO AGUSTIN KROGER"
+      }
+    ],
+    "expulsados": []
+  }
+}

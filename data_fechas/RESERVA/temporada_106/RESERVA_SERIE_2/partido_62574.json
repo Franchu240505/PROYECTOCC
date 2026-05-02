@@ -1,0 +1,314 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "3",
+  "partido_id": "62574",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2019-04-27 11:15:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "YAGUARI",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "62574"
+  },
+  "detalles": {
+    "nro_partido": "142",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2019-04-27 13:05:00",
+    "Fecha_fin": "2019-04-27 13:05:00",
+    "Locatario": "YAGUARI",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45646",
+        "Nombre": "FEDERICO LOZANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39713",
+        "Nombre": "FEDERICO NELSON BORRIERO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39081",
+        "Nombre": "IGNACIO EASTMAN",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "39212",
+        "Nombre": "AGUSTIN EDUARDO ACEA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40182",
+        "Nombre": "JOAQUIN CASTRO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40641",
+        "Nombre": "MANUEL CAMPANELLA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39438",
+        "Nombre": "MARTIN FONT",
+        "camiseta": "24",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46411",
+        "Nombre": "DIEGO LENCINA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "47653",
+        "Nombre": "PEDRO JOAQUIN NORBIS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39209",
+        "Nombre": "AGUSTIN MARIO ABO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39084",
+        "Nombre": "PABLO FEDERICO FERREIRA",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39084",
+        "Jug_Sale": "PABLO FEDERICO FERREIRA",
+        "CarneEntra": "49818",
+        "Jug_Entra": "IGNACIO GONZALEZ",
+        "camiseta": "6",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "46411",
+        "Jug_Sale": "DIEGO LENCINA",
+        "CarneEntra": "45077",
+        "Jug_Entra": "JOAQUIN CEA",
+        "camiseta": "23",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "39209",
+        "Jug_Sale": "AGUSTIN MARIO ABO",
+        "CarneEntra": "41072",
+        "Jug_Entra": "NICOLAS TIZZE",
+        "camiseta": "3",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "47653",
+        "Jug_Sale": "PEDRO JOAQUIN NORBIS",
+        "CarneEntra": "45639",
+        "Jug_Entra": "PATRICIO CORREA",
+        "camiseta": "25",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "39713",
+        "Jug_Sale": "FEDERICO NELSON BORRIERO",
+        "CarneEntra": "44055",
+        "Jug_Entra": "FEDERICO CASURIAGA",
+        "camiseta": "16",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39212",
+        "Nombre": "AGUSTIN EDUARDO ACEA",
+        "minutos": "74",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39212",
+        "Nombre": "AGUSTIN EDUARDO ACEA",
+        "minutos": "83",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39438",
+        "Nombre": "MARTIN FONT",
+        "minutos": "50",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "IGNACIO EASTMAN"
+      },
+      {
+        "Nombre": "FEDERICO NELSON BORRIERO"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JOAQUIN CASTRO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50846",
+        "Nombre": "AGUSTIN GUGELMEIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "77",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "55",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "41003",
+        "Jug_Entra": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "1",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "64",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO RICARDO MOLINS"
+      },
+      {
+        "Nombre": "ALFONSO MARQUES"
+      }
+    ],
+    "expulsados": []
+  }
+}

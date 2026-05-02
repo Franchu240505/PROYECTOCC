@@ -1,0 +1,276 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" A \"",
+  "fecha": "15",
+  "partido_id": "14272",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2007-09-23 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "5",
+    "ID": "14272"
+  },
+  "detalles": {
+    "nro_partido": "956",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2007-09-23 11:50:00",
+    "Fecha_fin": "2007-09-23 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "15739",
+        "Jug_Entra": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20716",
+        "Nombre": "MILTON MATIAS SOSA",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19511",
+        "Nombre": "SEBASTIAN CUELLO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18306",
+        "Nombre": "AGUSTIN AMESPIL",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26401",
+        "Nombre": "GONZALO DANIEL ROMITTI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22503",
+        "Nombre": "MATIAS CASTELLS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16996",
+        "Nombre": "RAFAEL MARIA CARZOLIO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19261",
+        "Nombre": "JUAN CRUZ ARBURUAS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18767",
+        "Nombre": "JUAN PABLO SANCHEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17299",
+        "Nombre": "JOSE PEDRO CARZOLIO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "15669",
+        "Nombre": "JUAN MIGUEL CARZOLIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20905",
+        "Nombre": "FACUNDO LOPEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "15669",
+        "Jug_Sale": "JUAN MIGUEL CARZOLIO",
+        "CarneEntra": "25645",
+        "Jug_Entra": "DANILO BOSI",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16996",
+        "Jug_Sale": "RAFAEL MARIA CARZOLIO",
+        "CarneEntra": "20272",
+        "Jug_Entra": "JOAQUIN NAZARENO OLASO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19261",
+        "Jug_Sale": "JUAN CRUZ ARBURUAS",
+        "CarneEntra": "18777",
+        "Jug_Entra": "IGNACIO PAMPIN",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "15669",
+        "Nombre": "JUAN MIGUEL CARZOLIO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17299",
+        "Nombre": "JOSE PEDRO CARZOLIO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18306",
+        "Nombre": "AGUSTIN AMESPIL",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18767",
+        "Nombre": "JUAN PABLO SANCHEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22503",
+        "Nombre": "MATIAS CASTELLS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

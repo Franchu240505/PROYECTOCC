@@ -1,0 +1,291 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "12",
+  "partido_id": "64047",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2019-07-06 11:30:00",
+    "Cancha": "CARRASCO POLO",
+    "Locatario": "CARRASCO POLO CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "64047"
+  },
+  "detalles": {
+    "nro_partido": "211",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "CARRASCO POLO",
+    "Fecha_Inicio": "2019-07-06 13:22:00",
+    "Fecha_fin": "2019-07-06 13:22:00",
+    "Locatario": "CARRASCO POLO CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "40866",
+        "Nombre": "FACUNDO ROMANELLI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "40972",
+        "Nombre": "FRANCISCO TRONCOSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39512",
+        "Nombre": "JAVIER FRANCISCO MONTANS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "41966",
+        "Nombre": "SEBASTIAN XIVILLER",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30601",
+        "Nombre": "IGNACIO LOPEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "34290",
+        "Nombre": "ADRIAN LUIS MAKOWSKI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37372",
+        "Nombre": "SEBASTIAN HAZAN",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "42109",
+        "Nombre": "NICOLAS URRISA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49389",
+        "Nombre": "SEBASTIAN WILSON",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42056",
+        "Nombre": "FEDERICO GARMENDIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "41826",
+        "Nombre": "PABLO FERNANDEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49389",
+        "Jug_Sale": "SEBASTIAN WILSON",
+        "CarneEntra": "14905",
+        "Jug_Entra": "CLAUDIO JOSE GONZALEZ",
+        "camiseta": "5",
+        "minutos": "40"
+      },
+      {
+        "CarneSale": "37372",
+        "Jug_Sale": "SEBASTIAN HAZAN",
+        "CarneEntra": "50436",
+        "Jug_Entra": "IGNACIO PIGATTO",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "42056",
+        "Jug_Sale": "FEDERICO GARMENDIA",
+        "CarneEntra": "49395",
+        "Jug_Entra": "AGUSTIN MARCELO CAIAFA",
+        "camiseta": "4",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "30601",
+        "Jug_Sale": "IGNACIO LOPEZ",
+        "CarneEntra": "52324",
+        "Jug_Entra": "GUILLERMO DE ARMAS",
+        "camiseta": "22",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "34290",
+        "Jug_Sale": "ADRIAN LUIS MAKOWSKI",
+        "CarneEntra": "30601",
+        "Jug_Entra": "IGNACIO LOPEZ",
+        "camiseta": "15",
+        "minutos": "87"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SEBASTIAN XIVILLER",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50846",
+        "Nombre": "AGUSTIN GUGELMEIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "0",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "minutos": "48"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "41000",
+        "Jug_Entra": "NICOLAS ARIGON",
+        "camiseta": "5",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "5",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "minutos": "90",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "BENJAMIN BUNGE"
+      }
+    ],
+    "expulsados": []
+  }
+}

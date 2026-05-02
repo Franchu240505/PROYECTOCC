@@ -1,0 +1,250 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" C \" Serie 1",
+  "fecha": "7",
+  "partido_id": "31431",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2012-07-14 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "MOSSENS",
+    "GV": "0",
+    "ID": "31431"
+  },
+  "detalles": {
+    "nro_partido": "170",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \" Serie 1",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-07-14 17:20:00",
+    "Fecha_fin": "2012-07-14 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "MOSSENS",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33182",
+        "Nombre": "EDUARDO BLENGIO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33182",
+        "Jug_Sale": "EDUARDO BLENGIO",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32809",
+        "Jug_Sale": "NICOLAS PENA",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32278",
+        "Jug_Sale": "JAVIER LUSSICH",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "44",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30216",
+        "Jug_Sale": "JOAQUIN MARQUES",
+        "CarneEntra": "32041",
+        "Jug_Entra": "ALEJANDRO UBILLA",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35874",
+        "Nombre": "GONZALO ZAMORA",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "34896",
+        "Nombre": "JUAN AGUSTIN BERDOU",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "31744",
+        "Nombre": "LEONARDO MARTIN ALONSO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "34897",
+        "Nombre": "JOAQUIN PEREIRO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "32194",
+        "Nombre": "JUAN IGNACIO LAYERLE",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38208",
+        "Nombre": "JOAQUIN ALMADA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "34009",
+        "Nombre": "IGNACIO QUESADA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "33473",
+        "Nombre": "JERONIMO ALVAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "30265",
+        "Nombre": "RODRIGO LOPEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37197",
+        "Nombre": "BERNARDO LAYERLE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "29875",
+        "Nombre": "MATEO FERRARI",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37197",
+        "Jug_Sale": "BERNARDO LAYERLE",
+        "CarneEntra": "37215",
+        "Jug_Entra": "IGNACIO AGUSTIN CAGIAO",
+        "camiseta": "33",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "13",
+  "partido_id": "31604",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2012-07-22 10:05:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "TACUAREMBO UNIVERSITARIO",
+    "GV": "2",
+    "ID": "31604"
+  },
+  "detalles": {
+    "nro_partido": "926",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-07-22 11:55:00",
+    "Fecha_fin": "2012-07-22 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "TACUAREMBO UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "28042",
+        "Jug_Entra": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "81",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO DE VITTA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22311",
+        "Nombre": "JUAN GONZALO LEVRATTO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "31853",
+        "Nombre": "JAVIER IGNACIO GUERRERO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37563",
+        "Nombre": "SHUBERT DAMIAN ROSA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "34940",
+        "Nombre": "HEBERT RAFAEL VIERA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "38296",
+        "Nombre": "RICARDO GABRIEL DE LA ROSA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29709",
+        "Nombre": "MILTON DANIEL MALDEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27790",
+        "Nombre": "DIEGO ERNESTO CORREA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37447",
+        "Nombre": "JOSE MAXIMILIANO AIRALA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26490",
+        "Nombre": "KEN JUNIOR COSTA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "35473",
+        "Nombre": "CARLOS ALBERTO ABDO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "30053",
+        "Nombre": "BERNARDO SORIA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31853",
+        "Jug_Sale": "JAVIER IGNACIO GUERRERO",
+        "CarneEntra": "21704",
+        "Jug_Entra": "GERARDO HUGO GONZALEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35473",
+        "Jug_Sale": "CARLOS ALBERTO ABDO",
+        "CarneEntra": "26855",
+        "Jug_Entra": "MARCELO ENRIQUE DAVILA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37447",
+        "Jug_Sale": "JOSE MAXIMILIANO AIRALA",
+        "CarneEntra": "20706",
+        "Jug_Entra": "JAVIER NICOLAS ALMADA",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30053",
+        "Jug_Sale": "BERNARDO SORIA",
+        "CarneEntra": "37784",
+        "Jug_Entra": "DANIEL ALEJANDRO DE LA ROSA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27790",
+        "Jug_Sale": "DIEGO ERNESTO CORREA",
+        "CarneEntra": "20272",
+        "Jug_Entra": "JOAQUIN NAZARENO OLASO",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26855",
+        "Nombre": "MARCELO ENRIQUE DAVILA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37447",
+        "Nombre": "JOSE MAXIMILIANO AIRALA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SHUBERT DAMIAN ROSA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

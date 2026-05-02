@@ -1,0 +1,284 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "COPA DE PLATA",
+  "fecha": "4",
+  "partido_id": "69531",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2020-11-07 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD IVY",
+    "GV": "1",
+    "ID": "69531"
+  },
+  "detalles": {
+    "nro_partido": "195",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "COPA DE PLATA",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-11-07 13:10:00",
+    "Fecha_fin": "2020-11-07 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD IVY",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "17323",
+        "Jug_Entra": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "32",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "14",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "41003",
+        "Jug_Entra": "FEDERICO BARRIOS",
+        "camiseta": "12",
+        "minutos": "77"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "43339",
+        "Nombre": "THIAGO MAHIA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "39761",
+        "Nombre": "MARTIN FILIPELI",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "14168",
+        "Nombre": "MIGUEL REGUSCI",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47939",
+        "Nombre": "JUAN FRANCISCO DE LOS SANTOS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26627",
+        "Nombre": "MARCELLO GRAGLIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "27079",
+        "Nombre": "JUAN MATEO BAGNULO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26118",
+        "Nombre": "JUAN MARTIN LONGHI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37327",
+        "Nombre": "FEDERICO DIEGO BAUZA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "27612",
+        "Nombre": "JUAN CARLOS GOMEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26100",
+        "Nombre": "ERIK WIEDEMANN",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35865",
+        "Nombre": "SEBASTIAN MENGOT",
+        "camiseta": "70",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37327",
+        "Jug_Sale": "FEDERICO DIEGO BAUZA",
+        "CarneEntra": "37264",
+        "Jug_Entra": "AGUSTIN ARTAGAVEYTIA",
+        "camiseta": "69",
+        "minutos": "51"
+      },
+      {
+        "CarneSale": "26627",
+        "Jug_Sale": "MARCELLO GRAGLIA",
+        "CarneEntra": "26626",
+        "Jug_Entra": "JUAN MARTIN GALLINAL",
+        "camiseta": "16",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "35865",
+        "Jug_Sale": "SEBASTIAN MENGOT",
+        "CarneEntra": "53141",
+        "Jug_Entra": "GASTON VIERA",
+        "camiseta": "21",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "26100",
+        "Jug_Sale": "ERIK WIEDEMANN",
+        "CarneEntra": "41720",
+        "Jug_Entra": "MATIAS MENGOT",
+        "camiseta": "14",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "47939",
+        "Nombre": "JUAN FRANCISCO DE LOS SANTOS",
+        "minutos": "34",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

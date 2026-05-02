@@ -1,0 +1,298 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "9",
+  "partido_id": "63771",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2019-06-08 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "DANUBIO FUTBOL CLUB",
+    "GV": "0",
+    "ID": "63771"
+  },
+  "detalles": {
+    "nro_partido": "192",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-06-08 13:00:00",
+    "Fecha_fin": "2019-06-08 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "DANUBIO FUTBOL CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "55",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "77",
+        "minutos": "63"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "18",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "49",
+        "EnContra": "0"
+      },
+      {
+        "carne": "34230",
+        "Nombre": "ENRIQUE BELO",
+        "minutos": "84",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "62",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "75",
+        "EnContra": "0"
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "minutos": "50",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50429",
+        "Nombre": "MAXIMILIANO BARBOZA",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "45911",
+        "Nombre": "JORGE PARIETTI PARIETTI",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "42679",
+        "Nombre": "MAXIMILIANO SEMINARO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51293",
+        "Nombre": "JUAN MARTIN CABALLERO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "47918",
+        "Nombre": "SANTIAGO FERNANDEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52122",
+        "Nombre": "FRANCO GABRIEL PEREZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51428",
+        "Nombre": "FEDERICO CENTURION",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "51426",
+        "Nombre": "CHRISTIAN NICOLAS BARRIOS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "51760",
+        "Nombre": "FABIAN VIBANCO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "47195",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51427",
+        "Nombre": "FACUNDO MEDINA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51760",
+        "Jug_Sale": "FABIAN VIBANCO",
+        "CarneEntra": "34405",
+        "Jug_Entra": "BORIS ALEJANDRO BUYANOFF",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47918",
+        "Jug_Sale": "SANTIAGO FERNANDEZ",
+        "CarneEntra": "50334",
+        "Jug_Entra": "JOSE MANUEL ALVAREZ",
+        "camiseta": "4",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "42679",
+        "Jug_Sale": "MAXIMILIANO SEMINARO",
+        "CarneEntra": "40955",
+        "Jug_Entra": "FABRIZIO NICOLAS ARMARIO",
+        "camiseta": "2",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "51426",
+        "Jug_Sale": "CHRISTIAN NICOLAS BARRIOS",
+        "CarneEntra": "42679",
+        "Jug_Entra": "MAXIMILIANO SEMINARO",
+        "camiseta": "5",
+        "minutos": "75"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

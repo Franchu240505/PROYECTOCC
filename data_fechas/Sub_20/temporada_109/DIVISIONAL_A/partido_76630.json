@@ -1,0 +1,213 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "76630",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2022-06-04 13:30:00",
+    "Cancha": "CARRASCO LAWN TENIS (KM 23)",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "76630"
+  },
+  "detalles": {
+    "nro_partido": "62",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "CARRASCO LAWN TENIS (KM 23)",
+    "Fecha_Inicio": "2022-06-04 15:15:00",
+    "Fecha_fin": "2022-06-04 15:15:00",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "49084",
+        "Nombre": "GIULIANO CARDOZO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "49606",
+        "Nombre": "ALEJO MONTERROSO",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "47761",
+        "Nombre": "JUAN IGNACIO POTRIE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51940",
+        "Nombre": "AGUSTIN MATOS",
+        "camiseta": "58",
+        "Capitan": ""
+      },
+      {
+        "carne": "51652",
+        "Nombre": "IÑAKI MANUEL ECHEVERRIA",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "49610",
+        "Nombre": "MARTIN SUAYA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "48826",
+        "Nombre": "JOAQUIN PODESTA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "46709",
+        "Nombre": "AGUSTIN MONTERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49789",
+        "Nombre": "ALEJO MATOS",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46708",
+        "Nombre": "AGUSTIN RAUL RODRIGUEZ",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "53032",
+        "Nombre": "FACUNDO AGUSTIN GOLOUBINTSEFF",
+        "camiseta": "41",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "46709",
+        "Nombre": "AGUSTIN MONTERO",
+        "minutos": "87",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49789",
+        "Nombre": "ALEJO MATOS",
+        "minutos": "22",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GIULIANO CARDOZO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "MARTIN SUAYA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56976",
+        "Jug_Sale": "JUAN MANUEL STRAUCH",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "minutos": "56"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "minutos": "96",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

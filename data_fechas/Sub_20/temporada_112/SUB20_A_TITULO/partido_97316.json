@@ -1,0 +1,302 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "97316",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2025-10-31 19:00:00",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Locatario": "E.L.F.",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "97316"
+  },
+  "detalles": {
+    "nro_partido": "384",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"A\" TITULO",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Fecha_Inicio": "2025-10-31 21:00:00",
+    "Fecha_fin": "2025-10-31 21:00:00",
+    "Locatario": "E.L.F.",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "56750",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "56266",
+        "Nombre": "JUAN FRANCISCO CASTELLANOS",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "55273",
+        "Nombre": "JUAN SARACCO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "54658",
+        "Nombre": "JUAN MANUEL DUPUY",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "63240",
+        "Nombre": "NICOLAS PERAZZO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "61002",
+        "Nombre": "PEDRO RAINERI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "62703",
+        "Nombre": "MATIAS AGUSTIN RIPOLL",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "56762",
+        "Nombre": "MATIAS YOVINE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "56768",
+        "Nombre": "MATIAS DUPUY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56764",
+        "Nombre": "IGNACIO VERANO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "63493",
+        "Nombre": "TEO SILVA",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "63493",
+        "Jug_Sale": "TEO SILVA",
+        "CarneEntra": "61161",
+        "Jug_Entra": "FACUNDO CORREA",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "63240",
+        "Jug_Sale": "NICOLAS PERAZZO",
+        "CarneEntra": "57687",
+        "Jug_Entra": "RAMIRO MENDEZ",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "61002",
+        "Jug_Sale": "PEDRO RAINERI",
+        "CarneEntra": "57955",
+        "Jug_Entra": "MATIAS VIÑAR",
+        "camiseta": "21",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "56768",
+        "Jug_Sale": "MATIAS DUPUY",
+        "CarneEntra": "59828",
+        "Jug_Entra": "IGNACIO RAMO",
+        "camiseta": "13",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "56266",
+        "Jug_Sale": "JUAN FRANCISCO CASTELLANOS",
+        "CarneEntra": "64098",
+        "Jug_Entra": "JUAN DIEGO ESTAVILLO",
+        "camiseta": "4",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "56764",
+        "Jug_Sale": "IGNACIO VERANO",
+        "CarneEntra": "62369",
+        "Jug_Entra": "MAURICIO ZECCHI",
+        "camiseta": "8",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "62703",
+        "Jug_Sale": "MATIAS AGUSTIN RIPOLL",
+        "CarneEntra": "56278",
+        "Jug_Entra": "NAHUEL MENDEZ",
+        "camiseta": "20",
+        "minutos": "92"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "56863",
+        "Nombre": "JUAN PEDRO TORRES",
+        "camiseta": "54",
+        "Capitan": ""
+      },
+      {
+        "carne": "52697",
+        "Nombre": "JOAQUIN DAVID LEAO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "56317",
+        "Nombre": "PABLO EZEQUIEL BARRETO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55219",
+        "Nombre": "AGUSTIN REBAGLIATTI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "64683",
+        "Nombre": "ALBERTO FELIPE ROSSO",
+        "camiseta": "62",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55219",
+        "Jug_Sale": "AGUSTIN REBAGLIATTI",
+        "CarneEntra": "52688",
+        "Jug_Entra": "FRANCO RAUL CORREA",
+        "camiseta": "22",
+        "minutos": "16"
+      },
+      {
+        "CarneSale": "52697",
+        "Jug_Sale": "JOAQUIN DAVID LEAO",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "77",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "56317",
+        "Jug_Sale": "PABLO EZEQUIEL BARRETO",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "19",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "64683",
+        "Jug_Sale": "ALBERTO FELIPE ROSSO",
+        "CarneEntra": "55609",
+        "Jug_Entra": "THEO CORTABARRIA",
+        "camiseta": "20",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "55226",
+        "Jug_Sale": "ALFONSO DEL CASTILLO",
+        "CarneEntra": "65948",
+        "Jug_Entra": "BALTASAR DELBENE",
+        "camiseta": "47",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "56004",
+        "Jug_Entra": "JOAQUIN BARBOSA",
+        "camiseta": "15",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "52688",
+        "Jug_Sale": "FRANCO RAUL CORREA",
+        "CarneEntra": "55220",
+        "Jug_Entra": "MANUEL LUSSICH",
+        "camiseta": "21",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "minutos": "40",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

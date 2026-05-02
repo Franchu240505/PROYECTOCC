@@ -1,0 +1,244 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2006",
+  "fecha": "10",
+  "partido_id": "10417",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2006-08-06 11:00:00",
+    "Cancha": "HARAS DEL RINCON",
+    "Locatario": "DEPORTIVO DURBAN",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "10417"
+  },
+  "detalles": {
+    "nro_partido": "594",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2006",
+    "Cancha": "HARAS DEL RINCON",
+    "Fecha_Inicio": "2006-08-06 12:50:00",
+    "Fecha_fin": "2006-08-06 12:50:00",
+    "Locatario": "DEPORTIVO DURBAN",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20183",
+        "Nombre": "PABLO BRUGNINI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "19813",
+        "Nombre": "PABLO ALFREDO CASSARINO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "12916",
+        "Nombre": "ROBERTO FRANCISCO DE ACEREDO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21425",
+        "Nombre": "JUAN IGNACIO FERNANDEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "11219",
+        "Nombre": "GERMAN ALBERTO POLLERI",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26632",
+        "Nombre": "CARLOS LEONEL FERRARI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22382",
+        "Nombre": "TABARE JUAN PEREIRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17828",
+        "Nombre": "LUIS FERNANDO CANEPA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "17180",
+        "Nombre": "JUAN PABLO DECIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "10627",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "13778",
+        "Nombre": "MARCELO SERGIO ICASURIAGA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26632",
+        "Jug_Sale": "CARLOS LEONEL FERRARI",
+        "CarneEntra": "20552",
+        "Jug_Entra": "MARTIN POLLERI",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12916",
+        "Jug_Sale": "ROBERTO FRANCISCO DE ACEREDO",
+        "CarneEntra": "26663",
+        "Jug_Entra": "JUAN MARTIN DOTI",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "11147",
+        "Jug_Entra": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "90",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

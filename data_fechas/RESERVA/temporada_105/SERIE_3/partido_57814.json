@@ -1,0 +1,292 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "6",
+  "partido_id": "57814",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2018-05-19 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "2",
+    "ID": "57814"
+  },
+  "detalles": {
+    "nro_partido": "96",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-05-19 13:04:00",
+    "Fecha_fin": "2018-05-19 13:04:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37132",
+        "Jug_Sale": "GUILLERMO VAZQUEZ",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "57",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "minutos": "94",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "minutos": "70",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "43193",
+        "Nombre": "MATHIAS ADINOLFI",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35037",
+        "Nombre": "FEDERICO CARSIN",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "47144",
+        "Nombre": "MATIAS SANTANA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38988",
+        "Nombre": "MATIAS NICOLAS GONZALEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "38989",
+        "Nombre": "DANILO GUARDADO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "34814",
+        "Nombre": "IGNACIO CARSIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40530",
+        "Nombre": "IGNACIO DEGENER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "34812",
+        "Nombre": "FELIPE MOTTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39701",
+        "Nombre": "ALEN CEDES",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "34815",
+        "Nombre": "IGNACIO MEDERO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "36992",
+        "Nombre": "AGUSTIN RAMOS",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34812",
+        "Jug_Sale": "FELIPE MOTTA",
+        "CarneEntra": "34969",
+        "Jug_Entra": "ALEJANDRO SAMUDIO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35037",
+        "Jug_Sale": "FEDERICO CARSIN",
+        "CarneEntra": "42141",
+        "Jug_Entra": "GIANFRANCO SIENRA",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34815",
+        "Jug_Sale": "IGNACIO MEDERO",
+        "CarneEntra": "34817",
+        "Jug_Entra": "DARIO DANIEL GARCIA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40530",
+        "Jug_Sale": "IGNACIO DEGENER",
+        "CarneEntra": "42972",
+        "Jug_Entra": "CHRISTIAN JOSE PONTE",
+        "camiseta": "80",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39701",
+        "Jug_Sale": "ALEN CEDES",
+        "CarneEntra": "36073",
+        "Jug_Entra": "FRANCISCO AVELLANAL",
+        "camiseta": "77",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34815",
+        "Nombre": "IGNACIO MEDERO",
+        "minutos": "58",
+        "EnContra": "1"
+      },
+      {
+        "carne": "36992",
+        "Nombre": "AGUSTIN RAMOS",
+        "minutos": "20",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "IGNACIO CARSIN"
+      },
+      {
+        "Nombre": "AGUSTIN RAMOS"
+      }
+    ],
+    "expulsados": []
+  }
+}

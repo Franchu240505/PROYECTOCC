@@ -1,0 +1,312 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" TIT. ASC.",
+  "fecha": "4",
+  "partido_id": "33280",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2012-10-28 10:11:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CLUB FUERZA AEREA",
+    "GV": "4",
+    "ID": "33280"
+  },
+  "detalles": {
+    "nro_partido": "1386",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" TIT. ASC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-10-28 11:59:00",
+    "Fecha_fin": "2012-10-28 11:59:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "CLUB FUERZA AEREA",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "38015",
+        "Nombre": "ALFONSO BARRAGAN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29796",
+        "Jug_Sale": "JUAN IGNACIO PUPPO",
+        "CarneEntra": "28042",
+        "Jug_Entra": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "35280",
+        "Jug_Entra": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO DE LEON",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28250",
+        "Nombre": "AGUSTIN FERNANDO ADDIEGO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21333",
+        "Nombre": "GUSTAVO DANIEL GESTIDO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24920",
+        "Nombre": "GERMAN DANIEL PEREIRA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "36137",
+        "Nombre": "FEDERICO MENDEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "27122",
+        "Nombre": "LEANDRO MIGUEL GONZALEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24179",
+        "Nombre": "SERGIO DANIEL BIANCHI",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "36373",
+        "Nombre": "DIEGO NICOLAS CASTRO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "36531",
+        "Nombre": "IGNACIO JIMENEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21318",
+        "Nombre": "PABLO DANIEL REINOSO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22843",
+        "Nombre": "CARLOS ANDRES PALERMO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24991",
+        "Nombre": "ARMANDO BERNABEL HONORIO",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22843",
+        "Jug_Sale": "CARLOS ANDRES PALERMO",
+        "CarneEntra": "38019",
+        "Jug_Entra": "IGNACIO GUZMAN FERNANDEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36373",
+        "Jug_Sale": "DIEGO NICOLAS CASTRO",
+        "CarneEntra": "38486",
+        "Jug_Entra": "GONZALO MALANDRINO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36531",
+        "Jug_Sale": "IGNACIO JIMENEZ",
+        "CarneEntra": "36916",
+        "Jug_Entra": "SANTIAGO NICOLAS RUGLIO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24179",
+        "Jug_Sale": "SERGIO DANIEL BIANCHI",
+        "CarneEntra": "21755",
+        "Jug_Entra": "ROBERTO BORBONET",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24920",
+        "Jug_Sale": "GERMAN DANIEL PEREIRA",
+        "CarneEntra": "26411",
+        "Jug_Entra": "JOAQUIN ANTONACCI",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24179",
+        "Nombre": "SERGIO DANIEL BIANCHI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24991",
+        "Nombre": "ARMANDO BERNABEL HONORIO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24991",
+        "Nombre": "ARMANDO BERNABEL HONORIO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "38486",
+        "Nombre": "GONZALO MALANDRINO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

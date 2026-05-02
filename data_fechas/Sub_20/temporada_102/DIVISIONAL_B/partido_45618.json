@@ -1,0 +1,263 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "14",
+  "partido_id": "45618",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2015-08-29 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "A.E.B.U",
+    "GV": "2",
+    "ID": "45618"
+  },
+  "detalles": {
+    "nro_partido": "285",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-08-29 15:20:00",
+    "Fecha_fin": "2015-08-29 15:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "A.E.B.U",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39427",
+        "Nombre": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "37326",
+        "Jug_Entra": "JUAN INCIARTE",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39427",
+        "Jug_Sale": "JUAN PEDRO CALANDRA",
+        "CarneEntra": "41900",
+        "Jug_Entra": "TOMAS RODRIGUEZ",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "43151",
+        "Nombre": "BRIAN ANIBAL AMARAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37287",
+        "Nombre": "SEBASTIAN LOZA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "34234",
+        "Nombre": "AGUSTIN RUIZ",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41698",
+        "Nombre": "MARCOS CARDOZO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33193",
+        "Nombre": "MARCOS BOUISSA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37229",
+        "Nombre": "MATIAS JOSE RIESTRA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35005",
+        "Nombre": "PABLO CALDERON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40379",
+        "Nombre": "FABRIZIO GABRIEL CAMBRE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "38570",
+        "Nombre": "JAVIER NICOLAS CLERICI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "38533",
+        "Nombre": "JOSE IGNACIO CABRERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39302",
+        "Nombre": "NAHUEL GONZALEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35005",
+        "Jug_Sale": "PABLO CALDERON",
+        "CarneEntra": "37292",
+        "Jug_Entra": "RODRIGO SANTOS",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37287",
+        "Jug_Sale": "SEBASTIAN LOZA",
+        "CarneEntra": "37147",
+        "Jug_Entra": "SANTIAGO GOMEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38533",
+        "Jug_Sale": "JOSE IGNACIO CABRERA",
+        "CarneEntra": "34935",
+        "Jug_Entra": "SEBASTIAN DANIEL RAMOS",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37229",
+        "Jug_Sale": "MATIAS JOSE RIESTRA",
+        "CarneEntra": "43347",
+        "Jug_Entra": "MARTIN BINNEWIES",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40379",
+        "Jug_Sale": "FABRIZIO GABRIEL CAMBRE",
+        "CarneEntra": "41469",
+        "Jug_Entra": "AGUSTIN RODRIGO PAZOS",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37147",
+        "Nombre": "SANTIAGO GOMEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43347",
+        "Nombre": "MARTIN BINNEWIES",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "52862",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2017-04-30 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "52862"
+  },
+  "detalles": {
+    "nro_partido": "73",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-04-30 10:55:00",
+    "Fecha_fin": "2017-04-30 10:55:00",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42740",
+        "Nombre": "EMILIANO OTAMENDI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40183",
+        "Nombre": "FERNANDO MICHEL CHACON",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37787",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42491",
+        "Nombre": "JORGE SEBASTIAN BRUSADIN",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "26828",
+        "Nombre": "JUAN IGNACIO MANERA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42744",
+        "Nombre": "MATHIAS ALVAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21504",
+        "Nombre": "FEDERICO LAMBACH",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21624",
+        "Nombre": "FABIAN MARCELO GUERRERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38334",
+        "Nombre": "DIEGO VAZQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "27229",
+        "Nombre": "MARTIN HEBER GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38334",
+        "Jug_Sale": "DIEGO VAZQUEZ",
+        "CarneEntra": "36095",
+        "Jug_Entra": "FRANCISCO INNELLA",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27229",
+        "Jug_Sale": "MARTIN HEBER GARCIA",
+        "CarneEntra": "32559",
+        "Jug_Entra": "NICOLAS ESTEBAN MONTES",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18017",
+        "Jug_Sale": "NICOLAS PIROTTO",
+        "CarneEntra": "44483",
+        "Jug_Entra": "RAMIRO GUICHON",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42744",
+        "Jug_Sale": "MATHIAS ALVAREZ",
+        "CarneEntra": "28807",
+        "Jug_Entra": "MARTIN MONROY",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "minutos": "20",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40183",
+        "Nombre": "FERNANDO MICHEL CHACON",
+        "minutos": "67",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO LAMBACH"
+      },
+      {
+        "Nombre": "MARTIN HEBER GARCIA"
+      },
+      {
+        "Nombre": "EMILIANO OTAMENDI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15398",
+        "Jug_Sale": "PABLO CRISTOBO",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "GONZALO NAYA"
+      },
+      {
+        "Nombre": "MATEO LONG"
+      }
+    ],
+    "expulsados": []
+  }
+}

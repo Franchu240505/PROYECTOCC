@@ -1,0 +1,266 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "15",
+  "partido_id": "2723",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2003-09-28 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLIMAR",
+    "GV": "0",
+    "ID": "2723"
+  },
+  "detalles": {
+    "nro_partido": "877",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2003-09-28 11:55:00",
+    "Fecha_fin": "2003-09-28 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLIMAR",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9066",
+        "Nombre": "FELIPE EDUARDO STIRLING",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18661",
+        "Nombre": "GUZMAN BARREIRO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "17309",
+        "Jug_Entra": "GUSTAVO FERRES",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "22987",
+        "Jug_Entra": "IGNACIO FONSECA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10626",
+        "Jug_Sale": "GUSTAVO RUBEN TRELLES",
+        "CarneEntra": "13969",
+        "Jug_Entra": "NICOLAS CERVIÑO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "15980",
+        "Nombre": "MARCELO VILLAR",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20537",
+        "Nombre": "BERNARDO VALENTIN VIÑOLES",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22324",
+        "Nombre": "FERNANDO DIEGO DELLEPIANE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16310",
+        "Nombre": "IGNACIO POSADA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16925",
+        "Nombre": "HENRY MAURICIO ACUÑA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "15849",
+        "Nombre": "MIGUEL ANGEL MORALES",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "13477",
+        "Nombre": "JUAN ENRIQUE DIAZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "9698",
+        "Nombre": "ANDRES ROBERTO SOLER",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17693",
+        "Nombre": "HORACIO DANIEL CARBONE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16593",
+        "Nombre": "JOSE MIGUEL ELOSEGUI",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18944",
+        "Jug_Sale": "JUAN MANUEL ELOSEGUI",
+        "CarneEntra": "10059",
+        "Jug_Entra": "GONZALO FABIAN WELKER",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16593",
+        "Jug_Sale": "JOSE MIGUEL ELOSEGUI",
+        "CarneEntra": "18944",
+        "Jug_Entra": "JUAN MANUEL ELOSEGUI",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16310",
+        "Jug_Sale": "IGNACIO POSADA",
+        "CarneEntra": "15756",
+        "Jug_Entra": "DANIEL EDUARDO MEDERO",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

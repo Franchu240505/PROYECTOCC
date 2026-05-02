@@ -1,0 +1,273 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "5",
+  "partido_id": "30727",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2012-05-27 10:00:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "SUDAMERICA UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "30727"
+  },
+  "detalles": {
+    "nro_partido": "326",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2012-05-27 11:50:00",
+    "Fecha_fin": "2012-05-27 11:50:00",
+    "Locatario": "SUDAMERICA UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "El equipo Sudamerica no presentó balones Umbro "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23541",
+        "Nombre": "MANUEL PEREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37575",
+        "Nombre": "JONATHAN GASTON BARIETTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35579",
+        "Nombre": "FELIPE DA ROSA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22382",
+        "Nombre": "TABARE JUAN PEREIRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24676",
+        "Nombre": "MAXIMILIANO HUMBERTO CORRALES",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "22243",
+        "Nombre": "JOAQUIN TOYOS",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38194",
+        "Nombre": "GONZALO JAVIER MADRAZO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37635",
+        "Nombre": "SANTIAGO DIAZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35578",
+        "Nombre": "JUAN PABLO FERNANDEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37086",
+        "Nombre": "JUAN JOSE DEBECE",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "18193",
+        "Nombre": "SERGIO ANDRES PEREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38194",
+        "Jug_Sale": "GONZALO JAVIER MADRAZO",
+        "CarneEntra": "36967",
+        "Jug_Entra": "DIEGO GASTON MENDEZ",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37575",
+        "Nombre": "JONATHAN GASTON BARIETTE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37575",
+        "Nombre": "JONATHAN GASTON BARIETTE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37575",
+        "Nombre": "JONATHAN GASTON BARIETTE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "18068",
+        "Nombre": "DIEGO BERCIANOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "26727",
+        "Jug_Entra": "CARLOS EDUARDO SCHECK",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"C\" TITULO y ASCENSO",
+  "fecha": "1",
+  "partido_id": "37163",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2013-10-06 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "GV": "0",
+    "ID": "37163"
+  },
+  "detalles": {
+    "nro_partido": "1199",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" TITULO y ASCENSO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2013-10-06 11:50:00",
+    "Fecha_fin": "2013-10-06 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26433",
+        "Jug_Sale": "FEDERICO DE LEON",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26639",
+        "Jug_Sale": "ANDRES TOMAS ALVAREZ",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "38015",
+        "Jug_Entra": "ALFONSO BARRAGAN",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "33654",
+        "Nombre": "CARLOS BRUNO MARTINEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26679",
+        "Nombre": "PABLO FREIRE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22016",
+        "Nombre": "JORGE RODRIGUEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "29802",
+        "Nombre": "PABLO ANDRES VOITURET",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "30147",
+        "Nombre": "SANTIAGO SORAVILLA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "26425",
+        "Nombre": "RODRIGO VERDES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "14737",
+        "Nombre": "JOSE MARIA GALLINAL",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28348",
+        "Nombre": "SANTIAGO MARTINELLI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26956",
+        "Nombre": "CARLOS ALEJANDRO POMBO",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "26680",
+        "Nombre": "RODRIGO CABRAL",
+        "camiseta": "77",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26956",
+        "Jug_Sale": "CARLOS ALEJANDRO POMBO",
+        "CarneEntra": "25051",
+        "Jug_Entra": "EDMUNDO MIGUEL GRIFFIN",
+        "camiseta": "90",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28348",
+        "Jug_Sale": "SANTIAGO MARTINELLI",
+        "CarneEntra": "23840",
+        "Jug_Entra": "RODRIGO AÑON",
+        "camiseta": "92",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26679",
+        "Jug_Sale": "PABLO FREIRE",
+        "CarneEntra": "30154",
+        "Jug_Entra": "CHRISTIAN GRIFIN",
+        "camiseta": "65",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "RODRIGO CABRAL",
+        "observaciones": ""
+      }
+    ]
+  }
+}

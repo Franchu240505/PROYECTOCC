@@ -1,0 +1,322 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20\"B\" COPA de ORO",
+  "fecha": "3",
+  "partido_id": "51631",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2016-10-29 16:52:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "MARISCAL NASAZZI",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "8",
+    "ID": "51631"
+  },
+  "detalles": {
+    "nro_partido": "267",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20\"B\" COPA de ORO",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2016-10-29 18:36:00",
+    "Fecha_fin": "2016-10-29 18:36:00",
+    "Locatario": "MARISCAL NASAZZI",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "8",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45346",
+        "Nombre": "MARTIN ACOSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45349",
+        "Nombre": "FEDERICO SHINICHI KAETSU",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44902",
+        "Nombre": "AGUSTIN GUSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44898",
+        "Nombre": "MANUEL PAULINO GARCIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "44900",
+        "Nombre": "PEDRO DANIEL FEUER",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46093",
+        "Nombre": "FRANCISCO GARCE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46305",
+        "Nombre": "MARCOS DANIEL VITELO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "46094",
+        "Nombre": "JAVIER FRANCISCO CARDOZO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44893",
+        "Nombre": "JOAQUIN DEVINCENZI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40335",
+        "Nombre": "IÑAKI OSPITALETCHE",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44896",
+        "Nombre": "VICENTE LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44893",
+        "Jug_Sale": "JOAQUIN DEVINCENZI",
+        "CarneEntra": "40656",
+        "Jug_Entra": "GONZALO AGUSTIN LOPEZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45346",
+        "Jug_Sale": "MARTIN ACOSTA",
+        "CarneEntra": "39362",
+        "Jug_Entra": "AGUSTIN BARREIRO",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45349",
+        "Jug_Sale": "FEDERICO SHINICHI KAETSU",
+        "CarneEntra": "45765",
+        "Jug_Entra": "STEFANO MERLO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44900",
+        "Jug_Sale": "PEDRO DANIEL FEUER",
+        "CarneEntra": "45393",
+        "Jug_Entra": "ANDRES LONGO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44896",
+        "Jug_Sale": "VICENTE LOPEZ",
+        "CarneEntra": "44907",
+        "Jug_Entra": "LAUTARO LAGARDE",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JAVIER FRANCISCO CARDOZO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41900",
+        "Nombre": "TOMAS RODRIGUEZ",
+        "camiseta": "74",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "66",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "camiseta": "78",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "37178",
+        "Jug_Entra": "FELIPE BUYSAN",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "37174",
+        "Jug_Entra": "IGNACIO FITIPALDO",
+        "camiseta": "86",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "36002",
+        "Jug_Entra": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41900",
+        "Jug_Sale": "TOMAS RODRIGUEZ",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "45416",
+        "Jug_Entra": "HERNAN SOLARI",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "66",
+        "EnContra": "1"
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "70",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "minutos": "83",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "28",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "33",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "50",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "minutos": "18",
+        "EnContra": "1"
+      },
+      {
+        "carne": "45416",
+        "Nombre": "HERNAN SOLARI",
+        "minutos": "89",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

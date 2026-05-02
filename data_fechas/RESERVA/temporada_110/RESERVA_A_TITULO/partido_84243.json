@@ -1,0 +1,318 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "2",
+  "partido_id": "84243",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2023-09-16 11:25:00",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "84243"
+  },
+  "detalles": {
+    "nro_partido": "423",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Fecha_Inicio": "2023-09-16 13:30:00",
+    "Fecha_fin": "2023-09-16 13:30:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Fueron expulsados dos parciales de Náutico Carrasco y Punta Gorda."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48273",
+        "Nombre": "SORIA PALLERO DIEGO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35358",
+        "Nombre": "GONZALO MARTIN RUSSO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49711",
+        "Nombre": "SANTIAGO CABRERA",
+        "camiseta": "52",
+        "Capitan": ""
+      },
+      {
+        "carne": "35041",
+        "Nombre": "JOAQUIN GUERRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "51151",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "42290",
+        "Nombre": "PABLO JOAQUIN PARADO",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "51161",
+        "Nombre": "LAUTARO MACHADO",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "42072",
+        "Nombre": "JUAN MANUEL CORBACHO",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "51510",
+        "Nombre": "MARTIN GUZMAN PUENTES",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "43856",
+        "Nombre": "AGUSTIN NOVELLI",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "48838",
+        "Nombre": "BRUNO GRAJALES",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51161",
+        "Jug_Sale": "LAUTARO MACHADO",
+        "CarneEntra": "41113",
+        "Jug_Entra": "FACUNDO CANEPA",
+        "camiseta": "80",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "42072",
+        "Jug_Sale": "JUAN MANUEL CORBACHO",
+        "CarneEntra": "49491",
+        "Jug_Entra": "PEDRO GALLO",
+        "camiseta": "44",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "51510",
+        "Jug_Sale": "MARTIN GUZMAN PUENTES",
+        "CarneEntra": "40716",
+        "Jug_Entra": "JOAQUIN NICOLAS LESSA",
+        "camiseta": "6",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "48838",
+        "Jug_Sale": "BRUNO GRAJALES",
+        "CarneEntra": "49011",
+        "Jug_Entra": "SANTIAGO GALLO",
+        "camiseta": "23",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "43856",
+        "Jug_Sale": "AGUSTIN NOVELLI",
+        "CarneEntra": "37685",
+        "Jug_Entra": "MATIAS LUIS IZQUIERDO",
+        "camiseta": "17",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "49711",
+        "Jug_Sale": "SANTIAGO CABRERA",
+        "CarneEntra": "19834",
+        "Jug_Entra": "DIEGO NICOLAS CABRAL",
+        "camiseta": "9",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "35358",
+        "Jug_Sale": "GONZALO MARTIN RUSSO",
+        "CarneEntra": "47029",
+        "Jug_Entra": "GUZMAN PIANGELUA",
+        "camiseta": "25",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41113",
+        "Nombre": "FACUNDO CANEPA",
+        "minutos": "78",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26806",
+        "Nombre": "JULIO MANUEL LESTIDO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "0",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "minutos": "47"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "46003",
+        "Jug_Entra": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "minutos": "33",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "90",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "observaciones": ""
+      }
+    ]
+  }
+}

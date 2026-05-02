@@ -1,0 +1,288 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "3",
+  "partido_id": "7953",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2005-09-17 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CEIBOS CLUB",
+    "GV": "3",
+    "ID": "7953"
+  },
+  "detalles": {
+    "nro_partido": "267",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-09-17 17:30:00",
+    "Fecha_fin": "2005-09-17 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "CEIBOS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24191",
+        "Nombre": "FRANCISCO JAVIER ITURRIA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "25244",
+        "Nombre": "RODRIGO GARCIA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24810",
+        "Nombre": "JUAN PABLO REGUSCI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24191",
+        "Jug_Sale": "FRANCISCO JAVIER ITURRIA",
+        "CarneEntra": "24051",
+        "Jug_Entra": "MARTIN DE FERRARI",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "22542",
+        "Jug_Entra": "TOMAS INCIARTE",
+        "camiseta": "41",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18311",
+        "Jug_Sale": "DANIEL NICOLAS RUBIO",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24810",
+        "Jug_Sale": "JUAN PABLO REGUSCI",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22627",
+        "Nombre": "JUAN ANDRES CARRERAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21443",
+        "Nombre": "GONZALO SANTIAGO FARAL",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21643",
+        "Nombre": "PEDRO MEHARU",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21881",
+        "Nombre": "JUAN MANUEL GARI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21091",
+        "Nombre": "RAFAEL EDUARDO INTHAMOUSSU",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20410",
+        "Nombre": "NICOLAS OTEGUI",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21359",
+        "Nombre": "AGUSTIN DIEGO FRASCHINI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21441",
+        "Nombre": "JUAN FRANCISCO CABRERA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "23960",
+        "Nombre": "AGUSTIN BERAMENDI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20777",
+        "Nombre": "JOSE MIGUEL DELPIAZZO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21512",
+        "Nombre": "JUAN MARTIN DIAZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21512",
+        "Jug_Sale": "JUAN MARTIN DIAZ",
+        "CarneEntra": "22808",
+        "Jug_Entra": "JUAN JOSE PAULLIER",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21443",
+        "Jug_Sale": "GONZALO SANTIAGO FARAL",
+        "CarneEntra": "21019",
+        "Jug_Entra": "CARLOS ANDRES VARELA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20777",
+        "Jug_Sale": "JOSE MIGUEL DELPIAZZO",
+        "CarneEntra": "21645",
+        "Jug_Entra": "FEDERICO JORGE TRAPP",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21441",
+        "Jug_Sale": "JUAN FRANCISCO CABRERA",
+        "CarneEntra": "22612",
+        "Jug_Entra": "ANDRES PEDRO INTHAMOUSSU",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20777",
+        "Nombre": "JOSE MIGUEL DELPIAZZO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21645",
+        "Nombre": "FEDERICO JORGE TRAPP",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23960",
+        "Nombre": "AGUSTIN BERAMENDI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

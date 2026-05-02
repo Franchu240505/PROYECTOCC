@@ -1,0 +1,292 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "6",
+  "partido_id": "61586",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2018-11-25 11:30:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "61586"
+  },
+  "detalles": {
+    "nro_partido": "1054",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2018-11-25 13:15:00",
+    "Fecha_fin": "2018-11-25 13:15:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "30832",
+        "Nombre": "IGNACIO ODRIOZOLA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "36994",
+        "Nombre": "AGUSTIN BAROFFIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42528",
+        "Nombre": "RODRIGO MARTIN ESPINOSA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23904",
+        "Nombre": "GASTON ANDRES SUAREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "38349",
+        "Nombre": "JUAN PABLO ECHEVERRIARZA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35020",
+        "Nombre": "FEDERICO YANNUZZI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "34528",
+        "Nombre": "JOAQUIN ANDRES AMOEDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "30998",
+        "Nombre": "NICOLAS OYENARD",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "34818",
+        "Nombre": "JUAN MANUEL FRANZOSI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23905",
+        "Nombre": "IGNACIO RAFAEL D AVILA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30998",
+        "Jug_Sale": "NICOLAS OYENARD",
+        "CarneEntra": "25286",
+        "Jug_Entra": "MATIAS SOSA",
+        "camiseta": "3",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "34818",
+        "Jug_Sale": "JUAN MANUEL FRANZOSI",
+        "CarneEntra": "39002",
+        "Jug_Entra": "FEDERICO LOURTET",
+        "camiseta": "17",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "34528",
+        "Jug_Sale": "JOAQUIN ANDRES AMOEDO",
+        "CarneEntra": "36992",
+        "Jug_Entra": "AGUSTIN RAMOS",
+        "camiseta": "11",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "26339",
+        "Jug_Sale": "JUAN MARTIN OYENARD",
+        "CarneEntra": "23869",
+        "Jug_Entra": "SANTIAGO ESTEVEZ",
+        "camiseta": "6",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "38349",
+        "Jug_Sale": "JUAN PABLO ECHEVERRIARZA",
+        "CarneEntra": "38029",
+        "Jug_Entra": "NICOLAS AMOEDO",
+        "camiseta": "28",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "4",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "79",
+        "EnContra": "0"
+      },
+      {
+        "carne": "34818",
+        "Nombre": "JUAN MANUEL FRANZOSI",
+        "minutos": "32",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "41003",
+        "Jug_Entra": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "41",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35640",
+        "Jug_Sale": "JUAN MANUEL ALONSO",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "30",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "91",
+        "minutos": "85"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS SARAVIA"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "12",
+  "partido_id": "17141",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2008-08-10 11:00:00",
+    "Cancha": "PARQUE ELLIS (SALESIANOS)",
+    "Locatario": "SALESIANOS DE LAS PIEDRAS",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "17141"
+  },
+  "detalles": {
+    "nro_partido": "768",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "PARQUE ELLIS (SALESIANOS)",
+    "Fecha_Inicio": "2008-08-10 12:53:00",
+    "Fecha_fin": "2008-08-10 12:53:00",
+    "Locatario": "SALESIANOS DE LAS PIEDRAS",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24370",
+        "Nombre": "JUAN PABLO ROMERO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21007",
+        "Nombre": "ANDRES GATTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "29889",
+        "Nombre": "LUIS ALBERTO PINASCO",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "25893",
+        "Nombre": "DIEGO JAVIER FREGOSSI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "30494",
+        "Nombre": "IGNACIO ROLDAN",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18955",
+        "Nombre": "CARLOS SEBASTIAN CAMPOS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18111",
+        "Nombre": "ANDRES HUGALDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21677",
+        "Nombre": "ANDRES DANIEL SPARANO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22977",
+        "Nombre": "CRISTIAN ANDRES VIERA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "25191",
+        "Nombre": "AGUSTIN FABBIO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "23148",
+        "Nombre": "ALEJANDRO DAMIAN RAMIREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25191",
+        "Jug_Sale": "AGUSTIN FABBIO",
+        "CarneEntra": "22516",
+        "Jug_Entra": "SANTIAGO NICOLAS DEGASPERI",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22977",
+        "Jug_Sale": "CRISTIAN ANDRES VIERA",
+        "CarneEntra": "24061",
+        "Jug_Entra": "MATIAS DANIEL QUIJANO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23148",
+        "Jug_Sale": "ALEJANDRO DAMIAN RAMIREZ",
+        "CarneEntra": "18104",
+        "Jug_Entra": "ANDRES MILANO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21677",
+        "Jug_Sale": "ANDRES DANIEL SPARANO",
+        "CarneEntra": "23471",
+        "Jug_Entra": "MICHEL PRONK",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18111",
+        "Jug_Sale": "ANDRES HUGALDE",
+        "CarneEntra": "16810",
+        "Jug_Entra": "JUAN PABLO TOSCANINI",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18111",
+        "Nombre": "ANDRES HUGALDE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18111",
+        "Nombre": "ANDRES HUGALDE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18111",
+        "Nombre": "ANDRES HUGALDE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "30494",
+        "Nombre": "IGNACIO ROLDAN",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "19267",
+        "Nombre": "FEDERICO CALACHA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19267",
+        "Jug_Sale": "FEDERICO CALACHA",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "23297",
+        "Jug_Entra": "NICOLAS PLATERO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "22032",
+        "Jug_Entra": "MARTIN DE LEON",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "61",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

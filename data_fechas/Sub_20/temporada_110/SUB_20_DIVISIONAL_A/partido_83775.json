@@ -1,0 +1,267 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "83775",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2023-09-02 13:30:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "83775"
+  },
+  "detalles": {
+    "nro_partido": "48",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2023-09-02 15:15:00",
+    "Fecha_fin": "2023-09-02 15:15:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52627",
+        "Nombre": "JOAQUIN BERRO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50899",
+        "Nombre": "EMILIANO CABRERA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49651",
+        "Nombre": "FRANCISCO MUÑOZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "50666",
+        "Nombre": "FACUNDO LAGO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "48656",
+        "Nombre": "LEANDRO GABRIEL TABEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48654",
+        "Nombre": "JUAN PABLO LOCATELLI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "52642",
+        "Nombre": "TOMAS MARTINEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50663",
+        "Nombre": "AGUSTIN LAGO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "48870",
+        "Nombre": "RENZO FORTI",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "52631",
+        "Nombre": "SANTIAGO DANILO TARDEO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "48796",
+        "Nombre": "MARTIN JAVIER DIAZ",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50663",
+        "Jug_Sale": "AGUSTIN LAGO",
+        "CarneEntra": "51804",
+        "Jug_Entra": "JUAN IGNACIO LEIVA",
+        "camiseta": "16",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "48796",
+        "Jug_Sale": "MARTIN JAVIER DIAZ",
+        "CarneEntra": "49087",
+        "Jug_Entra": "JUAN MANUEL COLOMINAS",
+        "camiseta": "5",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "50666",
+        "Jug_Sale": "FACUNDO LAGO",
+        "CarneEntra": "52634",
+        "Jug_Entra": "JUAN IGNACIO QUINTANA",
+        "camiseta": "9",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "48656",
+        "Jug_Sale": "LEANDRO GABRIEL TABEIRA",
+        "CarneEntra": "52628",
+        "Jug_Entra": "JOAQUIN NUÑEZ",
+        "camiseta": "22",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "48870",
+        "Jug_Sale": "RENZO FORTI",
+        "CarneEntra": "52413",
+        "Jug_Entra": "SANTIAGO MATEU",
+        "camiseta": "3",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "52642",
+        "Jug_Sale": "TOMAS MARTINEZ",
+        "CarneEntra": "45225",
+        "Jug_Entra": "LAUTARO PEREZ",
+        "camiseta": "21",
+        "minutos": "97"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52631",
+        "Nombre": "SANTIAGO DANILO TARDEO",
+        "minutos": "15",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52820",
+        "Jug_Sale": "SEBASTIAN CLEMENTE",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "59283",
+        "Jug_Entra": "MANUEL MOREIRA",
+        "camiseta": "21",
+        "minutos": "67"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "minutos": "91",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

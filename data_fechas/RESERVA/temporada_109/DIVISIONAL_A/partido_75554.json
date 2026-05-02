@@ -1,0 +1,216 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "3",
+  "partido_id": "75554",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2022-04-30 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "3",
+    "ID": "75554"
+  },
+  "detalles": {
+    "nro_partido": "17",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-04-30 13:15:00",
+    "Fecha_fin": "2022-04-30 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "14760",
+        "Nombre": "SANTIAGO JOSE BARRIO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "39",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "55592",
+        "Nombre": "FELIPE SANDIM",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49711",
+        "Nombre": "SANTIAGO CABRERA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35358",
+        "Nombre": "GONZALO MARTIN RUSSO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35041",
+        "Nombre": "JOAQUIN GUERRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40716",
+        "Nombre": "JOAQUIN NICOLAS LESSA",
+        "camiseta": "62",
+        "Capitan": ""
+      },
+      {
+        "carne": "42290",
+        "Nombre": "PABLO JOAQUIN PARADO",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "36212",
+        "Nombre": "TOMAS VINCENT",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "45771",
+        "Nombre": "FACUNDO DARIO MEDEIROS",
+        "camiseta": "53",
+        "Capitan": ""
+      },
+      {
+        "carne": "47382",
+        "Nombre": "LUCAS MATIAS SCOCOZZA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "45826",
+        "Nombre": "VALENTIN DE LEONARDIS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "43856",
+        "Nombre": "AGUSTIN NOVELLI",
+        "camiseta": "70",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45826",
+        "Jug_Sale": "VALENTIN DE LEONARDIS",
+        "CarneEntra": "29435",
+        "Jug_Entra": "MAURO POPPOLO",
+        "camiseta": "20",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29435",
+        "Nombre": "MAURO POPPOLO",
+        "minutos": "87",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43856",
+        "Nombre": "AGUSTIN NOVELLI",
+        "minutos": "50",
+        "EnContra": "1"
+      },
+      {
+        "carne": "45771",
+        "Nombre": "FACUNDO DARIO MEDEIROS",
+        "minutos": "3",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

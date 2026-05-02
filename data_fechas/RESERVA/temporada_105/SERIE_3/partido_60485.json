@@ -1,0 +1,234 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "8",
+  "partido_id": "60485",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2018-10-20 09:00:00",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Locatario": "CEIBOS CLUB",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "60485"
+  },
+  "detalles": {
+    "nro_partido": "212",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Fecha_Inicio": "2018-10-20 11:00:00",
+    "Fecha_fin": "2018-10-20 11:00:00",
+    "Locatario": "CEIBOS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47189",
+        "Nombre": "IÑAKI DANIEL MANDRACHO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "41408",
+        "Nombre": "SANTIAGO JOSE BAYCE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "35030",
+        "Nombre": "DIEGO TOSAR",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "41413",
+        "Nombre": "BRUNO VIGNOTTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39059",
+        "Nombre": "GUILLERMO JOSE BARREIRO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "30056",
+        "Nombre": "DIEGO JUAN REQUENA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23902",
+        "Nombre": "ENRIQUE MARTIN BOIX",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32388",
+        "Nombre": "AGUSTIN CALVO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35405",
+        "Nombre": "NICOLAS ECHEGOYEN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21310",
+        "Nombre": "MARTIN BAROFFIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "24753",
+        "Nombre": "FERNANDO CARRASCO",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23902",
+        "Jug_Sale": "ENRIQUE MARTIN BOIX",
+        "CarneEntra": "44951",
+        "Jug_Entra": "JOAQUIN EDUARDO PEIRANO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24753",
+        "Jug_Sale": "FERNANDO CARRASCO",
+        "CarneEntra": "23902",
+        "Jug_Entra": "ENRIQUE MARTIN BOIX",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21310",
+        "Nombre": "MARTIN BAROFFIO",
+        "minutos": "62",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32388",
+        "Nombre": "AGUSTIN CALVO",
+        "minutos": "64",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "16336",
+        "Jug_Entra": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

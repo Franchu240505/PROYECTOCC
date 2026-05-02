@@ -1,0 +1,168 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "30",
+      "PG": "24",
+      "PE": "6",
+      "PP": "0",
+      "GF": "62",
+      "GC": "16",
+      "Puntos": "78"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "30",
+      "PG": "24",
+      "PE": "2",
+      "PP": "4",
+      "GF": "72",
+      "GC": "36",
+      "Puntos": "74"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "30",
+      "PG": "22",
+      "PE": "2",
+      "PP": "6",
+      "GF": "66",
+      "GC": "36",
+      "Puntos": "68"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "30",
+      "PG": "20",
+      "PE": "2",
+      "PP": "8",
+      "GF": "46",
+      "GC": "38",
+      "Puntos": "62"
+    },
+    {
+      "Institucion": "HEBRAICA UNIVERSITARIO",
+      "PJ": "30",
+      "PG": "14",
+      "PE": "8",
+      "PP": "8",
+      "GF": "66",
+      "GC": "58",
+      "Puntos": "50"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "30",
+      "PG": "12",
+      "PE": "6",
+      "PP": "12",
+      "GF": "42",
+      "GC": "34",
+      "Puntos": "42"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "30",
+      "PG": "12",
+      "PE": "6",
+      "PP": "12",
+      "GF": "34",
+      "GC": "30",
+      "Puntos": "42"
+    },
+    {
+      "Institucion": "A.E.B.U",
+      "PJ": "30",
+      "PG": "10",
+      "PE": "10",
+      "PP": "10",
+      "GF": "58",
+      "GC": "56",
+      "Puntos": "40"
+    },
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "30",
+      "PG": "10",
+      "PE": "8",
+      "PP": "12",
+      "GF": "48",
+      "GC": "56",
+      "Puntos": "38"
+    },
+    {
+      "Institucion": "JUAN XXIII",
+      "PJ": "30",
+      "PG": "8",
+      "PE": "12",
+      "PP": "10",
+      "GF": "32",
+      "GC": "34",
+      "Puntos": "36"
+    },
+    {
+      "Institucion": "INDEPENDIENTE",
+      "PJ": "30",
+      "PG": "8",
+      "PE": "8",
+      "PP": "14",
+      "GF": "44",
+      "GC": "62",
+      "Puntos": "32"
+    },
+    {
+      "Institucion": "E.L.F.",
+      "PJ": "30",
+      "PG": "6",
+      "PE": "12",
+      "PP": "12",
+      "GF": "30",
+      "GC": "38",
+      "Puntos": "30"
+    },
+    {
+      "Institucion": "ALEMAN UNIVERSITARIO",
+      "PJ": "30",
+      "PG": "4",
+      "PE": "10",
+      "PP": "16",
+      "GF": "28",
+      "GC": "44",
+      "Puntos": "22"
+    },
+    {
+      "Institucion": "CIRCULO DE TENIS MONTEVIDEO",
+      "PJ": "30",
+      "PG": "4",
+      "PE": "8",
+      "PP": "18",
+      "GF": "46",
+      "GC": "70",
+      "Puntos": "20"
+    },
+    {
+      "Institucion": "PLAYA HONDA UNIVERSITARIO",
+      "PJ": "30",
+      "PG": "4",
+      "PE": "6",
+      "PP": "20",
+      "GF": "30",
+      "GC": "62",
+      "Puntos": "18"
+    },
+    {
+      "Institucion": "J.M.L.M",
+      "PJ": "30",
+      "PG": "2",
+      "PE": "6",
+      "PP": "22",
+      "GF": "26",
+      "GC": "60",
+      "Puntos": "12"
+    }
+  ]
+}

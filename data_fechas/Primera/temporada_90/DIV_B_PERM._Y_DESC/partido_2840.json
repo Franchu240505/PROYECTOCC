@@ -1,0 +1,272 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM. Y DESC.",
+  "fecha": "1",
+  "partido_id": "2840",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2003-10-05 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "DEPORTIVO MORON",
+    "GV": "1",
+    "ID": "2840"
+  },
+  "detalles": {
+    "nro_partido": "946",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM. Y DESC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2003-10-05 12:00:00",
+    "Fecha_fin": "2003-10-05 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "DEPORTIVO MORON",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9067",
+        "Nombre": "DIEGO ANTONIO KENNY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18661",
+        "Nombre": "GUZMAN BARREIRO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "13969",
+        "Jug_Entra": "NICOLAS CERVIÑO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "18687",
+        "Jug_Entra": "DIEGO ANDRES SZILAGYI",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GUZMAN BARREIRO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "17470",
+        "Nombre": "JUAN SEBASTIAN ARRIETA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "15863",
+        "Nombre": "GABRIEL ANTONIO NIEVAS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "15038",
+        "Nombre": "ALEJANDRO FEDERICO GONZALEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16474",
+        "Nombre": "GUILLERMO ROLAND FERNANDEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "19487",
+        "Nombre": "FERNANDO PIZZORNO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "11129",
+        "Nombre": "NICOLAS VERA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "10682",
+        "Nombre": "RODRIGO ASTIAZARAN",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17342",
+        "Nombre": "LEANDRO AGOSTO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "14794",
+        "Nombre": "GERMAN CHIFFLET",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "14154",
+        "Nombre": "GONZALO ASTIAZARAN",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "11241",
+        "Nombre": "FRANCISCO FOSSATI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "11241",
+        "Jug_Sale": "FRANCISCO FOSSATI",
+        "CarneEntra": "14761",
+        "Jug_Entra": "JUAN RICALDONI",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15863",
+        "Jug_Sale": "GABRIEL ANTONIO NIEVAS",
+        "CarneEntra": "11596",
+        "Jug_Entra": "IGNACIO AMESPIL",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11129",
+        "Jug_Sale": "NICOLAS VERA",
+        "CarneEntra": "17717",
+        "Jug_Entra": "GABRIEL GUSTAVO BUDELLI",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17342",
+        "Jug_Sale": "LEANDRO AGOSTO",
+        "CarneEntra": "22897",
+        "Jug_Entra": "JOSE IGNACIO NEGRIN",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14794",
+        "Jug_Sale": "GERMAN CHIFFLET",
+        "CarneEntra": "11993",
+        "Jug_Entra": "SEBASTIAN BOIX",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "15863",
+        "Nombre": "GABRIEL ANTONIO NIEVAS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

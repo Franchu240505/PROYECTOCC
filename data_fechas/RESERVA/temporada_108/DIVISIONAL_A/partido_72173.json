@@ -1,0 +1,278 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "11",
+  "partido_id": "72173",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2021-09-18 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "2",
+    "ID": "72173"
+  },
+  "detalles": {
+    "nro_partido": "85",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-09-18 10:50:00",
+    "Fecha_fin": "2021-09-18 10:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "91",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "47",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "7",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "minutos": "90"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "DIEGO PEDRO MARIÑO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "31265",
+        "Nombre": "AGUSTIN STANHAM",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37275",
+        "Nombre": "JOSE MARIA MAÑE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42812",
+        "Nombre": "AGUSTIN WELTERS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "34990",
+        "Nombre": "MARTIN SORONDO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "26390",
+        "Nombre": "ROBERTO MATIAS GIMENEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "43471",
+        "Nombre": "GERONIMO IRULEGUY",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "32038",
+        "Nombre": "LUCAS MARIA GARCIA",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42839",
+        "Nombre": "GERVASIO DE POSADAS",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "42816",
+        "Nombre": "ANDRES BUERO",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "31896",
+        "Nombre": "ALFONSO GUZMAN GALLO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "40049",
+        "Nombre": "SEBASTIAN JOSE FREYRE",
+        "camiseta": "74",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32038",
+        "Jug_Sale": "LUCAS MARIA GARCIA",
+        "CarneEntra": "29671",
+        "Jug_Entra": "MARTIN GUSTAVO GUERRA",
+        "camiseta": "22",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "42816",
+        "Jug_Sale": "ANDRES BUERO",
+        "CarneEntra": "34613",
+        "Jug_Entra": "DIEGO MARIA CROSA",
+        "camiseta": "15",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "43471",
+        "Jug_Sale": "GERONIMO IRULEGUY",
+        "CarneEntra": "44133",
+        "Jug_Entra": "TOMAS ALVARES",
+        "camiseta": "99",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "31896",
+        "Jug_Sale": "ALFONSO GUZMAN GALLO",
+        "CarneEntra": "38391",
+        "Jug_Entra": "NICOLAS MARIA RODRIGUEZ",
+        "camiseta": "27",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "34990",
+        "Jug_Sale": "MARTIN SORONDO",
+        "CarneEntra": "27314",
+        "Jug_Entra": "ALEJO MORALES",
+        "camiseta": "16",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31896",
+        "Nombre": "ALFONSO GUZMAN GALLO",
+        "minutos": "11",
+        "EnContra": "1"
+      },
+      {
+        "carne": "34990",
+        "Nombre": "MARTIN SORONDO",
+        "minutos": "7",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

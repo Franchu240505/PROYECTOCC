@@ -1,0 +1,283 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "95473",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2025-09-06 09:00:00",
+    "Cancha": "COMPLEJO AZULGRANA",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "95473"
+  },
+  "detalles": {
+    "nro_partido": "93",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO AZULGRANA",
+    "Fecha_Inicio": "2025-09-06 11:05:00",
+    "Fecha_fin": "2025-09-06 11:05:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "59470",
+        "Nombre": "FABRICIO OLIVERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45769",
+        "Nombre": "JUAN MARIA ANSELMI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "33559",
+        "Nombre": "JULIO ALEXANDER GURIDI",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "39223",
+        "Nombre": "SEBASTIAN OTTO MATSCHULAT",
+        "camiseta": "64",
+        "Capitan": ""
+      },
+      {
+        "carne": "32038",
+        "Nombre": "LUCAS MARIA GARCIA",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47515",
+        "Nombre": "JUAN MARIA SEIZER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "55702",
+        "Nombre": "FRANCISCO APARICIO BUSTILLO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47503",
+        "Nombre": "FRANCO CHIAPPARA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "51653",
+        "Nombre": "JOSE MARIA TEJERA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "48369",
+        "Nombre": "LUCA BERTINI",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32038",
+        "Jug_Sale": "LUCAS MARIA GARCIA",
+        "CarneEntra": "51827",
+        "Jug_Entra": "PHILIPPE JUDE",
+        "camiseta": "16",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "48369",
+        "Jug_Sale": "LUCA BERTINI",
+        "CarneEntra": "47508",
+        "Jug_Entra": "HERNAN HARDOY",
+        "camiseta": "39",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "55702",
+        "Jug_Sale": "FRANCISCO APARICIO BUSTILLO",
+        "CarneEntra": "37272",
+        "Jug_Entra": "JUAN LUIS IRULEGUY",
+        "camiseta": "5",
+        "minutos": "73"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FABRICIO OLIVERA"
+      },
+      {
+        "Nombre": "SEBASTIAN OTTO MATSCHULAT"
+      },
+      {
+        "Nombre": "LUCAS MARIA GARCIA"
+      },
+      {
+        "Nombre": "JOSE MARIA TEJERA"
+      },
+      {
+        "Nombre": "MANUEL LEIVA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "77",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "56908",
+        "Jug_Sale": "GUILLERMO HOUNIE",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "5",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "71",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "94",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "7",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN PEDRO BELO"
+      },
+      {
+        "Nombre": "MANUEL PARODI"
+      }
+    ],
+    "expulsados": []
+  }
+}

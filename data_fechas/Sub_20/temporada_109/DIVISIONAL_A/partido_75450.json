@@ -1,0 +1,288 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "75450",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2022-04-23 16:00:00",
+    "Cancha": "SANTA RITA",
+    "Locatario": "SAN AGUSTIN",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "75450"
+  },
+  "detalles": {
+    "nro_partido": "11",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "SANTA RITA",
+    "Fecha_Inicio": "2022-04-23 18:00:00",
+    "Fecha_fin": "2022-04-23 18:00:00",
+    "Locatario": "SAN AGUSTIN",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52404",
+        "Nombre": "BRUNO DAVID SIMONE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51345",
+        "Nombre": "FELIPE AITA",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "48903",
+        "Nombre": "FEDERICO BICA",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "51336",
+        "Nombre": "SEBASTIAN ROCHA",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "48094",
+        "Nombre": "ANDRES AMEXEIRAS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "54463",
+        "Nombre": "JOAQUIN MEDINA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47392",
+        "Nombre": "FEDERICO ALEJANDRO HERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "48900",
+        "Nombre": "AGUSTIN DECIA",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "49157",
+        "Nombre": "SEBASTIAN CHEBI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "49276",
+        "Nombre": "MATEO TECHEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47394",
+        "Nombre": "FELIPE CABALLERO",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49157",
+        "Jug_Sale": "SEBASTIAN CHEBI",
+        "CarneEntra": "55271",
+        "Jug_Entra": "IGNACIO BORETTO",
+        "camiseta": "11",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "48094",
+        "Jug_Sale": "ANDRES AMEXEIRAS",
+        "CarneEntra": "53855",
+        "Jug_Entra": "LUCAS GONZALEZ",
+        "camiseta": "6",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "48900",
+        "Jug_Sale": "AGUSTIN DECIA",
+        "CarneEntra": "54167",
+        "Jug_Entra": "JOAQUIN DECIA",
+        "camiseta": "5",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "54463",
+        "Jug_Sale": "JOAQUIN MEDINA",
+        "CarneEntra": "48165",
+        "Jug_Entra": "DIEGODANIEL GARCIA",
+        "camiseta": "10",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "48903",
+        "Jug_Sale": "FEDERICO BICA",
+        "CarneEntra": "53758",
+        "Jug_Entra": "MATEO CARDOZO",
+        "camiseta": "34",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47392",
+        "Jug_Sale": "FEDERICO ALEJANDRO HERNANDEZ",
+        "CarneEntra": "51339",
+        "Jug_Entra": "FACUNDO VACZY",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49276",
+        "Jug_Sale": "MATEO TECHEIRA",
+        "CarneEntra": "50985",
+        "Jug_Entra": "SANTIAGO MOCHETTI",
+        "camiseta": "9",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "50877",
+        "Nombre": "LAUTARO NEMIÑA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "55392",
+        "Jug_Entra": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "22",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "50843",
+        "Jug_Sale": "FELIPE PATRICIO HAM",
+        "CarneEntra": "46845",
+        "Jug_Entra": "BAUTISTA VINCENT",
+        "camiseta": "11",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50877",
+        "Nombre": "LAUTARO NEMIÑA",
+        "minutos": "81",
+        "EnContra": "1"
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "minutos": "60",
+        "EnContra": "1"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "22",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

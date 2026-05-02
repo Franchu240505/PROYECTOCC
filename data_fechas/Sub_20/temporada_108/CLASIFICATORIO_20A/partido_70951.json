@@ -1,0 +1,273 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "4",
+  "partido_id": "70951",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2021-07-31 15:45:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "2",
+    "ID": "70951"
+  },
+  "detalles": {
+    "nro_partido": "31",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-07-31 17:45:00",
+    "Fecha_fin": "2021-07-31 17:45:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51222",
+        "Nombre": "FRANCISCO JAVIER ARMAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "54878",
+        "Jug_Sale": "SANTIAGO MOREIRA",
+        "CarneEntra": "55392",
+        "Jug_Entra": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "51219",
+        "Jug_Sale": "ENRIQUE LARRAECHEA",
+        "CarneEntra": "46366",
+        "Jug_Entra": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "minutos": "73"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45220",
+        "Nombre": "THOMAS SHEPPARD",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46828",
+        "Nombre": "CIPRIANO BAROFFIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52630",
+        "Nombre": "MAXIMILIANO NICOLAS OMERO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50661",
+        "Nombre": "GONZALO SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "46830",
+        "Nombre": "JULIAN NESTOR MUHA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "45224",
+        "Nombre": "MARTIN NUÑEZ",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "48245",
+        "Nombre": "MATEO LARROSA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46219",
+        "Nombre": "SANTIAGO SCAFFO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51519",
+        "Nombre": "NICOLAS VOMERO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46829",
+        "Nombre": "FACUNDO LABARTHE",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "53782",
+        "Nombre": "EZEQUIEL EDUARDO CORREA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50661",
+        "Jug_Sale": "GONZALO SUAREZ",
+        "CarneEntra": "45222",
+        "Jug_Entra": "ENZO SEBASTIAN LUBRANO",
+        "camiseta": "4",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53782",
+        "Jug_Sale": "EZEQUIEL EDUARDO CORREA",
+        "CarneEntra": "47145",
+        "Jug_Entra": "PABLO BENJAMIN FERNANDEZ",
+        "camiseta": "8",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "46829",
+        "Jug_Sale": "FACUNDO LABARTHE",
+        "CarneEntra": "46833",
+        "Jug_Entra": "TOMAS MEDERO",
+        "camiseta": "9",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "46219",
+        "Jug_Sale": "SANTIAGO SCAFFO",
+        "CarneEntra": "46834",
+        "Jug_Entra": "FRANCO MOITIÑO",
+        "camiseta": "3",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "48245",
+        "Jug_Sale": "MATEO LARROSA",
+        "CarneEntra": "46836",
+        "Jug_Entra": "ANDRES OMAR GIORGI",
+        "camiseta": "16",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "46830",
+        "Jug_Sale": "JULIAN NESTOR MUHA",
+        "CarneEntra": "54826",
+        "Jug_Entra": "MARCO QUAGLIATA",
+        "camiseta": "17",
+        "minutos": "93"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51519",
+        "Nombre": "NICOLAS VOMERO",
+        "minutos": "37",
+        "EnContra": "1"
+      },
+      {
+        "carne": "51519",
+        "Nombre": "NICOLAS VOMERO",
+        "minutos": "80",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO SCAFFO"
+      },
+      {
+        "Nombre": "CIPRIANO BAROFFIO"
+      }
+    ],
+    "expulsados": []
+  }
+}

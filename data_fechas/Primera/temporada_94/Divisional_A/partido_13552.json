@@ -1,0 +1,255 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" A \"",
+  "fecha": "10",
+  "partido_id": "13552",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2007-07-22 10:00:00",
+    "Cancha": "LOGIC PARK",
+    "Locatario": "LA BLANQUEADA",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "13552"
+  },
+  "detalles": {
+    "nro_partido": "615",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" A \"",
+    "Cancha": "LOGIC PARK",
+    "Fecha_Inicio": "2007-07-22 12:00:00",
+    "Fecha_fin": "2007-07-22 12:00:00",
+    "Locatario": "LA BLANQUEADA",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25115",
+        "Nombre": "NICOLAS ANDRES TAMBURRINO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21301",
+        "Nombre": "ANDRES BRUM",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19712",
+        "Nombre": "RODRIGO SERVETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16129",
+        "Nombre": "MARCELO MARTIN FALERO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20380",
+        "Nombre": "RAFAEL EDUARDO RENAU",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19194",
+        "Nombre": "AGUSTIN FARACHIO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "23208",
+        "Nombre": "PABLO BRANDO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18646",
+        "Nombre": "PABLO ALONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "17494",
+        "Nombre": "SEBASTIAN VALDEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24160",
+        "Nombre": "JUAN CARLOS DE MARIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "19599",
+        "Nombre": "FEDERICO MARINI",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21301",
+        "Jug_Sale": "ANDRES BRUM",
+        "CarneEntra": "19347",
+        "Jug_Entra": "SEBASTIAN ALEJANDRO PASTORINO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19599",
+        "Jug_Sale": "FEDERICO MARINI",
+        "CarneEntra": "21301",
+        "Jug_Entra": "ANDRES BRUM",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19599",
+        "Jug_Sale": "FEDERICO MARINI",
+        "CarneEntra": "18631",
+        "Jug_Entra": "ALVARO PINO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19599",
+        "Jug_Sale": "FEDERICO MARINI",
+        "CarneEntra": "19188",
+        "Jug_Entra": "GUSTAVO ANTONIO JACQUES",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18631",
+        "Nombre": "ALVARO PINO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "19188",
+        "Nombre": "GUSTAVO ANTONIO JACQUES",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "19599",
+        "Nombre": "FEDERICO MARINI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

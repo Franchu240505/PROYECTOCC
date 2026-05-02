@@ -1,0 +1,246 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "4",
+  "partido_id": "6582",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2005-05-28 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CLUB ESTUDIANTES INGENIERIA",
+    "GV": "0",
+    "ID": "6582"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21628",
+        "Nombre": "RODRIGO JUAN TRAIBEL",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "18031",
+        "Jug_Entra": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "21862",
+        "Jug_Entra": "JUAN PABLO TERNANDE",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JERONIMO GINZO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25312",
+        "Nombre": "RICARDO SANTIAGO DOSSETTI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "25299",
+        "Nombre": "JAVIER EDUARDO CORREA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "25156",
+        "Nombre": "ALVARO ANDRES FERREIRA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25337",
+        "Nombre": "LUIS IGNACIO DE LEON",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21722",
+        "Nombre": "NICOLAS ROCHA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "25157",
+        "Nombre": "MANUEL LOPEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25176",
+        "Nombre": "FEDERICO NICOLAS ZANOTTA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "25163",
+        "Nombre": "MATIAS ANDRES FERREYRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "25303",
+        "Nombre": "JUAN PABLO RIOS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "25164",
+        "Nombre": "IGNACIO TEJEIRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "25311",
+        "Nombre": "FEDERICO MARTIN BASSO",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25303",
+        "Jug_Sale": "JUAN PABLO RIOS",
+        "CarneEntra": "25335",
+        "Jug_Entra": "PABLO KOK",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21722",
+        "Jug_Sale": "NICOLAS ROCHA",
+        "CarneEntra": "25164",
+        "Jug_Entra": "IGNACIO TEJEIRA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25164",
+        "Jug_Sale": "IGNACIO TEJEIRA",
+        "CarneEntra": "25176",
+        "Jug_Entra": "FEDERICO NICOLAS ZANOTTA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25176",
+        "Jug_Sale": "FEDERICO NICOLAS ZANOTTA",
+        "CarneEntra": "25362",
+        "Jug_Entra": "MAURICIO D AMBROSIO",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

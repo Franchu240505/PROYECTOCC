@@ -1,0 +1,292 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "TITULO \"A\"",
+  "fecha": "2",
+  "partido_id": "60990",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2018-11-03 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CITY PARK",
+    "GV": "2",
+    "ID": "60990"
+  },
+  "detalles": {
+    "nro_partido": "337",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "TITULO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-11-03 15:22:00",
+    "Fecha_fin": "2018-11-03 15:22:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "CITY PARK",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "46224",
+        "Nombre": "MATIAS RUVIRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46224",
+        "Jug_Sale": "MATIAS RUVIRA",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "41000",
+        "Jug_Entra": "NICOLAS ARIGON",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44033",
+        "Jug_Sale": "FACUNDO ALONSO",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "48",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "24",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "49304",
+        "Nombre": "PABLO MARTINEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41800",
+        "Nombre": "TADEO RODRIGO MENDOZA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "41795",
+        "Nombre": "LORENZO BONINO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "45539",
+        "Nombre": "NICOLAS GOLPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "45008",
+        "Nombre": "GASTON ANTUNEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "45537",
+        "Nombre": "SEBASTIAN DUTRA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49303",
+        "Nombre": "EZEQUIEL FERNANDO MARTINEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44229",
+        "Nombre": "MAURO DIDIER BORGES",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "42966",
+        "Nombre": "LEONARDO MARTIN SAMPEREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42702",
+        "Nombre": "JONATHAN NERY MARTINEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41877",
+        "Nombre": "MAURO SEBASTIAN DE SOUZA LEAL",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44229",
+        "Jug_Sale": "MAURO DIDIER BORGES",
+        "CarneEntra": "46985",
+        "Jug_Entra": "FEDERICO ANDRES VIOLA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45537",
+        "Jug_Sale": "SEBASTIAN DUTRA",
+        "CarneEntra": "41798",
+        "Jug_Entra": "FELIPE SCHINCA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41795",
+        "Jug_Sale": "LORENZO BONINO",
+        "CarneEntra": "47296",
+        "Jug_Entra": "PEDRO GONZALEZ",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49303",
+        "Jug_Sale": "EZEQUIEL FERNANDO MARTINEZ",
+        "CarneEntra": "50451",
+        "Jug_Entra": "FRANCO MERELLO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45008",
+        "Jug_Sale": "GASTON ANTUNEZ",
+        "CarneEntra": "42043",
+        "Jug_Entra": "JOAQUIN SANTAMARIA",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42702",
+        "Nombre": "JONATHAN NERY MARTINEZ",
+        "minutos": "19",
+        "EnContra": "1"
+      },
+      {
+        "carne": "47296",
+        "Nombre": "PEDRO GONZALEZ",
+        "minutos": "81",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "TADEO RODRIGO MENDOZA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

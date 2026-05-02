@@ -1,0 +1,324 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "90049",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2024-09-28 11:10:00",
+    "Cancha": "COLEGIO STELLA MARIS",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "5",
+    "Visitante": "CLUB SEMINARIO",
+    "GV": "0",
+    "ID": "90049"
+  },
+  "detalles": {
+    "nro_partido": "72",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "COLEGIO STELLA MARIS",
+    "Fecha_Inicio": "2024-09-28 13:10:00",
+    "Fecha_fin": "2024-09-28 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "CLUB SEMINARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "26727",
+        "Jug_Entra": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "95",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "85",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "minutos": "8",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "5",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "67",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "14",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50123",
+        "Nombre": "IGNACIO BIANCHI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "25030",
+        "Nombre": "JUAN MANUEL ROVELLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "45232",
+        "Nombre": "GIANFRANCO BONATO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "62028",
+        "Nombre": "AGUSTIN ARROSPIDE",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "42555",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47683",
+        "Nombre": "JUAN IGNACIO VIOLA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "41488",
+        "Nombre": "JUAN FRANCISCO PITTAMIGLIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "53661",
+        "Nombre": "JUAN PEDRO CUMELLAS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47684",
+        "Nombre": "JUAN MARTINO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "58831",
+        "Nombre": "JERONIMO OLASO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "57399",
+        "Nombre": "NICOLAS RECOBA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "57399",
+        "Jug_Sale": "NICOLAS RECOBA",
+        "CarneEntra": "48063",
+        "Jug_Entra": "GENARO CARUSO",
+        "camiseta": "6",
+        "minutos": "34"
+      },
+      {
+        "CarneSale": "62028",
+        "Jug_Sale": "AGUSTIN ARROSPIDE",
+        "CarneEntra": "60272",
+        "Jug_Entra": "MARIANO ASSANDRI",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47684",
+        "Jug_Sale": "JUAN MARTINO",
+        "CarneEntra": "62029",
+        "Jug_Entra": "LUCAS RANGEL",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "45232",
+        "Jug_Sale": "GIANFRANCO BONATO",
+        "CarneEntra": "57366",
+        "Jug_Entra": "JACINTO BENITEZ",
+        "camiseta": "21",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "47683",
+        "Jug_Sale": "JUAN IGNACIO VIOLA",
+        "CarneEntra": "60914",
+        "Jug_Entra": "JULIAN VALENTIN RODRIGUEZ",
+        "camiseta": "22",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "41488",
+        "Jug_Sale": "JUAN FRANCISCO PITTAMIGLIO",
+        "CarneEntra": "54973",
+        "Jug_Entra": "JOAQUIN PETRUCCELLI",
+        "camiseta": "20",
+        "minutos": "71"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

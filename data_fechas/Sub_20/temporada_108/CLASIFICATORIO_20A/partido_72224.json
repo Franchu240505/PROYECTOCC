@@ -1,0 +1,275 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "11",
+  "partido_id": "72224",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2021-09-18 15:30:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "CLUB SEMINARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "72224"
+  },
+  "detalles": {
+    "nro_partido": "86",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2021-09-18 17:30:00",
+    "Fecha_fin": "2021-09-18 17:30:00",
+    "Locatario": "CLUB SEMINARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45817",
+        "Nombre": "MATIAS ESTAPE",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47700",
+        "Nombre": "SANTIAGO JOSE CERISOLA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "47681",
+        "Nombre": "BRUNO PABLO MORINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "45690",
+        "Nombre": "JUAN IGNACIO MEDINA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "47676",
+        "Nombre": "MARCOS URIOSTE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "45693",
+        "Nombre": "PEDRO BENZO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "45815",
+        "Nombre": "FRANCISCO MARICHAL",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "49271",
+        "Nombre": "SANTIAGO MEIRELLES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "48063",
+        "Nombre": "GENARO CARUSO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "48141",
+        "Nombre": "NICOLAS ANGEL DE LA PEÑA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "47696",
+        "Nombre": "IGNACIO TOMAS ESTEFAN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45693",
+        "Jug_Sale": "PEDRO BENZO",
+        "CarneEntra": "52918",
+        "Jug_Entra": "RAFAEL SANCHEZ",
+        "camiseta": "2",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "47696",
+        "Jug_Sale": "IGNACIO TOMAS ESTEFAN",
+        "CarneEntra": "52457",
+        "Jug_Entra": "SANTIAGO RAUL MAY",
+        "camiseta": "11",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "48063",
+        "Nombre": "GENARO CARUSO",
+        "minutos": "13",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "BRUNO PABLO MORINI",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "NICOLAS ANGEL DE LA PEÑA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "54879",
+        "Nombre": "MARCOS VALDES",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51736",
+        "Nombre": "PEDRO HINSCH",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52606",
+        "Nombre": "JUAN DIEGO CALABUIG",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "54879",
+        "Jug_Sale": "MARCOS VALDES",
+        "CarneEntra": "54878",
+        "Jug_Entra": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51219",
+        "Jug_Sale": "ENRIQUE LARRAECHEA",
+        "CarneEntra": "49018",
+        "Jug_Entra": "IGNACIO GARCIA",
+        "camiseta": "8",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "52606",
+        "Jug_Sale": "JUAN DIEGO CALABUIG",
+        "CarneEntra": "50848",
+        "Jug_Entra": "PEDRO FEDERICO SLINGER",
+        "camiseta": "33",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "46842",
+        "Jug_Sale": "JUAN MANUEL HERMIDA",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "19",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "minutos": "74",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTOS JUAN HOUNIE"
+      },
+      {
+        "Nombre": "NICOLAS ARROSPIDE"
+      }
+    ],
+    "expulsados": []
+  }
+}

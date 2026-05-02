@@ -1,0 +1,304 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "4º FINAL SUPERCOPA ORO",
+  "fecha": "3",
+  "partido_id": "66349",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2019-11-09 11:45:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "66349"
+  },
+  "detalles": {
+    "nro_partido": "300",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "3",
+    "Divisional": "4º FINAL SUPERCOPA ORO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2019-11-09 13:45:00",
+    "Fecha_fin": "2019-11-09 13:45:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43193",
+        "Nombre": "MATHIAS ADINOLFI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "34110",
+        "Nombre": "RODRIGO CARSIN",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37957",
+        "Nombre": "ANDRES CURBELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "34812",
+        "Nombre": "FELIPE MOTTA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42141",
+        "Nombre": "GIANFRANCO SIENRA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "37081",
+        "Nombre": "SANTIAGO LAGO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "34814",
+        "Nombre": "IGNACIO CARSIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "34815",
+        "Nombre": "IGNACIO MEDERO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39911",
+        "Nombre": "LORENZO RAUL TENCA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "36992",
+        "Nombre": "AGUSTIN RAMOS",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34815",
+        "Jug_Sale": "IGNACIO MEDERO",
+        "CarneEntra": "30998",
+        "Jug_Entra": "NICOLAS OYENARD",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42141",
+        "Jug_Sale": "GIANFRANCO SIENRA",
+        "CarneEntra": "47144",
+        "Jug_Entra": "MATIAS SANTANA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37081",
+        "Jug_Sale": "SANTIAGO LAGO",
+        "CarneEntra": "39169",
+        "Jug_Entra": "GONZALO FEDERICO PRADA",
+        "camiseta": "80",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34812",
+        "Jug_Sale": "FELIPE MOTTA",
+        "CarneEntra": "39700",
+        "Jug_Entra": "IGNACIO JORGE PEREIRA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39911",
+        "Jug_Sale": "LORENZO RAUL TENCA",
+        "CarneEntra": "38988",
+        "Jug_Entra": "MATIAS NICOLAS GONZALEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34814",
+        "Nombre": "IGNACIO CARSIN",
+        "minutos": "90",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36992",
+        "Nombre": "AGUSTIN RAMOS",
+        "minutos": "43",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37957",
+        "Nombre": "ANDRES CURBELO",
+        "minutos": "7",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "ANDRES CURBELO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "45",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "50",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "55",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

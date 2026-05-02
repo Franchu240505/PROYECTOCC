@@ -1,0 +1,330 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "6",
+  "partido_id": "1975",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2003-06-15 10:00:00",
+    "Cancha": "ALBION",
+    "Locatario": "SAN EUGENIO",
+    "GL": "5",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "1975"
+  },
+  "detalles": {
+    "nro_partido": "319",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "ALBION",
+    "Fecha_Inicio": "2003-06-15 12:25:00",
+    "Fecha_fin": "2003-06-15 12:25:00",
+    "Locatario": "SAN EUGENIO",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "19239",
+        "Nombre": "IGNACIO ROSA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "16200",
+        "Nombre": "SANTIAGO AZNAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "15474",
+        "Nombre": "DIEGO MARTINEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "14680",
+        "Nombre": "PABLO ANDRES MARTINEZ",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "13240",
+        "Nombre": "JOSE SANTIAGO VIEJO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "14604",
+        "Nombre": "MARCOS WERNER",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16376",
+        "Nombre": "SEBASTIAN OTT",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "13108",
+        "Nombre": "GUSTAVO DANIEL DE LOS",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "14688",
+        "Nombre": "JUAN PABLO TAMBORINI",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "13221",
+        "Nombre": "RAMIRO IGNACIO DAGUERRE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "17146",
+        "Nombre": "ANDRES ISMAEL ERRO",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "13221",
+        "Jug_Sale": "RAMIRO IGNACIO DAGUERRE",
+        "CarneEntra": "14789",
+        "Jug_Entra": "GONZALO JAVIER MACIEL",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15474",
+        "Jug_Sale": "DIEGO MARTINEZ",
+        "CarneEntra": "15376",
+        "Jug_Entra": "JUAN PEDRO GARASSINI",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13108",
+        "Jug_Sale": "GUSTAVO DANIEL DE LOS",
+        "CarneEntra": "19398",
+        "Jug_Entra": "JERONIMO SIMON ALVAREZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16376",
+        "Jug_Sale": "SEBASTIAN OTT",
+        "CarneEntra": "14679",
+        "Jug_Entra": "MARTIN GALVAN",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14604",
+        "Jug_Sale": "MARCOS WERNER",
+        "CarneEntra": "19459",
+        "Jug_Entra": "ABEL CASTAGNET",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "15376",
+        "Nombre": "JUAN PEDRO GARASSINI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "17146",
+        "Nombre": "ANDRES ISMAEL ERRO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "17146",
+        "Nombre": "ANDRES ISMAEL ERRO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "17146",
+        "Nombre": "ANDRES ISMAEL ERRO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "19398",
+        "Nombre": "JERONIMO SIMON ALVAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9067",
+        "Nombre": "DIEGO ANTONIO KENNY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17309",
+        "Nombre": "GUSTAVO FERRES",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "10800",
+        "Jug_Sale": "FEDERICO PINTOS",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "22987",
+        "Jug_Entra": "IGNACIO FONSECA",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17309",
+        "Nombre": "GUSTAVO FERRES",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17309",
+        "Nombre": "GUSTAVO FERRES",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

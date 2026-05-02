@@ -1,0 +1,289 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"ORO\" (ASCENSO)",
+  "fecha": "5",
+  "partido_id": "3467",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2003-11-26 20:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "PEÑAROL UNIVERSITARIO",
+    "GV": "5",
+    "ID": "3467"
+  },
+  "detalles": {
+    "nro_partido": "372",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "3",
+    "Divisional": "SUB-20 \"ORO\" (ASCENSO)",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2003-11-26 21:50:00",
+    "Fecha_fin": "2003-11-26 21:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "PEÑAROL UNIVERSITARIO",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22124",
+        "Nombre": "DOMINGO ZAFFARONI",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "22212",
+        "Nombre": "IGNACIO ALEJANDRO ALGORTA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18376",
+        "Jug_Sale": "JUAN MARTIN RUBIO",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22212",
+        "Jug_Sale": "IGNACIO ALEJANDRO ALGORTA",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21617",
+        "Nombre": "LUIS PABLO GASCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21786",
+        "Nombre": "HECTOR IGNACIO MESA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20441",
+        "Nombre": "MARTIN PEDRANA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19235",
+        "Nombre": "JAVIER ANDRES PEÑALOZA",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22796",
+        "Nombre": "FEDERICO AMILCAR GUERRERO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19418",
+        "Nombre": "DANIEL ALEJANDRO MORA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19298",
+        "Nombre": "GERMAN FEDERICO MOTTOLA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "19300",
+        "Nombre": "NICHOLAS BAILON",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "19420",
+        "Nombre": "ERNESTO OCAMPO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21498",
+        "Nombre": "SEBASTIAN LIENDO XAVIER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20442",
+        "Nombre": "ISMAEL ENRIQUEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19420",
+        "Jug_Sale": "ERNESTO OCAMPO",
+        "CarneEntra": "19726",
+        "Jug_Entra": "MARTIN DIAZ",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19298",
+        "Jug_Sale": "GERMAN FEDERICO MOTTOLA",
+        "CarneEntra": "17982",
+        "Jug_Entra": "JUAN DOMINGO MIGUES",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20441",
+        "Jug_Sale": "MARTIN PEDRANA",
+        "CarneEntra": "21624",
+        "Jug_Entra": "FABIAN MARCELO GUERRERO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19300",
+        "Jug_Sale": "NICHOLAS BAILON",
+        "CarneEntra": "22873",
+        "Jug_Entra": "PEDRO MARCO TURTURIELLO",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20442",
+        "Nombre": "ISMAEL ENRIQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20442",
+        "Nombre": "ISMAEL ENRIQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20442",
+        "Nombre": "ISMAEL ENRIQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21498",
+        "Nombre": "SEBASTIAN LIENDO XAVIER",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21498",
+        "Nombre": "SEBASTIAN LIENDO XAVIER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

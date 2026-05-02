@@ -1,0 +1,258 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIV.\"A\" PERMANENCIA",
+  "fecha": "3",
+  "partido_id": "74047",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2021-11-10 20:00:00",
+    "Cancha": "COMPLEJO DUARTE",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "74047"
+  },
+  "detalles": {
+    "nro_partido": "400",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 DIV.\"A\" PERMANENCIA",
+    "Cancha": "COMPLEJO DUARTE",
+    "Fecha_Inicio": "2021-11-10 21:50:00",
+    "Fecha_fin": "2021-11-10 21:50:00",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "50455",
+        "Nombre": "FRANCO GABRIEL VANELLI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "47104",
+        "Nombre": "MATIAS FLORENCIO",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55376",
+        "Nombre": "MATIAS ELIAS MEDEROS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "54068",
+        "Nombre": "JOAQUIN SANTIAGO PERDOMO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "54868",
+        "Nombre": "MAXIMILIANO ROMAY",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "47116",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "47100",
+        "Nombre": "JOAQUIN PALABES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50004",
+        "Nombre": "LUIS MAXIMILIANO RODRIGUEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "46518",
+        "Nombre": "MAURO GERMAN GRECCO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46066",
+        "Nombre": "FACUNDO BAÑALES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "53148",
+        "Nombre": "JOAQUIN ANDRES LOPEZ",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50004",
+        "Jug_Sale": "LUIS MAXIMILIANO RODRIGUEZ",
+        "CarneEntra": "53690",
+        "Jug_Entra": "MARCOS DANIEL AREVALO",
+        "camiseta": "23",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "55376",
+        "Jug_Sale": "MATIAS ELIAS MEDEROS",
+        "CarneEntra": "47114",
+        "Jug_Entra": "MAURO DE NAVA",
+        "camiseta": "7",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "47116",
+        "Jug_Sale": "SANTIAGO RODRIGUEZ",
+        "CarneEntra": "47101",
+        "Jug_Entra": "IGNACIO DANIELO PERDOMO",
+        "camiseta": "5",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "46066",
+        "Jug_Sale": "FACUNDO BAÑALES",
+        "CarneEntra": "53212",
+        "Jug_Entra": "IONAS PATRICIO JOSPONIS",
+        "camiseta": "20",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "54068",
+        "Jug_Sale": "JOAQUIN SANTIAGO PERDOMO",
+        "CarneEntra": "55022",
+        "Jug_Entra": "ANDRES NAHUEL LAGOS",
+        "camiseta": "19",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46518",
+        "Nombre": "MAURO GERMAN GRECCO",
+        "minutos": "56",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53148",
+        "Nombre": "JOAQUIN ANDRES LOPEZ",
+        "minutos": "84",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "48918",
+        "Nombre": "JUAN IGNACIO ROSPIDE",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "54879",
+        "Nombre": "MARCOS VALDES",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51219",
+        "Jug_Sale": "ENRIQUE LARRAECHEA",
+        "CarneEntra": "51736",
+        "Jug_Entra": "PEDRO HINSCH",
+        "camiseta": "32",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "48918",
+        "Jug_Sale": "JUAN IGNACIO ROSPIDE",
+        "CarneEntra": "54878",
+        "Jug_Entra": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "minutos": "30"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

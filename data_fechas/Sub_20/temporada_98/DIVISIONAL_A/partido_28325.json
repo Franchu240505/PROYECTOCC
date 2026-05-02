@@ -1,0 +1,273 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "13",
+  "partido_id": "28325",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2011-09-24 16:00:00",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "28325"
+  },
+  "detalles": {
+    "nro_partido": "278",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Fecha_Inicio": "2011-09-24 18:00:00",
+    "Fecha_fin": "2011-09-24 18:00:00",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "36530",
+        "Nombre": "MATIAS IROLDI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35621",
+        "Nombre": "FABIAN ALESSANDRO SAPORITI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "31645",
+        "Nombre": "JOAQUIN SANSALONE",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35489",
+        "Nombre": "JUAN ANDRES FERREIRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "34591",
+        "Nombre": "GUILLERMO PINO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "32684",
+        "Nombre": "DIEGO MANUEL VAZQUEZ",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "36513",
+        "Nombre": "IGNACIO MARTIN LUCAS",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "27953",
+        "Nombre": "CAMILO RODRIGUEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35006",
+        "Nombre": "JOSE PABLO SOUZA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "32194",
+        "Nombre": "JUAN IGNACIO LAYERLE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "35999",
+        "Nombre": "DIOGO LUCAS",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32194",
+        "Jug_Sale": "JUAN IGNACIO LAYERLE",
+        "CarneEntra": "30904",
+        "Jug_Entra": "LUCAS YAMANDU PINTOS",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34591",
+        "Jug_Sale": "GUILLERMO PINO",
+        "CarneEntra": "35751",
+        "Jug_Entra": "NICOLAS REBOLLO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27953",
+        "Jug_Sale": "CAMILO RODRIGUEZ",
+        "CarneEntra": "31753",
+        "Jug_Entra": "NICOLAS BONO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35489",
+        "Jug_Sale": "JUAN ANDRES FERREIRA",
+        "CarneEntra": "34591",
+        "Jug_Entra": "GUILLERMO PINO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35621",
+        "Jug_Sale": "FABIAN ALESSANDRO SAPORITI",
+        "CarneEntra": "27953",
+        "Jug_Entra": "CAMILO RODRIGUEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29847",
+        "Nombre": "SANTIAGO IRAZABAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26731",
+        "Nombre": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33361",
+        "Jug_Sale": "GERONIMO CASSONI",
+        "CarneEntra": "35088",
+        "Jug_Entra": "FRANCISCO MARQUES",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26731",
+        "Jug_Sale": "JOSE PEDRO ARAMENDIA",
+        "CarneEntra": "35525",
+        "Jug_Entra": "JORGE SANTIAGO PACHECO",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35640",
+        "Jug_Sale": "JUAN MANUEL ALONSO",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GERONIMO CASSONI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

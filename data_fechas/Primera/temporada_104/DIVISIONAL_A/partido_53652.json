@@ -1,0 +1,289 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "10",
+  "partido_id": "53652",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2017-06-25 09:15:00",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Locatario": "TAPE",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "53652"
+  },
+  "detalles": {
+    "nro_partido": "629",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Fecha_Inicio": "2017-06-25 11:00:00",
+    "Fecha_fin": "2017-06-25 11:00:00",
+    "Locatario": "TAPE",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47146",
+        "Nombre": "SANTIAGO IBRAHIM SILVA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21512",
+        "Nombre": "JUAN MARTIN DIAZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20367",
+        "Nombre": "NICOLAS ORDOQUI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21644",
+        "Nombre": "GUSTAVO INCIARTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18098",
+        "Nombre": "CARLOS JAVIER MORALES",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20250",
+        "Nombre": "ALEJANDRO MARIA GONZALEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "38155",
+        "Nombre": "PATRICIO INCIARTE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "27187",
+        "Nombre": "ALFREDO INCIARTE",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38748",
+        "Nombre": "MARTIN JAVIER TAFERNABERRY",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22542",
+        "Nombre": "TOMAS INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "31774",
+        "Nombre": "MARTIN INCIARTE",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47146",
+        "Jug_Sale": "SANTIAGO IBRAHIM SILVA",
+        "CarneEntra": "14282",
+        "Jug_Entra": "BRUNO PONZONI",
+        "camiseta": "12",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "27187",
+        "Jug_Sale": "ALFREDO INCIARTE",
+        "CarneEntra": "28180",
+        "Jug_Entra": "GERMAN PEREIRO",
+        "camiseta": "9",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "31774",
+        "Jug_Sale": "MARTIN INCIARTE",
+        "CarneEntra": "35226",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "15",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "38748",
+        "Jug_Sale": "MARTIN JAVIER TAFERNABERRY",
+        "CarneEntra": "26701",
+        "Jug_Entra": "MARCELO GUSTAVO MEDINA",
+        "camiseta": "14",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "38155",
+        "Jug_Sale": "PATRICIO INCIARTE",
+        "CarneEntra": "22639",
+        "Jug_Entra": "SANTIAGO MARIA GONZALEZ",
+        "camiseta": "11",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "45",
+        "EnContra": "1"
+      },
+      {
+        "carne": "31774",
+        "Nombre": "MARTIN INCIARTE",
+        "minutos": "55",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "30",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "0",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "15398",
+        "Jug_Entra": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "14",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "66",
+        "minutos": "73"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "33",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

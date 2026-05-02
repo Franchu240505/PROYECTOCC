@@ -1,0 +1,282 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "84632",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2023-09-30 11:15:00",
+    "Cancha": "COMPLEJO UNIVERSITARIO RUTA101",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "84632"
+  },
+  "detalles": {
+    "nro_partido": "432",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "COMPLEJO UNIVERSITARIO RUTA101",
+    "Fecha_Inicio": "2023-09-30 13:15:00",
+    "Fecha_fin": "2023-09-30 13:15:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46814",
+        "Nombre": "FELIPE BONILLA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46923",
+        "Nombre": "MATEO PARPAL",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "31298",
+        "Nombre": "SANTIAGO OMAR TORIJA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "56672",
+        "Nombre": "MATIAS RUBEN OLIVERA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33332",
+        "Nombre": "JUAN IGNACIO ARANCIBIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40720",
+        "Nombre": "RAMIRO JOSE MARTINEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "31292",
+        "Nombre": "SANTIAGO ELIAS GAGGERO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37578",
+        "Nombre": "GABRIEL TELIZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "36099",
+        "Nombre": "EZEQUIEL ROJAS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "48062",
+        "Nombre": "MATEO MIGUEL MANCINI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40698",
+        "Nombre": "MARTIN GONZALEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31298",
+        "Jug_Sale": "SANTIAGO OMAR TORIJA",
+        "CarneEntra": "46942",
+        "Jug_Entra": "IGNACIO REGUEIRO",
+        "camiseta": "10",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "40720",
+        "Jug_Sale": "RAMIRO JOSE MARTINEZ",
+        "CarneEntra": "51443",
+        "Jug_Entra": "MATEO DAVID BONIFACIO",
+        "camiseta": "18",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "40698",
+        "Jug_Sale": "MARTIN GONZALEZ",
+        "CarneEntra": "60490",
+        "Jug_Entra": "NICOLAS OTERO",
+        "camiseta": "29",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "36099",
+        "Jug_Sale": "EZEQUIEL ROJAS",
+        "CarneEntra": "42915",
+        "Jug_Entra": "IVAN LAGO",
+        "camiseta": "24",
+        "minutos": "71"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26806",
+        "Nombre": "JULIO MANUEL LESTIDO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "46003",
+        "Jug_Entra": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "23",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "38310",
+        "Jug_Sale": "FEDERICO PONTE",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "5",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "minutos": "45",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "59",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

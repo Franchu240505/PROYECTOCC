@@ -1,0 +1,307 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "7",
+  "partido_id": "58148",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2018-05-26 13:30:00",
+    "Cancha": "PUNTO FUTBOL",
+    "Locatario": "CRANDON UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "58148"
+  },
+  "detalles": {
+    "nro_partido": "52",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "PUNTO FUTBOL",
+    "Fecha_Inicio": "2018-05-26 15:30:00",
+    "Fecha_fin": "2018-05-26 15:30:00",
+    "Locatario": "CRANDON UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43723",
+        "Nombre": "FACUNDO PERDOMO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "45038",
+        "Nombre": "IGNACIO RODRIGUEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "44088",
+        "Nombre": "FACUNDO DELGADO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "45720",
+        "Nombre": "RODRIGO GARCIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "44405",
+        "Nombre": "DIEGO NISKI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "49151",
+        "Nombre": "LUCAS MOREIRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "41107",
+        "Nombre": "MATIAS ANTONIO OXACELHAY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40627",
+        "Nombre": "ALVARO JAVIER AMORENA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43391",
+        "Nombre": "LUIS ANDRES RIUS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44388",
+        "Nombre": "BRUNO PAOLO GONZALEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43083",
+        "Nombre": "JUAN PABLO CASTELLANOS",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49151",
+        "Jug_Sale": "LUCAS MOREIRA",
+        "CarneEntra": "44097",
+        "Jug_Entra": "NICOLAS LABASTIE",
+        "camiseta": "4",
+        "minutos": "25"
+      },
+      {
+        "CarneSale": "44388",
+        "Jug_Sale": "BRUNO PAOLO GONZALEZ",
+        "CarneEntra": "44088",
+        "Jug_Entra": "FACUNDO DELGADO",
+        "camiseta": "3",
+        "minutos": "41"
+      },
+      {
+        "CarneSale": "41107",
+        "Jug_Sale": "MATIAS ANTONIO OXACELHAY",
+        "CarneEntra": "40711",
+        "Jug_Entra": "FRANCO PITTAMIGLIO",
+        "camiseta": "13",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "44388",
+        "Jug_Sale": "BRUNO PAOLO GONZALEZ",
+        "CarneEntra": "49151",
+        "Jug_Entra": "LUCAS MOREIRA",
+        "camiseta": "14",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "44097",
+        "Jug_Sale": "NICOLAS LABASTIE",
+        "CarneEntra": "41131",
+        "Jug_Entra": "RODRIGO CASTAÑO",
+        "camiseta": "17",
+        "minutos": "77"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44405",
+        "Nombre": "DIEGO NISKI",
+        "minutos": "40",
+        "EnContra": "0"
+      },
+      {
+        "carne": "44405",
+        "Nombre": "DIEGO NISKI",
+        "minutos": "62",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49151",
+        "Nombre": "LUCAS MOREIRA",
+        "minutos": "70",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FACUNDO DELGADO"
+      },
+      {
+        "Nombre": "LUCAS MOREIRA"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO RODRIGUEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "46346",
+        "Nombre": "FELIPE BARRERE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42262",
+        "Nombre": "FELIPE LOPEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "44033",
+        "Jug_Entra": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "minutos": "7"
+      },
+      {
+        "CarneSale": "42262",
+        "Jug_Sale": "FELIPE LOPEZ",
+        "CarneEntra": "46224",
+        "Jug_Entra": "MATIAS RUVIRA",
+        "camiseta": "10",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "43765",
+        "Jug_Entra": "GUILLERMO LUSSICH",
+        "camiseta": "7",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "41000",
+        "Jug_Entra": "NICOLAS ARIGON",
+        "camiseta": "51",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "0",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "ALEJANDRO FYNN"
+      },
+      {
+        "Nombre": "FRANCISCO MUSSIO"
+      }
+    ],
+    "expulsados": []
+  }
+}

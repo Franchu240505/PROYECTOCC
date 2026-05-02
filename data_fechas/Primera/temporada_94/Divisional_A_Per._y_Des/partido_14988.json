@@ -1,0 +1,271 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \"A\" Per. y Des",
+  "fecha": "5",
+  "partido_id": "14988",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2007-11-11 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CLUB ATLETICO LIMBURGO",
+    "GV": "3",
+    "ID": "14988"
+  },
+  "detalles": {
+    "nro_partido": "1299",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional \"A\" Per. y Des",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2007-11-11 11:50:00",
+    "Fecha_fin": "2007-11-11 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "CLUB ATLETICO LIMBURGO",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15739",
+        "Jug_Sale": "DANIEL ANDRES DE CASTRO",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "4699",
+        "Jug_Entra": "EDUARDO JORGE FAVARO",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22065",
+        "Nombre": "PABLO JAVIER VERGES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16362",
+        "Nombre": "PEDRO IGNACIO GOROSITO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19557",
+        "Nombre": "GONZALO JORGE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "16259",
+        "Nombre": "GERMAN PEREYRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16214",
+        "Nombre": "ALVARO ROBERTO QUEIJO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "27725",
+        "Nombre": "ALEJANDRO VERNENGO",
+        "camiseta": "24",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11361",
+        "Nombre": "CARLOS JAVIER SARACCO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24745",
+        "Nombre": "FRANCISCO LIEBER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "14177",
+        "Nombre": "GUILLERMO GONZALEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "12670",
+        "Nombre": "MARTIN CAUPOLICAN RAMOS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19556",
+        "Nombre": "DIEGO JORGE",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27725",
+        "Jug_Sale": "ALEJANDRO VERNENGO",
+        "CarneEntra": "28807",
+        "Jug_Entra": "MARTIN MONROY",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28807",
+        "Jug_Sale": "MARTIN MONROY",
+        "CarneEntra": "14794",
+        "Jug_Entra": "GERMAN CHIFFLET",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16362",
+        "Jug_Sale": "PEDRO IGNACIO GOROSITO",
+        "CarneEntra": "27725",
+        "Jug_Entra": "ALEJANDRO VERNENGO",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14177",
+        "Nombre": "GUILLERMO GONZALEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "14177",
+        "Nombre": "GUILLERMO GONZALEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16362",
+        "Nombre": "PEDRO IGNACIO GOROSITO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

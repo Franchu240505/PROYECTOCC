@@ -1,0 +1,250 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "11",
+  "partido_id": "68532",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2020-10-04 11:15:00",
+    "Cancha": "ESCUELA NAVAL",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "68532"
+  },
+  "detalles": {
+    "nro_partido": "86",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "ESCUELA NAVAL",
+    "Fecha_Inicio": "2020-10-04 13:04:00",
+    "Fecha_fin": "2020-10-04 13:04:00",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20559",
+        "Nombre": "FELIPE FERNANDEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "27601",
+        "Nombre": "PAOLO VANERIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21624",
+        "Nombre": "FABIAN MARCELO GUERRERO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40183",
+        "Nombre": "FERNANDO MICHEL CHACON",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38334",
+        "Nombre": "DIEGO VAZQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "47657",
+        "Nombre": "FACUNDO CAPDEVIELLE",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "52463",
+        "Nombre": "FACUNDO ALZAIBAR",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41179",
+        "Nombre": "EUGENIO SUPPARO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "27229",
+        "Nombre": "MARTIN HEBER GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "48075",
+        "Nombre": "JOAQUIN BECEIRO",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48075",
+        "Jug_Sale": "JOAQUIN BECEIRO",
+        "CarneEntra": "53111",
+        "Jug_Entra": "JUAN PEDRO TAFERNABERRY",
+        "camiseta": "11",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "41179",
+        "Jug_Sale": "EUGENIO SUPPARO",
+        "CarneEntra": "36702",
+        "Jug_Entra": "DANIEL GOLARTE",
+        "camiseta": "21",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "27229",
+        "Jug_Sale": "MARTIN HEBER GARCIA",
+        "CarneEntra": "40278",
+        "Jug_Entra": "MARTIN RODRIGUEZ",
+        "camiseta": "27",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "47657",
+        "Jug_Sale": "FACUNDO CAPDEVIELLE",
+        "CarneEntra": "44483",
+        "Jug_Entra": "RAMIRO GUICHON",
+        "camiseta": "14",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "minutos": "83",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "minutos": "90",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "37187",
+        "Jug_Entra": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

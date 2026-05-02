@@ -1,0 +1,168 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "15",
+      "PG": "10",
+      "PE": "3",
+      "PP": "2",
+      "GF": "32",
+      "GC": "11",
+      "Puntos": "33"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "4",
+      "PP": "2",
+      "GF": "23",
+      "GC": "10",
+      "Puntos": "31"
+    },
+    {
+      "Institucion": "SAGRADA FAMILIA UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "3",
+      "PP": "3",
+      "GF": "37",
+      "GC": "18",
+      "Puntos": "30"
+    },
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "2",
+      "PP": "4",
+      "GF": "23",
+      "GC": "13",
+      "Puntos": "29"
+    },
+    {
+      "Institucion": "INDEPENDIENTE",
+      "PJ": "15",
+      "PG": "9",
+      "PE": "2",
+      "PP": "4",
+      "GF": "27",
+      "GC": "19",
+      "Puntos": "29"
+    },
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "4",
+      "PP": "4",
+      "GF": "22",
+      "GC": "19",
+      "Puntos": "25"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "7",
+      "PE": "3",
+      "PP": "5",
+      "GF": "25",
+      "GC": "20",
+      "Puntos": "24"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "15",
+      "PG": "5",
+      "PE": "6",
+      "PP": "4",
+      "GF": "20",
+      "GC": "12",
+      "Puntos": "21"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "15",
+      "PG": "6",
+      "PE": "2",
+      "PP": "7",
+      "GF": "20",
+      "GC": "20",
+      "Puntos": "20"
+    },
+    {
+      "Institucion": "CARRASCO POLO CLUB",
+      "PJ": "15",
+      "PG": "6",
+      "PE": "1",
+      "PP": "8",
+      "GF": "20",
+      "GC": "26",
+      "Puntos": "19"
+    },
+    {
+      "Institucion": "URUNDAY UNIVERSITARIO",
+      "PJ": "15",
+      "PG": "5",
+      "PE": "4",
+      "PP": "6",
+      "GF": "24",
+      "GC": "21",
+      "Puntos": "19"
+    },
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "15",
+      "PG": "4",
+      "PE": "3",
+      "PP": "8",
+      "GF": "20",
+      "GC": "34",
+      "Puntos": "15"
+    },
+    {
+      "Institucion": "J.M.L.M",
+      "PJ": "15",
+      "PG": "4",
+      "PE": "3",
+      "PP": "8",
+      "GF": "14",
+      "GC": "23",
+      "Puntos": "15"
+    },
+    {
+      "Institucion": "CITY PARK",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "2",
+      "PP": "10",
+      "GF": "17",
+      "GC": "29",
+      "Puntos": "11"
+    },
+    {
+      "Institucion": "ELBIO FERNANDEZ",
+      "PJ": "15",
+      "PG": "3",
+      "PE": "1",
+      "PP": "11",
+      "GF": "18",
+      "GC": "40",
+      "Puntos": "10"
+    },
+    {
+      "Institucion": "OBC AZULGRANA.",
+      "PJ": "15",
+      "PG": "2",
+      "PE": "1",
+      "PP": "12",
+      "GF": "10",
+      "GC": "37",
+      "Puntos": "7"
+    }
+  ]
+}

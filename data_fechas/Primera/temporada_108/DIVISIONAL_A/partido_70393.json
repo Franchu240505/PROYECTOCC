@@ -1,0 +1,319 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "15",
+  "partido_id": "70393",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2021-07-11 11:30:00",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "70393"
+  },
+  "detalles": {
+    "nro_partido": "113",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Fecha_Inicio": "2021-07-11 13:25:00",
+    "Fecha_fin": "2021-07-11 13:25:00",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47611",
+        "Nombre": "FERNAN BZUROVSKI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "36481",
+        "Nombre": "JUAN PABLO VIANA",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35153",
+        "Nombre": "JUAN PEDRO FALCO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33370",
+        "Nombre": "SANTIAGO BZUROVSKI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "36816",
+        "Nombre": "MARTIN COLELLA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35584",
+        "Nombre": "LUCAS GUIMARAES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "31120",
+        "Nombre": "JUAN MANUEL DELUCCA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "36814",
+        "Nombre": "PATRICIO CEBREIROS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35465",
+        "Nombre": "JUAN IGNACIO MONTANS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "38249",
+        "Nombre": "TOMAS FALCO",
+        "camiseta": "42",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38249",
+        "Jug_Sale": "TOMAS FALCO",
+        "CarneEntra": "33367",
+        "Jug_Entra": "BRUNO CAMARGO",
+        "camiseta": "99",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "31120",
+        "Jug_Sale": "JUAN MANUEL DELUCCA",
+        "CarneEntra": "39525",
+        "Jug_Entra": "MARTIN DONNANGELO",
+        "camiseta": "18",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "36816",
+        "Jug_Sale": "MARTIN COLELLA",
+        "CarneEntra": "39927",
+        "Jug_Entra": "MARTIN HERNANDEZ",
+        "camiseta": "88",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "35153",
+        "Jug_Sale": "JUAN PEDRO FALCO",
+        "CarneEntra": "45789",
+        "Jug_Entra": "JUAN PABLO COLELLA",
+        "camiseta": "6",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "41429",
+        "Jug_Entra": "AGUSTIN MARTINIANO SOSA",
+        "camiseta": "20",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33367",
+        "Nombre": "BRUNO CAMARGO",
+        "minutos": "64",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33367",
+        "Nombre": "BRUNO CAMARGO",
+        "minutos": "71",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33367",
+        "Nombre": "BRUNO CAMARGO",
+        "minutos": "76",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36814",
+        "Nombre": "PATRICIO CEBREIROS",
+        "minutos": "33",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA"
+      },
+      {
+        "Nombre": "JUAN PEDRO FALCO"
+      },
+      {
+        "Nombre": "JUAN PABLO VIANA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "37170",
+        "Jug_Sale": "SEBASTIAN REGULES",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "32400",
+        "Jug_Entra": "MATIAS DANIEL RIOS",
+        "camiseta": "40",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "2",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "DIEGO RAFAEL ZAFFARONI"
+      },
+      {
+        "Nombre": "THOMAS SCHIMDT"
+      },
+      {
+        "Nombre": "SEBASTIAN REGULES"
+      }
+    ],
+    "expulsados": []
+  }
+}

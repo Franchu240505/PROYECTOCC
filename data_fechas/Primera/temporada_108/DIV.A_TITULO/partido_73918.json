@@ -1,0 +1,295 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "73918",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2021-11-07 09:00:00",
+    "Cancha": "COM. DEP. CLUB TROUVILLE",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "73918"
+  },
+  "detalles": {
+    "nro_partido": "949",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"A\" TITULO",
+    "Cancha": "COM. DEP. CLUB TROUVILLE",
+    "Fecha_Inicio": "2021-11-07 10:50:00",
+    "Fecha_fin": "2021-11-07 10:50:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48534",
+        "Nombre": "LEANDRO LOBELCHO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24919",
+        "Nombre": "GUILLERMO EMILIO GARELLA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29119",
+        "Nombre": "ALEJANDRO JUAN RAIZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35011",
+        "Nombre": "FEDERICO MANUEL ALFARO",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30119",
+        "Nombre": "GONZALO PUIG",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33218",
+        "Nombre": "FACUNDO MARQUES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40727",
+        "Nombre": "RODRIGO YAMANDU TISCORNIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "38674",
+        "Nombre": "RODRIGO MANUEL NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "44968",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "42381",
+        "Nombre": "CRISTIAN JOEL VIERA",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "42913",
+        "Nombre": "MARTIN MASLLORENS",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42381",
+        "Jug_Sale": "CRISTIAN JOEL VIERA",
+        "CarneEntra": "45341",
+        "Jug_Entra": "JERONIMO LIMA",
+        "camiseta": "25",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "40727",
+        "Jug_Sale": "RODRIGO YAMANDU TISCORNIA",
+        "CarneEntra": "33018",
+        "Jug_Entra": "ALEJANDRO ANDRES VIVAS",
+        "camiseta": "11",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "29119",
+        "Jug_Sale": "ALEJANDRO JUAN RAIZ",
+        "CarneEntra": "40521",
+        "Jug_Entra": "CHRISTIAN EDUARDO FERRET",
+        "camiseta": "4",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "33218",
+        "Jug_Sale": "FACUNDO MARQUES",
+        "CarneEntra": "31284",
+        "Jug_Entra": "FELIPE MARIA CALZA",
+        "camiseta": "17",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "38674",
+        "Jug_Sale": "RODRIGO MANUEL NOGUEIRA",
+        "CarneEntra": "31833",
+        "Jug_Entra": "JUAN MARTIN COURTOISIE",
+        "camiseta": "20",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "42913",
+        "Jug_Sale": "MARTIN MASLLORENS",
+        "CarneEntra": "36051",
+        "Jug_Entra": "GONZALO PEREZ",
+        "camiseta": "24",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29119",
+        "Nombre": "ALEJANDRO JUAN RAIZ",
+        "minutos": "10",
+        "EnContra": "0"
+      },
+      {
+        "carne": "38674",
+        "Nombre": "RODRIGO MANUEL NOGUEIRA",
+        "minutos": "47",
+        "EnContra": "0"
+      },
+      {
+        "carne": "38674",
+        "Nombre": "RODRIGO MANUEL NOGUEIRA",
+        "minutos": "60",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "9",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "minutos": "40",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

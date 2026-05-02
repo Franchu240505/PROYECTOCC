@@ -1,0 +1,299 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"B\" TITULO Y ASCENSOS",
+  "fecha": "7",
+  "partido_id": "52192",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2016-12-04 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CENTRO CRISTOBAL COLON",
+    "GV": "1",
+    "ID": "52192"
+  },
+  "detalles": {
+    "nro_partido": "1478",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"B\" TITULO Y ASCENSOS",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-12-04 13:00:00",
+    "Fecha_fin": "2016-12-04 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CENTRO CRISTOBAL COLON",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26727",
+        "Nombre": "CARLOS EDUARDO SCHECK",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "69",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26727",
+        "Jug_Sale": "CARLOS EDUARDO SCHECK",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO PALLARES",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29107",
+        "Nombre": "FABRIZIO DANIEL BORSANI",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34423",
+        "Nombre": "NICOLAS DAMIAN MARTINEZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "45399",
+        "Nombre": "MATIAS DANIEL AGUIRREZABAL",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24898",
+        "Nombre": "MATIAS SENTANARO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "31583",
+        "Nombre": "ADRIAN MAYOR",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "43477",
+        "Nombre": "AGUSTIN BERARDI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28478",
+        "Nombre": "MATIAS LOVESIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "31424",
+        "Nombre": "DIEGO ALBERTO LOPEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "28213",
+        "Nombre": "AGUSTIN LEANDRO BONILLA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28194",
+        "Nombre": "CHRISTIAN GABRIEL QUINTERO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "41685",
+        "Nombre": "MATEO SOLARI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28213",
+        "Jug_Sale": "AGUSTIN LEANDRO BONILLA",
+        "CarneEntra": "37480",
+        "Jug_Entra": "NICOLAS AGUSTIN DE SOZA",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43477",
+        "Jug_Sale": "AGUSTIN BERARDI",
+        "CarneEntra": "44627",
+        "Jug_Entra": "PABLO FEDERICO MONDINO",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28478",
+        "Jug_Sale": "MATIAS LOVESIO",
+        "CarneEntra": "41683",
+        "Jug_Entra": "AGUSTIN SOLARI",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41685",
+        "Jug_Sale": "MATEO SOLARI",
+        "CarneEntra": "45350",
+        "Jug_Entra": "BRUNO GASTON DIAZ",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34423",
+        "Jug_Sale": "NICOLAS DAMIAN MARTINEZ",
+        "CarneEntra": "43480",
+        "Jug_Entra": "SANTIAGO GISMERO",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41685",
+        "Nombre": "MATEO SOLARI",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS DANIEL AGUIRREZABAL",
+        "observaciones": ""
+      }
+    ]
+  }
+}

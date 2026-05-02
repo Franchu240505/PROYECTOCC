@@ -1,0 +1,281 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "16",
+  "partido_id": "2926",
+  "resumen": {
+    "Fecha": "16",
+    "Fecha_Hora": "2003-10-11 15:35:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "5",
+    "Visitante": "DEPORTIVO DURBAN",
+    "GV": "3",
+    "ID": "2926"
+  },
+  "detalles": {
+    "nro_partido": "259",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2003-10-11 17:18:00",
+    "Fecha_fin": "2003-10-11 17:18:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "DEPORTIVO DURBAN",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22651",
+        "Nombre": "SEBASTIAN BENITEZ",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22093",
+        "Nombre": "LUIS ALBERTO CAVIGLIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22651",
+        "Jug_Sale": "SEBASTIAN BENITEZ",
+        "CarneEntra": "22652",
+        "Jug_Entra": "JUAN CARLOS PEREZ",
+        "camiseta": "72",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23232",
+        "Jug_Sale": "PEDRO VIERA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22093",
+        "Nombre": "LUIS ALBERTO CAVIGLIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19045",
+        "Nombre": "SANTIAGO BARRIOS",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19044",
+        "Nombre": "DAMIAN RODRIGO DIEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "19733",
+        "Nombre": "FELIPE JORGE CAPPUCCIO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19007",
+        "Nombre": "MANUEL IGNACIO DE ORTUZAR",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23101",
+        "Nombre": "PABLO WILSON MACHADO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18505",
+        "Nombre": "MIGUEL BELZA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22419",
+        "Nombre": "PABLO DANIEL DIEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19038",
+        "Nombre": "MARTIN ANDRES MUÑOZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "21659",
+        "Nombre": "JOAQUIN JOSE MENDIOLA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21440",
+        "Nombre": "GONZALO RIENZI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19874",
+        "Nombre": "IGNACIO ROBAINA",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21440",
+        "Jug_Sale": "GONZALO RIENZI",
+        "CarneEntra": "18505",
+        "Jug_Entra": "MIGUEL BELZA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18505",
+        "Jug_Sale": "MIGUEL BELZA",
+        "CarneEntra": "22419",
+        "Jug_Entra": "PABLO DANIEL DIEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22419",
+        "Jug_Sale": "PABLO DANIEL DIEZ",
+        "CarneEntra": "23101",
+        "Jug_Entra": "PABLO WILSON MACHADO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23101",
+        "Jug_Sale": "PABLO WILSON MACHADO",
+        "CarneEntra": "22420",
+        "Jug_Entra": "PABLO VAILLANT",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21440",
+        "Nombre": "GONZALO RIENZI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21440",
+        "Nombre": "GONZALO RIENZI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22419",
+        "Nombre": "PABLO DANIEL DIEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

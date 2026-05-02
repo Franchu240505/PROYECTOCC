@@ -1,0 +1,258 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "14",
+  "partido_id": "41348",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2014-10-05 10:00:00",
+    "Cancha": "SAN EUGENIO",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "41348"
+  },
+  "detalles": {
+    "nro_partido": "966",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "SAN EUGENIO",
+    "Fecha_Inicio": "2014-10-05 11:54:00",
+    "Fecha_fin": "2014-10-05 11:54:00",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20136",
+        "Nombre": "GONZALO NICOLAS CERRI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18192",
+        "Nombre": "JUAN PABLO TORTAJADA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16880",
+        "Nombre": "JUAN PABLO FORTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "36484",
+        "Nombre": "SEBASTIAN GIORDANO BASSI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "28265",
+        "Nombre": "SANTIAGO GASTON GIUFFRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33390",
+        "Nombre": "MAURIZIO ADINOLFI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "38407",
+        "Nombre": "VITERBO XAVIER GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "41295",
+        "Nombre": "SEBASTIAN BERRUTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "34955",
+        "Nombre": "MATHIAS ARTURO SANCHEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "29845",
+        "Nombre": "HORACIO DAMIAN CASANOVA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "14816",
+        "Nombre": "JORGE FERNANDO BENTANCOR",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33390",
+        "Jug_Sale": "MAURIZIO ADINOLFI",
+        "CarneEntra": "19369",
+        "Jug_Entra": "LUIS IGNACIO FORTE",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41295",
+        "Jug_Sale": "SEBASTIAN BERRUTI",
+        "CarneEntra": "16877",
+        "Jug_Entra": "JUAN EMILIO SUSENA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36484",
+        "Jug_Sale": "SEBASTIAN GIORDANO BASSI",
+        "CarneEntra": "31885",
+        "Jug_Entra": "PEDRO MAURO GONZALEZ",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "22652",
+        "Jug_Entra": "JUAN CARLOS PEREZ",
+        "camiseta": "50",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

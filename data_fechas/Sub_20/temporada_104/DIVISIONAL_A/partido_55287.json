@@ -1,0 +1,305 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "55287",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2017-09-26 21:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "4",
+    "ID": "55287"
+  },
+  "detalles": {
+    "nro_partido": "118",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-09-26 23:00:00",
+    "Fecha_fin": "2017-09-26 23:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "44033",
+        "Jug_Entra": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37180",
+        "Jug_Sale": "ROBERTO SEBASTIAN RAVASCHIO",
+        "CarneEntra": "40577",
+        "Jug_Entra": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39526",
+        "Jug_Sale": "JUAN MARTIN BASIGALUZ",
+        "CarneEntra": "46235",
+        "Jug_Entra": "JACINTO SANTANNA",
+        "camiseta": "0",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "42263",
+        "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+        "CarneEntra": "44029",
+        "Jug_Entra": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "minutos": "65",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "68",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "minutos": "8",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39339",
+        "Nombre": "JOAQUIN BANGUESES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38974",
+        "Nombre": "GUZMAN CESAR PIRIZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39406",
+        "Nombre": "AGUSTIN FELIPEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "37108",
+        "Nombre": "RODRIGO GUERRA",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43159",
+        "Nombre": "MANUEL JOAQUIN ARAUJO",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "39329",
+        "Nombre": "SANTIAGO ANTONINI",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "39405",
+        "Nombre": "GONZALO AREVALO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37468",
+        "Nombre": "FEDERICO VICENTE GALVAN",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "37988",
+        "Nombre": "JOEL ISAAC LEW",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37250",
+        "Nombre": "FACUNDO RODRIGUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39337",
+        "Nombre": "RAFAEL CYRO TORRE",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43159",
+        "Jug_Sale": "MANUEL JOAQUIN ARAUJO",
+        "CarneEntra": "37168",
+        "Jug_Entra": "RODRIGO PEREIRA",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39337",
+        "Jug_Sale": "RAFAEL CYRO TORRE",
+        "CarneEntra": "42290",
+        "Jug_Entra": "PABLO JOAQUIN PARADO",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37250",
+        "Jug_Sale": "FACUNDO RODRIGUEZ",
+        "CarneEntra": "41932",
+        "Jug_Entra": "SANTIAGO DONO",
+        "camiseta": "11",
+        "minutos": "40"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37988",
+        "Nombre": "JOEL ISAAC LEW",
+        "minutos": "46",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39329",
+        "Nombre": "SANTIAGO ANTONINI",
+        "minutos": "51",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39329",
+        "Nombre": "SANTIAGO ANTONINI",
+        "minutos": "88",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39337",
+        "Nombre": "RAFAEL CYRO TORRE",
+        "minutos": "14",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO ANTONINI"
+      }
+    ],
+    "expulsados": []
+  }
+}

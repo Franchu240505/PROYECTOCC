@@ -1,0 +1,297 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "4",
+  "partido_id": "22728",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2010-05-23 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "OLIMAR",
+    "GV": "3",
+    "ID": "22728"
+  },
+  "detalles": {
+    "nro_partido": "240",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-05-23 11:55:00",
+    "Fecha_fin": "2010-05-23 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLIMAR",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26563",
+        "Nombre": "EDGARDO NOVO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "30369",
+        "Nombre": "RICARDO GABRIEL SARTORIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20727",
+        "Nombre": "DIEGO SEBASTIAN BORBA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "21063",
+        "Nombre": "MAURICIO MORSI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21799",
+        "Nombre": "MARTIN FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33249",
+        "Nombre": "DANIEL GUERRERO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "19773",
+        "Nombre": "MATTEO CABALLERO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19849",
+        "Nombre": "GASTON FERNANDEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26490",
+        "Nombre": "KEN JUNIOR COSTA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21414",
+        "Nombre": "GERMAN DEVITTA",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19849",
+        "Jug_Sale": "GASTON FERNANDEZ",
+        "CarneEntra": "32418",
+        "Jug_Entra": "JOSE IGNACIO OLASCOAGA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21414",
+        "Jug_Sale": "GERMAN DEVITTA",
+        "CarneEntra": "20416",
+        "Jug_Entra": "GONZALO GUZMAN ANTUNES",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30369",
+        "Jug_Sale": "RICARDO GABRIEL SARTORIO",
+        "CarneEntra": "32969",
+        "Jug_Entra": "FEDERICO NAVILIAT",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26490",
+        "Nombre": "KEN JUNIOR COSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26490",
+        "Nombre": "KEN JUNIOR COSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33249",
+        "Nombre": "DANIEL GUERRERO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

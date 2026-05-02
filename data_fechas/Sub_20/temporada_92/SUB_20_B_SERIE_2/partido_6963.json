@@ -1,0 +1,253 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "7",
+  "partido_id": "6963",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2005-07-23 15:30:00",
+    "Cancha": "SANTA RITA",
+    "Locatario": "SAN AGUSTIN",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "6963"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23760",
+        "Nombre": "RODRIGO SEBASTIAN VILLAVERDE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24545",
+        "Nombre": "GUZMAN NION",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "25253",
+        "Nombre": "ALVARO RUBEN CESPERES",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25252",
+        "Nombre": "MATHIAS LEONARDO LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23715",
+        "Nombre": "FRANCISCO OLAIZOLA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20737",
+        "Nombre": "JAVIER GUSTAVO MARIÑO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "25487",
+        "Nombre": "GASTON LARRAZABAL",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "23634",
+        "Nombre": "SANTIAGO JAVIER CANTERA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21629",
+        "Nombre": "FACUNDO CRUZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21746",
+        "Nombre": "NICOLAS FERNANDEZ",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25845",
+        "Nombre": "ENZO PAOLO SIVIERO",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25487",
+        "Jug_Sale": "GASTON LARRAZABAL",
+        "CarneEntra": "25026",
+        "Jug_Entra": "GASTON PRADERI",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23634",
+        "Jug_Sale": "SANTIAGO JAVIER CANTERA",
+        "CarneEntra": "23612",
+        "Jug_Entra": "GUZMAN GONZALEZ",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24545",
+        "Nombre": "GUZMAN NION",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25845",
+        "Nombre": "ENZO PAOLO SIVIERO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25845",
+        "Nombre": "ENZO PAOLO SIVIERO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25425",
+        "Nombre": "FACUNDO RICARDO SILVEIRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18376",
+        "Jug_Sale": "JUAN MARTIN RUBIO",
+        "CarneEntra": "23759",
+        "Jug_Entra": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18031",
+        "Jug_Entra": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FACUNDO RICARDO SILVEIRA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

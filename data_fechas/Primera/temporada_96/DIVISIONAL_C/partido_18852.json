@@ -1,0 +1,275 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "2",
+  "partido_id": "18852",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2009-05-17 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "OLIMAR",
+    "GV": "0",
+    "ID": "18852"
+  },
+  "detalles": {
+    "nro_partido": "93",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-05-17 11:55:00",
+    "Fecha_fin": "2009-05-17 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLIMAR",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26563",
+        "Nombre": "EDGARDO NOVO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21799",
+        "Nombre": "MARTIN FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18944",
+        "Nombre": "JUAN MANUEL ELOSEGUI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22324",
+        "Nombre": "FERNANDO DIEGO DELLEPIANE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21063",
+        "Nombre": "MAURICIO MORSI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23561",
+        "Nombre": "GERMAN NICOLAS CHEBATAROFF",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "29959",
+        "Nombre": "JUAN MANUEL MACHADO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19849",
+        "Nombre": "GASTON FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "10059",
+        "Nombre": "GONZALO FABIAN WELKER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "24546",
+        "Nombre": "GASTON WILTER WARE",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21063",
+        "Jug_Sale": "MAURICIO MORSI",
+        "CarneEntra": "20727",
+        "Jug_Entra": "DIEGO SEBASTIAN BORBA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19849",
+        "Jug_Sale": "GASTON FERNANDEZ",
+        "CarneEntra": "16310",
+        "Jug_Entra": "IGNACIO POSADA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29959",
+        "Jug_Sale": "JUAN MANUEL MACHADO",
+        "CarneEntra": "31761",
+        "Jug_Entra": "NESTOR ANTONIO SAN SEBASTIAN",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GERMAN NICOLAS CHEBATAROFF",
+        "observaciones": ""
+      }
+    ]
+  }
+}

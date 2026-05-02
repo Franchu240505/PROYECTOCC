@@ -1,0 +1,262 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "3",
+  "partido_id": "15892",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2008-06-01 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "4",
+    "ID": "15892"
+  },
+  "detalles": {
+    "nro_partido": "147",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2008-06-01 11:50:00",
+    "Fecha_fin": "2008-06-01 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "19964",
+        "Jug_Entra": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "18073",
+        "Nombre": "JOSE FEDERICO VILA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18076",
+        "Nombre": "CRISTIAN ELISEO RIVERO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21350",
+        "Nombre": "VALERIO NICOLAS RIVERO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "21341",
+        "Nombre": "MAURO GONZALO PAZOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18053",
+        "Nombre": "FEDERICO BENTANCUR",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21348",
+        "Nombre": "PABLO CORREA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "23788",
+        "Nombre": "NICOLAS JAVIER MORO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "30002",
+        "Nombre": "ANDRES IGNACIO IRIARTE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19506",
+        "Nombre": "ALEJANDRO FERRARI",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "29582",
+        "Nombre": "RICHARD RAFAEL MONFORT",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "16519",
+        "Nombre": "JAVIER MARTINEZ",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21348",
+        "Jug_Sale": "PABLO CORREA",
+        "CarneEntra": "22414",
+        "Jug_Entra": "RODRIGO OLAVE",
+        "camiseta": "33",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18053",
+        "Nombre": "FEDERICO BENTANCUR",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21341",
+        "Nombre": "MAURO GONZALO PAZOS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21350",
+        "Nombre": "VALERIO NICOLAS RIVERO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "29582",
+        "Nombre": "RICHARD RAFAEL MONFORT",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

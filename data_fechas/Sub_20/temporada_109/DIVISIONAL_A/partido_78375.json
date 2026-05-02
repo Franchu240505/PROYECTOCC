@@ -1,0 +1,266 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "13",
+  "partido_id": "78375",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2022-08-13 13:30:00",
+    "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+    "Locatario": "SANTA ELENA LAGOMAR",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "78375"
+  },
+  "detalles": {
+    "nro_partido": "97",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+    "Fecha_Inicio": "2022-08-13 15:15:00",
+    "Fecha_fin": "2022-08-13 15:15:00",
+    "Locatario": "SANTA ELENA LAGOMAR",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "53417",
+        "Nombre": "MARCOS FERNANDEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "54107",
+        "Nombre": "MATIAS FAGUNDEZ",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "49228",
+        "Nombre": "SANTIAGO QUINTANS",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50894",
+        "Nombre": "MATIAS ARMAND PILON",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "49388",
+        "Nombre": "FRANCO GONZALEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "56815",
+        "Nombre": "ALAN RODRIGO TECHERA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "50407",
+        "Nombre": "FELIPE PONS",
+        "camiseta": "57",
+        "Capitan": ""
+      },
+      {
+        "carne": "49231",
+        "Nombre": "AGUSTIN MATEO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56503",
+        "Nombre": "JOAQUIN SANCHEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "57466",
+        "Nombre": "MATHIAS EDUARDO CHABEN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "53563",
+        "Nombre": "MATEO PAN",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "57466",
+        "Jug_Sale": "MATHIAS EDUARDO CHABEN",
+        "CarneEntra": "53426",
+        "Jug_Entra": "JUAN MANUEL BELLO",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49231",
+        "Jug_Sale": "AGUSTIN MATEO",
+        "CarneEntra": "53427",
+        "Jug_Entra": "DIEGO AGUSTIN TRIFOGLIO",
+        "camiseta": "99",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49388",
+        "Jug_Sale": "FRANCO GONZALEZ",
+        "CarneEntra": "55144",
+        "Jug_Entra": "JOAQUIN DA SILVEIRA",
+        "camiseta": "3",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "54107",
+        "Jug_Sale": "MATIAS FAGUNDEZ",
+        "CarneEntra": "55688",
+        "Jug_Entra": "GONZALO ESTEBAN AVERO",
+        "camiseta": "56",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53563",
+        "Jug_Sale": "MATEO PAN",
+        "CarneEntra": "57829",
+        "Jug_Entra": "FRANCO ALESSANDRO BARROSO",
+        "camiseta": "99",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "50877",
+        "Nombre": "LAUTARO NEMIÑA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55125",
+        "Nombre": "JUAN GURMENDEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55125",
+        "Jug_Sale": "JUAN GURMENDEZ",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "77",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "58078",
+        "Jug_Entra": "JUAN CORTABARRIA",
+        "camiseta": "11",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "minutos": "17",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "minutos": "91",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

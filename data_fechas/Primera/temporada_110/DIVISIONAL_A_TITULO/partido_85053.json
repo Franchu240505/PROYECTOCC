@@ -1,0 +1,269 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "6",
+  "partido_id": "85053",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2023-10-19 21:00:00",
+    "Cancha": "CARRASCO LAWN TENIS (KM 23)",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "0",
+    "ID": "85053"
+  },
+  "detalles": {
+    "nro_partido": "912",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "CARRASCO LAWN TENIS (KM 23)",
+    "Fecha_Inicio": "2023-10-19 22:50:00",
+    "Fecha_fin": "2023-10-19 22:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "46070",
+        "Jug_Entra": "DANIEL GONZALO PEREZ",
+        "camiseta": "14",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "50842",
+        "Jug_Entra": "NICOLAS ARROSPIDE",
+        "camiseta": "81",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "23",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "72"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41005",
+        "Nombre": "NICOLAS RAFFO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "40246",
+        "Nombre": "LUCAS NERY CALCAGNO",
+        "camiseta": "65",
+        "Capitan": ""
+      },
+      {
+        "carne": "31952",
+        "Nombre": "JOAQUIN REBELLATO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "49606",
+        "Nombre": "ALEJO MONTERROSO",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "57946",
+        "Nombre": "MAXIMO BORN",
+        "camiseta": "58",
+        "Capitan": ""
+      },
+      {
+        "carne": "22166",
+        "Nombre": "FEDERICO PUA",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "45118",
+        "Nombre": "LUCAS MARIA PEREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "58913",
+        "Nombre": "MARTIN MAGARIÑOS",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "58916",
+        "Nombre": "FELIPE BORDOLI",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "29653",
+        "Nombre": "MARTIN MUSETTI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22166",
+        "Jug_Sale": "FEDERICO PUA",
+        "CarneEntra": "48826",
+        "Jug_Entra": "JOAQUIN PODESTA",
+        "camiseta": "8",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "58913",
+        "Jug_Sale": "MARTIN MAGARIÑOS",
+        "CarneEntra": "58673",
+        "Jug_Entra": "ALEJO FERRES",
+        "camiseta": "61",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "31952",
+        "Jug_Sale": "JOAQUIN REBELLATO",
+        "CarneEntra": "46709",
+        "Jug_Entra": "AGUSTIN MONTERO",
+        "camiseta": "74",
+        "minutos": "84"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "9",
+  "partido_id": "10157",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2006-07-15 15:30:00",
+    "Cancha": "COMPLEJO SYF",
+    "Locatario": "OLD SAMPA CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "5",
+    "ID": "10157"
+  },
+  "detalles": {
+    "nro_partido": "186",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "COMPLEJO SYF",
+    "Fecha_Inicio": "2006-07-15 17:20:00",
+    "Fecha_fin": "2006-07-15 17:20:00",
+    "Locatario": "OLD SAMPA CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26114",
+        "Nombre": "DIEGO ALEXANDER SOSA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "25365",
+        "Nombre": "SEBASTIAN NOVERI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21633",
+        "Nombre": "MARTIN DURAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22533",
+        "Nombre": "DIEGO BORJA CARBON",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24995",
+        "Nombre": "SANTIAGO AROCENA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23714",
+        "Nombre": "MAURICIO DANIEL MEDINA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23365",
+        "Nombre": "SANTIAGO JUAN GIBERNAU",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24413",
+        "Nombre": "ISMAEL JORGE FRANCO",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23369",
+        "Nombre": "ALFONSO TOMAS ROSSI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23522",
+        "Nombre": "SANTIAGO EDUARDO CERRUTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26669",
+        "Nombre": "LUIS EDUARDO MAZZEO",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24994",
+        "Jug_Sale": "ALEJANDRO DEMARCO",
+        "CarneEntra": "26897",
+        "Jug_Entra": "ANDRES MARIA PEREZ",
+        "camiseta": "30",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

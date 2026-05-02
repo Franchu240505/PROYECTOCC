@@ -1,0 +1,195 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "76113",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2022-05-21 11:15:00",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Locatario": "INDEPENDIENTE",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "76113"
+  },
+  "detalles": {
+    "nro_partido": "41",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Fecha_Inicio": "2022-05-21 13:10:00",
+    "Fecha_fin": "2022-05-21 13:10:00",
+    "Locatario": "INDEPENDIENTE",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "41178",
+        "Nombre": "FEDERICO ANDRES PRADO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33714",
+        "Nombre": "NATHAN PERLA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39168",
+        "Nombre": "PIETRO BENITEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35552",
+        "Nombre": "JORGE MATIAS AMATO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "46441",
+        "Nombre": "MARTIN PABLO RIVAS",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "43774",
+        "Nombre": "FELIPE HEIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "45342",
+        "Nombre": "FELIPE SOTO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "53972",
+        "Nombre": "GASTON IGNACIO FERNANDEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43439",
+        "Nombre": "FACUNDO GARCIA",
+        "camiseta": "79",
+        "Capitan": ""
+      },
+      {
+        "carne": "33634",
+        "Nombre": "SEBASTIAN SOSA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "53972",
+        "Nombre": "GASTON IGNACIO FERNANDEZ",
+        "minutos": "12",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "57",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "45",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

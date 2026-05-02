@@ -1,0 +1,268 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "7",
+  "partido_id": "48914",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2016-06-19 15:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "GV": "1",
+    "ID": "48914"
+  },
+  "detalles": {
+    "nro_partido": "436",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-06-19 17:00:00",
+    "Fecha_fin": "2016-06-19 17:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "38867",
+        "Nombre": "MATEO PALLARES",
+        "camiseta": "75",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "92",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38867",
+        "Jug_Sale": "MATEO PALLARES",
+        "CarneEntra": "35640",
+        "Jug_Entra": "JUAN MANUEL ALONSO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15398",
+        "Jug_Sale": "PABLO CRISTOBO",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "32494",
+        "Nombre": "RAMIRO TACHINI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "25593",
+        "Nombre": "FELIX GABRIEL BELLOMO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43591",
+        "Nombre": "BRUNO LENZUE",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "43721",
+        "Nombre": "BRUNO RIVERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38777",
+        "Nombre": "LADARIO MARCELO DA ROSA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42338",
+        "Nombre": "ALEJANDRO ACOSTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40527",
+        "Nombre": "SANTIAGO LARRALDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "30934",
+        "Nombre": "NICOLAS MAXIMILIANO HERRERA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "32028",
+        "Nombre": "FACUNDO RODRIGUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "29926",
+        "Nombre": "JOAQUIN TEJERIA",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33101",
+        "Nombre": "LEONARDO SEBASTIAN VIDALIN",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25593",
+        "Jug_Sale": "FELIX GABRIEL BELLOMO",
+        "CarneEntra": "38697",
+        "Jug_Entra": "SANTIAGO BAEZ",
+        "camiseta": "94",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32028",
+        "Jug_Sale": "FACUNDO RODRIGUEZ",
+        "CarneEntra": "33056",
+        "Jug_Entra": "PABLO PANTIN",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30934",
+        "Jug_Sale": "NICOLAS MAXIMILIANO HERRERA",
+        "CarneEntra": "32503",
+        "Jug_Entra": "SANTIAGO ESTEBAN GONZALEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33101",
+        "Jug_Sale": "LEONARDO SEBASTIAN VIDALIN",
+        "CarneEntra": "43990",
+        "Jug_Entra": "FACUNDO AGUSTIN RODRIGUEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33101",
+        "Nombre": "LEONARDO SEBASTIAN VIDALIN",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

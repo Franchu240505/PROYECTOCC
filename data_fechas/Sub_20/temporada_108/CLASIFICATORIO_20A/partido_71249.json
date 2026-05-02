@@ -1,0 +1,260 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "6",
+  "partido_id": "71249",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2021-08-14 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "GV": "0",
+    "ID": "71249"
+  },
+  "detalles": {
+    "nro_partido": "46",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-08-14 17:20:00",
+    "Fecha_fin": "2021-08-14 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48918",
+        "Nombre": "JUAN IGNACIO ROSPIDE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46842",
+        "Jug_Sale": "JUAN MANUEL HERMIDA",
+        "CarneEntra": "55392",
+        "Jug_Entra": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "50316",
+        "Jug_Sale": "MANUEL IRULEGUY",
+        "CarneEntra": "46845",
+        "Jug_Entra": "BAUTISTA VINCENT",
+        "camiseta": "11",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "54878",
+        "Jug_Sale": "SANTIAGO MOREIRA",
+        "CarneEntra": "46366",
+        "Jug_Entra": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "minutos": "81"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "minutos": "61",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47611",
+        "Nombre": "FERNAN BZUROVSKI",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49281",
+        "Nombre": "JUAN JOSE PATRONE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "46827",
+        "Nombre": "FACUNDO TARO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "53488",
+        "Nombre": "FRANCO FONTANAROSSA",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "47403",
+        "Nombre": "PATRICIO MARTINO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "50731",
+        "Nombre": "FACUNDO MUNUA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "48077",
+        "Nombre": "AGUSTIN MARTINEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51146",
+        "Nombre": "JOSE IGNACIO PIZZINI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "46218",
+        "Nombre": "MATEO MOLFINO",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "47275",
+        "Nombre": "FELIPE JORCIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "52840",
+        "Nombre": "BENJAMIN ALVAREZ",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46218",
+        "Jug_Sale": "MATEO MOLFINO",
+        "CarneEntra": "54724",
+        "Jug_Entra": "MAURICIO DI BELLO",
+        "camiseta": "45",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "46827",
+        "Jug_Sale": "FACUNDO TARO",
+        "CarneEntra": "51050",
+        "Jug_Entra": "IGNACIO PIRAS",
+        "camiseta": "37",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "52840",
+        "Jug_Sale": "BENJAMIN ALVAREZ",
+        "CarneEntra": "47650",
+        "Jug_Entra": "LUCAS TRINIDAD",
+        "camiseta": "60",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "50731",
+        "Jug_Sale": "FACUNDO MUNUA",
+        "CarneEntra": "54725",
+        "Jug_Entra": "JOAQUIN PEREZ",
+        "camiseta": "91",
+        "minutos": "85"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JUAN JOSE PATRONE"
+      }
+    ],
+    "expulsados": []
+  }
+}

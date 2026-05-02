@@ -1,0 +1,318 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2006",
+  "fecha": "6",
+  "partido_id": "9844",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2006-06-11 10:30:00",
+    "Cancha": "MVCC",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "8",
+    "ID": "9844"
+  },
+  "detalles": {
+    "nro_partido": "334",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2006",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2006-06-11 12:35:00",
+    "Fecha_fin": "2006-06-11 12:35:00",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "8",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "13560",
+        "Nombre": "MIGUEL ANGEL SUAREZ",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "25988",
+        "Nombre": "JUAN FRANCISCO TORRES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "14753",
+        "Nombre": "FEDERICO ALMEIDA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "11121",
+        "Nombre": "PAUL ALFRED MARTIN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17068",
+        "Nombre": "RAFAEL FEDERICO MORATO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "14737",
+        "Nombre": "JOSE MARIA GALLINAL",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23623",
+        "Nombre": "JAVIER ARSUAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "15616",
+        "Nombre": "SEBASTIAN DOMINGO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20319",
+        "Nombre": "JUAN JOSE ZORRILLA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19910",
+        "Nombre": "SEBASTIAN OSCAR ESTEVEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17068",
+        "Jug_Sale": "RAFAEL FEDERICO MORATO",
+        "CarneEntra": "12790",
+        "Jug_Entra": "DIEGO BENSION",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13560",
+        "Jug_Sale": "MIGUEL ANGEL SUAREZ",
+        "CarneEntra": "23046",
+        "Jug_Entra": "ANDRES GABRIEL CANOBRA",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23623",
+        "Jug_Sale": "JAVIER ARSUAGA",
+        "CarneEntra": "12168",
+        "Jug_Entra": "MARCELO APRILE",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "12790",
+        "Nombre": "DIEGO BENSION",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO ALMEIDA",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "SEBASTIAN OSCAR ESTEVEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "14059",
+        "Jug_Entra": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "15739",
+        "Jug_Sale": "DANIEL ANDRES DE CASTRO",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

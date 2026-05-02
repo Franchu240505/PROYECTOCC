@@ -1,0 +1,273 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "COPA DE PLATA",
+  "fecha": "5",
+  "partido_id": "69823",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2020-11-14 11:20:00",
+    "Cancha": "SAN JUAN BAUTISTA",
+    "Locatario": "SAN JUAN BAUTISTA",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "69823"
+  },
+  "detalles": {
+    "nro_partido": "201",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "COPA DE PLATA",
+    "Cancha": "SAN JUAN BAUTISTA",
+    "Fecha_Inicio": "2020-11-14 13:15:00",
+    "Fecha_fin": "2020-11-14 13:15:00",
+    "Locatario": "SAN JUAN BAUTISTA",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23775",
+        "Nombre": "SEBASTIAN PENSATORI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40626",
+        "Nombre": "JOAQUIN PRADERI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "38832",
+        "Nombre": "FACUNDO CARDOZO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "35497",
+        "Nombre": "RODRIGO GONZALEZ",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35634",
+        "Nombre": "MATIAS VERDIE",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "45335",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37834",
+        "Nombre": "IGNACIO NIN",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "35139",
+        "Nombre": "NICOLAS LANDEIRA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39421",
+        "Nombre": "JOAQUIN CARLOS OUTERELO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37529",
+        "Nombre": "FEDERICO MOREIRA",
+        "camiseta": "96",
+        "Capitan": ""
+      },
+      {
+        "carne": "51039",
+        "Nombre": "RAFAEL ENRIQUE GRAÑA",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35497",
+        "Jug_Sale": "RODRIGO GONZALEZ",
+        "CarneEntra": "49589",
+        "Jug_Entra": "NICOLAS PEIRANO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35139",
+        "Jug_Sale": "NICOLAS LANDEIRA",
+        "CarneEntra": "43340",
+        "Jug_Entra": "SANTIAGO MISOL",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45335",
+        "Jug_Sale": "SANTIAGO RODRIGUEZ",
+        "CarneEntra": "42895",
+        "Jug_Entra": "FELIPE BARRANDEGUY",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOAQUIN PRADERI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "17323",
+        "Jug_Entra": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "minutos": "95",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

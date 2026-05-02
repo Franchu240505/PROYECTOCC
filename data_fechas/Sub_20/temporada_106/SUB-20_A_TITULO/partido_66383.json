@@ -1,0 +1,283 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "66383",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2019-11-13 22:00:00",
+    "Cancha": "COMPLEJO INVICTUS (INCIARTE)",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "GV": "1",
+    "ID": "66383"
+  },
+  "detalles": {
+    "nro_partido": "394",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB-20 \"A\" TITULO",
+    "Cancha": "COMPLEJO INVICTUS (INCIARTE)",
+    "Fecha_Inicio": "2019-11-13 00:00:00",
+    "Fecha_fin": "2019-11-13 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "40992",
+        "Nombre": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42911",
+        "Jug_Sale": "SANTIAGO BELDERRAIN",
+        "CarneEntra": "47790",
+        "Jug_Entra": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "51236",
+        "Jug_Entra": "MIGUEL URIARTE",
+        "camiseta": "87",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "46266",
+        "Jug_Entra": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "61",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "minutos": "15",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN MARQUES",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47414",
+        "Nombre": "SEBASTIAN SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "43747",
+        "Nombre": "FACUNDO BALLESTA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45661",
+        "Nombre": "MATEO ROVERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42711",
+        "Nombre": "BRUNO SEBASTIAN RAMOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "41292",
+        "Nombre": "KEVIN FABRICIO VIDARTE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "44753",
+        "Nombre": "FRANCO TURRA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49010",
+        "Nombre": "MATEO RIAL",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44764",
+        "Nombre": "SANTIAGO CASTIGLIONI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "45295",
+        "Nombre": "LEANDRO ESTEVEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44756",
+        "Nombre": "SEBASTIAN TERRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46466",
+        "Nombre": "PABLO JOAQUIN GATTO",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42711",
+        "Jug_Sale": "BRUNO SEBASTIAN RAMOS",
+        "CarneEntra": "41285",
+        "Jug_Entra": "RODRIGO FERNANDEZ",
+        "camiseta": "8",
+        "minutos": "52"
+      },
+      {
+        "CarneSale": "45295",
+        "Jug_Sale": "LEANDRO ESTEVEZ",
+        "CarneEntra": "43124",
+        "Jug_Entra": "MATIAS FERNANDEZ",
+        "camiseta": "9",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "44753",
+        "Jug_Sale": "FRANCO TURRA",
+        "CarneEntra": "46518",
+        "Jug_Entra": "MAURO GERMAN GRECCO",
+        "camiseta": "4",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "46466",
+        "Jug_Sale": "PABLO JOAQUIN GATTO",
+        "CarneEntra": "51937",
+        "Jug_Entra": "SEBASTIAN SAUL LOPEZ",
+        "camiseta": "7",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44756",
+        "Nombre": "SEBASTIAN TERRA",
+        "minutos": "81",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATEO RIAL",
+        "observaciones": ""
+      }
+    ]
+  }
+}

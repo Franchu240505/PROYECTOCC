@@ -1,0 +1,307 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "1",
+  "partido_id": "57339",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2018-04-14 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "LA BLANQUEADA",
+    "GV": "0",
+    "ID": "57339"
+  },
+  "detalles": {
+    "nro_partido": "75",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-04-14 11:00:00",
+    "Fecha_fin": "2018-04-14 11:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "LA BLANQUEADA",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "El equipo local no presentó balones Umbro oficiales."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "22099",
+        "Jug_Entra": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "0",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "37132",
+        "Jug_Sale": "GUILLERMO VAZQUEZ",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "0",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "37170",
+        "Jug_Sale": "SEBASTIAN REGULES",
+        "CarneEntra": "28298",
+        "Jug_Entra": "IGNACIO FEDERICO TORRES",
+        "camiseta": "19",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "minutos": "91",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "8",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JAVIER SARTORI"
+      },
+      {
+        "Nombre": "MATEO DI LORENZO"
+      },
+      {
+        "Nombre": "ALBERTO JERONIMO NOGUERA"
+      },
+      {
+        "Nombre": "SEBASTIAN REGULES"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40480",
+        "Nombre": "NICOLAS NAHUEL GALEANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39193",
+        "Nombre": "FRANCO JAVIER VETRALE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "34486",
+        "Nombre": "RODRIGO FEDERICO DAUFIN",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "46423",
+        "Nombre": "GUILLERMO ANDRES ALVAREZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "45332",
+        "Nombre": "GONZALO CHRISTOFER PIMENTEL",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "45331",
+        "Nombre": "MICHELL ISMAEL CABEZAS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44550",
+        "Nombre": "FEDERICO JAVIER DE SIANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39880",
+        "Nombre": "JUAN MANUEL ARANDA",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35220",
+        "Nombre": "LUCIANO LOPEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39881",
+        "Nombre": "GERMAN MARTINEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "38026",
+        "Nombre": "GERARDO MURES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35220",
+        "Jug_Sale": "LUCIANO LOPEZ",
+        "CarneEntra": "49357",
+        "Jug_Entra": "ANTONIO DANIEL MURES",
+        "camiseta": "2",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "38026",
+        "Jug_Sale": "GERARDO MURES",
+        "CarneEntra": "39606",
+        "Jug_Entra": "MATHIAS MAXIMILIANO GALEANO",
+        "camiseta": "11",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "39881",
+        "Jug_Sale": "GERMAN MARTINEZ",
+        "CarneEntra": "44774",
+        "Jug_Entra": "ESTEBAN FEDERICO MURES",
+        "camiseta": "4",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "44550",
+        "Jug_Sale": "FEDERICO JAVIER DE SIANO",
+        "CarneEntra": "45940",
+        "Jug_Entra": "OMAR IGNACIO OSORIO",
+        "camiseta": "13",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "34486",
+        "Jug_Sale": "RODRIGO FEDERICO DAUFIN",
+        "CarneEntra": "45050",
+        "Jug_Entra": "NICOLAS HERNANDEZ",
+        "camiseta": "3",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "RODRIGO FEDERICO DAUFIN"
+      },
+      {
+        "Nombre": "GUILLERMO ANDRES ALVAREZ"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "FRANCO JAVIER VETRALE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "10",
+  "partido_id": "7228",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2005-08-09 20:30:00",
+    "Cancha": "CANCHA A FIJAR",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CLUB DE GOLF",
+    "GV": "4",
+    "ID": "7228"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25425",
+        "Nombre": "FACUNDO RICARDO SILVEIRA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22436",
+        "Nombre": "FELIPE PELZEL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21862",
+        "Nombre": "JUAN PABLO TERNANDE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21862",
+        "Jug_Sale": "JUAN PABLO TERNANDE",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "18031",
+        "Jug_Entra": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21862",
+        "Nombre": "JUAN PABLO TERNANDE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20995",
+        "Nombre": "PABLO SEBASTIAN FUENTES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21956",
+        "Nombre": "AGUSTIN DE FREITAS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18316",
+        "Nombre": "ANDRES AITCIN",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22616",
+        "Nombre": "LUIS IGNACIO CHIFTEIAN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22586",
+        "Nombre": "MAURICIO NIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25297",
+        "Nombre": "MAXIMILIANO GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21015",
+        "Nombre": "IGNACIO MUSE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25224",
+        "Nombre": "HECTOR JULIO GARCILAZO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21259",
+        "Nombre": "JAVIER BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22598",
+        "Nombre": "CAMILO ANIBAL GUTIERREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "22070",
+        "Nombre": "GONZALO JOSE GARCIA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22598",
+        "Jug_Sale": "CAMILO ANIBAL GUTIERREZ",
+        "CarneEntra": "25805",
+        "Jug_Entra": "LIBER MANUEL GUTIERREZ",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25297",
+        "Jug_Sale": "MAXIMILIANO GARCIA",
+        "CarneEntra": "25888",
+        "Jug_Entra": "FELIPE DE LOS CAMPOS",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22586",
+        "Nombre": "MAURICIO NIN",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22598",
+        "Nombre": "CAMILO ANIBAL GUTIERREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22598",
+        "Nombre": "CAMILO ANIBAL GUTIERREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22598",
+        "Nombre": "CAMILO ANIBAL GUTIERREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

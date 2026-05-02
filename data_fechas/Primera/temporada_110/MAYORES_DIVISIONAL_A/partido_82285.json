@@ -1,0 +1,281 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "MAYORES DIVISIONAL \"A\"",
+  "fecha": "10",
+  "partido_id": "82285",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2023-06-25 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CLUB JESUS MARIA",
+    "GV": "1",
+    "ID": "82285"
+  },
+  "detalles": {
+    "nro_partido": "80",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "MAYORES DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-06-25 11:05:00",
+    "Fecha_fin": "2023-06-25 11:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CLUB JESUS MARIA",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "42",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "30",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "33893",
+        "Nombre": "MATEO MOSCONE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59059",
+        "Nombre": "TOMAS MENDEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22062",
+        "Nombre": "AGUSTIN VERNASSA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35549",
+        "Nombre": "NICOLAS ARTOLA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "55161",
+        "Nombre": "MATEO GONZALEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51224",
+        "Nombre": "DIEGO MARTINEZ",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "39086",
+        "Nombre": "MATHIAS GASTON CASTIÑEIRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47033",
+        "Nombre": "PAUL OURTHE CABALE",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "23357",
+        "Nombre": "MIGUEL IGNACIO FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "57658",
+        "Nombre": "IGNACIO MIERES",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "33614",
+        "Nombre": "GUZMAN VIRSAUSKAS",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33614",
+        "Jug_Sale": "GUZMAN VIRSAUSKAS",
+        "CarneEntra": "35266",
+        "Jug_Entra": "ALAIN ELISSALDE",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51224",
+        "Jug_Sale": "DIEGO MARTINEZ",
+        "CarneEntra": "41305",
+        "Jug_Entra": "JOAQUIN JUAN VILLA",
+        "camiseta": "9",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "55161",
+        "Jug_Sale": "MATEO GONZALEZ",
+        "CarneEntra": "29732",
+        "Jug_Entra": "FERNANDO ARTOLA",
+        "camiseta": "99",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "57658",
+        "Jug_Sale": "IGNACIO MIERES",
+        "CarneEntra": "33543",
+        "Jug_Entra": "FEDERICO DARIO CANCELA",
+        "camiseta": "15",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33614",
+        "Nombre": "GUZMAN VIRSAUSKAS",
+        "minutos": "7",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"B\" TITULO y ASCENSO",
+  "fecha": "6",
+  "partido_id": "46787",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2015-10-25 11:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "DEFENSOR SPORTING",
+    "GV": "3",
+    "ID": "46787"
+  },
+  "detalles": {
+    "nro_partido": "1432",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"B\" TITULO y ASCENSO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-10-25 13:00:00",
+    "Fecha_fin": "2015-10-25 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "DEFENSOR SPORTING",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "25636",
+        "Nombre": "MATEO DANIEL GARCIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28899",
+        "Jug_Sale": "IGNACIO MUÑOZ",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33361",
+        "Jug_Sale": "GERONIMO CASSONI",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30639",
+        "Nombre": "NICOLAS FERNANDO ALVAREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "15773",
+        "Nombre": "HUGO ANDRES RIVA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44052",
+        "Nombre": "GERMAN MARTINICORENA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28503",
+        "Nombre": "ADOLFO JOSE OLIVERA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "34423",
+        "Nombre": "NICOLAS DAMIAN MARTINEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "30189",
+        "Nombre": "FACUNDO ALVAREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "25524",
+        "Nombre": "RODRIGO GOMEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42479",
+        "Nombre": "MARTIN PABLO ALAGIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "27794",
+        "Nombre": "GUZMAN TELESCA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "40485",
+        "Nombre": "VALENTIN FABRICIO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17178",
+        "Nombre": "EDUARDO ANDRES BALLINI",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25524",
+        "Jug_Sale": "RODRIGO GOMEZ",
+        "CarneEntra": "40442",
+        "Jug_Entra": "SANTIAGO RUGGERI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40485",
+        "Jug_Sale": "VALENTIN FABRICIO",
+        "CarneEntra": "43525",
+        "Jug_Entra": "JUAN ANDRES GOMEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44052",
+        "Jug_Sale": "GERMAN MARTINICORENA",
+        "CarneEntra": "28234",
+        "Jug_Entra": "DEMETRIO MARTIN FERREIRA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27794",
+        "Jug_Sale": "GUZMAN TELESCA",
+        "CarneEntra": "25524",
+        "Jug_Entra": "RODRIGO GOMEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17178",
+        "Nombre": "EDUARDO ANDRES BALLINI",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42479",
+        "Nombre": "MARTIN PABLO ALAGIA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "44052",
+        "Nombre": "GERMAN MARTINICORENA",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "EDUARDO ANDRES BALLINI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

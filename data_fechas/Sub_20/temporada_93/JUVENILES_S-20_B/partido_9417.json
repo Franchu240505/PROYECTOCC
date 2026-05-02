@@ -1,0 +1,298 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "2",
+  "partido_id": "9417",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2006-05-06 15:30:00",
+    "Cancha": "BASE AEREA 1",
+    "Locatario": "GOMENSORO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "9417"
+  },
+  "detalles": {
+    "nro_partido": "35",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "BASE AEREA 1",
+    "Fecha_Inicio": "2006-05-06 17:15:00",
+    "Fecha_fin": "2006-05-06 17:15:00",
+    "Locatario": "GOMENSORO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25340",
+        "Nombre": "AREL SIRIN",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "23972",
+        "Nombre": "BRUNO SALVATORE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23861",
+        "Nombre": "MAURO HIERRO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22802",
+        "Nombre": "ANDRES CARLOS ANGELERO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22694",
+        "Nombre": "GUZMAN MANTA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "20529",
+        "Nombre": "LEANDRO MANTA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23270",
+        "Nombre": "DIEGO CARLOS CAMPOS",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20528",
+        "Nombre": "DIEGO TRAVERS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20527",
+        "Nombre": "NICOLAS RIENZI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22801",
+        "Nombre": "FERNANDO RIENZI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23468",
+        "Nombre": "FEDERICO MONTERO",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23270",
+        "Jug_Sale": "DIEGO CARLOS CAMPOS",
+        "CarneEntra": "24068",
+        "Jug_Entra": "SANTIAGO JASA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23468",
+        "Jug_Sale": "FEDERICO MONTERO",
+        "CarneEntra": "26629",
+        "Jug_Entra": "FERNANDO MATIAS ESNAL",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22802",
+        "Jug_Sale": "ANDRES CARLOS ANGELERO",
+        "CarneEntra": "19970",
+        "Jug_Entra": "RODRIGO JASA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22801",
+        "Jug_Sale": "FERNANDO RIENZI",
+        "CarneEntra": "26682",
+        "Jug_Entra": "GUILLERMO VARELA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20528",
+        "Jug_Sale": "DIEGO TRAVERS",
+        "CarneEntra": "26683",
+        "Jug_Entra": "MARTIN MANUEL BAYARRES",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19970",
+        "Nombre": "RODRIGO JASA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22801",
+        "Nombre": "FERNANDO RIENZI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26629",
+        "Nombre": "FERNANDO MATIAS ESNAL",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24810",
+        "Nombre": "JUAN PABLO REGUSCI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24810",
+        "Jug_Sale": "JUAN PABLO REGUSCI",
+        "CarneEntra": "22099",
+        "Jug_Entra": "IGNACIO MARIA PEREZ",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "26975",
+        "Jug_Entra": "ALEJO BORDABERRY",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "24993",
+        "Jug_Entra": "CARLOS MARIA ALGORTA",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GONZALO TELLERIA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

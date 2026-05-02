@@ -1,0 +1,252 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "65420",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2019-09-21 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "E.L.F.",
+    "GV": "0",
+    "ID": "65420"
+  },
+  "detalles": {
+    "nro_partido": "387",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB-20 \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-09-21 17:10:00",
+    "Fecha_fin": "2019-09-21 17:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "E.L.F.",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51241",
+        "Nombre": "FEDERICO ENZY CHARBONNIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "47120",
+        "Nombre": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "40992",
+        "Nombre": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "51237",
+        "Nombre": "SANTIAGO RUETE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51237",
+        "Jug_Sale": "SANTIAGO RUETE",
+        "CarneEntra": "46224",
+        "Jug_Entra": "MATIAS RUVIRA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47120",
+        "Jug_Sale": "TOBIAS FEDERICO HOUNIE",
+        "CarneEntra": "51236",
+        "Jug_Entra": "MIGUEL URIARTE",
+        "camiseta": "87",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40992",
+        "Jug_Sale": "JUAN PEDRO URRESTARAZU",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "51234",
+        "Jug_Entra": "JUAN ANDRES BERTRAND",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "minutos": "60",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39321",
+        "Nombre": "JUAN ESTEBAN LUKETICH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44979",
+        "Nombre": "JUAN ANDRES VANRELL",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "47715",
+        "Nombre": "PHILIPPE CHAPT",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "41367",
+        "Nombre": "FRANCISCO BARTESAGHI",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41928",
+        "Nombre": "LUCAS MACHADO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43958",
+        "Nombre": "JUAN MARTIN STARICCO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "43672",
+        "Nombre": "ALEJO CORRADI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "43800",
+        "Nombre": "JUAN SEBASTIAN STELLA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46858",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "49458",
+        "Nombre": "GUZMAN RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "47497",
+        "Nombre": "FEDERICO TUZMAN",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49458",
+        "Jug_Sale": "GUZMAN RODRIGUEZ",
+        "CarneEntra": "47572",
+        "Jug_Entra": "FACUNDO MACRI",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47497",
+        "Jug_Sale": "FEDERICO TUZMAN",
+        "CarneEntra": "48949",
+        "Jug_Entra": "IGNACIO JOSE PALLAS",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46858",
+        "Jug_Sale": "SANTIAGO RODRIGUEZ",
+        "CarneEntra": "47483",
+        "Jug_Entra": "EMMANUEL KAKLOUK",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

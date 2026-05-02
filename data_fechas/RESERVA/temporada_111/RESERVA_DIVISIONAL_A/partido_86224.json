@@ -1,0 +1,294 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "86224",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2024-04-20 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "1",
+    "ID": "86224"
+  },
+  "detalles": {
+    "nro_partido": "12",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-04-20 13:30:00",
+    "Fecha_fin": "2024-04-20 13:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "62462",
+        "Jug_Entra": "JUAN GABRIEL ALVAREZ",
+        "camiseta": "97",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "26727",
+        "Jug_Entra": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "minutos": "68"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "minutos": "20",
+        "EnContra": "0"
+      },
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "minutos": "90",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41913",
+        "Nombre": "PABLO ADRIAN LEMA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "48826",
+        "Nombre": "JOAQUIN PODESTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "41007",
+        "Nombre": "GERARDO SACCO",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46325",
+        "Nombre": "FRANCO SUBIRAN",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "44899",
+        "Nombre": "JUAN MARTIN DEFFEMINIS",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "31878",
+        "Nombre": "MAXIMILIANO SALA",
+        "camiseta": "48",
+        "Capitan": ""
+      },
+      {
+        "carne": "45118",
+        "Nombre": "LUCAS MARIA PEREIRA",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "52186",
+        "Nombre": "BRUNO MATIAS BIGNOLI",
+        "camiseta": "75",
+        "Capitan": ""
+      },
+      {
+        "carne": "28144",
+        "Nombre": "ANDRES ANTONIO BESIO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "27444",
+        "Nombre": "FERNANDO RUBEN MATO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "47764",
+        "Nombre": "BRUNO ZEFFERINO",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27444",
+        "Jug_Sale": "FERNANDO RUBEN MATO",
+        "CarneEntra": "46250",
+        "Jug_Entra": "GUILLERMO JAVIER BECCHIO",
+        "camiseta": "12",
+        "minutos": "52"
+      },
+      {
+        "CarneSale": "47764",
+        "Jug_Sale": "BRUNO ZEFFERINO",
+        "CarneEntra": "35444",
+        "Jug_Entra": "AXEL APRAHAMIAN",
+        "camiseta": "23",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "45118",
+        "Jug_Sale": "LUCAS MARIA PEREIRA",
+        "CarneEntra": "47129",
+        "Jug_Entra": "TEO CARVALHO",
+        "camiseta": "95",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "48826",
+        "Jug_Sale": "JOAQUIN PODESTA",
+        "CarneEntra": "28298",
+        "Jug_Entra": "IGNACIO FEDERICO TORRES",
+        "camiseta": "42",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "46325",
+        "Jug_Sale": "FRANCO SUBIRAN",
+        "CarneEntra": "47275",
+        "Jug_Entra": "FELIPE JORCIN",
+        "camiseta": "44",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46250",
+        "Nombre": "GUILLERMO JAVIER BECCHIO",
+        "minutos": "80",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MAXIMILIANO SALA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

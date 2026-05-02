@@ -1,0 +1,273 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "10",
+  "partido_id": "7643",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2005-08-28 10:00:00",
+    "Cancha": "STYLO 2000",
+    "Locatario": "LA BLANQUEADA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "7643"
+  },
+  "detalles": {
+    "nro_partido": "594",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "STYLO 2000",
+    "Fecha_Inicio": "2005-08-28 11:50:00",
+    "Fecha_fin": "2005-08-28 11:50:00",
+    "Locatario": "LA BLANQUEADA",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20388",
+        "Nombre": "IGNACIO FEDERICO BORGES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16962",
+        "Nombre": "PAOLO PASCUAL VIOLA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17905",
+        "Nombre": "GUILLERMO FEDERICO FUENTES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17891",
+        "Nombre": "GONZALO RAFAEL CLARAMUNT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19201",
+        "Nombre": "MIGUEL ANTONIO CLARAMOUNT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "19194",
+        "Nombre": "AGUSTIN FARACHIO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16129",
+        "Nombre": "MARCELO MARTIN FALERO",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20380",
+        "Nombre": "RAFAEL EDUARDO RENAU",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19202",
+        "Nombre": "MARTIN FACUNDO LEITES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19819",
+        "Nombre": "ALVARO GABRIEL LOPEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "17908",
+        "Nombre": "JESUS SOSA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16962",
+        "Jug_Sale": "PAOLO PASCUAL VIOLA",
+        "CarneEntra": "18646",
+        "Jug_Entra": "PABLO ALONSO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17891",
+        "Jug_Sale": "GONZALO RAFAEL CLARAMUNT",
+        "CarneEntra": "23208",
+        "Jug_Entra": "PABLO BRANDO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19201",
+        "Jug_Sale": "MIGUEL ANTONIO CLARAMOUNT",
+        "CarneEntra": "17891",
+        "Jug_Entra": "GONZALO RAFAEL CLARAMUNT",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17908",
+        "Jug_Sale": "JESUS SOSA",
+        "CarneEntra": "16962",
+        "Jug_Entra": "PAOLO PASCUAL VIOLA",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19202",
+        "Jug_Sale": "MARTIN FACUNDO LEITES",
+        "CarneEntra": "14930",
+        "Jug_Entra": "MARTIN SEBASTIAN BATISTA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19202",
+        "Nombre": "MARTIN FACUNDO LEITES",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "19819",
+        "Nombre": "ALVARO GABRIEL LOPEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "16597",
+        "Jug_Entra": "JUAN IGNACIO RACHETTI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "17528",
+        "Jug_Entra": "MATIAS EMETERIO BALPARDA",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

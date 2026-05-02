@@ -1,0 +1,234 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "75443",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2022-04-21 22:00:00",
+    "Cancha": "COMPLEJO LOS CARDALES",
+    "Locatario": "OLD IVY",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "75443"
+  },
+  "detalles": {
+    "nro_partido": "9",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO LOS CARDALES",
+    "Fecha_Inicio": "2022-04-21 00:00:00",
+    "Fecha_fin": "2022-04-21 00:00:00",
+    "Locatario": "OLD IVY",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51418",
+        "Nombre": "SEBASTIAN ESTEVEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41143",
+        "Nombre": "JUAN PABLO FOLONIER",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47939",
+        "Nombre": "JUAN FRANCISCO DE LOS SANTOS",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "35201",
+        "Nombre": "PEDRO VAZQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "53694",
+        "Nombre": "FELIPE SEGUNDO VARELA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37430",
+        "Nombre": "MARTIN VAZQUEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "48007",
+        "Nombre": "VALENTIN MIER",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "41720",
+        "Nombre": "MATIAS MENGOT",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "35865",
+        "Nombre": "SEBASTIAN MENGOT",
+        "camiseta": "70",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31539",
+        "Nombre": "CARLOS SANGUINETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29637",
+        "Nombre": "DANILO CORDONE",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31539",
+        "Jug_Sale": "CARLOS SANGUINETTI",
+        "CarneEntra": "45600",
+        "Jug_Entra": "JUAN FRANCISCO MIRALLES",
+        "camiseta": "47",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "41143",
+        "Jug_Sale": "JUAN PABLO FOLONIER",
+        "CarneEntra": "42664",
+        "Jug_Entra": "LUIS EDUARDO TOPOLANSKY",
+        "camiseta": "16",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "37430",
+        "Jug_Sale": "MARTIN VAZQUEZ",
+        "CarneEntra": "43258",
+        "Jug_Entra": "JULIO MARCOS RICALDONI",
+        "camiseta": "14",
+        "minutos": "65"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "MATIAS MENGOT"
+      },
+      {
+        "Nombre": "JUAN FRANCISCO DE LOS SANTOS"
+      },
+      {
+        "Nombre": "FELIPE SEGUNDO VARELA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "minutos": "61"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JUAN IGNACIO GORBARAN"
+      },
+      {
+        "Nombre": "NICOLAS JOSE REGUSCI"
+      }
+    ],
+    "expulsados": []
+  }
+}

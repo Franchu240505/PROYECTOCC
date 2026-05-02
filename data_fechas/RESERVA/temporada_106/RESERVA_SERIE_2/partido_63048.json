@@ -1,0 +1,336 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "5",
+  "partido_id": "63048",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2019-05-14 22:00:00",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Locatario": "E.L.F.",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "7",
+    "ID": "63048"
+  },
+  "detalles": {
+    "nro_partido": "159",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Fecha_Inicio": "2019-05-14 23:45:00",
+    "Fecha_fin": "2019-05-14 23:45:00",
+    "Locatario": "E.L.F.",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "7",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "45412",
+        "Nombre": "ALEJO ESTAVILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26340",
+        "Nombre": "AGUSTIN CAÑADAS",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "36847",
+        "Nombre": "SANTIAGO JAVIER PALLAS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35140",
+        "Nombre": "RODRIGO SUZACQ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42783",
+        "Nombre": "KAI LUCAS WIATER",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "43241",
+        "Nombre": "MATIAS BELTRAND",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43242",
+        "Nombre": "FRANCO PASARISA",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "40799",
+        "Nombre": "IGNACIO KAPRIELIAN",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50274",
+        "Nombre": "SANTIAGO ESPAÑA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42785",
+        "Nombre": "MARTIN DANIEL PEREZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "42786",
+        "Nombre": "MATEO CORRADI",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40799",
+        "Jug_Sale": "IGNACIO KAPRIELIAN",
+        "CarneEntra": "45878",
+        "Jug_Entra": "NICOLAS PEREZ",
+        "camiseta": "14",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "42785",
+        "Jug_Sale": "MARTIN DANIEL PEREZ",
+        "CarneEntra": "26807",
+        "Jug_Entra": "FACUNDO RODRIGUEZ",
+        "camiseta": "20",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "50274",
+        "Jug_Sale": "SANTIAGO ESPAÑA",
+        "CarneEntra": "44980",
+        "Jug_Entra": "JOSE PEDRO CHIFFLET",
+        "camiseta": "18",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "43241",
+        "Jug_Sale": "MATIAS BELTRAND",
+        "CarneEntra": "31402",
+        "Jug_Entra": "NICOLAS SOSA",
+        "camiseta": "17",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "42786",
+        "Jug_Sale": "MATEO CORRADI",
+        "CarneEntra": "33612",
+        "Jug_Entra": "CAMILO BEDROSSIAN",
+        "camiseta": "28",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42786",
+        "Nombre": "MATEO CORRADI",
+        "minutos": "37",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45878",
+        "Nombre": "NICOLAS PEREZ",
+        "minutos": "62",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "AGUSTIN CAÑADAS"
+      },
+      {
+        "Nombre": "RODRIGO SUZACQ"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "55",
+        "minutos": "35"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "8",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "1",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "16",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "25",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "52",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "59",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "66",
+        "EnContra": "1"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "minutos": "88",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "78",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LUCAS NAHUEL TORTEROLO"
+      }
+    ],
+    "expulsados": []
+  }
+}

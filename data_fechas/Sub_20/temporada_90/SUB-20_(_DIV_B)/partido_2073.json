@@ -1,0 +1,284 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "8",
+  "partido_id": "2073",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2003-07-26 15:30:00",
+    "Cancha": "ALBION",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "E.L.F.",
+    "GV": "2",
+    "ID": "2073"
+  },
+  "detalles": {
+    "nro_partido": "135",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "ALBION",
+    "Fecha_Inicio": "2003-07-26 17:20:00",
+    "Fecha_fin": "2003-07-26 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "E.L.F.",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22212",
+        "Nombre": "IGNACIO ALEJANDRO ALGORTA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17769",
+        "Nombre": "SEBASTIAN MARTURET",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "22622",
+        "Jug_Entra": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18376",
+        "Jug_Sale": "JUAN MARTIN RUBIO",
+        "CarneEntra": "22124",
+        "Jug_Entra": "DOMINGO ZAFFARONI",
+        "camiseta": "55",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "22212",
+        "Jug_Entra": "IGNACIO ALEJANDRO ALGORTA",
+        "camiseta": "27",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17769",
+        "Nombre": "SEBASTIAN MARTURET",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22081",
+        "Nombre": "GUILLERMO GROSS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "19491",
+        "Nombre": "MAURICIO GABUS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "19935",
+        "Nombre": "ANDRES NERIS",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18629",
+        "Nombre": "JAVIER ARIAS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17990",
+        "Nombre": "HERMAN ROY ERRO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19346",
+        "Nombre": "MARCOS ENRIQUE GONZALEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17883",
+        "Nombre": "JOSE MARIA RODRIGUEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17988",
+        "Nombre": "ENRIQUE LEV",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23051",
+        "Nombre": "SEBASTIAN RISSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18341",
+        "Nombre": "GUILLERMO SALHON",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21392",
+        "Nombre": "EDGAR RICARDO CANTERA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21392",
+        "Jug_Sale": "EDGAR RICARDO CANTERA",
+        "CarneEntra": "21390",
+        "Jug_Entra": "JUAN CARLOS BAROFFIO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19346",
+        "Jug_Sale": "MARCOS ENRIQUE GONZALEZ",
+        "CarneEntra": "21391",
+        "Jug_Entra": "ANDRES ROGELIO ALSINA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17883",
+        "Jug_Sale": "JOSE MARIA RODRIGUEZ",
+        "CarneEntra": "21413",
+        "Jug_Entra": "JAVIER ANDRES OSINAGA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18629",
+        "Jug_Sale": "JAVIER ARIAS",
+        "CarneEntra": "17883",
+        "Jug_Entra": "JOSE MARIA RODRIGUEZ",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23051",
+        "Jug_Sale": "SEBASTIAN RISSO",
+        "CarneEntra": "21768",
+        "Jug_Entra": "JUAN ANTONIO ARRILLAGA",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18341",
+        "Nombre": "GUILLERMO SALHON",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19346",
+        "Nombre": "MARCOS ENRIQUE GONZALEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "HERMAN ROY ERRO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

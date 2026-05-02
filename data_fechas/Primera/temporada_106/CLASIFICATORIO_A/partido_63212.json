@@ -1,0 +1,280 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "6",
+  "partido_id": "63212",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2019-05-19 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "C.A.L.I.",
+    "GV": "1",
+    "ID": "63212"
+  },
+  "detalles": {
+    "nro_partido": "47",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-05-19 13:08:00",
+    "Fecha_fin": "2019-05-19 13:08:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "C.A.L.I.",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "37259",
+        "Jug_Entra": "IGNACIO MACHADO",
+        "camiseta": "14",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "35640",
+        "Jug_Sale": "JUAN MANUEL ALONSO",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "3",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "30",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO LOPEZ"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "THOMAS SCHIMDT",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48534",
+        "Nombre": "LEANDRO LOBELCHO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "33831",
+        "Nombre": "FACUNDO MOREIRA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "50145",
+        "Nombre": "WIRKOM REGOBERY",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "13842",
+        "Nombre": "PABLO SEBASTIAN PIRAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "43367",
+        "Nombre": "BRUNO PEREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "30620",
+        "Nombre": "ANDRES SANTIAGO DELGADO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18922",
+        "Nombre": "FELIPE ZELMAR GONZALEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52071",
+        "Nombre": "JOAQUIN LACAVA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20722",
+        "Nombre": "JUAN MANUEL GONZALEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20253",
+        "Nombre": "PABLO CARLEVARO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20252",
+        "Nombre": "MARTIN AMOROSO",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30620",
+        "Jug_Sale": "ANDRES SANTIAGO DELGADO",
+        "CarneEntra": "39230",
+        "Jug_Entra": "NICOLAS TIERNO",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50145",
+        "Jug_Sale": "WIRKOM REGOBERY",
+        "CarneEntra": "39442",
+        "Jug_Entra": "GUZMAN GONZALEZ",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "20252",
+        "Jug_Sale": "MARTIN AMOROSO",
+        "CarneEntra": "45227",
+        "Jug_Entra": "NICOLAS GANDOLFO",
+        "camiseta": "15",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33831",
+        "Nombre": "FACUNDO MOREIRA",
+        "minutos": "73",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "WIRKOM REGOBERY"
+      }
+    ],
+    "expulsados": []
+  }
+}

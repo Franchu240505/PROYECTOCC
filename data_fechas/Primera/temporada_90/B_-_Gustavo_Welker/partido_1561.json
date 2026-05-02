@@ -1,0 +1,258 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "5",
+  "partido_id": "1561",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2003-06-08 10:00:00",
+    "Cancha": "ALBION",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CLUB UNIVERSIDAD CATOLICA",
+    "GV": "0",
+    "ID": "1561"
+  },
+  "detalles": {
+    "nro_partido": "257",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "ALBION",
+    "Fecha_Inicio": "2003-06-08 11:55:00",
+    "Fecha_fin": "2003-06-08 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "CLUB UNIVERSIDAD CATOLICA",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9067",
+        "Nombre": "DIEGO ANTONIO KENNY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19838",
+        "Nombre": "DIEGO SCASSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17309",
+        "Nombre": "GUSTAVO FERRES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "11147",
+        "Jug_Entra": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17309",
+        "Jug_Sale": "GUSTAVO FERRES",
+        "CarneEntra": "7555",
+        "Jug_Entra": "PABLO LEONARDO BAGOT",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16125",
+        "Nombre": "JORGE PEDRO DUTOUR",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11369",
+        "Nombre": "GONZALO EDUARDO GIBELLI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "10887",
+        "Nombre": "HECTOR ALEJANDRO DEUS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "13351",
+        "Nombre": "JULIO HERRERA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19160",
+        "Nombre": "PABLO ANDRES ARREGIN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "14681",
+        "Nombre": "DIEGO ROBINO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "14297",
+        "Nombre": "MILTON ARIEL MENDIETA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18947",
+        "Nombre": "ALEXANDER SHINGO TANAKA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "14329",
+        "Nombre": "RAFAEL EDUARDO VALEK",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "17919",
+        "Nombre": "PEDRO MUSLERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20215",
+        "Nombre": "CLAUDIO DANIEL CABRERA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21480",
+        "Jug_Sale": "MARCO GASTON GENTINI",
+        "CarneEntra": "14329",
+        "Jug_Entra": "RAFAEL EDUARDO VALEK",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20215",
+        "Jug_Sale": "CLAUDIO DANIEL CABRERA",
+        "CarneEntra": "21480",
+        "Jug_Entra": "MARCO GASTON GENTINI",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11369",
+        "Jug_Sale": "GONZALO EDUARDO GIBELLI",
+        "CarneEntra": "21479",
+        "Jug_Entra": "CHRISTIAN FAVIO NUÑEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14329",
+        "Jug_Sale": "RAFAEL EDUARDO VALEK",
+        "CarneEntra": "11814",
+        "Jug_Entra": "ALFONSO DE CASTRO",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

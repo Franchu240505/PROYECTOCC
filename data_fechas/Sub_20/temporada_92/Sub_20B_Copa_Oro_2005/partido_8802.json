@@ -1,0 +1,288 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "10",
+  "partido_id": "8802",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2005-11-05 19:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "JUAN XXIII",
+    "GV": "3",
+    "ID": "8802"
+  },
+  "detalles": {
+    "nro_partido": "346",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-11-05 21:15:00",
+    "Fecha_fin": "2005-11-05 21:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "JUAN XXIII",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "25121",
+        "Nombre": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22018",
+        "Jug_Sale": "JERONIMO GINZO",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "90",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "22164",
+        "Jug_Entra": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "18376",
+        "Jug_Entra": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25121",
+        "Jug_Sale": "AGUSTIN GIOSCIA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18031",
+        "Jug_Sale": "GASTON DANIEL GONZALEZ",
+        "CarneEntra": "24191",
+        "Jug_Entra": "FRANCISCO JAVIER ITURRIA",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22065",
+        "Nombre": "PABLO JAVIER VERGES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21453",
+        "Nombre": "NICOLAS RAUL MARTINEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21931",
+        "Nombre": "PABLO ANDRES SIMON",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22063",
+        "Nombre": "GUILLERMO LUIS CASTELLO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21916",
+        "Nombre": "CAMILO JOAQUIN MATTOS",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "20826",
+        "Nombre": "IGNACIO ALONSO",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21496",
+        "Nombre": "AGUSTIN GABRIEL PANGALLO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18778",
+        "Nombre": "SANTIAGO WALTER CAMPO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21458",
+        "Nombre": "PABLO JOSE MARTON",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21532",
+        "Nombre": "MARTIN CERVINI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21496",
+        "Jug_Sale": "AGUSTIN GABRIEL PANGALLO",
+        "CarneEntra": "22589",
+        "Jug_Entra": "MATIAS DOMINGUEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21532",
+        "Jug_Sale": "MARTIN CERVINI",
+        "CarneEntra": "23668",
+        "Jug_Entra": "MAURO ANDRES SERRA",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18778",
+        "Nombre": "SANTIAGO WALTER CAMPO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS RAUL MARTINEZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

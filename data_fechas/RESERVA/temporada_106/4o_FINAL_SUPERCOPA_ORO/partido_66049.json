@@ -1,0 +1,264 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "4º FINAL SUPERCOPA ORO",
+  "fecha": "2",
+  "partido_id": "66049",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2019-11-02 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "1",
+    "ID": "66049"
+  },
+  "detalles": {
+    "nro_partido": "296",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "3",
+    "Divisional": "4º FINAL SUPERCOPA ORO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-11-02 13:15:00",
+    "Fecha_fin": "2019-11-02 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "41003",
+        "Jug_Entra": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "97",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JAVIER SARTORI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "43193",
+        "Nombre": "MATHIAS ADINOLFI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "34110",
+        "Nombre": "RODRIGO CARSIN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37957",
+        "Nombre": "ANDRES CURBELO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40530",
+        "Nombre": "IGNACIO DEGENER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37081",
+        "Nombre": "SANTIAGO LAGO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42141",
+        "Nombre": "GIANFRANCO SIENRA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "34812",
+        "Nombre": "FELIPE MOTTA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "36992",
+        "Nombre": "AGUSTIN RAMOS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "34815",
+        "Nombre": "IGNACIO MEDERO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39911",
+        "Nombre": "LORENZO RAUL TENCA",
+        "camiseta": "31",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34812",
+        "Jug_Sale": "FELIPE MOTTA",
+        "CarneEntra": "47144",
+        "Jug_Entra": "MATIAS SANTANA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39911",
+        "Jug_Sale": "LORENZO RAUL TENCA",
+        "CarneEntra": "30998",
+        "Jug_Entra": "NICOLAS OYENARD",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34815",
+        "Jug_Sale": "IGNACIO MEDERO",
+        "CarneEntra": "39169",
+        "Jug_Entra": "GONZALO FEDERICO PRADA",
+        "camiseta": "80",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40530",
+        "Jug_Sale": "IGNACIO DEGENER",
+        "CarneEntra": "45228",
+        "Jug_Entra": "SEBASTIAN PACHECO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37081",
+        "Jug_Sale": "SANTIAGO LAGO",
+        "CarneEntra": "38988",
+        "Jug_Entra": "MATIAS NICOLAS GONZALEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37957",
+        "Nombre": "ANDRES CURBELO",
+        "minutos": "85",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

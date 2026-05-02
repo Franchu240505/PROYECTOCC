@@ -1,0 +1,280 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM Y DESC",
+  "fecha": "7",
+  "partido_id": "9067",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2005-11-27 10:00:00",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "DEPORTIVO MORON",
+    "GV": "3",
+    "ID": "9067"
+  },
+  "detalles": {
+    "nro_partido": "1378",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM Y DESC",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Fecha_Inicio": "2005-11-27 11:49:00",
+    "Fecha_fin": "2005-11-27 11:49:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "DEPORTIVO MORON",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "21676",
+        "Jug_Entra": "GERMAN PELZEL",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "18920",
+        "Jug_Entra": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "17470",
+        "Nombre": "JUAN SEBASTIAN ARRIETA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "19487",
+        "Nombre": "FERNANDO PIZZORNO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "15038",
+        "Nombre": "ALEJANDRO FEDERICO GONZALEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22624",
+        "Nombre": "SEBASTIAN GUICHON",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "13894",
+        "Nombre": "LEONARDO FABIAN PIZZORNO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "10682",
+        "Nombre": "RODRIGO ASTIAZARAN",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "10268",
+        "Nombre": "LEONARDO BRUNO ARENARE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "11993",
+        "Nombre": "SEBASTIAN BOIX",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22897",
+        "Nombre": "JOSE IGNACIO NEGRIN",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17342",
+        "Nombre": "LEANDRO AGOSTO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17717",
+        "Nombre": "GABRIEL GUSTAVO BUDELLI",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "10268",
+        "Jug_Sale": "LEONARDO BRUNO ARENARE",
+        "CarneEntra": "11596",
+        "Jug_Entra": "IGNACIO AMESPIL",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17342",
+        "Jug_Sale": "LEANDRO AGOSTO",
+        "CarneEntra": "17156",
+        "Jug_Entra": "ERNESTO GABRIEL FERREIRA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11993",
+        "Jug_Sale": "SEBASTIAN BOIX",
+        "CarneEntra": "24666",
+        "Jug_Entra": "MARTIN OSVALDO AZAMBUJA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "10682",
+        "Nombre": "RODRIGO ASTIAZARAN",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17342",
+        "Nombre": "LEANDRO AGOSTO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19487",
+        "Nombre": "FERNANDO PIZZORNO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LEONARDO FABIAN PIZZORNO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

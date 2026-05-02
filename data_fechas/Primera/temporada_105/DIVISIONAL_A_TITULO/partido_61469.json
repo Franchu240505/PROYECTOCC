@@ -1,0 +1,313 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "5",
+  "partido_id": "61469",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2018-11-22 20:01:00",
+    "Cancha": "MVCC",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "GL": "5",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "61469"
+  },
+  "detalles": {
+    "nro_partido": "1051",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2018-11-22 22:12:00",
+    "Fecha_fin": "2018-11-22 22:12:00",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18894",
+        "Nombre": "IGNACIO ROBERTO DE MULA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41612",
+        "Nombre": "NICOLAS VARELA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25202",
+        "Nombre": "JUAN PABLO OLAVE",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23446",
+        "Nombre": "DIEGO GIMENEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42648",
+        "Nombre": "AGUSTIN JOSE PODESTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33773",
+        "Nombre": "JUAN ANDRES MOROSOFF",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "21536",
+        "Nombre": "FRANCISCO SEBASTIAN FRONTINI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20875",
+        "Nombre": "JUAN ANDRES AREOSA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29950",
+        "Nombre": "DIEGO MUJICA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "34891",
+        "Nombre": "NICOLAS CHAIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "29826",
+        "Nombre": "SANTIAGO GERMAN SILVA",
+        "camiseta": "92",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29826",
+        "Jug_Sale": "SANTIAGO GERMAN SILVA",
+        "CarneEntra": "27293",
+        "Jug_Entra": "FERNANDO ALEM",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20875",
+        "Jug_Sale": "JUAN ANDRES AREOSA",
+        "CarneEntra": "50442",
+        "Jug_Entra": "GIAN STEFAN MENDOZA",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41612",
+        "Jug_Sale": "NICOLAS VARELA",
+        "CarneEntra": "31382",
+        "Jug_Entra": "NICOLAS VICENTE DE TORO",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34891",
+        "Jug_Sale": "NICOLAS CHAIA",
+        "CarneEntra": "19246",
+        "Jug_Entra": "JOAQUIN SILVA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21536",
+        "Jug_Sale": "FRANCISCO SEBASTIAN FRONTINI",
+        "CarneEntra": "44851",
+        "Jug_Entra": "RODRIGO ADRIAN CORBO",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33773",
+        "Nombre": "JUAN ANDRES MOROSOFF",
+        "minutos": "50",
+        "EnContra": "0"
+      },
+      {
+        "carne": "34891",
+        "Nombre": "NICOLAS CHAIA",
+        "minutos": "20",
+        "EnContra": "0"
+      },
+      {
+        "carne": "34891",
+        "Nombre": "NICOLAS CHAIA",
+        "minutos": "60",
+        "EnContra": "0"
+      },
+      {
+        "carne": "34891",
+        "Nombre": "NICOLAS CHAIA",
+        "minutos": "67",
+        "EnContra": "0"
+      },
+      {
+        "carne": "34891",
+        "Nombre": "NICOLAS CHAIA",
+        "minutos": "72",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39597",
+        "Jug_Sale": "JUAN MANUEL VIGORITO",
+        "CarneEntra": "35368",
+        "Jug_Entra": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35640",
+        "Jug_Sale": "JUAN MANUEL ALONSO",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "41003",
+        "Jug_Entra": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "minutos": "37",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "42",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

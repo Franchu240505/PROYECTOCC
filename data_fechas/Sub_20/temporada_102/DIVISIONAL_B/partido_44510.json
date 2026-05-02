@@ -1,0 +1,300 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "11",
+  "partido_id": "44510",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2015-06-27 15:44:00",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Locatario": "LA ESCAPADA UNIVERSITARIO",
+    "GL": "5",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "44510"
+  },
+  "detalles": {
+    "nro_partido": "233",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Fecha_Inicio": "2015-06-27 17:29:00",
+    "Fecha_fin": "2015-06-27 17:29:00",
+    "Locatario": "LA ESCAPADA UNIVERSITARIO",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Presentaron dos balones que no eran oficiales, en buenas condiciones."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33223",
+        "Nombre": "JUAN IGNACIO ZAZPE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40920",
+        "Nombre": "LUCAS FELIPE BOSCA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "34887",
+        "Nombre": "RODRIGO ALVAREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40921",
+        "Nombre": "NICOLAS GARCIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38081",
+        "Nombre": "ANDRES MARIA DUGROS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "34886",
+        "Nombre": "FELIPE MARCOS SILVA",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41765",
+        "Nombre": "NICOLAS LABAT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37757",
+        "Nombre": "FEDERICO JOSE SCAGLIONI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37419",
+        "Nombre": "IGNACIO SANGUINETTI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37091",
+        "Nombre": "FRANCISCO LEANIZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "37861",
+        "Nombre": "RODRIGO AMARO",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37861",
+        "Jug_Sale": "RODRIGO AMARO",
+        "CarneEntra": "37502",
+        "Jug_Entra": "SEBASTIAN VERA",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37091",
+        "Jug_Sale": "FRANCISCO LEANIZ",
+        "CarneEntra": "36845",
+        "Jug_Entra": "FACUNDO JOSE TERRA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37757",
+        "Jug_Sale": "FEDERICO JOSE SCAGLIONI",
+        "CarneEntra": "41777",
+        "Jug_Entra": "DIEGO NICOLAS ACUÑA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37419",
+        "Jug_Sale": "IGNACIO SANGUINETTI",
+        "CarneEntra": "39806",
+        "Jug_Entra": "TEOFILO SANGUINETTI",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41765",
+        "Jug_Sale": "NICOLAS LABAT",
+        "CarneEntra": "37188",
+        "Jug_Entra": "CLAUDIO SEBASTIAN FERREIRA",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40920",
+        "Nombre": "LUCAS FELIPE BOSCA",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40920",
+        "Nombre": "LUCAS FELIPE BOSCA",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40920",
+        "Nombre": "LUCAS FELIPE BOSCA",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40920",
+        "Nombre": "LUCAS FELIPE BOSCA",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40920",
+        "Nombre": "LUCAS FELIPE BOSCA",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39427",
+        "Nombre": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39424",
+        "Jug_Sale": "JUAN MARTIN CALABUIG",
+        "CarneEntra": "41900",
+        "Jug_Entra": "TOMAS RODRIGUEZ",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39427",
+        "Jug_Sale": "JUAN PEDRO CALANDRA",
+        "CarneEntra": "37326",
+        "Jug_Entra": "JUAN INCIARTE",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

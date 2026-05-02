@@ -1,0 +1,257 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "91609",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2024-11-30 15:30:00",
+    "Cancha": "()",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "J.M.L.M",
+    "GV": "0",
+    "ID": "91609"
+  },
+  "detalles": {
+    "nro_partido": "401",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"A\" TITULO",
+    "Cancha": "()",
+    "Fecha_Inicio": "2024-11-30 17:30:00",
+    "Fecha_fin": "2024-11-30 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52331",
+        "Jug_Sale": "JOSE PEDRO PARODI",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "19",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "56908",
+        "Jug_Sale": "GUILLERMO HOUNIE",
+        "CarneEntra": "55214",
+        "Jug_Entra": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "59504",
+        "Jug_Entra": "BAUTISTA RAUL FERNANDEZ",
+        "camiseta": "3",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "minutos": "94",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "53190",
+        "Nombre": "SANTINO CARASSALE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "56241",
+        "Nombre": "GUILLERMO FERRARI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "54001",
+        "Nombre": "AGUSTIN DANIEL LLUBERAS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "57046",
+        "Nombre": "FRANCISCO MATTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "53177",
+        "Nombre": "MANUEL BAYARDO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "56305",
+        "Nombre": "FRANCO GLISENTI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "54719",
+        "Nombre": "MAXIMILIANO AGUSTIN METRE",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "55149",
+        "Nombre": "JOAQUIN HIDALGO",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "50717",
+        "Nombre": "SANTIAGO VEIGA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "55662",
+        "Nombre": "FEDERICO GASTON DOLIVO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "52806",
+        "Nombre": "SANTIAGO LUIS",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "54719",
+        "Jug_Sale": "MAXIMILIANO AGUSTIN METRE",
+        "CarneEntra": "59539",
+        "Jug_Entra": "AGUSTIN ROBERTO",
+        "camiseta": "24",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "50717",
+        "Jug_Sale": "SANTIAGO VEIGA",
+        "CarneEntra": "54192",
+        "Jug_Entra": "FEDERICO PEREZ",
+        "camiseta": "8",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "56241",
+        "Jug_Sale": "GUILLERMO FERRARI",
+        "CarneEntra": "53311",
+        "Jug_Entra": "JUAN MANUEL SOUSANICHI",
+        "camiseta": "9",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "56305",
+        "Jug_Sale": "FRANCO GLISENTI",
+        "CarneEntra": "53376",
+        "Jug_Entra": "GUILLERMO WILSON",
+        "camiseta": "7",
+        "minutos": "87"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO LUIS",
+        "observaciones": ""
+      }
+    ]
+  }
+}

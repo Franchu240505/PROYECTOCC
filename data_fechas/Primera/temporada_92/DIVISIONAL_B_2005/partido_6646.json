@@ -1,0 +1,281 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "3",
+  "partido_id": "6646",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2005-06-26 10:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "DEPORTIVO DURBAN",
+    "GV": "1",
+    "ID": "6646"
+  },
+  "detalles": {
+    "nro_partido": "139",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-06-26 12:15:00",
+    "Fecha_fin": "2005-06-26 12:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "DEPORTIVO DURBAN",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "10800",
+        "Jug_Entra": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18920",
+        "Jug_Sale": "MARCELO FILIPPINI",
+        "CarneEntra": "19838",
+        "Jug_Entra": "DIEGO SCASSO",
+        "camiseta": "30",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22222",
+        "Nombre": "RAMIRO FRANCISCO OLMOS",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15662",
+        "Nombre": "ALBERTO CAMILO AIELLO",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "18930",
+        "Nombre": "JUAN PABLO CAZERES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "10627",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17828",
+        "Nombre": "LUIS FERNANDO CANEPA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20183",
+        "Nombre": "PABLO BRUGNINI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "12596",
+        "Nombre": "ALEJANDRO LEONARDO BOUBET",
+        "camiseta": "96",
+        "Capitan": ""
+      },
+      {
+        "carne": "17100",
+        "Nombre": "DIEGO ALVARO CARLUCCIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22966",
+        "Nombre": "ANIBAL IGNACIO DURAN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "7758",
+        "Nombre": "RAFAEL SCELZA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "12916",
+        "Nombre": "ROBERTO FRANCISCO DE ACEREDO",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "7758",
+        "Jug_Sale": "RAFAEL SCELZA",
+        "CarneEntra": "11481",
+        "Jug_Entra": "JUAN LUIS GALLINAL",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22966",
+        "Jug_Sale": "ANIBAL IGNACIO DURAN",
+        "CarneEntra": "25648",
+        "Jug_Entra": "BRAULIO BARRIOS",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12916",
+        "Jug_Sale": "ROBERTO FRANCISCO DE ACEREDO",
+        "CarneEntra": "10627",
+        "Jug_Entra": "RODRIGO VAZQUEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12596",
+        "Jug_Sale": "ALEJANDRO LEONARDO BOUBET",
+        "CarneEntra": "15660",
+        "Jug_Entra": "SANTIAGO ALVEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10627",
+        "Jug_Sale": "RODRIGO VAZQUEZ",
+        "CarneEntra": "13778",
+        "Jug_Entra": "MARCELO SERGIO ICASURIAGA",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "13778",
+        "Nombre": "MARCELO SERGIO ICASURIAGA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

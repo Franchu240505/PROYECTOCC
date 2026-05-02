@@ -1,0 +1,218 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"ORO\" (ASCENSO)",
+  "fecha": "2",
+  "partido_id": "3349",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2003-11-13 20:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "CLUB DE GOLF",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "3349"
+  },
+  "detalles": {
+    "nro_partido": "354",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "3",
+    "Divisional": "SUB-20 \"ORO\" (ASCENSO)",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2003-11-13 21:50:00",
+    "Fecha_fin": "2003-11-13 21:50:00",
+    "Locatario": "CLUB DE GOLF",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18790",
+        "Nombre": "FABRICIO OSCAR CARRERAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "19814",
+        "Nombre": "MAXIMILIANO LEMA",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21015",
+        "Nombre": "IGNACIO MUSE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21259",
+        "Nombre": "JAVIER BLANCO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "21813",
+        "Nombre": "GIANCARLO PERCOVICH",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18316",
+        "Nombre": "ANDRES AITCIN",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20236",
+        "Nombre": "BARI FRANCISCO MONZEGLIO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "19856",
+        "Nombre": "SEBASTIAN JORGE RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18775",
+        "Nombre": "NICOLAS SERGIO MOLINA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "18873",
+        "Nombre": "ANDRES MARTIN BAVOSI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22598",
+        "Nombre": "CAMILO ANIBAL GUTIERREZ",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "18775",
+        "Nombre": "NICOLAS SERGIO MOLINA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22124",
+        "Nombre": "DOMINGO ZAFFARONI",
+        "camiseta": "55",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17772",
+        "Nombre": "GONZALO MARTIN MENAFRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "17771",
+        "Nombre": "AGUSTIN ARDOINO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17771",
+        "Jug_Sale": "AGUSTIN ARDOINO",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

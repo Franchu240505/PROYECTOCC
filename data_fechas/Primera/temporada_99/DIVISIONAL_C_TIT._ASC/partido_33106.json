@@ -1,0 +1,289 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" TIT. ASC.",
+  "fecha": "3",
+  "partido_id": "33106",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2012-10-21 10:00:00",
+    "Cancha": "MICROSULES",
+    "Locatario": "UNION S.R.S.",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "33106"
+  },
+  "detalles": {
+    "nro_partido": "1314",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" TIT. ASC.",
+    "Cancha": "MICROSULES",
+    "Fecha_Inicio": "2012-10-21 11:56:00",
+    "Fecha_fin": "2012-10-21 11:56:00",
+    "Locatario": "UNION S.R.S.",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21036",
+        "Nombre": "JUAN AGUSTIN MURIAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26446",
+        "Nombre": "DIEGO MARTIN PEREZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20308",
+        "Nombre": "BRUNO CROSTA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22462",
+        "Nombre": "PEDRO CAPRANI",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "30028",
+        "Nombre": "JUAN POMBO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "18910",
+        "Nombre": "GERMAN PORZIO",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20325",
+        "Nombre": "ERNESTO MAXIMILIANO MURIAS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "19152",
+        "Nombre": "GUILLERMO JULIANO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20312",
+        "Nombre": "NICOLAS CARLE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "31011",
+        "Nombre": "ADRIAN MARCEL VERDES",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "23792",
+        "Nombre": "GERARDO JOAQUIN PERERA",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20312",
+        "Jug_Sale": "NICOLAS CARLE",
+        "CarneEntra": "25533",
+        "Jug_Entra": "RODRIGO WALTER BAILLO",
+        "camiseta": "32",
+        "minutos": "3"
+      },
+      {
+        "CarneSale": "19152",
+        "Jug_Sale": "GUILLERMO JULIANO",
+        "CarneEntra": "21577",
+        "Jug_Entra": "SANTIAGO BRENA",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18910",
+        "Jug_Sale": "GERMAN PORZIO",
+        "CarneEntra": "22861",
+        "Jug_Entra": "MATIAS NIEVES",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30028",
+        "Jug_Sale": "JUAN POMBO",
+        "CarneEntra": "25848",
+        "Jug_Entra": "CARLOS JONATHAN TOLEDO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31011",
+        "Jug_Sale": "ADRIAN MARCEL VERDES",
+        "CarneEntra": "20319",
+        "Jug_Entra": "JUAN JOSE ZORRILLA",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20325",
+        "Nombre": "ERNESTO MAXIMILIANO MURIAS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20325",
+        "Nombre": "ERNESTO MAXIMILIANO MURIAS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "30028",
+        "Nombre": "JUAN POMBO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GERARDO JOAQUIN PERERA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "38015",
+        "Nombre": "ALFONSO BARRAGAN",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

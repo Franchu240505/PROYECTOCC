@@ -1,0 +1,278 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "88030",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2024-07-20 15:30:00",
+    "Cancha": "SAN ISIDRO LOMAS",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "88030"
+  },
+  "detalles": {
+    "nro_partido": "96",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "SAN ISIDRO LOMAS",
+    "Fecha_Inicio": "2024-07-20 17:20:00",
+    "Fecha_fin": "2024-07-20 17:20:00",
+    "Locatario": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55002",
+        "Nombre": "DANTE MARCELLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "61755",
+        "Nombre": "THIAGO SEBASTIAN VARGAS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "56511",
+        "Nombre": "MAURO PISANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "61951",
+        "Nombre": "EZEQUIEL BRITOS",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "63201",
+        "Nombre": "LEANDRO GOMEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "53965",
+        "Nombre": "BRUNO MICHELENA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "60887",
+        "Nombre": "DANIEL HUGALDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "56516",
+        "Nombre": "FELIPE VERO",
+        "camiseta": "75",
+        "Capitan": ""
+      },
+      {
+        "carne": "57708",
+        "Nombre": "VALENTIN CUÑA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "56514",
+        "Nombre": "BRUNO DI TOMASSO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "59869",
+        "Nombre": "LUKAS BERNARD KASEK",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "63201",
+        "Jug_Sale": "LEANDRO GOMEZ",
+        "CarneEntra": "56507",
+        "Jug_Entra": "LUCAS OLIVERA",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56514",
+        "Jug_Sale": "BRUNO DI TOMASSO",
+        "CarneEntra": "62114",
+        "Jug_Entra": "GUILLERMO TORRES",
+        "camiseta": "14",
+        "minutos": "86"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52622",
+        "Nombre": "NICOLAS CLEMENTE",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52622",
+        "Jug_Sale": "NICOLAS CLEMENTE",
+        "CarneEntra": "52623",
+        "Jug_Entra": "ALEJO PARODI",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "52602",
+        "Jug_Entra": "JUAN DIEGO DE CASTRO",
+        "camiseta": "5",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "55216",
+        "Jug_Entra": "GASPAR HUGHES",
+        "camiseta": "21",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "56859",
+        "Jug_Entra": "AGUSTIN FERNANDEZ",
+        "camiseta": "22",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "52608",
+        "Jug_Sale": "SANTIAGO MARCELO MACHADO",
+        "CarneEntra": "53341",
+        "Jug_Entra": "MANUEL AÑON",
+        "camiseta": "17",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "52331",
+        "Jug_Sale": "JOSE PEDRO PARODI",
+        "CarneEntra": "51134",
+        "Jug_Entra": "TOMAS LAFFITTE",
+        "camiseta": "15",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "minutos": "33",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "69",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "71",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55216",
+        "Nombre": "GASPAR HUGHES",
+        "minutos": "79",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "79706",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2022-10-06 19:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "GV": "2",
+    "ID": "79706"
+  },
+  "detalles": {
+    "nro_partido": "356",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-10-06 20:50:00",
+    "Fecha_fin": "2022-10-06 20:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "Expulsado el delegado de Old Woodlands."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55122",
+        "Nombre": "NICOLAS POL",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "58500",
+        "Nombre": "FACUNDO LAFFITTE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "56977",
+        "Nombre": "MANUEL STORACE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46845",
+        "Nombre": "BAUTISTA VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52248",
+        "Nombre": "SANTIAGO GUARCH",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "58110",
+        "Nombre": "JOAQUIN CABANELAS",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46842",
+        "Jug_Sale": "JUAN MANUEL HERMIDA",
+        "CarneEntra": "55481",
+        "Jug_Entra": "JOSE IGNACIO ETCHEVERRY",
+        "camiseta": "9",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "58500",
+        "Jug_Sale": "FACUNDO LAFFITTE",
+        "CarneEntra": "58115",
+        "Jug_Entra": "JUAN MANUEL GRECCO",
+        "camiseta": "44",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "55122",
+        "Jug_Sale": "NICOLAS POL",
+        "CarneEntra": "53889",
+        "Jug_Entra": "MANUEL TERRA",
+        "camiseta": "74",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "52248",
+        "Jug_Sale": "SANTIAGO GUARCH",
+        "CarneEntra": "48918",
+        "Jug_Entra": "JUAN IGNACIO ROSPIDE",
+        "camiseta": "14",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "56977",
+        "Jug_Sale": "MANUEL STORACE",
+        "CarneEntra": "52817",
+        "Jug_Entra": "FEDERICO GARCIA",
+        "camiseta": "24",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52819",
+        "Jug_Sale": "IÑAKI LARRAECHEA",
+        "CarneEntra": "53218",
+        "Jug_Entra": "JUAN HINSCH",
+        "camiseta": "3",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "minutos": "51",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "minutos": "55",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "58357",
+        "Nombre": "ISMAEL GAIZKA GOMEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53488",
+        "Nombre": "FRANCO FONTANAROSSA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50724",
+        "Nombre": "TEO WAINKRANTZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "49281",
+        "Nombre": "JUAN JOSE PATRONE",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "48036",
+        "Nombre": "SANTIAGO IRULEGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "50720",
+        "Nombre": "MATEO CASTRO",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "49627",
+        "Nombre": "THEO FRANCO PIZZINI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "49153",
+        "Nombre": "SANTIAGO MARTIN OCASO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51125",
+        "Nombre": "MATEO FALCO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "53615",
+        "Nombre": "THIAGO BENITES",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51125",
+        "Jug_Sale": "MATEO FALCO",
+        "CarneEntra": "48450",
+        "Jug_Entra": "MATEO CORREA",
+        "camiseta": "27",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "49627",
+        "Jug_Sale": "THEO FRANCO PIZZINI",
+        "CarneEntra": "51507",
+        "Jug_Entra": "MATEO BERTOLA",
+        "camiseta": "5",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "49153",
+        "Jug_Sale": "SANTIAGO MARTIN OCASO",
+        "CarneEntra": "55772",
+        "Jug_Entra": "IGNACIO ETCHEVERS",
+        "camiseta": "11",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "50724",
+        "Jug_Sale": "TEO WAINKRANTZ",
+        "CarneEntra": "52998",
+        "Jug_Entra": "MARCOS ALVAREZ",
+        "camiseta": "9",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "53615",
+        "Jug_Sale": "THIAGO BENITES",
+        "CarneEntra": "53647",
+        "Jug_Entra": "MATIAS PINTOS",
+        "camiseta": "18",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52998",
+        "Nombre": "MARCOS ALVAREZ",
+        "minutos": "87",
+        "EnContra": "1"
+      },
+      {
+        "carne": "53615",
+        "Nombre": "THIAGO BENITES",
+        "minutos": "54",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

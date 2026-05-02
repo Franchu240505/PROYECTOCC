@@ -1,0 +1,264 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "79210",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2022-09-15 22:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "79210"
+  },
+  "detalles": {
+    "nro_partido": "344",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-09-15 00:20:00",
+    "Fecha_fin": "2022-09-15 00:20:00",
+    "Locatario": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "50135",
+        "Nombre": "FABRICIO NICOLAS MARENCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53497",
+        "Nombre": "JUAN MANUEL VIANA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "54783",
+        "Nombre": "MARTIN SEBASTIAN GONZALEZ",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "45854",
+        "Nombre": "JULIAN VELAZQUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "51002",
+        "Nombre": "JUAN MANUEL PEREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "55634",
+        "Nombre": "SANTIAGO EMANUEL OJEDA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50950",
+        "Nombre": "ISMAEL VILLANUEVA",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54663",
+        "Nombre": "ESTEBAN SANTIAGO LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "54162",
+        "Nombre": "FACUNDO ENRIQUE RAMIREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53130",
+        "Nombre": "JUAN IGNACIO AISCAR",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "54043",
+        "Nombre": "RODRIGO VALENTIN CASTILLO",
+        "camiseta": "99",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53130",
+        "Jug_Sale": "JUAN IGNACIO AISCAR",
+        "CarneEntra": "53070",
+        "Jug_Entra": "JUAN IGNACIO MAGRINI",
+        "camiseta": "23",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "54162",
+        "Jug_Sale": "FACUNDO ENRIQUE RAMIREZ",
+        "CarneEntra": "55309",
+        "Jug_Entra": "IGNACIO GONZALO RAMIREZ",
+        "camiseta": "79",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "45854",
+        "Jug_Sale": "JULIAN VELAZQUEZ",
+        "CarneEntra": "53922",
+        "Jug_Entra": "IGNACIO FERNANDEZ",
+        "camiseta": "16",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "54663",
+        "Nombre": "ESTEBAN SANTIAGO LOPEZ",
+        "minutos": "75",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "55125",
+        "Nombre": "JUAN GURMENDEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51502",
+        "Nombre": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46842",
+        "Jug_Sale": "JUAN MANUEL HERMIDA",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "51502",
+        "Jug_Sale": "DIEGO VIGORITO",
+        "CarneEntra": "51886",
+        "Jug_Entra": "LUCAS ALONSO",
+        "camiseta": "15",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "55125",
+        "Jug_Sale": "JUAN GURMENDEZ",
+        "CarneEntra": "55392",
+        "Jug_Entra": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "40",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

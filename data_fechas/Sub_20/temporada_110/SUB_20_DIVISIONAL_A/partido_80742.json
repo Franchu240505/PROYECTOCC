@@ -1,0 +1,279 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "2",
+  "partido_id": "80742",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2023-04-22 13:30:00",
+    "Cancha": "SAN JUAN BAUTISTA",
+    "Locatario": "SAN JUAN BAUTISTA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "80742"
+  },
+  "detalles": {
+    "nro_partido": "14",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "SAN JUAN BAUTISTA",
+    "Fecha_Inicio": "2023-04-22 15:25:00",
+    "Fecha_fin": "2023-04-22 15:25:00",
+    "Locatario": "SAN JUAN BAUTISTA",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Expulsado parcial de Old Christians. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "59094",
+        "Nombre": "SEBASTIAN CHAPPER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48911",
+        "Nombre": "THIAGO POPELKA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "55158",
+        "Nombre": "LAUTARO LUJAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50626",
+        "Nombre": "MAXIMILIANO ORTEGA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "56954",
+        "Nombre": "FRANCISCO BARRANDEGUY",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "50725",
+        "Nombre": "JUAN IGNACIO ROSSI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "55304",
+        "Nombre": "FRANCISCO MACHADO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "53986",
+        "Nombre": "FRANCO CAMPOY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "55539",
+        "Nombre": "JUAN ANDRES FERREIRA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55102",
+        "Nombre": "LAUTARO GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "50993",
+        "Nombre": "SANTIAGO DURAN",
+        "camiseta": "30",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55539",
+        "Jug_Sale": "JUAN ANDRES FERREIRA",
+        "CarneEntra": "53940",
+        "Jug_Entra": "FRANCO RECOBA",
+        "camiseta": "16",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "50725",
+        "Jug_Sale": "JUAN IGNACIO ROSSI",
+        "CarneEntra": "55155",
+        "Jug_Entra": "MATIAS DURAN",
+        "camiseta": "15",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56954",
+        "Jug_Sale": "FRANCISCO BARRANDEGUY",
+        "CarneEntra": "59949",
+        "Jug_Entra": "TOMAS GUELFI",
+        "camiseta": "33",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53986",
+        "Nombre": "FRANCO CAMPOY",
+        "minutos": "50",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "76",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "52820",
+        "Jug_Sale": "SEBASTIAN CLEMENTE",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "51135",
+        "Jug_Entra": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "59281",
+        "Jug_Sale": "PABLO JOAQUIN ILAHARREGUY",
+        "CarneEntra": "52606",
+        "Jug_Entra": "JUAN DIEGO CALABUIG",
+        "camiseta": "3",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "56908",
+        "Jug_Sale": "GUILLERMO HOUNIE",
+        "CarneEntra": "52605",
+        "Jug_Entra": "FELIPE ARECHAVALETA",
+        "camiseta": "21",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "minutos": "90",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "53",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "60",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

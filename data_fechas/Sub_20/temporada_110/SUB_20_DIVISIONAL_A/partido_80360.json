@@ -1,0 +1,316 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "1",
+  "partido_id": "80360",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2023-04-15 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "E.L.F.",
+    "GV": "1",
+    "ID": "80360"
+  },
+  "detalles": {
+    "nro_partido": "4",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-04-15 17:20:00",
+    "Fecha_fin": "2023-04-15 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "E.L.F.",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "76",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50843",
+        "Jug_Sale": "FELIPE PATRICIO HAM",
+        "CarneEntra": "52820",
+        "Jug_Entra": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52602",
+        "Jug_Sale": "JUAN DIEGO DE CASTRO",
+        "CarneEntra": "51050",
+        "Jug_Entra": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "52331",
+        "Jug_Sale": "JOSE PEDRO PARODI",
+        "CarneEntra": "51135",
+        "Jug_Entra": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "51886",
+        "Jug_Entra": "LUCAS ALONSO",
+        "camiseta": "77",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "59283",
+        "Jug_Entra": "MANUEL MOREIRA",
+        "camiseta": "33",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "59281",
+        "Jug_Sale": "PABLO JOAQUIN ILAHARREGUY",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "3",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "30",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "48",
+        "EnContra": "0"
+      },
+      {
+        "carne": "59283",
+        "Nombre": "MANUEL MOREIRA",
+        "minutos": "84",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "56750",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "46978",
+        "Nombre": "IGNACIO TASSANI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "57205",
+        "Nombre": "DIAGO COSTA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "54930",
+        "Nombre": "JUAN PEDRO MICHELINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "56280",
+        "Nombre": "SEBASTIAN MACHIN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "51926",
+        "Nombre": "LEANDRO ORDOÑEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "48958",
+        "Nombre": "MARCOS TUZMAN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "54658",
+        "Nombre": "JUAN MANUEL DUPUY",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "55104",
+        "Nombre": "SEBASTIAN CASTRO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56279",
+        "Nombre": "DIEGO FERNANDO BALDASSARI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56764",
+        "Nombre": "IGNACIO VERANO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51926",
+        "Jug_Sale": "LEANDRO ORDOÑEZ",
+        "CarneEntra": "56762",
+        "Jug_Entra": "MATIAS YOVINE",
+        "camiseta": "2",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "54658",
+        "Jug_Sale": "JUAN MANUEL DUPUY",
+        "CarneEntra": "56768",
+        "Jug_Entra": "MATIAS DUPUY",
+        "camiseta": "8",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "55104",
+        "Jug_Sale": "SEBASTIAN CASTRO",
+        "CarneEntra": "55866",
+        "Jug_Entra": "FEDERICO BUHL",
+        "camiseta": "13",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "56279",
+        "Jug_Sale": "DIEGO FERNANDO BALDASSARI",
+        "CarneEntra": "55181",
+        "Jug_Entra": "FELIPE GONZALEZ",
+        "camiseta": "11",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "54930",
+        "Jug_Sale": "JUAN PEDRO MICHELINI",
+        "CarneEntra": "56278",
+        "Jug_Entra": "NAHUEL MENDEZ",
+        "camiseta": "21",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "56764",
+        "Nombre": "IGNACIO VERANO",
+        "minutos": "43",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DIAGO COSTA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "15",
+  "partido_id": "78612",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2022-08-21 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "PLAYA HONDA UNIVERSITARIO",
+    "GV": "0",
+    "ID": "78612"
+  },
+  "detalles": {
+    "nro_partido": "117",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-08-21 13:19:00",
+    "Fecha_fin": "2022-08-21 13:19:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "PLAYA HONDA UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "55481",
+        "Jug_Entra": "JOSE IGNACIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "50842",
+        "Jug_Entra": "NICOLAS ARROSPIDE",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "31",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "56817",
+        "Nombre": "JUAN IGNACIO AYRES",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "40183",
+        "Nombre": "FERNANDO MICHEL CHACON",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "54202",
+        "Nombre": "GONZALO CAPDEVIELLE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "51565",
+        "Nombre": "DAMIAN FIRPO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "56528",
+        "Nombre": "SANTIAGO NICOLAS BARRIOS",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55198",
+        "Nombre": "CAMILO JOAQUIN CABRERA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "52463",
+        "Nombre": "FACUNDO ALZAIBAR",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56818",
+        "Nombre": "FACUNDO MARCEL RODRIGUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "56754",
+        "Nombre": "DIEGO BALDI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "58256",
+        "Nombre": "FACUNDO EPISCOPO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "57539",
+        "Nombre": "MARTIN ANDRES RODRIGUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56818",
+        "Jug_Sale": "FACUNDO MARCEL RODRIGUEZ",
+        "CarneEntra": "55200",
+        "Jug_Entra": "MAURO MATEO HERNANDEZ",
+        "camiseta": "29",
+        "minutos": "29"
+      },
+      {
+        "CarneSale": "55198",
+        "Jug_Sale": "CAMILO JOAQUIN CABRERA",
+        "CarneEntra": "48315",
+        "Jug_Entra": "MATIAS VALENTIN NUÑEZ",
+        "camiseta": "14",
+        "minutos": "33"
+      },
+      {
+        "CarneSale": "57539",
+        "Jug_Sale": "MARTIN ANDRES RODRIGUEZ",
+        "CarneEntra": "54001",
+        "Jug_Entra": "AGUSTIN DANIEL LLUBERAS",
+        "camiseta": "24",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "52463",
+        "Jug_Sale": "FACUNDO ALZAIBAR",
+        "CarneEntra": "53111",
+        "Jug_Entra": "JUAN PEDRO TAFERNABERRY",
+        "camiseta": "34",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "51565",
+        "Jug_Sale": "DAMIAN FIRPO",
+        "CarneEntra": "51661",
+        "Jug_Entra": "JULIAN OSORIO",
+        "camiseta": "99",
+        "minutos": "81"
+      },
+      {
+        "CarneSale": "54202",
+        "Jug_Sale": "GONZALO CAPDEVIELLE",
+        "CarneEntra": "47657",
+        "Jug_Entra": "FACUNDO CAPDEVIELLE",
+        "camiseta": "11",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56754",
+        "Jug_Sale": "DIEGO BALDI",
+        "CarneEntra": "31505",
+        "Jug_Entra": "MARTIN JOSE VALDEZ",
+        "camiseta": "27",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FERNANDO MICHEL CHACON",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "1",
+  "partido_id": "75221",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2022-04-02 15:35:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CLUB SEMINARIO",
+    "GV": "1",
+    "ID": "75221"
+  },
+  "detalles": {
+    "nro_partido": "7",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-04-02 17:25:00",
+    "Fecha_fin": "2022-04-02 17:25:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CLUB SEMINARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50877",
+        "Nombre": "LAUTARO NEMIÑA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55392",
+        "Jug_Sale": "SANTIAGO COSTA",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "7",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "50877",
+        "Jug_Sale": "LAUTARO NEMIÑA",
+        "CarneEntra": "52820",
+        "Jug_Entra": "SEBASTIAN CLEMENTE",
+        "camiseta": "14",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "minutos": "73",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LAUTARO NEMIÑA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52755",
+        "Nombre": "JOAQUIN MIRANDA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "47676",
+        "Nombre": "MARCOS URIOSTE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "52918",
+        "Nombre": "RAFAEL SANCHEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "49282",
+        "Nombre": "AGUSTIN TRUJILLO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "50801",
+        "Nombre": "JUAN MANUEL DÌAZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "49271",
+        "Nombre": "SANTIAGO MEIRELLES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53659",
+        "Nombre": "ANDRES HERRERA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "52457",
+        "Nombre": "SANTIAGO RAUL MAY",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "45693",
+        "Nombre": "PEDRO BENZO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "47673",
+        "Nombre": "FRANCISCO JAVIER CAMPON",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47680",
+        "Nombre": "JUAN FELIPE LUCAS",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53659",
+        "Jug_Sale": "ANDRES HERRERA",
+        "CarneEntra": "52419",
+        "Jug_Entra": "TOMAS SICA",
+        "camiseta": "13",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "49282",
+        "Jug_Sale": "AGUSTIN TRUJILLO",
+        "CarneEntra": "56824",
+        "Jug_Entra": "FRANCISCO GILBERTO CARDOZO",
+        "camiseta": "15",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "52457",
+        "Jug_Sale": "SANTIAGO RAUL MAY",
+        "CarneEntra": "50860",
+        "Jug_Entra": "JUAN IGNACIO SAPELLO",
+        "camiseta": "18",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "47673",
+        "Nombre": "FRANCISCO JAVIER CAMPON",
+        "minutos": "64",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MARCOS URIOSTE"
+      },
+      {
+        "Nombre": "JUAN FELIPE LUCAS"
+      },
+      {
+        "Nombre": "SANTIAGO RAUL MAY"
+      },
+      {
+        "Nombre": "ANDRES HERRERA"
+      }
+    ],
+    "expulsados": []
+  }
+}

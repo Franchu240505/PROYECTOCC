@@ -1,0 +1,271 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "10",
+  "partido_id": "77453",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2022-06-26 11:15:00",
+    "Cancha": "OLD WOODLANDS",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "77453"
+  },
+  "detalles": {
+    "nro_partido": "74",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD WOODLANDS",
+    "Fecha_Inicio": "2022-06-26 13:15:00",
+    "Fecha_fin": "2022-06-26 13:15:00",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47611",
+        "Nombre": "FERNAN BZUROVSKI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "39927",
+        "Nombre": "MARTIN HERNANDEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "41519",
+        "Nombre": "MATEO ROLDOS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "45789",
+        "Nombre": "JUAN PABLO COLELLA",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "35167",
+        "Nombre": "JUAN MARTIN AROCENA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "36814",
+        "Nombre": "PATRICIO CEBREIROS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "31120",
+        "Nombre": "JUAN MANUEL DELUCCA",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39525",
+        "Nombre": "MARTIN DONNANGELO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35584",
+        "Nombre": "LUCAS GUIMARAES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "35465",
+        "Nombre": "JUAN IGNACIO MONTANS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "38249",
+        "Nombre": "TOMAS FALCO",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36814",
+        "Jug_Sale": "PATRICIO CEBREIROS",
+        "CarneEntra": "48077",
+        "Jug_Entra": "AGUSTIN MARTINEZ",
+        "camiseta": "10",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "35584",
+        "Jug_Sale": "LUCAS GUIMARAES",
+        "CarneEntra": "35773",
+        "Jug_Entra": "CARLOS ANDRES GARBUYO",
+        "camiseta": "39",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "38249",
+        "Jug_Sale": "TOMAS FALCO",
+        "CarneEntra": "41429",
+        "Jug_Entra": "AGUSTIN MARTINIANO SOSA",
+        "camiseta": "20",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "35167",
+        "Jug_Sale": "JUAN MARTIN AROCENA",
+        "CarneEntra": "47403",
+        "Jug_Entra": "PATRICIO MARTINO",
+        "camiseta": "99",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "39525",
+        "Jug_Sale": "MARTIN DONNANGELO",
+        "CarneEntra": "52840",
+        "Jug_Entra": "BENJAMIN ALVAREZ",
+        "camiseta": "5",
+        "minutos": "85"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "PATRICIO CEBREIROS"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "17",
+        "minutos": "77"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "73",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO RICARDO MOLINS"
+      },
+      {
+        "Nombre": "THOMAS SCHIMDT"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "3",
+  "partido_id": "70689",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2021-07-24 16:00:00",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Locatario": "E.L.F.",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "70689"
+  },
+  "detalles": {
+    "nro_partido": "18",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Fecha_Inicio": "2021-07-24 17:50:00",
+    "Fecha_fin": "2021-07-24 17:50:00",
+    "Locatario": "E.L.F.",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "49461",
+        "Nombre": "JUAN IGNACIO BASAISTEGUI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52974",
+        "Nombre": "JUAN ANDRES BUTUREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "47497",
+        "Nombre": "FEDERICO TUZMAN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48958",
+        "Nombre": "MARCOS TUZMAN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52274",
+        "Nombre": "NICOLAS TRULLEN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "46325",
+        "Nombre": "FRANCO SUBIRAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47572",
+        "Nombre": "FACUNDO MACRI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47483",
+        "Nombre": "EMMANUEL KAKLOUK",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "50711",
+        "Nombre": "JOAQUIN GABRIEL PASTORINI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "52276",
+        "Nombre": "SANTIAGO CARAVIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "49458",
+        "Nombre": "GUZMAN RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52974",
+        "Jug_Sale": "JUAN ANDRES BUTUREIRA",
+        "CarneEntra": "51153",
+        "Jug_Entra": "GUZMAN FEDERICO OEHLER",
+        "camiseta": "13",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "47572",
+        "Jug_Sale": "FACUNDO MACRI",
+        "CarneEntra": "46978",
+        "Jug_Entra": "IGNACIO TASSANI",
+        "camiseta": "10",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "47483",
+        "Jug_Sale": "EMMANUEL KAKLOUK",
+        "CarneEntra": "52531",
+        "Jug_Entra": "MARCO ELIO SCALA",
+        "camiseta": "21",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "49458",
+        "Jug_Sale": "GUZMAN RODRIGUEZ",
+        "CarneEntra": "49598",
+        "Jug_Entra": "THEO KNOCHEN",
+        "camiseta": "3",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "52276",
+        "Jug_Sale": "SANTIAGO CARAVIA",
+        "CarneEntra": "54930",
+        "Jug_Entra": "JUAN PEDRO MICHELINI",
+        "camiseta": "2",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "47483",
+        "Nombre": "EMMANUEL KAKLOUK",
+        "minutos": "56",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FRANCO SUBIRAN"
+      },
+      {
+        "Nombre": "FEDERICO TUZMAN"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "52248",
+        "Nombre": "SANTIAGO GUARCH",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "51222",
+        "Nombre": "FRANCISCO JAVIER ARMAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46842",
+        "Jug_Sale": "JUAN MANUEL HERMIDA",
+        "CarneEntra": "46366",
+        "Jug_Entra": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "54058",
+        "Jug_Entra": "JOAQUIN TUPAC ALGORTA",
+        "camiseta": "69",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "52248",
+        "Jug_Sale": "SANTIAGO GUARCH",
+        "CarneEntra": "54879",
+        "Jug_Entra": "MARCOS VALDES",
+        "camiseta": "3",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "46844",
+        "Jug_Sale": "JOSE ANTONIO GONZALEZ BERRO",
+        "CarneEntra": "51736",
+        "Jug_Entra": "PEDRO HINSCH",
+        "camiseta": "32",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "51222",
+        "Jug_Sale": "FRANCISCO JAVIER ARMAS",
+        "CarneEntra": "51843",
+        "Jug_Entra": "SANTIAGO MARIÑO",
+        "camiseta": "2",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "20",
+        "EnContra": "1"
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "75",
+        "EnContra": "1"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "33",
+        "EnContra": "1"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "77",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO MOREIRA"
+      }
+    ],
+    "expulsados": []
+  }
+}

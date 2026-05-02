@@ -1,0 +1,292 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "3",
+  "partido_id": "52708",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2017-05-06 13:30:00",
+    "Cancha": "COLEGIO PIO",
+    "Locatario": "CENTRO CRISTOBAL COLON",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "52708"
+  },
+  "detalles": {
+    "nro_partido": "51",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COLEGIO PIO",
+    "Fecha_Inicio": "2017-05-06 15:00:00",
+    "Fecha_fin": "2017-05-06 15:00:00",
+    "Locatario": "CENTRO CRISTOBAL COLON",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "40392",
+        "Nombre": "MAXIMILIANO DAMIAN LARROSA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45353",
+        "Nombre": "AGUSTIN FACUNDO FERRAZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "47768",
+        "Nombre": "BRUNO COLLAZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "43480",
+        "Nombre": "SANTIAGO GISMERO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39730",
+        "Nombre": "AGUSTIN PEREYRA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "45347",
+        "Nombre": "GERONIMO ANDRES ARGON",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "44627",
+        "Nombre": "PABLO FEDERICO MONDINO",
+        "camiseta": "41",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41682",
+        "Nombre": "ADRIAN GONZALEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47770",
+        "Nombre": "RODRIGO PASTORINO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "45350",
+        "Nombre": "BRUNO GASTON DIAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "47767",
+        "Nombre": "EMILIANO SIMON RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47767",
+        "Jug_Sale": "EMILIANO SIMON RODRIGUEZ",
+        "CarneEntra": "46155",
+        "Jug_Entra": "FACUNDO ALEXANDER ECHEVESTE",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39730",
+        "Jug_Sale": "AGUSTIN PEREYRA",
+        "CarneEntra": "44174",
+        "Jug_Entra": "GABRIEL SANCHEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47770",
+        "Jug_Sale": "RODRIGO PASTORINO",
+        "CarneEntra": "47766",
+        "Jug_Entra": "MARCOS SANTIAGO HOLLANDER",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41682",
+        "Jug_Sale": "ADRIAN GONZALEZ",
+        "CarneEntra": "47766",
+        "Jug_Entra": "MARCOS SANTIAGO HOLLANDER",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47768",
+        "Jug_Sale": "BRUNO COLLAZO",
+        "CarneEntra": "39730",
+        "Jug_Entra": "AGUSTIN PEREYRA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44627",
+        "Nombre": "PABLO FEDERICO MONDINO",
+        "minutos": "76",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45350",
+        "Nombre": "BRUNO GASTON DIAZ",
+        "minutos": "35",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45350",
+        "Nombre": "BRUNO GASTON DIAZ",
+        "minutos": "83",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "PABLO FEDERICO MONDINO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39526",
+        "Jug_Sale": "JUAN MARTIN BASIGALUZ",
+        "CarneEntra": "42262",
+        "Jug_Entra": "FELIPE LOPEZ",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "45068",
+        "Jug_Entra": "JUAN JOSE POL",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "43765",
+        "Jug_Entra": "GUILLERMO LUSSICH",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "46346",
+        "Jug_Entra": "FELIPE BARRERE",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37180",
+        "Jug_Sale": "ROBERTO SEBASTIAN RAVASCHIO",
+        "CarneEntra": "45416",
+        "Jug_Entra": "HERNAN SOLARI",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

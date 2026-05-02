@@ -1,0 +1,283 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. DESC.",
+  "fecha": "4",
+  "partido_id": "29411",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2011-11-13 10:00:00",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Locatario": "DEPORTIVO MORON",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "29411"
+  },
+  "detalles": {
+    "nro_partido": "1381",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. DESC.",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Fecha_Inicio": "2011-11-13 11:48:00",
+    "Fecha_fin": "2011-11-13 11:48:00",
+    "Locatario": "DEPORTIVO MORON",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34275",
+        "Nombre": "ALFONSO MARTIN ESTEVE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23958",
+        "Nombre": "SEBASTIAN FEDERICO BRUZZESE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20820",
+        "Nombre": "GABRIEL ALEJANDRO PAISAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "11241",
+        "Nombre": "FRANCISCO FOSSATI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22624",
+        "Nombre": "SEBASTIAN GUICHON",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33204",
+        "Nombre": "ANDRES COMAS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "31693",
+        "Nombre": "GASTON COPPOLA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26520",
+        "Nombre": "MATIAS TECHERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21464",
+        "Nombre": "ALEJANDRO BOIX",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "25389",
+        "Nombre": "SANTIAGO RODRIGO MADEIRO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "28370",
+        "Nombre": "PABLO CESAR CABRERA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23958",
+        "Jug_Sale": "SEBASTIAN FEDERICO BRUZZESE",
+        "CarneEntra": "22120",
+        "Jug_Entra": "SANTIAGO ESCOBAR",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21464",
+        "Jug_Sale": "ALEJANDRO BOIX",
+        "CarneEntra": "20987",
+        "Jug_Entra": "MAXIMILIANO SANTIAGO",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31693",
+        "Jug_Sale": "GASTON COPPOLA",
+        "CarneEntra": "23958",
+        "Jug_Entra": "SEBASTIAN FEDERICO BRUZZESE",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "11241",
+        "Nombre": "FRANCISCO FOSSATI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "11241",
+        "Nombre": "FRANCISCO FOSSATI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31693",
+        "Nombre": "GASTON COPPOLA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "36751",
+        "Jug_Entra": "JOSE MIGUEL MARTINEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

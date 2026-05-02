@@ -1,0 +1,321 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 4\"",
+  "fecha": "2",
+  "partido_id": "67008",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2020-08-01 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "J.M.L.M",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "5",
+    "ID": "67008"
+  },
+  "detalles": {
+    "nro_partido": "124",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 4\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-08-01 10:48:00",
+    "Fecha_fin": "2020-08-01 10:48:00",
+    "Locatario": "J.M.L.M",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "38287",
+        "Nombre": "JAVIER NICOLAS ALEGRESA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35073",
+        "Nombre": "DIEGO VERDIER",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41242",
+        "Nombre": "JUAN PABLO PEREZ",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "35093",
+        "Nombre": "JUAN MARTIN PALACIOS",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34880",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "41135",
+        "Nombre": "DIEGO FRANCISCO GONZALEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "30754",
+        "Nombre": "FELIPE BELTRAN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "34933",
+        "Nombre": "DANIEL NICOLAS COZZO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "45043",
+        "Nombre": "RODRIGO FERRO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "37460",
+        "Nombre": "JOAQUIN PERDOMO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "46705",
+        "Nombre": "JUAN PABLO GONZALEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30754",
+        "Jug_Sale": "FELIPE BELTRAN",
+        "CarneEntra": "44135",
+        "Jug_Entra": "SANTIAGO CABRERA",
+        "camiseta": "1",
+        "minutos": "8"
+      },
+      {
+        "CarneSale": "45043",
+        "Jug_Sale": "RODRIGO FERRO",
+        "CarneEntra": "43862",
+        "Jug_Entra": "SANTIAGO TORRE",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35073",
+        "Jug_Sale": "DIEGO VERDIER",
+        "CarneEntra": "38848",
+        "Jug_Entra": "FEDERICO FERRO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34880",
+        "Jug_Sale": "JOAQUIN GARCIA",
+        "CarneEntra": "41531",
+        "Jug_Entra": "JOAQUIN BELTRAN",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE BELTRAN"
+      },
+      {
+        "Nombre": "JUAN MARTIN PALACIOS"
+      },
+      {
+        "Nombre": "DIEGO FRANCISCO GONZALEZ"
+      },
+      {
+        "Nombre": "JUAN PABLO GONZALEZ"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52396",
+        "Nombre": "TOMAS DI LORENZO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41003",
+        "Jug_Sale": "FEDERICO BARRIOS",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "11",
+        "minutos": "6"
+      },
+      {
+        "CarneSale": "52396",
+        "Jug_Sale": "TOMAS DI LORENZO",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "42262",
+        "Jug_Entra": "FELIPE LOPEZ",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "53757",
+        "Jug_Entra": "JOAQUIN FERNANDEZ",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "42070",
+        "Jug_Entra": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "53",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "minutos": "93",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "minutos": "3",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "minutos": "71",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42262",
+        "Nombre": "FELIPE LOPEZ",
+        "minutos": "78",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

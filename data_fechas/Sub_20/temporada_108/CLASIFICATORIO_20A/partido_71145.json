@@ -1,0 +1,262 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "5",
+  "partido_id": "71145",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2021-08-07 15:55:00",
+    "Cancha": "COMPLEJO DUARTE",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "71145"
+  },
+  "detalles": {
+    "nro_partido": "35",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMPLEJO DUARTE",
+    "Fecha_Inicio": "2021-08-07 17:50:00",
+    "Fecha_fin": "2021-08-07 17:50:00",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47414",
+        "Nombre": "SEBASTIAN SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "54103",
+        "Nombre": "DIEGO SOSA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47104",
+        "Nombre": "MATIAS FLORENCIO",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54868",
+        "Nombre": "MAXIMILIANO ROMAY",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "48997",
+        "Nombre": "LORENZO NICOLAS RODRIGUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "47101",
+        "Nombre": "IGNACIO DANIELO PERDOMO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "47116",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48996",
+        "Nombre": "MARIANO BERTOCCHI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "55376",
+        "Nombre": "MATIAS ELIAS MEDEROS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46518",
+        "Nombre": "MAURO GERMAN GRECCO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "48967",
+        "Nombre": "MARTIN CHAIA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55376",
+        "Jug_Sale": "MATIAS ELIAS MEDEROS",
+        "CarneEntra": "49882",
+        "Jug_Entra": "ALEJANDRO IGNACIO PEYRE",
+        "camiseta": "4",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "47116",
+        "Jug_Sale": "SANTIAGO RODRIGUEZ",
+        "CarneEntra": "47100",
+        "Jug_Entra": "JOAQUIN PALABES",
+        "camiseta": "13",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "48967",
+        "Jug_Sale": "MARTIN CHAIA",
+        "CarneEntra": "50004",
+        "Jug_Entra": "LUIS MAXIMILIANO RODRIGUEZ",
+        "camiseta": "27",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "47101",
+        "Jug_Sale": "IGNACIO DANIELO PERDOMO",
+        "CarneEntra": "46466",
+        "Jug_Entra": "PABLO JOAQUIN GATTO",
+        "camiseta": "9",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "46518",
+        "Jug_Sale": "MAURO GERMAN GRECCO",
+        "CarneEntra": "53148",
+        "Jug_Entra": "JOAQUIN ANDRES LOPEZ",
+        "camiseta": "24",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "47101",
+        "Nombre": "IGNACIO DANIELO PERDOMO",
+        "minutos": "86",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO RODRIGUEZ"
+      },
+      {
+        "Nombre": "MAXIMILIANO ROMAY"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "48918",
+        "Nombre": "JUAN IGNACIO ROSPIDE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "90",
+        "EnContra": "1"
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "minutos": "72",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN GUILLERMO ARROSPIDE"
+      },
+      {
+        "Nombre": "JUAN IGNACIO ROSPIDE"
+      }
+    ],
+    "expulsados": []
+  }
+}

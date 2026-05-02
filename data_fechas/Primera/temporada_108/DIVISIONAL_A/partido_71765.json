@@ -1,0 +1,266 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "71765",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2021-08-29 09:00:00",
+    "Cancha": "COMPLEJO DUARTE",
+    "Locatario": "RENTISTAS UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "71765"
+  },
+  "detalles": {
+    "nro_partido": "61",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO DUARTE",
+    "Fecha_Inicio": "2021-08-29 09:00:00",
+    "Fecha_fin": "2021-08-29 09:00:00",
+    "Locatario": "RENTISTAS UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "A LOS 40´MINUTOS FUE EXPULSADO EL SR. PABLO FERNANDEZ NUMERO DE CARNET 45497 POR INSISTENTES Y REITERADAS PROTESTAS A LA TERNA ARBITRAL, A VIVA VOZ Y GESTICULANDO "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51585",
+        "Nombre": "FABIAN ESCOBAR",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28990",
+        "Nombre": "IGNACIO GABRIEL GARCIA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "39852",
+        "Nombre": "MATHIAS EZEQUIEL MARTINEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51670",
+        "Nombre": "RODRIGO BERGARA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "47097",
+        "Nombre": "ALVARO DAMIAN COLMAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33153",
+        "Nombre": "CARLOS SEBASTIAN FUENTES",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52085",
+        "Nombre": "ENZO NICOLAS ACOSTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "47225",
+        "Nombre": "FACUNDO FOLIADOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "38201",
+        "Nombre": "NICOLAS RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50925",
+        "Nombre": "SEBASTIAN JOHEL MACHADO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41015",
+        "Nombre": "AGUSTIN FOLIADOS",
+        "camiseta": "5",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50925",
+        "Jug_Sale": "SEBASTIAN JOHEL MACHADO",
+        "CarneEntra": "31043",
+        "Jug_Entra": "BRUNO LASALA",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52085",
+        "Jug_Sale": "ENZO NICOLAS ACOSTA",
+        "CarneEntra": "47089",
+        "Jug_Entra": "GUSTAVO ISMAEL DUARTE",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "28990",
+        "Jug_Sale": "IGNACIO GABRIEL GARCIA",
+        "CarneEntra": "50924",
+        "Jug_Entra": "FRANCO STELLA",
+        "camiseta": "28",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "47225",
+        "Jug_Sale": "FACUNDO FOLIADOS",
+        "CarneEntra": "51530",
+        "Jug_Entra": "JUAN MANUEL BETTEGA",
+        "camiseta": "30",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "41015",
+        "Jug_Sale": "AGUSTIN FOLIADOS",
+        "CarneEntra": "53818",
+        "Jug_Entra": "AGUSTIN GONZALEZ",
+        "camiseta": "19",
+        "minutos": "92"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "CARLOS SEBASTIAN FUENTES",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "30",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "22124",
+        "Jug_Entra": "DOMINGO ZAFFARONI",
+        "camiseta": "22",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "31",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "32400",
+        "Jug_Sale": "MATIAS DANIEL RIOS",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "79"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

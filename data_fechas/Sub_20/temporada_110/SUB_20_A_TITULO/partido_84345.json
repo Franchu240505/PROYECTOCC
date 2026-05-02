@@ -1,0 +1,274 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "2",
+  "partido_id": "84345",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2023-09-16 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "2",
+    "ID": "84345"
+  },
+  "detalles": {
+    "nro_partido": "374",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-09-16 17:28:00",
+    "Fecha_fin": "2023-09-16 17:28:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50843",
+        "Jug_Sale": "FELIPE PATRICIO HAM",
+        "CarneEntra": "52820",
+        "Jug_Entra": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51050",
+        "Jug_Sale": "IGNACIO PIRAS",
+        "CarneEntra": "59283",
+        "Jug_Entra": "MANUEL MOREIRA",
+        "camiseta": "21",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "52331",
+        "Jug_Entra": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "51502",
+        "Jug_Entra": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "59281",
+        "Jug_Sale": "PABLO JOAQUIN ILAHARREGUY",
+        "CarneEntra": "52605",
+        "Jug_Entra": "FELIPE ARECHAVALETA",
+        "camiseta": "77",
+        "minutos": "87"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "54577",
+        "Nombre": "JUSTINO COSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51653",
+        "Nombre": "JOSE MARIA TEJERA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "57032",
+        "Nombre": "VITTORIO VIGNOLI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49021",
+        "Nombre": "JUAN IGNACIO CANESSA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53929",
+        "Nombre": "PEDRO APARICIO DE POSADAS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51827",
+        "Nombre": "PHILIPPE JUDE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "54585",
+        "Nombre": "TOMAS CABRAL",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49027",
+        "Nombre": "BENJAMIN LOPEZ",
+        "camiseta": "26",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49786",
+        "Nombre": "JUAN IGNACIO HARDOY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53930",
+        "Nombre": "MAXIMO RICARDO SEIZER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "54580",
+        "Nombre": "JUAN CARLOS VIDIELLA",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53930",
+        "Jug_Sale": "MAXIMO RICARDO SEIZER",
+        "CarneEntra": "54584",
+        "Jug_Entra": "BENJAMIN CAPELLI",
+        "camiseta": "15",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "51653",
+        "Jug_Sale": "JOSE MARIA TEJERA",
+        "CarneEntra": "54579",
+        "Jug_Entra": "JAVIER CIVETTA",
+        "camiseta": "66",
+        "minutos": "91"
+      },
+      {
+        "CarneSale": "49027",
+        "Jug_Sale": "BENJAMIN LOPEZ",
+        "CarneEntra": "55421",
+        "Jug_Entra": "AGUSTIN DE LA VEGA",
+        "camiseta": "80",
+        "minutos": "94"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51827",
+        "Nombre": "PHILIPPE JUDE",
+        "minutos": "30",
+        "EnContra": "1"
+      },
+      {
+        "carne": "54585",
+        "Nombre": "TOMAS CABRAL",
+        "minutos": "51",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,191 @@
+.scout {
+  position: relative;
+  background:
+    linear-gradient(160deg, var(--surface-2), var(--surface-1) 70%);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-lg);
+  padding: clamp(1.6rem, 3vw, 2.8rem);
+  overflow: hidden;
+}
+
+.scout__halo {
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  right: -160px;
+  top: -160px;
+  background: radial-gradient(closest-side, rgba(61, 240, 255, 0.25), transparent);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.scout__head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.scout__avatar {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scout__avatar-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background:
+    conic-gradient(from 0deg, var(--accent-cyan), transparent 30%, var(--brand-500), transparent 60%, var(--accent-cyan));
+  padding: 2px;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  filter: drop-shadow(0 0 18px rgba(61, 240, 255, 0.45));
+}
+
+.scout__avatar-text {
+  font-family: var(--font-display);
+  font-size: 3.2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--text-0);
+  background:
+    radial-gradient(circle at 30% 30%, rgba(61, 240, 255, 0.18), transparent 60%),
+    var(--surface-2);
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scout__id .eyebrow { color: var(--accent-cyan); }
+
+.scout__name {
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1;
+  margin: 0.4rem 0 0.5rem;
+  color: var(--text-0);
+}
+
+.scout__sub {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-2);
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.scout__chips {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-top: 0.85rem;
+}
+
+.scout__chip {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-pill);
+  padding: 0.32rem 0.7rem;
+  font-size: 0.66rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-1);
+}
+
+.scout__body {
+  margin-top: 2.2rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.scout__kpis {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.6rem;
+}
+
+.scout__kpi {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.scout__kpi-value {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 2vw, 2.2rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--text-0);
+  font-variant-numeric: tabular-nums;
+}
+
+.scout__kpi-label {
+  font-size: 0.62rem;
+  letter-spacing: 0.22em;
+  color: var(--text-3);
+  text-transform: uppercase;
+}
+
+.scout__kpi--cyan .scout__kpi-value {
+  background: var(--g-text-electric);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.scout__kpi--lime .scout__kpi-value { color: var(--accent-lime); }
+.scout__kpi--gold .scout__kpi-value { color: var(--gold); }
+.scout__kpi--danger .scout__kpi-value { color: var(--danger); }
+
+.scout__side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scout__meta {
+  margin-top: 2rem;
+  border-top: 1px solid var(--stroke-soft);
+  padding-top: 1.2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+
+@media (max-width: 1080px) {
+  .scout__body { grid-template-columns: 1fr; }
+  .scout__side { justify-self: center; }
+}
+@media (max-width: 720px) {
+  .scout__head { grid-template-columns: 1fr; gap: 1.2rem; }
+  .scout__avatar { width: 96px; height: 96px; }
+  .scout__avatar-text { font-size: 2.2rem; }
+  .scout__kpis { grid-template-columns: repeat(3, 1fr); }
+}

@@ -1,0 +1,322 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "7",
+  "partido_id": "93228",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2025-05-31 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "GV": "0",
+    "ID": "93228"
+  },
+  "detalles": {
+    "nro_partido": "55",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-05-31 13:00:00",
+    "Fecha_fin": "2025-05-31 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "53341",
+        "Nombre": "MANUEL AÑON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33846",
+        "Nombre": "MANUEL MARTIN BLENGIO",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33846",
+        "Jug_Sale": "MANUEL MARTIN BLENGIO",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "99",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "7",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "51050",
+        "Jug_Sale": "IGNACIO PIRAS",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "23",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "5",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "49",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "minutos": "83",
+        "EnContra": "0"
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "44",
+        "EnContra": "0"
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "minutos": "11",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "75",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "77",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50455",
+        "Nombre": "FRANCO GABRIEL VANELLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48966",
+        "Nombre": "IGNACIO FABIAN BOLLA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47101",
+        "Nombre": "IGNACIO DANIELO PERDOMO",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "47114",
+        "Nombre": "MAURO DE NAVA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "41292",
+        "Nombre": "KEVIN FABRICIO VIDARTE",
+        "camiseta": "96",
+        "Capitan": ""
+      },
+      {
+        "carne": "21150",
+        "Nombre": "MARTIN SEBASTIAN SANCHEZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "51163",
+        "Nombre": "MATIAS IVANCICH",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "48010",
+        "Nombre": "FABRICIO VERDIAS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46518",
+        "Nombre": "MAURO GERMAN GRECCO",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "43124",
+        "Nombre": "MATIAS FERNANDEZ",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "54617",
+        "Nombre": "TOMAS DIAZ",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51163",
+        "Jug_Sale": "MATIAS IVANCICH",
+        "CarneEntra": "56033",
+        "Jug_Entra": "ALEXIS DAVID FLORES",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "54617",
+        "Jug_Sale": "TOMAS DIAZ",
+        "CarneEntra": "56582",
+        "Jug_Entra": "RODRIGO DANIEL GOMEZ",
+        "camiseta": "13",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "21150",
+        "Jug_Sale": "MARTIN SEBASTIAN SANCHEZ",
+        "CarneEntra": "55201",
+        "Jug_Entra": "MARCIO IVAN CAMARGO",
+        "camiseta": "40",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "21150",
+        "Jug_Sale": "MARTIN SEBASTIAN SANCHEZ",
+        "CarneEntra": "46466",
+        "Jug_Entra": "PABLO JOAQUIN GATTO",
+        "camiseta": "30",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "47101",
+        "Jug_Sale": "IGNACIO DANIELO PERDOMO",
+        "CarneEntra": "43123",
+        "Jug_Entra": "FRANCISCO JAVIER LEZAMA",
+        "camiseta": "31",
+        "minutos": "68"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

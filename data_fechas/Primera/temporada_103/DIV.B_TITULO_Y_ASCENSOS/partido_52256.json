@@ -1,0 +1,284 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"B\" TITULO Y ASCENSOS",
+  "fecha": "6",
+  "partido_id": "52256",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2016-11-15 18:00:00",
+    "Cancha": "NO SE JUEGA",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "52256"
+  },
+  "detalles": {
+    "nro_partido": "1415",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"B\" TITULO Y ASCENSOS",
+    "Cancha": "NO SE JUEGA",
+    "Fecha_Inicio": "2016-11-15 18:00:00",
+    "Fecha_fin": "2016-11-15 18:00:00",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22553",
+        "Nombre": "GONZALO DANIEL PALAU",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33390",
+        "Nombre": "MAURIZIO ADINOLFI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20468",
+        "Nombre": "FEDERICO GIAMBRUNO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "34955",
+        "Nombre": "MATHIAS ARTURO SANCHEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42931",
+        "Nombre": "BRUNO POSE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "43764",
+        "Nombre": "PABLO CAMILO CHAPARRO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "30933",
+        "Nombre": "JORGE MARTIN CORREA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "45449",
+        "Nombre": "MANUEL QUINTANA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "19369",
+        "Nombre": "LUIS IGNACIO FORTE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "31340",
+        "Nombre": "ADRIAN CRHISTIAN DELEON",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26778",
+        "Nombre": "PABLO YAMANDU TORRANO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20468",
+        "Jug_Sale": "FEDERICO GIAMBRUNO",
+        "CarneEntra": "18192",
+        "Jug_Entra": "JUAN PABLO TORTAJADA",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45449",
+        "Jug_Sale": "MANUEL QUINTANA",
+        "CarneEntra": "14816",
+        "Jug_Entra": "JORGE FERNANDO BENTANCOR",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14816",
+        "Nombre": "JORGE FERNANDO BENTANCOR",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26778",
+        "Nombre": "PABLO YAMANDU TORRANO",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JORGE MARTIN CORREA",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "MATHIAS ARTURO SANCHEZ",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "BRUNO POSE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "53",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "76",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "7",
+  "partido_id": "38917",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2014-05-29 21:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "GV": "0",
+    "ID": "38917"
+  },
+  "detalles": {
+    "nro_partido": "465",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2014-05-29 23:30:00",
+    "Fecha_fin": "2014-05-29 23:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "45",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "26639",
+        "Jug_Entra": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "29820",
+        "Nombre": "LUCAS MILTON ACEVEDO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38412",
+        "Nombre": "FELIX KOSSMANN",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "27961",
+        "Nombre": "JUAN MANUEL SCHAICH",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27395",
+        "Nombre": "ERNESTO JULIO TRICOTTI",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "36830",
+        "Nombre": "MARIO ANDRES ORTIZ",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "26675",
+        "Nombre": "MATIAS ALONSO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16262",
+        "Nombre": "GONZALO NION",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37377",
+        "Nombre": "JOAQUIN GRASSO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "28020",
+        "Nombre": "JOAQUIN JOSE CURA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23517",
+        "Nombre": "ALEXANDER REINER KOSSMANN",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32273",
+        "Nombre": "NICOLAS SCHAICH",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28020",
+        "Jug_Sale": "JOAQUIN JOSE CURA",
+        "CarneEntra": "37752",
+        "Jug_Entra": "MARTIN SIMONET",
+        "camiseta": "94",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16262",
+        "Jug_Sale": "GONZALO NION",
+        "CarneEntra": "27138",
+        "Jug_Entra": "MARTIN NICOLAS MAGGIOLO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36830",
+        "Jug_Sale": "MARIO ANDRES ORTIZ",
+        "CarneEntra": "27620",
+        "Jug_Entra": "AUGUSTO HECTOR TRICOTTI",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23517",
+        "Jug_Sale": "ALEXANDER REINER KOSSMANN",
+        "CarneEntra": "27930",
+        "Jug_Entra": "SANTIAGO DE AZPITARTE",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38412",
+        "Jug_Sale": "FELIX KOSSMANN",
+        "CarneEntra": "37909",
+        "Jug_Entra": "MAXIMILIANO GARCIA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS ALONSO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JUAN MANUEL SCHAICH",
+        "observaciones": ""
+      }
+    ]
+  }
+}

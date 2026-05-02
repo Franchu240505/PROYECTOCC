@@ -1,0 +1,297 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "86988",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2024-05-16 21:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "GV": "2",
+    "ID": "86988"
+  },
+  "detalles": {
+    "nro_partido": "42",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-05-16 23:30:00",
+    "Fecha_fin": "2024-05-16 23:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "26727",
+        "Jug_Entra": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "62462",
+        "Jug_Entra": "JUAN GABRIEL ALVAREZ",
+        "camiseta": "97",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "5",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "83",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47611",
+        "Nombre": "FERNAN BZUROVSKI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49281",
+        "Nombre": "JUAN JOSE PATRONE",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "41001",
+        "Nombre": "DIEGO DABEZIES",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "43092",
+        "Nombre": "JUAN DIEGO MONTANS",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "43493",
+        "Nombre": "FEDERICO HAZAN",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "33370",
+        "Nombre": "SANTIAGO BZUROVSKI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32996",
+        "Nombre": "JUAN DIEGO BALBI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "53488",
+        "Nombre": "FRANCO FONTANAROSSA",
+        "camiseta": "98",
+        "Capitan": ""
+      },
+      {
+        "carne": "52842",
+        "Nombre": "TIZIANO GUIGOU",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "50731",
+        "Nombre": "FACUNDO MUNUA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "36816",
+        "Nombre": "MARTIN COLELLA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49281",
+        "Jug_Sale": "JUAN JOSE PATRONE",
+        "CarneEntra": "58593",
+        "Jug_Entra": "ALVARO FACUNDO DEFAUT",
+        "camiseta": "36",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "50731",
+        "Jug_Sale": "FACUNDO MUNUA",
+        "CarneEntra": "27036",
+        "Jug_Entra": "DIEGO FEDERICO PIQUEREZ",
+        "camiseta": "45",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "36816",
+        "Jug_Sale": "MARTIN COLELLA",
+        "CarneEntra": "54725",
+        "Jug_Entra": "JOAQUIN PEREZ",
+        "camiseta": "70",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "32996",
+        "Jug_Sale": "JUAN DIEGO BALBI",
+        "CarneEntra": "34974",
+        "Jug_Entra": "FRANCO COLELLA",
+        "camiseta": "29",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32996",
+        "Nombre": "JUAN DIEGO BALBI",
+        "minutos": "27",
+        "EnContra": "1"
+      },
+      {
+        "carne": "36816",
+        "Nombre": "MARTIN COLELLA",
+        "minutos": "35",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

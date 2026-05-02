@@ -1,0 +1,314 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "94289",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2025-07-10 19:00:00",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Locatario": "CEIBOS CLUB",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "94289"
+  },
+  "detalles": {
+    "nro_partido": "47",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Fecha_Inicio": "2025-07-10 19:26:00",
+    "Fecha_fin": "2025-07-10 19:26:00",
+    "Locatario": "CEIBOS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Partido suspendido a los 23 minutos del segundo tiempo debido a que no estaban dadas las condiciones para continuar. Se amplía en nota adjunta. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "54917",
+        "Nombre": "IGNACIO JOSE LUIS BRAGA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "57406",
+        "Nombre": "JUAN MARTIN SZELAGOWSKI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "56663",
+        "Nombre": "IGNACIO SERE",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "54403",
+        "Nombre": "IGNACIO GIMENEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "62448",
+        "Nombre": "SANTIAGO ALBA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "56664",
+        "Nombre": "SANTIAGO MIGUEL ROCCA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "54674",
+        "Nombre": "JUAN FRANCISCO TORRES NEGREIRA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "58049",
+        "Nombre": "FELIPE GARCIA PINTOS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "58164",
+        "Nombre": "SANTIAGO PONS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "55182",
+        "Nombre": "JUAN IGNACIO CABRERA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "57461",
+        "Nombre": "SANTIAGO ROSSIGNUOLO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "63078",
+        "Nombre": "FEDERICO CASTELLS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "62071",
+        "Nombre": "JOAQUIN MARIA BARTOL",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "56329",
+        "Nombre": "RAFAEL FERBER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "54674",
+        "Jug_Sale": "JUAN FRANCISCO TORRES NEGREIRA",
+        "CarneEntra": "62071",
+        "Jug_Entra": "JOAQUIN MARIA BARTOL",
+        "camiseta": "21",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "54403",
+        "Jug_Sale": "IGNACIO GIMENEZ",
+        "CarneEntra": "57751",
+        "Jug_Entra": "DIEGO VALENTIN COSTA",
+        "camiseta": "13",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "54403",
+        "Nombre": "IGNACIO GIMENEZ",
+        "minutos": "20",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56329",
+        "Nombre": "RAFAEL FERBER",
+        "minutos": "17",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "56856",
+        "Nombre": "JOAQUIN FLEURQUIN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "56863",
+        "Nombre": "JUAN PEDRO TORRES",
+        "camiseta": "54",
+        "Capitan": ""
+      },
+      {
+        "carne": "55223",
+        "Nombre": "SANTINO LAVENTURE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "55250",
+        "Nombre": "TOMAS PEREYRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52697",
+        "Nombre": "JOAQUIN DAVID LEAO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "56317",
+        "Nombre": "PABLO EZEQUIEL BARRETO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "55211",
+        "Nombre": "SANTIAGO BOUTMY",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "55216",
+        "Nombre": "GASPAR HUGHES",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "64835",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "55609",
+        "Nombre": "THEO CORTABARRIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52688",
+        "Nombre": "FRANCO RAUL CORREA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52688",
+        "Jug_Sale": "FRANCO RAUL CORREA",
+        "CarneEntra": "55214",
+        "Jug_Entra": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "56856",
+        "Jug_Sale": "JOAQUIN FLEURQUIN",
+        "CarneEntra": "64683",
+        "Jug_Entra": "ALBERTO FELIPE ROSSO",
+        "camiseta": "62",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "64835",
+        "Jug_Sale": "FACUNDO MARQUEZ",
+        "CarneEntra": "55225",
+        "Jug_Entra": "FEDERICO JUAN PABLO ALVAREZ",
+        "camiseta": "2",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52688",
+        "Nombre": "FRANCO RAUL CORREA",
+        "minutos": "30",
+        "EnContra": "1"
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "minutos": "25",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "minutos": "65",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN PEDRO TORRES",
+        "observaciones": ""
+      }
+    ]
+  }
+}

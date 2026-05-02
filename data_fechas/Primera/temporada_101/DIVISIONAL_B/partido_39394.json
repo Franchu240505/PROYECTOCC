@@ -1,0 +1,238 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "9",
+  "partido_id": "39394",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2014-06-29 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "MALVIN 59",
+    "GV": "2",
+    "ID": "39394"
+  },
+  "detalles": {
+    "nro_partido": "614",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2014-06-29 12:00:00",
+    "Fecha_fin": "2014-06-29 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "MALVIN 59",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28042",
+        "Jug_Sale": "ALFONSO ROBERTO PAULLIER",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO NOGUEIRA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "17290",
+        "Nombre": "JUAN MANUEL PONS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28711",
+        "Nombre": "JOAQUIN IZQUIERDO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40814",
+        "Nombre": "AGUSTIN ALVEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "11149",
+        "Nombre": "GUSTAVO DANIEL BARRENECHEA",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33537",
+        "Nombre": "RODRIGO RIAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "40816",
+        "Nombre": "JORGE BARRIOS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "27186",
+        "Nombre": "PABLO ESTEBAN FAGUNDEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "19890",
+        "Nombre": "JAVIER GOÑI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "29736",
+        "Nombre": "ALEJANDRO BIANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "41268",
+        "Nombre": "MAXIMILIANO DE LOS SANTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41268",
+        "Jug_Sale": "MAXIMILIANO DE LOS SANTOS",
+        "CarneEntra": "15398",
+        "Jug_Entra": "PABLO CRISTOBO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27186",
+        "Jug_Sale": "PABLO ESTEBAN FAGUNDEZ",
+        "CarneEntra": "41267",
+        "Jug_Entra": "PABLO MONTES",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "11149",
+        "Nombre": "GUSTAVO DANIEL BARRENECHEA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33537",
+        "Nombre": "RODRIGO RIAL",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

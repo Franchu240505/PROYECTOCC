@@ -1,0 +1,265 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "14",
+  "partido_id": "89769",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2024-09-21 11:15:00",
+    "Cancha": "COMPLEJO AZULGRANA",
+    "Locatario": "OBC AZULGRANA.",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "89769"
+  },
+  "detalles": {
+    "nro_partido": "108",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO AZULGRANA",
+    "Fecha_Inicio": "2024-09-21 13:15:00",
+    "Fecha_fin": "2024-09-21 13:15:00",
+    "Locatario": "OBC AZULGRANA.",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "56248",
+        "Nombre": "FACUNDO JOSE QUINTELA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42685",
+        "Nombre": "FRANCISCO DECURNEX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "41060",
+        "Nombre": "BAUTISTA SAPELLI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "45119",
+        "Nombre": "MATEO BANDIRALI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "41061",
+        "Nombre": "FRANCISCO CAGNOLI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42811",
+        "Nombre": "GERONIMO GONZALEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "54085",
+        "Nombre": "DANIEL BAJAC",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43471",
+        "Nombre": "GERONIMO IRULEGUY",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "49041",
+        "Nombre": "NICOLAS RADOVITZKY",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42839",
+        "Nombre": "GERVASIO DE POSADAS",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "47513",
+        "Nombre": "MAXIMO VARGAS",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "54085",
+        "Jug_Sale": "DANIEL BAJAC",
+        "CarneEntra": "43004",
+        "Jug_Entra": "LUCAS GIMENEZ",
+        "camiseta": "70",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "42685",
+        "Jug_Sale": "FRANCISCO DECURNEX",
+        "CarneEntra": "49030",
+        "Jug_Entra": "FRANCISCO MARTINEZ",
+        "camiseta": "44",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43471",
+        "Nombre": "GERONIMO IRULEGUY",
+        "minutos": "43",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "62462",
+        "Jug_Entra": "JUAN GABRIEL ALVAREZ",
+        "camiseta": "97",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "63",
+        "EnContra": "1"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "15",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

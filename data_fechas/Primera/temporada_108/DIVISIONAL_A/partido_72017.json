@@ -1,0 +1,279 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "72017",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2021-09-05 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "LIVERPOOL UNIVERSITARIO",
+    "GV": "1",
+    "ID": "72017"
+  },
+  "detalles": {
+    "nro_partido": "68",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-09-05 13:00:00",
+    "Fecha_fin": "2021-09-05 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "LIVERPOOL UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "32",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "99",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "32400",
+        "Jug_Entra": "MATIAS DANIEL RIOS",
+        "camiseta": "40",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "minutos": "72",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48225",
+        "Nombre": "GERMAN CORREA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "30602",
+        "Nombre": "JHOSIN MARCOS SENA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "40122",
+        "Nombre": "HUGO FERNANDO DONATTO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "29460",
+        "Nombre": "MATIAS GIANNI PECORA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "48888",
+        "Nombre": "BRUNO GONZALEZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52848",
+        "Nombre": "CAMILO ROSSO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "50027",
+        "Nombre": "KEVIN REQUEL",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "42429",
+        "Nombre": "DELIO AGUSTIN YAUZA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "38423",
+        "Nombre": "OCTAVIO OSVALDO CAZZOLA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "42288",
+        "Nombre": "MATIAS EMANUEL BERNAT",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40586",
+        "Nombre": "BIAGIO MONZILLO",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38423",
+        "Jug_Sale": "OCTAVIO OSVALDO CAZZOLA",
+        "CarneEntra": "54764",
+        "Jug_Entra": "FEDERICO JOSE BAUZA",
+        "camiseta": "7",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "48888",
+        "Jug_Sale": "BRUNO GONZALEZ",
+        "CarneEntra": "37876",
+        "Jug_Entra": "FRANCO GABRIEL CASARINO",
+        "camiseta": "3",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "29460",
+        "Jug_Sale": "MATIAS GIANNI PECORA",
+        "CarneEntra": "36587",
+        "Jug_Entra": "GUILLERMO CASANOVA",
+        "camiseta": "28",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "52848",
+        "Jug_Sale": "CAMILO ROSSO",
+        "CarneEntra": "38901",
+        "Jug_Entra": "LEONARDO IZMENDI",
+        "camiseta": "8",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40586",
+        "Nombre": "BIAGIO MONZILLO",
+        "minutos": "48",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "OCTAVIO OSVALDO CAZZOLA"
+      }
+    ],
+    "expulsados": []
+  }
+}

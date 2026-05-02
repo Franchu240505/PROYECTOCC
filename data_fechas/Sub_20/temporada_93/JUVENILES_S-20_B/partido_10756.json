@@ -1,0 +1,242 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "13",
+  "partido_id": "10756",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2006-08-22 20:00:00",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "10756"
+  },
+  "detalles": {
+    "nro_partido": "275",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "CARRASCO LAWN TENNIS (SEDE)",
+    "Fecha_Inicio": "2006-08-22 21:50:00",
+    "Fecha_fin": "2006-08-22 21:50:00",
+    "Locatario": "CARRASCO LAWN TENNIS",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25229",
+        "Nombre": "RAFAEL GUILLERMO CERNICCHIARO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22549",
+        "Nombre": "PATRICIO MARTIN SARNO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21264",
+        "Nombre": "JUAN ANDRES IRAOLA",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25099",
+        "Nombre": "DIEGO CONTIN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "27178",
+        "Nombre": "SANTIAGO PORTO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "22062",
+        "Nombre": "AGUSTIN VERNASSA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27460",
+        "Nombre": "FRANCO ANDRES FORESTIER",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26011",
+        "Nombre": "MAURO GIAMMARCHI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24038",
+        "Nombre": "JUAN PEDRO CALVIÑO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "27395",
+        "Nombre": "ERNESTO JULIO TRICOTTI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23013",
+        "Nombre": "SANTIAGO VERNASSA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27460",
+        "Jug_Sale": "FRANCO ANDRES FORESTIER",
+        "CarneEntra": "20963",
+        "Jug_Entra": "JUAN MARTIN SAPELLI",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23013",
+        "Jug_Sale": "SANTIAGO VERNASSA",
+        "CarneEntra": "25965",
+        "Jug_Entra": "MATIAS TORRES",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "25241",
+        "Nombre": "JUAN SARUBBI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26975",
+        "Nombre": "ALEJO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23981",
+        "Jug_Sale": "NICOLAS NAYA",
+        "CarneEntra": "24993",
+        "Jug_Entra": "CARLOS MARIA ALGORTA",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

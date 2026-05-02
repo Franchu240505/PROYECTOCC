@@ -1,0 +1,282 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"A\" TITULO",
+  "fecha": "1",
+  "partido_id": "90246",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2024-10-05 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "GV": "2",
+    "ID": "90246"
+  },
+  "detalles": {
+    "nro_partido": "377",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-10-05 17:35:00",
+    "Fecha_fin": "2024-10-05 17:35:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "52623",
+        "Jug_Entra": "ALEJO PARODI",
+        "camiseta": "2",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "19",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "54053",
+        "Jug_Sale": "FRANCO BUYSAN",
+        "CarneEntra": "52606",
+        "Jug_Entra": "JUAN DIEGO CALABUIG",
+        "camiseta": "3",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "minutos": "37",
+        "EnContra": "0"
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "minutos": "30",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "47",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "56381",
+        "Nombre": "THIAGO NICOLAS ROMANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "60140",
+        "Nombre": "JOAN CLAVIJO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "60137",
+        "Nombre": "ELEAZAR TORRES",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "56167",
+        "Nombre": "AGUSTIN DOS REIS",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "54886",
+        "Nombre": "FELIPE BENTANCOURT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "62974",
+        "Nombre": "JOAQUIN DOURADO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "54698",
+        "Nombre": "SEBASTIAN MARCOS GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "62723",
+        "Nombre": "TOMAS GABRIEL ERRECARTT",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "54617",
+        "Nombre": "TOMAS DIAZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "60781",
+        "Nombre": "JUAN JOSE NOGUEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "56033",
+        "Nombre": "ALEXIS DAVID FLORES",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56033",
+        "Jug_Sale": "ALEXIS DAVID FLORES",
+        "CarneEntra": "54702",
+        "Jug_Entra": "CAMILO ESPINDOLA",
+        "camiseta": "47",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "54617",
+        "Jug_Sale": "TOMAS DIAZ",
+        "CarneEntra": "63734",
+        "Jug_Entra": "BENJAMIN LABORDE",
+        "camiseta": "19",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "60140",
+        "Jug_Sale": "JOAN CLAVIJO",
+        "CarneEntra": "53888",
+        "Jug_Entra": "JOAQUIN SOROKINS",
+        "camiseta": "9",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "62974",
+        "Jug_Sale": "JOAQUIN DOURADO",
+        "CarneEntra": "56110",
+        "Jug_Entra": "IGNACIO TABEIRA",
+        "camiseta": "10",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "54617",
+        "Nombre": "TOMAS DIAZ",
+        "minutos": "7",
+        "EnContra": "1"
+      },
+      {
+        "carne": "63734",
+        "Nombre": "BENJAMIN LABORDE",
+        "minutos": "76",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FELIPE BENTANCOURT",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"B\" TITULO y ASCENSO",
+  "fecha": "5",
+  "partido_id": "46593",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2015-10-15 22:30:00",
+    "Cancha": "SAN EUGENIO",
+    "Locatario": "MALVIN 59",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "46593"
+  },
+  "detalles": {
+    "nro_partido": "1358",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"B\" TITULO y ASCENSO",
+    "Cancha": "SAN EUGENIO",
+    "Fecha_Inicio": "2015-10-15 00:35:00",
+    "Fecha_fin": "2015-10-15 00:35:00",
+    "Locatario": "MALVIN 59",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23069",
+        "Nombre": "DIEGO MARTIN MAROTTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40814",
+        "Nombre": "AGUSTIN ALVEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11149",
+        "Nombre": "GUSTAVO DANIEL BARRENECHEA",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40816",
+        "Nombre": "JORGE BARRIOS",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33537",
+        "Nombre": "RODRIGO RIAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "28367",
+        "Nombre": "ALEJANDRO MARTINEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17153",
+        "Nombre": "JUAN IGNACIO HERMIDA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "44578",
+        "Nombre": "MAXIMILIANO BURGUEÑO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "38413",
+        "Nombre": "ANIBAL OMAR ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36526",
+        "Nombre": "MARIANO PEREIRA",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36526",
+        "Jug_Sale": "MARIANO PEREIRA",
+        "CarneEntra": "20135",
+        "Jug_Entra": "GABRIEL GONZALEZ",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44578",
+        "Jug_Sale": "MAXIMILIANO BURGUEÑO",
+        "CarneEntra": "20343",
+        "Jug_Entra": "RODRIGO LUJAMBIO",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25636",
+        "Nombre": "MATEO DANIEL GARCIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

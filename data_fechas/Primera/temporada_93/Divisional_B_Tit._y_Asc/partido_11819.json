@@ -1,0 +1,213 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \"B\" Tit. y Asc",
+  "fecha": "5",
+  "partido_id": "11819",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2006-11-12 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CLUB FUERZA AEREA",
+    "GV": "0",
+    "ID": "11819"
+  },
+  "detalles": {
+    "nro_partido": "2140",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional \"B\" Tit. y Asc",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-11-12 11:50:00",
+    "Fecha_fin": "2006-11-12 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "CLUB FUERZA AEREA",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "25",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21323",
+        "Nombre": "ANDRES SEBASTIAN GONZALEZ",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27551",
+        "Nombre": "FABIO SEBASTIAN FALCON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18669",
+        "Nombre": "PABLO GABRIEL NISIVOCCIA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "20859",
+        "Nombre": "IGNACIO OTASU",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "25991",
+        "Nombre": "FEDERICO BARDIER",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "17544",
+        "Nombre": "DIEGO ANDRES GARCIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22103",
+        "Nombre": "ANDRES GERVICKAS",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "25130",
+        "Nombre": "FABRIZIO APELLANIZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "17410",
+        "Nombre": "ANDRES CURBELO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19536",
+        "Nombre": "PABLO FEDERICO SAVIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24282",
+        "Nombre": "GERARDO MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19536",
+        "Jug_Sale": "PABLO FEDERICO SAVIA",
+        "CarneEntra": "20772",
+        "Jug_Entra": "IGNACIO GONZALEZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17544",
+        "Jug_Sale": "DIEGO ANDRES GARCIA",
+        "CarneEntra": "18643",
+        "Jug_Entra": "DIEGO ANDRES NISIVOCCIA",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "14",
+  "partido_id": "78096",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2022-08-06 11:15:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "CLUB SEMINARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "78096"
+  },
+  "detalles": {
+    "nro_partido": "105",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2022-08-06 13:00:00",
+    "Fecha_fin": "2022-08-06 13:00:00",
+    "Locatario": "CLUB SEMINARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44518",
+        "Nombre": "MATIAS DA ROSA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42555",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "16315",
+        "Nombre": "MATIAS FERMIN IRAZABAL",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39147",
+        "Nombre": "SEBASTIAN ECHEVERZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "25876",
+        "Nombre": "SANTIAGO ANDRES ARROYO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39993",
+        "Nombre": "MAURICIO VALLES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "41488",
+        "Nombre": "JUAN FRANCISCO PITTAMIGLIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22618",
+        "Nombre": "FRANCISCO NAVARRO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "57399",
+        "Nombre": "NICOLAS RECOBA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "41492",
+        "Nombre": "TOMAS ALEJO SCHMID",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "28502",
+        "Nombre": "MARTIN PRESNO",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39993",
+        "Jug_Sale": "MAURICIO VALLES",
+        "CarneEntra": "56825",
+        "Jug_Entra": "CAMILO RODRIGUEZ",
+        "camiseta": "11",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "57399",
+        "Jug_Sale": "NICOLAS RECOBA",
+        "CarneEntra": "40621",
+        "Jug_Entra": "JUAN DIEGO MAROTE",
+        "camiseta": "7",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "41492",
+        "Jug_Sale": "TOMAS ALEJO SCHMID",
+        "CarneEntra": "48286",
+        "Jug_Entra": "FRANCISCO AMEIGENDA",
+        "camiseta": "8",
+        "minutos": "81"
+      },
+      {
+        "CarneSale": "41488",
+        "Jug_Sale": "JUAN FRANCISCO PITTAMIGLIO",
+        "CarneEntra": "54973",
+        "Jug_Entra": "JOAQUIN PETRUCCELLI",
+        "camiseta": "14",
+        "minutos": "88"
+      },
+      {
+        "CarneSale": "22618",
+        "Jug_Sale": "FRANCISCO NAVARRO",
+        "CarneEntra": "45229",
+        "Jug_Entra": "BAUTISTA JOSE MARTINEZ",
+        "camiseta": "3",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41492",
+        "Nombre": "TOMAS ALEJO SCHMID",
+        "minutos": "20",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41492",
+        "Nombre": "TOMAS ALEJO SCHMID",
+        "minutos": "32",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42555",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "minutos": "60",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "38310",
+        "Jug_Sale": "FEDERICO PONTE",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "minutos": "43",
+        "EnContra": "1"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "minutos": "93",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

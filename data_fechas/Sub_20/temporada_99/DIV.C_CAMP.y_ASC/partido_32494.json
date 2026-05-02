@@ -1,0 +1,280 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIV.\"C\" CAMP.y ASC.",
+  "fecha": "7",
+  "partido_id": "32494",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2012-09-22 15:30:00",
+    "Cancha": "LIMBURGO -DR.J.L.PISCIOTTANO-",
+    "Locatario": "CLUB ATLETICO LIMBURGO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "32494"
+  },
+  "detalles": {
+    "nro_partido": "378",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" CAMP.y ASC.",
+    "Cancha": "LIMBURGO -DR.J.L.PISCIOTTANO-",
+    "Fecha_Inicio": "2012-09-22 17:25:00",
+    "Fecha_fin": "2012-09-22 17:25:00",
+    "Locatario": "CLUB ATLETICO LIMBURGO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "38119",
+        "Nombre": "MARTIN FABIAN CAMPBELL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37154",
+        "Nombre": "GASTON LANOTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35528",
+        "Nombre": "GUZMAN RODRIGO TRIAS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32474",
+        "Nombre": "FEDERICO ANDRES MAYORA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33963",
+        "Nombre": "AGUSTIN BRENA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37941",
+        "Nombre": "FABIAN ROJAS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "31807",
+        "Nombre": "RODRIGO FLORES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "30511",
+        "Nombre": "BRUNO ERNESTO MILAN",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32348",
+        "Nombre": "MATIAS AGUSTIN IBAÑEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "34528",
+        "Nombre": "JOAQUIN ANDRES AMOEDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "38595",
+        "Nombre": "PABLO FERNANDEZ",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37154",
+        "Jug_Sale": "GASTON LANOTE",
+        "CarneEntra": "37925",
+        "Jug_Entra": "SEBASTIAN MANZO",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37941",
+        "Jug_Sale": "FABIAN ROJAS",
+        "CarneEntra": "37822",
+        "Jug_Entra": "SEBASTIAN FERNANDEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30511",
+        "Jug_Sale": "BRUNO ERNESTO MILAN",
+        "CarneEntra": "37811",
+        "Jug_Entra": "SANTIAGO ESCUTARY",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35528",
+        "Jug_Sale": "GUZMAN RODRIGO TRIAS",
+        "CarneEntra": "30146",
+        "Jug_Entra": "JUAN MANUEL GIMENA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31807",
+        "Jug_Sale": "RODRIGO FLORES",
+        "CarneEntra": "36315",
+        "Jug_Entra": "SANTIAGO ARIEL ALONSO",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "30511",
+        "Nombre": "BRUNO ERNESTO MILAN",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32348",
+        "Nombre": "MATIAS AGUSTIN IBAÑEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32348",
+        "Nombre": "MATIAS AGUSTIN IBAÑEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "38414",
+        "Nombre": "ALEJO APARICIO DURAN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "30908",
+        "Nombre": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33524",
+        "Jug_Sale": "NICOLAS CHIANCONE",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30908",
+        "Jug_Sale": "DIEGO CLAVERA",
+        "CarneEntra": "32041",
+        "Jug_Entra": "ALEJANDRO UBILLA",
+        "camiseta": "89",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32831",
+        "Jug_Sale": "IGNACIO ANDRES PONTE",
+        "CarneEntra": "33182",
+        "Jug_Entra": "EDUARDO BLENGIO",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

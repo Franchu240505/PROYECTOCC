@@ -1,0 +1,298 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\" SERIE (2)",
+  "fecha": "4",
+  "partido_id": "48151",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2016-05-21 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "CITY PARK",
+    "GV": "1",
+    "ID": "48151"
+  },
+  "detalles": {
+    "nro_partido": "73",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" SERIE (2)",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-05-21 00:00:00",
+    "Fecha_fin": "2016-05-21 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "CITY PARK",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "41900",
+        "Nombre": "TOMAS RODRIGUEZ",
+        "camiseta": "78",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "36002",
+        "Jug_Entra": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "0",
+        "minutos": "46"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39427",
+        "Jug_Entra": "JUAN PEDRO CALANDRA",
+        "camiseta": "0",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "45416",
+        "Jug_Entra": "HERNAN SOLARI",
+        "camiseta": "0",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "39526",
+        "Jug_Entra": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "0",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "0",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "12",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "67",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41900",
+        "Nombre": "TOMAS RODRIGUEZ",
+        "minutos": "30",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JAVIER ANDRES ZAFFARONI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40447",
+        "Nombre": "NAHUEL ALDO ZITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35817",
+        "Nombre": "GERMAN FEHER",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "37719",
+        "Nombre": "IGNACIO REZK",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "41023",
+        "Nombre": "GABRIEL NICOLAS CESAR",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42749",
+        "Nombre": "LUCAS BAEZ",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44027",
+        "Nombre": "ENZO VEGA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "45003",
+        "Nombre": "EMILIANO VIGLIENZONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42966",
+        "Nombre": "LEONARDO MARTIN SAMPEREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44608",
+        "Nombre": "PABLO MATIAS STRATA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "41376",
+        "Nombre": "GASTON NAPOLI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "37494",
+        "Nombre": "MATHIAS GABRIEL OLIVERA",
+        "camiseta": "25",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37494",
+        "Jug_Sale": "MATHIAS GABRIEL OLIVERA",
+        "CarneEntra": "40184",
+        "Jug_Entra": "AGUSTIN MATIAS ERRICO",
+        "camiseta": "88",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "45003",
+        "Jug_Sale": "EMILIANO VIGLIENZONI",
+        "CarneEntra": "42702",
+        "Jug_Entra": "JONATHAN NERY MARTINEZ",
+        "camiseta": "9",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "35817",
+        "Jug_Sale": "GERMAN FEHER",
+        "CarneEntra": "45006",
+        "Jug_Entra": "MATEO ALDO PEREIRA",
+        "camiseta": "2",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "42749",
+        "Jug_Sale": "LUCAS BAEZ",
+        "CarneEntra": "45239",
+        "Jug_Entra": "MATHIAS MAXIMILIANO TARDITTI",
+        "camiseta": "16",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44608",
+        "Nombre": "PABLO MATIAS STRATA",
+        "minutos": "75",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "GERMAN FEHER"
+      },
+      {
+        "Nombre": "LUCAS BAEZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

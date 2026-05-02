@@ -1,0 +1,290 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "1",
+  "partido_id": "62184",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2019-03-30 00:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "GV": "2",
+    "ID": "62184"
+  },
+  "detalles": {
+    "nro_partido": "5",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-03-30 00:00:00",
+    "Fecha_fin": "2019-03-30 00:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "URUNDAY UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "51235",
+        "Nombre": "JUAN MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "51504",
+        "Jug_Entra": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "48430",
+        "Jug_Sale": "JUAN MARTIN FAVARO",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "33",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN DIEGO GONZALEZ"
+      },
+      {
+        "Nombre": "JUAN MARTIN FAVARO"
+      },
+      {
+        "Nombre": "JUAN MARQUES"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45698",
+        "Nombre": "FACUNDO FERRADA",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "44763",
+        "Nombre": "FEDERICO BELLO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "43747",
+        "Nombre": "FACUNDO BALLESTA",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41292",
+        "Nombre": "KEVIN FABRICIO VIDARTE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "42711",
+        "Nombre": "BRUNO SEBASTIAN RAMOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "49010",
+        "Nombre": "MATEO RIAL",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "42547",
+        "Nombre": "RODRIGO FERNANDEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "44764",
+        "Nombre": "SANTIAGO CASTIGLIONI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "45295",
+        "Nombre": "LEANDRO ESTEVEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47925",
+        "Nombre": "NICOLAS CRAPUCHETT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44756",
+        "Nombre": "SEBASTIAN TERRA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49010",
+        "Jug_Sale": "MATEO RIAL",
+        "CarneEntra": "44753",
+        "Jug_Entra": "FRANCO TURRA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45295",
+        "Jug_Sale": "LEANDRO ESTEVEZ",
+        "CarneEntra": "42548",
+        "Jug_Entra": "NAHIM MARY",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44764",
+        "Jug_Sale": "SANTIAGO CASTIGLIONI",
+        "CarneEntra": "41285",
+        "Jug_Entra": "RODRIGO FERNANDEZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44756",
+        "Jug_Sale": "SEBASTIAN TERRA",
+        "CarneEntra": "42736",
+        "Jug_Entra": "SANTIAGO SOCA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42547",
+        "Jug_Sale": "RODRIGO FERNANDEZ",
+        "CarneEntra": "46066",
+        "Jug_Entra": "FACUNDO BAÑALES",
+        "camiseta": "27",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43747",
+        "Nombre": "FACUNDO BALLESTA",
+        "minutos": "21",
+        "EnContra": "1"
+      },
+      {
+        "carne": "44756",
+        "Nombre": "SEBASTIAN TERRA",
+        "minutos": "43",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "RODRIGO FERNANDEZ"
+      },
+      {
+        "Nombre": "SANTIAGO CASTIGLIONI"
+      },
+      {
+        "Nombre": "MATEO RIAL"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "1",
+  "partido_id": "9306",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2006-04-29 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "EL BOSQUE",
+    "GV": "3",
+    "ID": "9306"
+  },
+  "detalles": {
+    "nro_partido": "12",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-04-29 16:15:00",
+    "Fecha_fin": "2006-04-29 16:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "EL BOSQUE",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24810",
+        "Nombre": "JUAN PABLO REGUSCI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "23981",
+        "Jug_Entra": "NICOLAS NAYA",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25121",
+        "Nombre": "AGUSTIN GIOSCIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25058",
+        "Nombre": "MAICOLL ANDRES SOSA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21526",
+        "Nombre": "BERNARDO COLAFRANCESCHI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "19257",
+        "Nombre": "MARCOS ALBERTO MARINO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21486",
+        "Nombre": "MATIAS CARLOS CUNEO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23054",
+        "Nombre": "FERNANDO MARTIN FACCIOLI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22757",
+        "Nombre": "SEBASTIAN CORREA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "19146",
+        "Nombre": "PABLO MARTIN CASARAVILLA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19448",
+        "Nombre": "JUAN CARLOS PINTOS",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "25300",
+        "Nombre": "ANDRES RODOLFO CASARAVILLA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22663",
+        "Nombre": "MATIAS ACOSTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24950",
+        "Nombre": "EDUARDO ANDRES MAZZEO",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "19146",
+        "Nombre": "PABLO MARTIN CASARAVILLA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19257",
+        "Nombre": "MARCOS ALBERTO MARINO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22663",
+        "Nombre": "MATIAS ACOSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS CARLOS CUNEO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

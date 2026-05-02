@@ -1,0 +1,271 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "6",
+  "partido_id": "8311",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2005-10-06 21:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "J.M.L.M",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "8311"
+  },
+  "detalles": {
+    "nro_partido": "301",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-10-06 23:00:00",
+    "Fecha_fin": "2005-10-06 23:00:00",
+    "Locatario": "J.M.L.M",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24053",
+        "Nombre": "JUAN IGNACIO MORO",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24167",
+        "Nombre": "IGNACIO PRIETO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "20670",
+        "Nombre": "MARTIN MUSACCO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "25541",
+        "Nombre": "IGNACIO GOMEZ",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "25535",
+        "Nombre": "ALVARO DOMINGUEZ",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "25232",
+        "Nombre": "JAVIER OSVALDO SCHELOTTO",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "24166",
+        "Nombre": "MATIAS NICOLAS POMIES",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "25834",
+        "Nombre": "RODRIGO MIGUEL SANCHEZ",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "24165",
+        "Nombre": "MATHIAS GRATADOUX",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "25394",
+        "Nombre": "RODRIGO DELLA SANTA",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "25395",
+        "Nombre": "FEDERICO MATIAS BONILLA",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25394",
+        "Jug_Sale": "RODRIGO DELLA SANTA",
+        "CarneEntra": "22504",
+        "Jug_Entra": "MATIAS PIEDRA CUEVA",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24166",
+        "Jug_Sale": "MATIAS NICOLAS POMIES",
+        "CarneEntra": "25348",
+        "Jug_Entra": "PATRICIO RUSSO",
+        "camiseta": "45",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24053",
+        "Nombre": "JUAN IGNACIO MORO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25425",
+        "Nombre": "FACUNDO RICARDO SILVEIRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22436",
+        "Nombre": "FELIPE PELZEL",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21862",
+        "Nombre": "JUAN PABLO TERNANDE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22436",
+        "Jug_Sale": "FELIPE PELZEL",
+        "CarneEntra": "24191",
+        "Jug_Entra": "FRANCISCO JAVIER ITURRIA",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18311",
+        "Jug_Sale": "DANIEL NICOLAS RUBIO",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21862",
+        "Jug_Sale": "JUAN PABLO TERNANDE",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "61",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

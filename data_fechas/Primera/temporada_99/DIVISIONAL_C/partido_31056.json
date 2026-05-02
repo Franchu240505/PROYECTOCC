@@ -1,0 +1,272 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "7",
+  "partido_id": "31056",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2012-06-10 10:00:00",
+    "Cancha": "PICHINCHA",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "31056"
+  },
+  "detalles": {
+    "nro_partido": "479",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "PICHINCHA",
+    "Fecha_Inicio": "2012-06-10 11:58:00",
+    "Fecha_fin": "2012-06-10 11:58:00",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "Fue expulsado un parcial de Familiar por insultos al arbitro (se lo retira de las inmediaciones). Luego vuelve al costado de la cancha y continua con los insultos, teniendo que ser retirado nuevamente. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29730",
+        "Nombre": "FABIAN LEANDRO MAKOWSKI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26926",
+        "Nombre": "PABLO FERNANDO PELLEJERO",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "15321",
+        "Nombre": "SANTIAGO JOSE CABALLERO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "33805",
+        "Nombre": "GUSTAVO REBELLATO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "24315",
+        "Nombre": "GABRIEL REBELLATO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "27702",
+        "Nombre": "ESTEBAN MARCEL LEVRATTO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33624",
+        "Nombre": "FELIPE RUSIÑOL",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "15747",
+        "Nombre": "JORGE PABLO DOMINGUEZ",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29771",
+        "Nombre": "NICOLAS COUTINHO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "31235",
+        "Nombre": "LEONARDO OYHARZABAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "29772",
+        "Nombre": "ESTEBAN EDUARDO GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33805",
+        "Jug_Sale": "GUSTAVO REBELLATO",
+        "CarneEntra": "25620",
+        "Jug_Entra": "PAOLO PINOTTI",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27702",
+        "Jug_Sale": "ESTEBAN MARCEL LEVRATTO",
+        "CarneEntra": "27656",
+        "Jug_Entra": "NICOLAS ALEJANDRO MEYER",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25620",
+        "Jug_Sale": "PAOLO PINOTTI",
+        "CarneEntra": "26921",
+        "Jug_Entra": "ANDRES LUIS CRAVINO",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29772",
+        "Nombre": "ESTEBAN EDUARDO GARCIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GABRIEL REBELLATO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "29796",
+        "Jug_Entra": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "38015",
+        "Jug_Entra": "ALFONSO BARRAGAN",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

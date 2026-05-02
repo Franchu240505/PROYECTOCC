@@ -1,0 +1,296 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "13",
+  "partido_id": "88370",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2024-07-27 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "1",
+    "ID": "88370"
+  },
+  "detalles": {
+    "nro_partido": "102",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-07-27 13:15:00",
+    "Fecha_fin": "2024-07-27 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "71",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "99",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "28",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "23",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39637",
+        "Nombre": "JUAN ANDRES PREVE",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49711",
+        "Nombre": "SANTIAGO CABRERA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "47029",
+        "Nombre": "GUZMAN PIANGELUA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "51161",
+        "Nombre": "LAUTARO MACHADO",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "35358",
+        "Nombre": "GONZALO MARTIN RUSSO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42290",
+        "Nombre": "PABLO JOAQUIN PARADO",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "40716",
+        "Nombre": "JOAQUIN NICOLAS LESSA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "49491",
+        "Nombre": "PEDRO GALLO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "49112",
+        "Nombre": "LUCAS BARCOS",
+        "camiseta": "49",
+        "Capitan": ""
+      },
+      {
+        "carne": "49489",
+        "Nombre": "PAOLO PARIANI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "45727",
+        "Nombre": "FRANCO SENRA",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49489",
+        "Jug_Sale": "PAOLO PARIANI",
+        "CarneEntra": "48094",
+        "Jug_Entra": "ANDRES AMEXEIRAS",
+        "camiseta": "26",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "42290",
+        "Jug_Sale": "PABLO JOAQUIN PARADO",
+        "CarneEntra": "42072",
+        "Jug_Entra": "JUAN MANUEL CORBACHO",
+        "camiseta": "40",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "49112",
+        "Jug_Sale": "LUCAS BARCOS",
+        "CarneEntra": "53595",
+        "Jug_Entra": "CARLOS GONZALO DANERS",
+        "camiseta": "17",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "51161",
+        "Jug_Sale": "LAUTARO MACHADO",
+        "CarneEntra": "48896",
+        "Jug_Entra": "FACUNDO ALPUIN",
+        "camiseta": "35",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "35358",
+        "Jug_Sale": "GONZALO MARTIN RUSSO",
+        "CarneEntra": "37108",
+        "Jug_Entra": "RODRIGO GUERRA",
+        "camiseta": "18",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40716",
+        "Nombre": "JOAQUIN NICOLAS LESSA",
+        "minutos": "66",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LUCAS BARCOS"
+      },
+      {
+        "Nombre": "LAUTARO MACHADO"
+      }
+    ],
+    "expulsados": []
+  }
+}

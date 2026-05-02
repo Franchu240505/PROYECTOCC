@@ -1,0 +1,289 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "1",
+  "partido_id": "1199",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2003-04-27 10:00:00",
+    "Cancha": "6TO CABALLERIA",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "O.C.C Jrs.",
+    "GV": "2",
+    "ID": "1199"
+  },
+  "detalles": {
+    "nro_partido": "9",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "6TO CABALLERIA",
+    "Fecha_Inicio": "2003-04-27 12:00:00",
+    "Fecha_fin": "2003-04-27 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "O.C.C Jrs.",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9067",
+        "Nombre": "DIEGO ANTONIO KENNY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "5262",
+        "Nombre": "ALEJANDRO MENDEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "14043",
+        "Nombre": "FEDERICO PEDRO SCHAURICHT",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "5262",
+        "Jug_Sale": "ALEJANDRO MENDEZ",
+        "CarneEntra": "11147",
+        "Jug_Entra": "DIEGO RODOLFO PEREZ",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14043",
+        "Jug_Sale": "FEDERICO PEDRO SCHAURICHT",
+        "CarneEntra": "10800",
+        "Jug_Entra": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10626",
+        "Jug_Sale": "GUSTAVO RUBEN TRELLES",
+        "CarneEntra": "19964",
+        "Jug_Entra": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "17309",
+        "Jug_Entra": "GUSTAVO FERRES",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9116",
+        "Nombre": "GONZALO VIÑAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "13704",
+        "Nombre": "SANTIAGO FERNANDEZ",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "13472",
+        "Nombre": "JOAQUIN GRANATO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "17323",
+        "Nombre": "PAUL NICHOLAS ELLIS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "9624",
+        "Nombre": "LUIS EDUARDO CASARETTO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "17775",
+        "Nombre": "JUAN LUIS GRANATO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "11078",
+        "Nombre": "ANDRES LORENZO MARTINEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "6222",
+        "Nombre": "AUGUSTO CARLOS PAULLIER",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "13460",
+        "Nombre": "GUSTAVO MANUEL PERRIER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "14917",
+        "Nombre": "FEDERICO SASSI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "11077",
+        "Nombre": "ALVARO RAFAEL BERRETA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "6222",
+        "Jug_Sale": "AUGUSTO CARLOS PAULLIER",
+        "CarneEntra": "17120",
+        "Jug_Entra": "JULIO ROBERTO CIGLIUTTI",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14917",
+        "Jug_Sale": "FEDERICO SASSI",
+        "CarneEntra": "18087",
+        "Jug_Entra": "JUAN DIEGO FLORES",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11077",
+        "Jug_Sale": "ALVARO RAFAEL BERRETA",
+        "CarneEntra": "22234",
+        "Jug_Entra": "SANTIAGO HORACIO SASSI",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11078",
+        "Jug_Sale": "ANDRES LORENZO MARTINEZ",
+        "CarneEntra": "16670",
+        "Jug_Entra": "IGNACIO JOSE GARCIA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22234",
+        "Jug_Sale": "SANTIAGO HORACIO SASSI",
+        "CarneEntra": "14917",
+        "Jug_Entra": "FEDERICO SASSI",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14917",
+        "Nombre": "FEDERICO SASSI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "14917",
+        "Nombre": "FEDERICO SASSI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"B\" PERMANENCIA",
+  "fecha": "3",
+  "partido_id": "47522",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2016-03-01 22:00:00",
+    "Cancha": "NO SE JUEGA",
+    "Locatario": "JUAN XXIII",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "47522"
+  },
+  "detalles": {
+    "nro_partido": "417",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"B\" PERMANENCIA",
+    "Cancha": "NO SE JUEGA",
+    "Fecha_Inicio": "1899-12-30 00:00:00",
+    "Fecha_fin": "1899-12-30 00:00:00",
+    "Locatario": "JUAN XXIII",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "1",
+    "observaciones": "W.O. Ausente, 2-0 multa y quita de puntos para  Juan XXIII "
+  },
+  "locatario": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

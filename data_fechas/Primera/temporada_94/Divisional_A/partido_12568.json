@@ -1,0 +1,230 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" A \"",
+  "fecha": "3",
+  "partido_id": "12568",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2007-05-20 10:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "MALVIN 59",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "12568"
+  },
+  "detalles": {
+    "nro_partido": "143",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" A \"",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2007-05-20 11:50:00",
+    "Fecha_fin": "2007-05-20 11:50:00",
+    "Locatario": "MALVIN 59",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16062",
+        "Nombre": "JUAN MARTIN GONNET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "14613",
+        "Nombre": "JORGE DANIEL GARCIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11149",
+        "Nombre": "GUSTAVO DANIEL BARRENECHEA",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "12925",
+        "Nombre": "FEDERICO SUAREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24663",
+        "Nombre": "MIGUEL JOAQUIN ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "17153",
+        "Nombre": "JUAN IGNACIO HERMIDA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22079",
+        "Nombre": "LUIS EDUARDO SALSAMENDI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "11905",
+        "Nombre": "PABLO JIMENEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20154",
+        "Nombre": "SERGIO MAURICIO BOGGIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26034",
+        "Nombre": "NICOLAS GABRIEL VAZQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20154",
+        "Jug_Sale": "SERGIO MAURICIO BOGGIA",
+        "CarneEntra": "22679",
+        "Jug_Entra": "ARIEL MARTIN CANCIO",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "11149",
+        "Nombre": "GUSTAVO DANIEL BARRENECHEA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "12925",
+        "Nombre": "FEDERICO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO SUAREZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "16588",
+        "Jug_Entra": "TOMAS FONSECA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "8",
+  "partido_id": "23345",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2010-07-11 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "ESTUDIANTIL SALTEÑO",
+    "GV": "4",
+    "ID": "23345"
+  },
+  "detalles": {
+    "nro_partido": "530",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-07-11 11:58:00",
+    "Fecha_fin": "2010-07-11 11:58:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "ESTUDIANTIL SALTEÑO",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "26676",
+        "Jug_Entra": "NICOLAS INCIARTE",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FACUNDO MARQUEZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27467",
+        "Nombre": "MATIAS FEDERICO PARENTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22273",
+        "Nombre": "CARLOS JOAQUIN ELLIOT",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22237",
+        "Nombre": "WALTER WILLIAMS BRADFORD",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "27349",
+        "Nombre": "YUVER JAVIER ACOSTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22345",
+        "Nombre": "JAIR ASAI SOUZA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19749",
+        "Nombre": "JAVIER JULIO CHACON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21782",
+        "Nombre": "MATIAS DANIEL BRUZZONI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "30489",
+        "Nombre": "CHRISTIAN BERAZA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "30488",
+        "Nombre": "ALEXIS BERAZA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23144",
+        "Nombre": "JUAN EDUARDO ELLIOT",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18510",
+        "Nombre": "MARTIN GABRIEL GAVIRONDO",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18510",
+        "Jug_Sale": "MARTIN GABRIEL GAVIRONDO",
+        "CarneEntra": "21923",
+        "Jug_Entra": "RAFAEL MONZON",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23144",
+        "Jug_Sale": "JUAN EDUARDO ELLIOT",
+        "CarneEntra": "27752",
+        "Jug_Entra": "JORGE ANDRES SOUZA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30489",
+        "Jug_Sale": "CHRISTIAN BERAZA",
+        "CarneEntra": "25484",
+        "Jug_Entra": "NELSON ALEJANDRO DEMARCO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27349",
+        "Jug_Sale": "YUVER JAVIER ACOSTA",
+        "CarneEntra": "16252",
+        "Jug_Entra": "MIGUEL ALEJANDRO GAVIRONDO",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21782",
+        "Jug_Sale": "MATIAS DANIEL BRUZZONI",
+        "CarneEntra": "31404",
+        "Jug_Entra": "AGUSTIN GABRIEL GONZALEZ",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16252",
+        "Nombre": "MIGUEL ALEJANDRO GAVIRONDO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19749",
+        "Nombre": "JAVIER JULIO CHACON",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23144",
+        "Nombre": "JUAN EDUARDO ELLIOT",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "30488",
+        "Nombre": "ALEXIS BERAZA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

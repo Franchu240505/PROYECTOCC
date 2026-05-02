@@ -1,0 +1,288 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "6",
+  "partido_id": "91137",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2024-11-03 11:25:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "1",
+    "ID": "91137"
+  },
+  "detalles": {
+    "nro_partido": "863",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-11-03 13:25:00",
+    "Fecha_fin": "2024-11-03 13:25:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "camiseta": "97",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "51504",
+        "Jug_Entra": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "minutos": "35"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "53416",
+        "Jug_Entra": "JUAN MUGUERZA",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "55214",
+        "Jug_Entra": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "17",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "37187",
+        "Jug_Entra": "GUILLERMO DEAL",
+        "camiseta": "30",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "minutos": "59",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41005",
+        "Nombre": "NICOLAS RAFFO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "52186",
+        "Nombre": "BRUNO MATIAS BIGNOLI",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "31952",
+        "Nombre": "JOAQUIN REBELLATO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40246",
+        "Nombre": "LUCAS NERY CALCAGNO",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "48826",
+        "Nombre": "JOAQUIN PODESTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43969",
+        "Nombre": "MAURO DONNANGELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22166",
+        "Nombre": "FEDERICO PUA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "44809",
+        "Nombre": "TOMAS JOSE SANZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47761",
+        "Nombre": "JUAN IGNACIO POTRIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47764",
+        "Nombre": "BRUNO ZEFFERINO",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48826",
+        "Jug_Sale": "JOAQUIN PODESTA",
+        "CarneEntra": "57067",
+        "Jug_Entra": "JUAN BAUTISTA ALGORTA",
+        "camiseta": "2",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "47764",
+        "Jug_Sale": "BRUNO ZEFFERINO",
+        "CarneEntra": "47275",
+        "Jug_Entra": "FELIPE JORCIN",
+        "camiseta": "75",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "40246",
+        "Jug_Sale": "LUCAS NERY CALCAGNO",
+        "CarneEntra": "39933",
+        "Jug_Entra": "TOMAS KLEIST",
+        "camiseta": "30",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "47761",
+        "Jug_Sale": "JUAN IGNACIO POTRIE",
+        "CarneEntra": "53032",
+        "Jug_Entra": "FACUNDO AGUSTIN GOLOUBINTSEFF",
+        "camiseta": "72",
+        "minutos": "94"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "47761",
+        "Nombre": "JUAN IGNACIO POTRIE",
+        "minutos": "20",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO PUA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

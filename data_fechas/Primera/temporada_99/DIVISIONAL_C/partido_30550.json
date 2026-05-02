@@ -1,0 +1,292 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "4",
+  "partido_id": "30550",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2012-05-20 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "SAN EUGENIO",
+    "GV": "3",
+    "ID": "30550"
+  },
+  "detalles": {
+    "nro_partido": "250",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-05-20 12:00:00",
+    "Fecha_fin": "2012-05-20 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "SAN EUGENIO",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18068",
+        "Nombre": "DIEGO BERCIANOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "29224",
+        "Jug_Entra": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30439",
+        "Nombre": "FERNANDO DOS SANTOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "14680",
+        "Nombre": "PABLO ANDRES MARTINEZ",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19239",
+        "Nombre": "IGNACIO ROSA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33129",
+        "Nombre": "LUCAS MANUEL SUAREZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "30831",
+        "Nombre": "GONZALO DE LA PEÑA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "29401",
+        "Nombre": "NICOLAS MARTIN AGUERREGOYEN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32159",
+        "Nombre": "FEDERICO BARRETO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "34527",
+        "Nombre": "ENRIQUE GABRIEL BORGES",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "30583",
+        "Nombre": "WALTER LIMA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35420",
+        "Nombre": "SERGIO ALEXANDER FAGUNDEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "27673",
+        "Nombre": "JUAN PABLO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29401",
+        "Jug_Sale": "NICOLAS MARTIN AGUERREGOYEN",
+        "CarneEntra": "28839",
+        "Jug_Entra": "GASTON CANOSA",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30831",
+        "Jug_Sale": "GONZALO DE LA PEÑA",
+        "CarneEntra": "34176",
+        "Jug_Entra": "RODRIGO ALBERTO AGUIRRE",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30583",
+        "Jug_Sale": "WALTER LIMA",
+        "CarneEntra": "37223",
+        "Jug_Entra": "MATIAS FUQUES",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32159",
+        "Jug_Sale": "FEDERICO BARRETO",
+        "CarneEntra": "38055",
+        "Jug_Entra": "FACUNDO ALPUY",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27673",
+        "Nombre": "JUAN PABLO PAZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27673",
+        "Nombre": "JUAN PABLO PAZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "30583",
+        "Nombre": "WALTER LIMA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

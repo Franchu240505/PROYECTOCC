@@ -1,0 +1,291 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIV.\"C\" CAMP.y ASC.",
+  "fecha": "8",
+  "partido_id": "32672",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2012-09-29 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "GV": "2",
+    "ID": "32672"
+  },
+  "detalles": {
+    "nro_partido": "387",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" CAMP.y ASC.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-09-29 17:30:00",
+    "Fecha_fin": "2012-09-29 17:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "32366",
+        "Nombre": "FELIPE ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "38414",
+        "Nombre": "ALEJO APARICIO DURAN",
+        "camiseta": "89",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "33874",
+        "Jug_Entra": "RAFAEL DABEZIES",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32809",
+        "Jug_Sale": "NICOLAS PENA",
+        "CarneEntra": "32041",
+        "Jug_Entra": "ALEJANDRO UBILLA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32366",
+        "Jug_Sale": "FELIPE ALONSO",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32278",
+        "Jug_Sale": "JAVIER LUSSICH",
+        "CarneEntra": "33182",
+        "Jug_Entra": "EDUARDO BLENGIO",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "38414",
+        "Nombre": "ALEJO APARICIO DURAN",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27147",
+        "Nombre": "JUAN IGNACIO LEONE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38064",
+        "Nombre": "TEOFILO SCHAICH",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "36807",
+        "Nombre": "FELIPE BASTARRICA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "36830",
+        "Nombre": "MARIO ANDRES ORTIZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32695",
+        "Nombre": "SEBASTIAN CARLOS MAGGIOLO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "27101",
+        "Nombre": "FEDERICO GRASSO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "36917",
+        "Nombre": "ANDRES NICOLAS KONRAD",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "37377",
+        "Nombre": "JOAQUIN GRASSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "32273",
+        "Nombre": "NICOLAS SCHAICH",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37752",
+        "Nombre": "MARTIN SIMONET",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "38412",
+        "Nombre": "FELIX KOSSMANN",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37752",
+        "Jug_Sale": "MARTIN SIMONET",
+        "CarneEntra": "38077",
+        "Jug_Entra": "IGNACIO ILLARIETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36830",
+        "Jug_Sale": "MARIO ANDRES ORTIZ",
+        "CarneEntra": "37254",
+        "Jug_Entra": "JUAN IGNACIO DELGADO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32695",
+        "Jug_Sale": "SEBASTIAN CARLOS MAGGIOLO",
+        "CarneEntra": "38080",
+        "Jug_Entra": "JOAQUIN AMERICO DAMIANI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27101",
+        "Jug_Sale": "FEDERICO GRASSO",
+        "CarneEntra": "35094",
+        "Jug_Entra": "AGUSTIN JOSE MARTINEZ",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32273",
+        "Nombre": "NICOLAS SCHAICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "38412",
+        "Nombre": "FELIX KOSSMANN",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

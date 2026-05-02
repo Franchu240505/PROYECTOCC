@@ -1,0 +1,266 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "14",
+  "partido_id": "5064",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2004-08-15 10:00:00",
+    "Cancha": "STYLO 2000",
+    "Locatario": "LA BLANQUEADA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "5064"
+  },
+  "detalles": {
+    "nro_partido": "856",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "STYLO 2000",
+    "Fecha_Inicio": "2004-08-15 11:55:00",
+    "Fecha_fin": "2004-08-15 11:55:00",
+    "Locatario": "LA BLANQUEADA",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "19837",
+        "Nombre": "ANDRES ENRIQUE MESA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16962",
+        "Nombre": "PAOLO PASCUAL VIOLA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20377",
+        "Nombre": "JUAN PABLO BARRIOLA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "17905",
+        "Nombre": "GUILLERMO FEDERICO FUENTES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "17891",
+        "Nombre": "GONZALO RAFAEL CLARAMUNT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "17371",
+        "Nombre": "GUSTAVO JAVIER BOSCA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16129",
+        "Nombre": "MARCELO MARTIN FALERO",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19202",
+        "Nombre": "MARTIN FACUNDO LEITES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17494",
+        "Nombre": "SEBASTIAN VALDEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "17449",
+        "Nombre": "ALEJANDRO GABRIEL BARLOCCO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19819",
+        "Nombre": "ALVARO GABRIEL LOPEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16333",
+        "Jug_Sale": "MARTIN EDUARDO RODRIGUEZ",
+        "CarneEntra": "18578",
+        "Jug_Entra": "MARTIN SEBASTIAN VIDAL",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17449",
+        "Jug_Sale": "ALEJANDRO GABRIEL BARLOCCO",
+        "CarneEntra": "17371",
+        "Jug_Entra": "GUSTAVO JAVIER BOSCA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17891",
+        "Jug_Sale": "GONZALO RAFAEL CLARAMUNT",
+        "CarneEntra": "24160",
+        "Jug_Entra": "JUAN CARLOS DE MARIA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17494",
+        "Jug_Sale": "SEBASTIAN VALDEZ",
+        "CarneEntra": "16333",
+        "Jug_Entra": "MARTIN EDUARDO RODRIGUEZ",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17371",
+        "Jug_Sale": "GUSTAVO JAVIER BOSCA",
+        "CarneEntra": "20983",
+        "Jug_Entra": "GABRIEL MARTIN VARELA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17449",
+        "Nombre": "ALEJANDRO GABRIEL BARLOCCO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "19819",
+        "Nombre": "ALVARO GABRIEL LOPEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "13864",
+        "Nombre": "JUAN PABLO JUTGLA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18920",
+        "Jug_Sale": "MARCELO FILIPPINI",
+        "CarneEntra": "23964",
+        "Jug_Entra": "RAFAEL RIVERA",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "10",
+  "partido_id": "20165",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2009-08-09 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CENTRO CRISTOBAL COLON",
+    "GV": "2",
+    "ID": "20165"
+  },
+  "detalles": {
+    "nro_partido": "657",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-08-09 11:55:00",
+    "Fecha_fin": "2009-08-09 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "CENTRO CRISTOBAL COLON",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "19554",
+        "Jug_Entra": "EZEQUIEL ALEJANDRO GOMEZ",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FACUNDO MARQUEZ",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "GONZALO TELLERIA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28787",
+        "Nombre": "GABRIEL OSVALDO CHAVES",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24898",
+        "Nombre": "MATIAS SENTANARO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "23845",
+        "Nombre": "NICOLAS FERNANDO MOIZO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26434",
+        "Nombre": "MARCELO GABRIEL CANTEIRO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28443",
+        "Nombre": "VICENTE FAVIO GIUDICE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19073",
+        "Nombre": "MARTIN DEFFES",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21271",
+        "Nombre": "DIEGO MARCOS QUINTERO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32696",
+        "Nombre": "SANTIAGO JAVIER DUDOK",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21006",
+        "Nombre": "MAURO FERNANDO SORRENTINO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26491",
+        "Nombre": "MARTIN HUMBERTO GUIGOU",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24897",
+        "Nombre": "GERMAN CARAMES",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32696",
+        "Jug_Sale": "SANTIAGO JAVIER DUDOK",
+        "CarneEntra": "27238",
+        "Jug_Entra": "MAURICIO ACOSTA",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26434",
+        "Jug_Sale": "MARCELO GABRIEL CANTEIRO",
+        "CarneEntra": "26463",
+        "Jug_Entra": "JESUS LEONARDO BRUNETTO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21006",
+        "Jug_Sale": "MAURO FERNANDO SORRENTINO",
+        "CarneEntra": "30588",
+        "Jug_Entra": "PABLO GERMAN AMARILLO",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21006",
+        "Nombre": "MAURO FERNANDO SORRENTINO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26491",
+        "Nombre": "MARTIN HUMBERTO GUIGOU",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS FERNANDO MOIZO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "VICENTE FAVIO GIUDICE",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "GERMAN CARAMES",
+        "observaciones": ""
+      }
+    ]
+  }
+}

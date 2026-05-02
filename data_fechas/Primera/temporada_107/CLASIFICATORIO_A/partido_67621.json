@@ -1,0 +1,278 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "6",
+  "partido_id": "67621",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2020-08-23 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "2",
+    "ID": "67621"
+  },
+  "detalles": {
+    "nro_partido": "46",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-08-23 13:06:00",
+    "Fecha_fin": "2020-08-23 13:06:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "En el 1er tiempo ingresa al terreno de juego el Sr. Nepomuseno Saravia, manifestando que es Neutral y podía ingresar. Terminado el encuentro increpa nuevamente manifestando, que por tres años ellos son los patrones, y pueden hacer lo que quieran."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "33856",
+        "Jug_Entra": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "0",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "GUILLERMO DEAL"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30832",
+        "Nombre": "IGNACIO ODRIOZOLA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "40110",
+        "Nombre": "FABIAN ANDRES MACHADO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "42528",
+        "Nombre": "RODRIGO MARTIN ESPINOSA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "38349",
+        "Nombre": "JUAN PABLO ECHEVERRIARZA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35020",
+        "Nombre": "FEDERICO YANNUZZI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37081",
+        "Nombre": "SANTIAGO LAGO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23905",
+        "Nombre": "IGNACIO RAFAEL D AVILA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "34528",
+        "Nombre": "JOAQUIN ANDRES AMOEDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "25286",
+        "Nombre": "MATIAS SOSA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "30998",
+        "Nombre": "NICOLAS OYENARD",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30998",
+        "Jug_Sale": "NICOLAS OYENARD",
+        "CarneEntra": "47872",
+        "Jug_Entra": "HERNAN LORENZO",
+        "camiseta": "8",
+        "minutos": "20"
+      },
+      {
+        "CarneSale": "37081",
+        "Jug_Sale": "SANTIAGO LAGO",
+        "CarneEntra": "34814",
+        "Jug_Entra": "IGNACIO CARSIN",
+        "camiseta": "16",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "35020",
+        "Jug_Sale": "FEDERICO YANNUZZI",
+        "CarneEntra": "40761",
+        "Jug_Entra": "MAXIMILIANO SIENRA",
+        "camiseta": "21",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "25286",
+        "Jug_Sale": "MATIAS SOSA",
+        "CarneEntra": "38029",
+        "Jug_Entra": "NICOLAS AMOEDO",
+        "camiseta": "20",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "26339",
+        "Jug_Sale": "JUAN MARTIN OYENARD",
+        "CarneEntra": "39169",
+        "Jug_Entra": "GONZALO FEDERICO PRADA",
+        "camiseta": "17",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "86",
+        "EnContra": "1"
+      },
+      {
+        "carne": "34528",
+        "Nombre": "JOAQUIN ANDRES AMOEDO",
+        "minutos": "11",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

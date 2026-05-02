@@ -1,0 +1,287 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "3",
+  "partido_id": "67126",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2020-08-02 11:15:00",
+    "Cancha": "CARRASCO POLO",
+    "Locatario": "J.M.L.M",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "67126"
+  },
+  "detalles": {
+    "nro_partido": "18",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "CARRASCO POLO",
+    "Fecha_Inicio": "2020-08-02 13:08:00",
+    "Fecha_fin": "2020-08-02 13:08:00",
+    "Locatario": "J.M.L.M",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34881",
+        "Nombre": "FEDERICO SUAYA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37709",
+        "Nombre": "GONZALO GUBITOSI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "24053",
+        "Nombre": "JUAN IGNACIO MORO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46431",
+        "Nombre": "RAFAEL MORON",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "32286",
+        "Nombre": "GONZALO VICTOR VEGA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46862",
+        "Nombre": "JUAN IGNACIO GARCIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "43859",
+        "Nombre": "AGUSTIN MOREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "27261",
+        "Nombre": "DIEGO MATIAS RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30755",
+        "Nombre": "FEDERICO NEGRO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "47184",
+        "Nombre": "NICOLAS FLEGINSKY",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "31285",
+        "Nombre": "FRANCISCO DELLA SANTA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32286",
+        "Jug_Sale": "GONZALO VICTOR VEGA",
+        "CarneEntra": "41242",
+        "Jug_Entra": "JUAN PABLO PEREZ",
+        "camiseta": "13",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "31285",
+        "Jug_Sale": "FRANCISCO DELLA SANTA",
+        "CarneEntra": "41952",
+        "Jug_Entra": "JUAN IGNACIO SENATORE",
+        "camiseta": "17",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "47184",
+        "Jug_Sale": "NICOLAS FLEGINSKY",
+        "CarneEntra": "38900",
+        "Jug_Entra": "GONZALO SCHIAFFARINO",
+        "camiseta": "7",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "43859",
+        "Jug_Sale": "AGUSTIN MOREIRA",
+        "CarneEntra": "46863",
+        "Jug_Entra": "FRANCISCO CASARINO",
+        "camiseta": "22",
+        "minutos": "96"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "FEDERICO NEGRO"
+      },
+      {
+        "Nombre": "GONZALO VICTOR VEGA"
+      },
+      {
+        "Nombre": "GONZALO GUBITOSI"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JUAN IGNACIO MORO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JUAN IGNACIO GARCIA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "37187",
+        "Jug_Entra": "GUILLERMO DEAL",
+        "camiseta": "16",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "1",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "35068",
+        "Jug_Entra": "MATEO DI LORENZO",
+        "camiseta": "2",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "97",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "SEBASTIAN REGULES"
+      },
+      {
+        "Nombre": "JUAN DIEGO GONZALEZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

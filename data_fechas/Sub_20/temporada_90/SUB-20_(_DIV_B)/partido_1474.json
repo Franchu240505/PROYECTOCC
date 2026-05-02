@@ -1,0 +1,276 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "1",
+  "partido_id": "1474",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2003-05-03 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "1474"
+  },
+  "detalles": {
+    "nro_partido": "15",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2003-05-03 17:30:00",
+    "Fecha_fin": "2003-05-03 17:30:00",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18021",
+        "Nombre": "ANDRES GERMAN FAGIOLINO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18606",
+        "Nombre": "CAMILO RAMAZZI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "19334",
+        "Nombre": "EMILIANO RAMAZZI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19734",
+        "Nombre": "NICOLAS ALEJANDRO GUILLEN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16920",
+        "Nombre": "JUAN MANUEL GAMARRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20481",
+        "Nombre": "SANTIAGO MARTIN SARRIAS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "18019",
+        "Nombre": "FEDERICO CARO",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16918",
+        "Nombre": "DIEGO FELIPEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18613",
+        "Nombre": "RAMIRO STEINHARDT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18024",
+        "Nombre": "ALFREDO FIORITO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20180",
+        "Nombre": "JUAN MARTIN COMESAÑA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19734",
+        "Jug_Sale": "NICOLAS ALEJANDRO GUILLEN",
+        "CarneEntra": "19377",
+        "Jug_Entra": "DIEGO SEBASTIAN ZAPATA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16920",
+        "Jug_Sale": "JUAN MANUEL GAMARRA",
+        "CarneEntra": "18017",
+        "Jug_Entra": "NICOLAS PIROTTO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19334",
+        "Jug_Sale": "EMILIANO RAMAZZI",
+        "CarneEntra": "21671",
+        "Jug_Entra": "DIEGO BAGLINI",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16918",
+        "Nombre": "DIEGO FELIPEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16920",
+        "Nombre": "JUAN MANUEL GAMARRA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "17772",
+        "Nombre": "GONZALO MARTIN MENAFRA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "17771",
+        "Nombre": "AGUSTIN ARDOINO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "18060",
+        "Nombre": "NICOLAS ANDRES CASTIGLIONI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "17769",
+        "Nombre": "SEBASTIAN MARTURET",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17772",
+        "Jug_Sale": "GONZALO MARTIN MENAFRA",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "22437",
+        "Jug_Entra": "EUGENIO BAVASTRO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18311",
+        "Jug_Sale": "DANIEL NICOLAS RUBIO",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17771",
+        "Jug_Sale": "AGUSTIN ARDOINO",
+        "CarneEntra": "21410",
+        "Jug_Entra": "LUIS ALBERTO LUSSICH",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS CROSTA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

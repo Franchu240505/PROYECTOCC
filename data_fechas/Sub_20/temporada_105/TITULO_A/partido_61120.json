@@ -1,0 +1,301 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "TITULO \"A\"",
+  "fecha": "3",
+  "partido_id": "61120",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2018-11-09 22:00:00",
+    "Cancha": "COMPLEJO INVICTUS (INCIARTE)",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "61120"
+  },
+  "detalles": {
+    "nro_partido": "341",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "TITULO \"A\"",
+    "Cancha": "COMPLEJO INVICTUS (INCIARTE)",
+    "Fecha_Inicio": "2018-11-09 23:52:00",
+    "Fecha_fin": "2018-11-09 23:52:00",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "49439",
+        "Nombre": "JOAQUIN VOELKER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "49437",
+        "Nombre": "JOAQUIN NICOLAS GARAY",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "37963",
+        "Nombre": "GUZMAN STEGLICH",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "45391",
+        "Nombre": "FELIPE MOROSOFF",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "43098",
+        "Nombre": "SANTIAGO ADRIEL SOSA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "42509",
+        "Nombre": "JUAN PABLO MUÑOZ",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46367",
+        "Nombre": "CHRISTIAN CHABAY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49615",
+        "Nombre": "EMILIANO SALDAÑA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49121",
+        "Nombre": "MARTIN NICOLAS LARRONDA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "49436",
+        "Nombre": "FRANCISCO LEGORBURU",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49442",
+        "Nombre": "EMILIANO RODRIGO CASTELLO",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43098",
+        "Jug_Sale": "SANTIAGO ADRIEL SOSA",
+        "CarneEntra": "48146",
+        "Jug_Entra": "LUCAS GILLMAN",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37963",
+        "Jug_Sale": "GUZMAN STEGLICH",
+        "CarneEntra": "50443",
+        "Jug_Entra": "LUCAS ANDRES CABRERA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49121",
+        "Jug_Sale": "MARTIN NICOLAS LARRONDA",
+        "CarneEntra": "47549",
+        "Jug_Entra": "BRUNO SANTIAGO SILVA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49442",
+        "Jug_Sale": "EMILIANO RODRIGO CASTELLO",
+        "CarneEntra": "49444",
+        "Jug_Entra": "NICOLAS BEVEGNI",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42509",
+        "Jug_Sale": "JUAN PABLO MUÑOZ",
+        "CarneEntra": "47551",
+        "Jug_Entra": "PATRICIO COLLAZO",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42509",
+        "Nombre": "JUAN PABLO MUÑOZ",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42509",
+        "Nombre": "JUAN PABLO MUÑOZ",
+        "minutos": "21",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44029",
+        "Jug_Sale": "TOMAS SANTIAGO SLINGER",
+        "CarneEntra": "44042",
+        "Jug_Entra": "NICOLAS ARMAND UGON",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41003",
+        "Jug_Sale": "FEDERICO BARRIOS",
+        "CarneEntra": "46346",
+        "Jug_Entra": "FELIPE BARRERE",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42070",
+        "Jug_Sale": "FRANCISCO GUADALUPE",
+        "CarneEntra": "47120",
+        "Jug_Entra": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42263",
+        "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "59",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "18",
+        "EnContra": "1"
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "minutos": "89",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

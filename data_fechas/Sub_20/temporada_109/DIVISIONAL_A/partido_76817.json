@@ -1,0 +1,289 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "76817",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2022-06-09 19:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "5",
+    "Visitante": "CARRASCO POLO CLUB",
+    "GV": "1",
+    "ID": "76817"
+  },
+  "detalles": {
+    "nro_partido": "67",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-06-09 20:50:00",
+    "Fecha_fin": "2022-06-09 20:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "CARRASCO POLO CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50848",
+        "Nombre": "PEDRO FEDERICO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "46845",
+        "Nombre": "BAUTISTA VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46845",
+        "Jug_Sale": "BAUTISTA VINCENT",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "80",
+        "minutos": "11"
+      },
+      {
+        "CarneSale": "46844",
+        "Jug_Sale": "JOSE ANTONIO GONZALEZ BERRO",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "5"
+      },
+      {
+        "CarneSale": "55392",
+        "Jug_Sale": "SANTIAGO COSTA",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "9",
+        "minutos": "6"
+      },
+      {
+        "CarneSale": "56976",
+        "Jug_Sale": "JUAN MANUEL STRAUCH",
+        "CarneEntra": "51886",
+        "Jug_Entra": "LUCAS ALONSO",
+        "camiseta": "15",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "52605",
+        "Jug_Entra": "FELIPE ARECHAVALETA",
+        "camiseta": "21",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "52248",
+        "Jug_Entra": "SANTIAGO GUARCH",
+        "camiseta": "23",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "55122",
+        "Jug_Entra": "NICOLAS POL",
+        "camiseta": "77",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52248",
+        "Nombre": "SANTIAGO GUARCH",
+        "minutos": "77",
+        "EnContra": "0"
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "minutos": "75",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "4",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "minutos": "73",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "minutos": "7",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "49091",
+        "Nombre": "MATEO ROSA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "48424",
+        "Nombre": "IGNACIO ROURE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "53865",
+        "Nombre": "JOAQUIN RETHEMIAS",
+        "camiseta": "79",
+        "Capitan": ""
+      },
+      {
+        "carne": "49245",
+        "Nombre": "FRANCESCO MASONI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "53667",
+        "Nombre": "MATEO ROLDAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "48906",
+        "Nombre": "LUCIANO MANGINI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "50448",
+        "Nombre": "JUAN FERNANDO COMPANY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "55374",
+        "Nombre": "AGUSTIN SOUZA",
+        "camiseta": "28",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55374",
+        "Jug_Sale": "AGUSTIN SOUZA",
+        "CarneEntra": "55565",
+        "Jug_Entra": "JOAQUIN RODRIGUEZ",
+        "camiseta": "26",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "50448",
+        "Jug_Sale": "JUAN FERNANDO COMPANY",
+        "CarneEntra": "51850",
+        "Jug_Entra": "IGNACIO ABBONA",
+        "camiseta": "92",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "53865",
+        "Jug_Sale": "JOAQUIN RETHEMIAS",
+        "CarneEntra": "54033",
+        "Jug_Entra": "SANTIAGO TADEO ETCHARTE",
+        "camiseta": "27",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53865",
+        "Nombre": "JOAQUIN RETHEMIAS",
+        "minutos": "7",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

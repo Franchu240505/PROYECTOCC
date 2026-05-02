@@ -1,0 +1,293 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "54715",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2017-09-02 15:30:00",
+    "Cancha": "COMPLEJO UNIVERSITARIO RUTA101",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "54715"
+  },
+  "detalles": {
+    "nro_partido": "192",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO UNIVERSITARIO RUTA101",
+    "Fecha_Inicio": "2017-09-02 17:20:00",
+    "Fecha_fin": "2017-09-02 17:20:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46206",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40727",
+        "Nombre": "RODRIGO YAMANDU TISCORNIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40726",
+        "Nombre": "MARTIN AGUSTIN GALIZIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39058",
+        "Nombre": "SANTIAGO PALACIOS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "42913",
+        "Nombre": "MARTIN MASLLORENS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37578",
+        "Nombre": "GABRIEL TELIZ",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44862",
+        "Nombre": "HERNAN ALEGRE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40963",
+        "Nombre": "JUAN DIEGO GOMEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "37926",
+        "Nombre": "FRANCO NICOLAS CORROCHANO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40696",
+        "Nombre": "MATIAS YOFFE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42381",
+        "Nombre": "CRISTIAN JOEL VIERA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40963",
+        "Jug_Sale": "JUAN DIEGO GOMEZ",
+        "CarneEntra": "44968",
+        "Jug_Entra": "JOAQUIN GARCIA",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44862",
+        "Jug_Sale": "HERNAN ALEGRE",
+        "CarneEntra": "34879",
+        "Jug_Entra": "MARTIN DIEGO RAMOS",
+        "camiseta": "13",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "42381",
+        "Jug_Sale": "CRISTIAN JOEL VIERA",
+        "CarneEntra": "48449",
+        "Jug_Entra": "FELIPE CACERES",
+        "camiseta": "4",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "39058",
+        "Jug_Sale": "SANTIAGO PALACIOS",
+        "CarneEntra": "40693",
+        "Jug_Entra": "DIEGO ADRIAN ROMERO",
+        "camiseta": "11",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37926",
+        "Nombre": "FRANCO NICOLAS CORROCHANO",
+        "minutos": "32",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37926",
+        "Nombre": "FRANCO NICOLAS CORROCHANO",
+        "minutos": "84",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40696",
+        "Nombre": "MATIAS YOFFE",
+        "minutos": "43",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42262",
+        "Nombre": "FELIPE LOPEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44033",
+        "Jug_Sale": "FACUNDO ALONSO",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "32",
+        "minutos": "51"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "16",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "42262",
+        "Jug_Sale": "FELIPE LOPEZ",
+        "CarneEntra": "45416",
+        "Jug_Entra": "HERNAN SOLARI",
+        "camiseta": "14",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "46346",
+        "Jug_Entra": "FELIPE BARRERE",
+        "camiseta": "15",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "minutos": "16",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "81",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

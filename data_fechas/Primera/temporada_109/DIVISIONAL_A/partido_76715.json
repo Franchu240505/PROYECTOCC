@@ -1,0 +1,200 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "7",
+  "partido_id": "76715",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2022-06-05 09:00:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "76715"
+  },
+  "detalles": {
+    "nro_partido": "56",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2022-06-05 11:00:00",
+    "Fecha_fin": "2022-06-05 11:00:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22548",
+        "Nombre": "FRANCISCO MARIA BOSCH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37275",
+        "Nombre": "JOSE MARIA MAÑE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29671",
+        "Nombre": "MARTIN GUSTAVO GUERRA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "26390",
+        "Nombre": "ROBERTO MATIAS GIMENEZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41063",
+        "Nombre": "PHILLIP TATTON",
+        "camiseta": "94",
+        "Capitan": ""
+      },
+      {
+        "carne": "37276",
+        "Nombre": "BERCH RUPENIAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "34988",
+        "Nombre": "SEBASTIAN RAUL DE HAEDO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42815",
+        "Nombre": "ALFONSO JOSE MARTINELLI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42305",
+        "Nombre": "KEONI EDWARD GURIDI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21640",
+        "Nombre": "FEDERICO VILASECA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "minutos": "39",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "20",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

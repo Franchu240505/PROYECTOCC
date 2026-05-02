@@ -1,0 +1,303 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 4\"",
+  "fecha": "6",
+  "partido_id": "68662",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2020-10-10 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "CLUB JESUS MARIA",
+    "GV": "1",
+    "ID": "68662"
+  },
+  "detalles": {
+    "nro_partido": "141",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 4\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-10-10 13:10:00",
+    "Fecha_fin": "2020-10-10 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "CLUB JESUS MARIA",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "17323",
+        "Nombre": "PAUL NICHOLAS ELLIS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "37171",
+        "Jug_Entra": "MATEO DIEGO BLENGIO",
+        "camiseta": "3",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "17323",
+        "Jug_Sale": "PAUL NICHOLAS ELLIS",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "11",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "60",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "69",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "6",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "37751",
+        "Nombre": "AGUSTIN KOSEC",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46472",
+        "Nombre": "GUILLERMO VON SANDEN",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "44237",
+        "Nombre": "FEDERICO VALLCORBA",
+        "camiseta": "46",
+        "Capitan": ""
+      },
+      {
+        "carne": "40247",
+        "Nombre": "ALEJANDRO VALLCORBA",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "46946",
+        "Nombre": "DIEGO EIZMENDI",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "49725",
+        "Nombre": "LUCCA FATTORINI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "37704",
+        "Nombre": "FABIAN MATIAS CANCELA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46451",
+        "Nombre": "GONZALO CAMESELLA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "33543",
+        "Nombre": "FEDERICO DARIO CANCELA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "33614",
+        "Nombre": "GUZMAN VIRSAUSKAS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "36195",
+        "Nombre": "LUCAS QUINTANA",
+        "camiseta": "36",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37751",
+        "Jug_Sale": "AGUSTIN KOSEC",
+        "CarneEntra": "35097",
+        "Jug_Entra": "JUAN MANUEL CARRERO",
+        "camiseta": "23",
+        "minutos": "13"
+      },
+      {
+        "CarneSale": "46946",
+        "Jug_Sale": "DIEGO EIZMENDI",
+        "CarneEntra": "45172",
+        "Jug_Entra": "JUAN DIEGO ALMANDOS",
+        "camiseta": "31",
+        "minutos": "28"
+      },
+      {
+        "CarneSale": "36195",
+        "Jug_Sale": "LUCAS QUINTANA",
+        "CarneEntra": "39938",
+        "Jug_Entra": "ALEJO PEREIRA",
+        "camiseta": "42",
+        "minutos": "52"
+      },
+      {
+        "CarneSale": "33543",
+        "Jug_Sale": "FEDERICO DARIO CANCELA",
+        "CarneEntra": "28582",
+        "Jug_Entra": "DARIO DI GIOVANNI",
+        "camiseta": "24",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "33614",
+        "Jug_Sale": "GUZMAN VIRSAUSKAS",
+        "CarneEntra": "41824",
+        "Jug_Entra": "ELIAS VALENTIN PEREYRA",
+        "camiseta": "40",
+        "minutos": "72"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33614",
+        "Nombre": "GUZMAN VIRSAUSKAS",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

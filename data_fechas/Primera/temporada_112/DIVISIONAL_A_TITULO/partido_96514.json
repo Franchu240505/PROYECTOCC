@@ -1,0 +1,265 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "5",
+  "partido_id": "96514",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2025-10-12 11:15:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "96514"
+  },
+  "detalles": {
+    "nro_partido": "873",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2025-10-12 13:10:00",
+    "Fecha_fin": "2025-10-12 13:10:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulsado delegado de Tenis el Pinar.\r\nExpulsado parcial de Tenis el Pinar."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "46449",
+        "Nombre": "AGUSTIN LOMBARDO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "46828",
+        "Nombre": "CIPRIANO BAROFFIO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "40761",
+        "Nombre": "MAXIMILIANO SIENRA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23904",
+        "Nombre": "GASTON ANDRES SUAREZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "38349",
+        "Nombre": "JUAN PABLO ECHEVERRIARZA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50899",
+        "Nombre": "EMILIANO CABRERA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "38029",
+        "Nombre": "NICOLAS AMOEDO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39169",
+        "Nombre": "GONZALO FEDERICO PRADA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "45225",
+        "Nombre": "LAUTARO PEREZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38029",
+        "Jug_Sale": "NICOLAS AMOEDO",
+        "CarneEntra": "34528",
+        "Jug_Entra": "JOAQUIN ANDRES AMOEDO",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39703",
+        "Jug_Sale": "GUILLERMO DANIEL TENCA",
+        "CarneEntra": "36992",
+        "Jug_Entra": "AGUSTIN RAMOS",
+        "camiseta": "21",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "39169",
+        "Jug_Sale": "GONZALO FEDERICO PRADA",
+        "CarneEntra": "46829",
+        "Jug_Entra": "FACUNDO LABARTHE",
+        "camiseta": "55",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "45225",
+        "Jug_Sale": "LAUTARO PEREZ",
+        "CarneEntra": "45224",
+        "Jug_Entra": "MARTIN NUÑEZ",
+        "camiseta": "14",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "16",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40761",
+        "Nombre": "MAXIMILIANO SIENRA",
+        "minutos": "77",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "53416",
+        "Nombre": "JUAN MUGUERZA",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53416",
+        "Jug_Sale": "JUAN MUGUERZA",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "91",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "71",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "minutos": "92"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "37",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

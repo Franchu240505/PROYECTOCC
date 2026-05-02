@@ -1,0 +1,273 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "90248",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2024-10-06 11:15:00",
+    "Cancha": "TENIS EL PINAR",
+    "Locatario": "TENIS EL PINAR",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "90248"
+  },
+  "detalles": {
+    "nro_partido": "849",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "TENIS EL PINAR",
+    "Fecha_Inicio": "2024-10-06 13:17:00",
+    "Fecha_fin": "2024-10-06 13:17:00",
+    "Locatario": "TENIS EL PINAR",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "30832",
+        "Nombre": "IGNACIO ODRIOZOLA",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "50899",
+        "Nombre": "EMILIANO CABRERA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "48653",
+        "Nombre": "MATIAS  BERNARDO VAZQUEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "40761",
+        "Nombre": "MAXIMILIANO SIENRA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "34812",
+        "Nombre": "FELIPE MOTTA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "45224",
+        "Nombre": "MARTIN NUÑEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51519",
+        "Nombre": "NICOLAS VOMERO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "30998",
+        "Nombre": "NICOLAS OYENARD",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "36992",
+        "Nombre": "AGUSTIN RAMOS",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48653",
+        "Jug_Sale": "MATIAS  BERNARDO VAZQUEZ",
+        "CarneEntra": "23904",
+        "Jug_Entra": "GASTON ANDRES SUAREZ",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "34812",
+        "Jug_Sale": "FELIPE MOTTA",
+        "CarneEntra": "39002",
+        "Jug_Entra": "FEDERICO LOURTET",
+        "camiseta": "23",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "30998",
+        "Jug_Sale": "NICOLAS OYENARD",
+        "CarneEntra": "46836",
+        "Jug_Entra": "ANDRES OMAR GIORGI",
+        "camiseta": "9",
+        "minutos": "94"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "72",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26339",
+        "Nombre": "JUAN MARTIN OYENARD",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "camiseta": "97",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "53416",
+        "Jug_Entra": "JUAN MUGUERZA",
+        "camiseta": "16",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "46070",
+        "Jug_Sale": "DANIEL GONZALO PEREZ",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "46070",
+        "Jug_Entra": "DANIEL GONZALO PEREZ",
+        "camiseta": "22",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "minutos": "38",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

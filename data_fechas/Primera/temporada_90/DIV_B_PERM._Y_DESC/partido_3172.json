@@ -1,0 +1,257 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM. Y DESC.",
+  "fecha": "4",
+  "partido_id": "3172",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2003-11-02 10:00:00",
+    "Cancha": "MVCC",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "3172"
+  },
+  "detalles": {
+    "nro_partido": "1131",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM. Y DESC.",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2003-11-02 11:50:00",
+    "Fecha_fin": "2003-11-02 11:50:00",
+    "Locatario": "MONTEVIDEO CRICKET CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "15819",
+        "Nombre": "ALBERTO HILL",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "18057",
+        "Nombre": "GUSTAVO CHIARINO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "18409",
+        "Nombre": "DIEGO FERNANDO CASTRILLEJO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "17068",
+        "Nombre": "RAFAEL FEDERICO MORATO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19251",
+        "Nombre": "JUAN MARTIN IRIGOYEN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "12790",
+        "Nombre": "DIEGO BENSION",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "16325",
+        "Nombre": "JUAN ANDRES FLORES",
+        "camiseta": "31",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11303",
+        "Nombre": "MARCO RAFAEL BADANO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "12833",
+        "Nombre": "JORGE PABLO CORREA",
+        "camiseta": "33",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18057",
+        "Jug_Sale": "GUSTAVO CHIARINO",
+        "CarneEntra": "7561",
+        "Jug_Entra": "ALBERTO RAUL GONZALEZ",
+        "camiseta": "1",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12790",
+        "Jug_Sale": "DIEGO BENSION",
+        "CarneEntra": "15616",
+        "Jug_Entra": "SEBASTIAN DOMINGO ETCHEVERRY",
+        "camiseta": "64",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17068",
+        "Jug_Sale": "RAFAEL FEDERICO MORATO",
+        "CarneEntra": "18413",
+        "Jug_Entra": "GABRIEL MARCELO DREWS",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16325",
+        "Nombre": "JUAN ANDRES FLORES",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9066",
+        "Nombre": "FELIPE EDUARDO STIRLING",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "10626",
+        "Jug_Sale": "GUSTAVO RUBEN TRELLES",
+        "CarneEntra": "21792",
+        "Jug_Entra": "IGNACIO ENRIQUE VOITURET",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "14315",
+        "Jug_Entra": "GUILLERMO DIEGO HUGHES",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

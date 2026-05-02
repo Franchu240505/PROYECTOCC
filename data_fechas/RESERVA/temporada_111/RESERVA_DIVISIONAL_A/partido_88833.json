@@ -1,0 +1,285 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "15",
+  "partido_id": "88833",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2024-08-10 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CITY PARK",
+    "GV": "0",
+    "ID": "88833"
+  },
+  "detalles": {
+    "nro_partido": "117",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-08-10 13:05:00",
+    "Fecha_fin": "2024-08-10 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "CITY PARK",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38310",
+        "Jug_Sale": "FEDERICO PONTE",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "52602",
+        "Jug_Entra": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "53249",
+        "Jug_Entra": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46775",
+        "Jug_Sale": "JUAN PEDRO PIÑEYRUA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "41",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "54053",
+        "Jug_Sale": "FRANCO BUYSAN",
+        "CarneEntra": "46775",
+        "Jug_Entra": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "minutos": "66"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "63529",
+        "Nombre": "RODRIGO MARTIN MARTIRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "32313",
+        "Nombre": "DIEGO ADRIAN TALAMAS",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32106",
+        "Nombre": "MARTIN ORTIZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39313",
+        "Nombre": "AGUSTIN PEREZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33967",
+        "Nombre": "ANDRES YAFFE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "41798",
+        "Nombre": "FELIPE SCHINCA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "42749",
+        "Nombre": "LUCAS BAEZ",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "37077",
+        "Nombre": "MATEO RODRIGUEZ",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "55263",
+        "Nombre": "FACUNDO CARRARA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "51543",
+        "Nombre": "CAIO SEQUEIRA",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "38503",
+        "Nombre": "SEBASTIAN RISSOTTO",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42749",
+        "Jug_Sale": "LUCAS BAEZ",
+        "CarneEntra": "50237",
+        "Jug_Entra": "ADRIAN LUIS PEREIRA",
+        "camiseta": "15",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37077",
+        "Jug_Sale": "MATEO RODRIGUEZ",
+        "CarneEntra": "45544",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "9",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "32313",
+        "Jug_Sale": "DIEGO ADRIAN TALAMAS",
+        "CarneEntra": "42966",
+        "Jug_Entra": "LEONARDO MARTIN SAMPEREZ",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "41798",
+        "Jug_Sale": "FELIPE SCHINCA",
+        "CarneEntra": "43437",
+        "Jug_Entra": "SANTIAGO GENNUSO",
+        "camiseta": "97",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "55263",
+        "Jug_Sale": "FACUNDO CARRARA",
+        "CarneEntra": "54953",
+        "Jug_Entra": "LUCIANO MANUEL DEAUTA",
+        "camiseta": "19",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "33967",
+        "Jug_Sale": "ANDRES YAFFE",
+        "CarneEntra": "55881",
+        "Jug_Entra": "SANTIAGO MATIAS RAPELA",
+        "camiseta": "40",
+        "minutos": "78"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

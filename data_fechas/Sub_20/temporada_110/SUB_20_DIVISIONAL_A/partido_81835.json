@@ -1,0 +1,268 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "81835",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2023-06-10 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "0",
+    "ID": "81835"
+  },
+  "detalles": {
+    "nro_partido": "64",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-06-10 17:20:00",
+    "Fecha_fin": "2023-06-10 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "59283",
+        "Nombre": "MANUEL MOREIRA",
+        "camiseta": "92",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52819",
+        "Jug_Sale": "IÑAKI LARRAECHEA",
+        "CarneEntra": "52602",
+        "Jug_Entra": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "59281",
+        "Jug_Sale": "PABLO JOAQUIN ILAHARREGUY",
+        "CarneEntra": "51135",
+        "Jug_Entra": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "minutos": "81"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "52331",
+        "Jug_Entra": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "59283",
+        "Jug_Sale": "MANUEL MOREIRA",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "minutos": "55",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "59008",
+        "Nombre": "GERONIMO FEDERICO ALONSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49030",
+        "Nombre": "FRANCISCO MARTINEZ",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "57032",
+        "Nombre": "VITTORIO VIGNOLI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49021",
+        "Nombre": "JUAN IGNACIO CANESSA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53929",
+        "Nombre": "PEDRO APARICIO DE POSADAS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "49786",
+        "Nombre": "JUAN IGNACIO HARDOY",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51827",
+        "Nombre": "PHILIPPE JUDE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "54585",
+        "Nombre": "TOMAS CABRAL",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "49027",
+        "Nombre": "BENJAMIN LOPEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "49032",
+        "Nombre": "LUIS GONZALO VARGAS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "54580",
+        "Nombre": "JUAN CARLOS VIDIELLA",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49030",
+        "Jug_Sale": "FRANCISCO MARTINEZ",
+        "CarneEntra": "51653",
+        "Jug_Entra": "JOSE MARIA TEJERA",
+        "camiseta": "8",
+        "minutos": "14"
+      },
+      {
+        "CarneSale": "54585",
+        "Jug_Sale": "TOMAS CABRAL",
+        "CarneEntra": "55421",
+        "Jug_Entra": "AGUSTIN DE LA VEGA",
+        "camiseta": "80",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "49027",
+        "Jug_Sale": "BENJAMIN LOPEZ",
+        "CarneEntra": "47411",
+        "Jug_Entra": "MARCOS TOMAS VAN TIENHOVEN",
+        "camiseta": "18",
+        "minutos": "88"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

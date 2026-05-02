@@ -1,0 +1,314 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "92856",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2025-05-17 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD IVY",
+    "GV": "0",
+    "ID": "92856"
+  },
+  "detalles": {
+    "nro_partido": "40",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-05-17 13:15:00",
+    "Fecha_fin": "2025-05-17 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD IVY",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "56908",
+        "Jug_Entra": "GUILLERMO HOUNIE",
+        "camiseta": "71",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "7",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "5",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "94",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "51050",
+        "Jug_Sale": "IGNACIO PIRAS",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "23",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "minutos": "21",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "78",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "43339",
+        "Nombre": "THIAGO MAHIA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "54916",
+        "Nombre": "FELIPE VILLARONGA",
+        "camiseta": "98",
+        "Capitan": ""
+      },
+      {
+        "carne": "35201",
+        "Nombre": "PEDRO VAZQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "65191",
+        "Nombre": "FRANCISCO BENITEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "53694",
+        "Nombre": "FELIPE SEGUNDO VARELA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42664",
+        "Nombre": "LUIS EDUARDO TOPOLANSKY",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "62015",
+        "Nombre": "GASTON BARRIOS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48008",
+        "Nombre": "SANTIAGO DABO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "39134",
+        "Nombre": "MATIAS ORSI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45579",
+        "Nombre": "JUAN ANDRES PEREYRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "34996",
+        "Nombre": "GASTON VAREIKA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45579",
+        "Jug_Sale": "JUAN ANDRES PEREYRA",
+        "CarneEntra": "49105",
+        "Jug_Entra": "NICOLAS CASAMAYOU",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35201",
+        "Jug_Sale": "PEDRO VAZQUEZ",
+        "CarneEntra": "62012",
+        "Jug_Entra": "FRANCISCO FERNANDEZ",
+        "camiseta": "99",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "39134",
+        "Jug_Sale": "MATIAS ORSI",
+        "CarneEntra": "37327",
+        "Jug_Entra": "FEDERICO DIEGO BAUZA",
+        "camiseta": "18",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "54916",
+        "Jug_Sale": "FELIPE VILLARONGA",
+        "CarneEntra": "65018",
+        "Jug_Entra": "TOMAS GUELFI",
+        "camiseta": "25",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "48008",
+        "Jug_Sale": "SANTIAGO DABO",
+        "CarneEntra": "46457",
+        "Jug_Entra": "MARCOS TOPOLANSKY",
+        "camiseta": "12",
+        "minutos": "79"
+      },
+      {
+        "CarneSale": "53694",
+        "Jug_Sale": "FELIPE SEGUNDO VARELA",
+        "CarneEntra": "53709",
+        "Jug_Entra": "VARTAN TCHEKMEDYIAN",
+        "camiseta": "91",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "34996",
+        "Jug_Sale": "GASTON VAREIKA",
+        "CarneEntra": "62773",
+        "Jug_Entra": "ALFONSO HERBON",
+        "camiseta": "24",
+        "minutos": "87"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

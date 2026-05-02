@@ -1,0 +1,267 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "1",
+  "partido_id": "80316",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2023-04-15 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "1",
+    "ID": "80316"
+  },
+  "detalles": {
+    "nro_partido": "6",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-04-15 13:10:00",
+    "Fecha_fin": "2023-04-15 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "46775",
+        "Nombre": "JUAN PEDRO PIÑEYRUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "93",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "61",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "9",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41005",
+        "Nombre": "NICOLAS RAFFO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "40381",
+        "Nombre": "GONZALO MATEU",
+        "camiseta": "95",
+        "Capitan": ""
+      },
+      {
+        "carne": "41007",
+        "Nombre": "GERARDO SACCO",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28298",
+        "Nombre": "IGNACIO FEDERICO TORRES",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "36474",
+        "Nombre": "FEDERICO ILAN ISRAEL",
+        "camiseta": "57",
+        "Capitan": ""
+      },
+      {
+        "carne": "35444",
+        "Nombre": "AXEL APRAHAMIAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40998",
+        "Nombre": "FELIPE FRUGONE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46250",
+        "Nombre": "GUILLERMO JAVIER BECCHIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "31878",
+        "Nombre": "MAXIMILIANO SALA",
+        "camiseta": "48",
+        "Capitan": ""
+      },
+      {
+        "carne": "49620",
+        "Nombre": "ALEJO ZEFFERINO",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "27444",
+        "Nombre": "FERNANDO RUBEN MATO",
+        "camiseta": "25",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36474",
+        "Jug_Sale": "FEDERICO ILAN ISRAEL",
+        "CarneEntra": "48465",
+        "Jug_Entra": "NICOLAS KRUCHINSKI",
+        "camiseta": "32",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "28298",
+        "Jug_Sale": "IGNACIO FEDERICO TORRES",
+        "CarneEntra": "26719",
+        "Jug_Entra": "MARTIN JOSE CRISTIANI",
+        "camiseta": "17",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "27444",
+        "Jug_Sale": "FERNANDO RUBEN MATO",
+        "CarneEntra": "41534",
+        "Jug_Entra": "DIEGO NICOLAS CHIJANE",
+        "camiseta": "9",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "31878",
+        "Jug_Sale": "MAXIMILIANO SALA",
+        "CarneEntra": "37168",
+        "Jug_Entra": "RODRIGO PEREIRA",
+        "camiseta": "45",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "48465",
+        "Jug_Sale": "NICOLAS KRUCHINSKI",
+        "CarneEntra": "49606",
+        "Jug_Entra": "ALEJO MONTERROSO",
+        "camiseta": "30",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27444",
+        "Nombre": "FERNANDO RUBEN MATO",
+        "minutos": "49",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

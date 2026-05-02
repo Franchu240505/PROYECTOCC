@@ -1,0 +1,309 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "2",
+  "partido_id": "67046",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2020-08-01 15:30:00",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Locatario": "INDEPENDIENTE",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "67046"
+  },
+  "detalles": {
+    "nro_partido": "16",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Fecha_Inicio": "2020-08-01 17:20:00",
+    "Fecha_fin": "2020-08-01 17:20:00",
+    "Locatario": "INDEPENDIENTE",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "49124",
+        "Nombre": "LAUTARO PENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53592",
+        "Nombre": "GONZALO SANCHEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "44034",
+        "Nombre": "HORACIO RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45760",
+        "Nombre": "MATEO CASTELLS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46217",
+        "Nombre": "SIMON RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "43803",
+        "Nombre": "AGUSTIN GOMEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "43774",
+        "Nombre": "FELIPE HEIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "53095",
+        "Nombre": "MARTIN PEZZATTI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "46441",
+        "Nombre": "MARTIN PABLO RIVAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43314",
+        "Nombre": "CONRADO GAMBETTA",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43774",
+        "Jug_Sale": "FELIPE HEIN",
+        "CarneEntra": "51617",
+        "Jug_Entra": "FRANCISCO CASELLA",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43803",
+        "Jug_Sale": "AGUSTIN GOMEZ",
+        "CarneEntra": "45728",
+        "Jug_Entra": "DIEGO REY",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45760",
+        "Jug_Sale": "MATEO CASTELLS",
+        "CarneEntra": "47287",
+        "Jug_Entra": "AGUSTIN FERNANDO MENDEZ",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44034",
+        "Nombre": "HORACIO RODRIGUEZ",
+        "minutos": "19",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "minutos": "48",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "minutos": "52",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "GONZALO SANCHEZ"
+      },
+      {
+        "Nombre": "MARTIN PEZZATTI"
+      },
+      {
+        "Nombre": "MARTIN PABLO RIVAS"
+      },
+      {
+        "Nombre": "CONRADO GAMBETTA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "42911",
+        "Nombre": "SANTIAGO BELDERRAIN",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53416",
+        "Nombre": "JUAN MUGUERZA",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42911",
+        "Jug_Sale": "SANTIAGO BELDERRAIN",
+        "CarneEntra": "43890",
+        "Jug_Entra": "EMILIANO ROSS",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42800",
+        "Jug_Sale": "FEDERICO  IGNACIO HERMIDA",
+        "CarneEntra": "46070",
+        "Jug_Entra": "DANIEL GONZALO PEREZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "46922",
+        "Jug_Entra": "FRANCO NICOLA",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "47790",
+        "Jug_Entra": "JUAN FRANCISCO PEREYRA",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "minutos": "31",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46922",
+        "Nombre": "FRANCO NICOLA",
+        "minutos": "94",
+        "EnContra": "1"
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "minutos": "44",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN GUILLERMO ARROSPIDE"
+      },
+      {
+        "Nombre": "SANTIAGO BELDERRAIN"
+      },
+      {
+        "Nombre": "JOAQUIN BLANCO"
+      },
+      {
+        "Nombre": "HERNAN ALEGRESA"
+      }
+    ],
+    "expulsados": []
+  }
+}

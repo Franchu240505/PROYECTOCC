@@ -1,0 +1,304 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 4\"",
+  "fecha": "4",
+  "partido_id": "67317",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2020-08-15 09:00:00",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "67317"
+  },
+  "detalles": {
+    "nro_partido": "133",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 4\"",
+    "Cancha": "COMPLEJO WOODLANDS SCHOOL",
+    "Fecha_Inicio": "2020-08-15 10:47:00",
+    "Fecha_fin": "2020-08-15 10:47:00",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39925",
+        "Nombre": "JUAN MARTIN FREGEIRO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35153",
+        "Nombre": "JUAN PEDRO FALCO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35167",
+        "Nombre": "JUAN MARTIN AROCENA",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "36823",
+        "Nombre": "MATIAS DEBAT",
+        "camiseta": "80",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43493",
+        "Nombre": "FEDERICO HAZAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39525",
+        "Nombre": "MARTIN DONNANGELO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "29224",
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33358",
+        "Nombre": "JUAN MANUEL COSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "43092",
+        "Nombre": "JUAN DIEGO MONTANS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "36816",
+        "Nombre": "MARTIN COLELLA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "31892",
+        "Nombre": "TOMAS DELUCCA",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29224",
+        "Jug_Sale": "FRANCISCO MARTIN ASTIGARRAGA",
+        "CarneEntra": "39865",
+        "Jug_Entra": "JUAN MANUEL BIDEGAIN",
+        "camiseta": "96",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35153",
+        "Jug_Sale": "JUAN PEDRO FALCO",
+        "CarneEntra": "41429",
+        "Jug_Entra": "AGUSTIN MARTINIANO SOSA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35167",
+        "Jug_Sale": "JUAN MARTIN AROCENA",
+        "CarneEntra": "35435",
+        "Jug_Entra": "SANTIAGO VIANA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36816",
+        "Jug_Sale": "MARTIN COLELLA",
+        "CarneEntra": "44197",
+        "Jug_Entra": "JOAQUIN GARBUYO",
+        "camiseta": "42",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33358",
+        "Jug_Sale": "JUAN MANUEL COSTA",
+        "CarneEntra": "34974",
+        "Jug_Entra": "FRANCO COLELLA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43092",
+        "Jug_Sale": "JUAN DIEGO MONTANS",
+        "CarneEntra": "44198",
+        "Jug_Entra": "FELIPE GARBUYO",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35435",
+        "Nombre": "SANTIAGO VIANA",
+        "minutos": "92",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FRANCISCO MARTIN ASTIGARRAGA"
+      },
+      {
+        "Nombre": "JUAN MARTIN AROCENA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41003",
+        "Jug_Sale": "FEDERICO BARRIOS",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "BENJAMIN BUNGE"
+      },
+      {
+        "Nombre": "DIEGO RAFAEL ZAFFARONI"
+      },
+      {
+        "Nombre": "MATIAS HAM"
+      },
+      {
+        "Nombre": "ALEJANDRO FYNN"
+      }
+    ],
+    "expulsados": []
+  }
+}

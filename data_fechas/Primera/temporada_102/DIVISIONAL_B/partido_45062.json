@@ -1,0 +1,257 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "13",
+  "partido_id": "45062",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2015-07-26 10:00:00",
+    "Cancha": "PICHINCHA",
+    "Locatario": "DEFENSOR SPORTING",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "45062"
+  },
+  "detalles": {
+    "nro_partido": "862",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "PICHINCHA",
+    "Fecha_Inicio": "2015-07-26 12:00:00",
+    "Fecha_fin": "2015-07-26 12:00:00",
+    "Locatario": "DEFENSOR SPORTING",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "Fue expulsado el DT de OCC por insultos."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "33431",
+        "Nombre": "AGUSTIN GOMEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "15773",
+        "Nombre": "HUGO ANDRES RIVA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44052",
+        "Nombre": "GERMAN MARTINICORENA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "30189",
+        "Nombre": "FACUNDO ALVAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32573",
+        "Nombre": "PABLO ENRIQUE PERTUSSO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "19261",
+        "Nombre": "JUAN CRUZ ARBURUAS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "34423",
+        "Nombre": "NICOLAS DAMIAN MARTINEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42429",
+        "Nombre": "DELIO AGUSTIN YAUZA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "42479",
+        "Nombre": "MARTIN PABLO ALAGIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40485",
+        "Nombre": "VALENTIN FABRICIO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17178",
+        "Nombre": "EDUARDO ANDRES BALLINI",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19261",
+        "Jug_Sale": "JUAN CRUZ ARBURUAS",
+        "CarneEntra": "43525",
+        "Jug_Entra": "JUAN ANDRES GOMEZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44052",
+        "Jug_Sale": "GERMAN MARTINICORENA",
+        "CarneEntra": "39342",
+        "Jug_Entra": "JOSE VALENTAIN DALMAO",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17178",
+        "Nombre": "EDUARDO ANDRES BALLINI",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "14693",
+        "Nombre": "DIEGO JALMA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "28298",
+        "Nombre": "IGNACIO FEDERICO TORRES",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "29796",
+        "Jug_Entra": "JUAN IGNACIO PUPPO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43345",
+        "Jug_Sale": "SANTIAGO PALLARES",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

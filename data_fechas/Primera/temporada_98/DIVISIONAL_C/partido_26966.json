@@ -1,0 +1,289 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "5",
+  "partido_id": "26966",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2011-06-05 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "DEPORTIVO MORON",
+    "GV": "1",
+    "ID": "26966"
+  },
+  "detalles": {
+    "nro_partido": "317",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2011-06-05 12:00:00",
+    "Fecha_fin": "2011-06-05 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "DEPORTIVO MORON",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22018",
+        "Jug_Sale": "JERONIMO GINZO",
+        "CarneEntra": "24746",
+        "Jug_Entra": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GONZALO TELLERIA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "34275",
+        "Nombre": "ALFONSO MARTIN ESTEVE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21464",
+        "Nombre": "ALEJANDRO BOIX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "25389",
+        "Nombre": "SANTIAGO RODRIGO MADEIRO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22624",
+        "Nombre": "SEBASTIAN GUICHON",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "23958",
+        "Nombre": "SEBASTIAN FEDERICO BRUZZESE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "28370",
+        "Nombre": "PABLO CESAR CABRERA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27759",
+        "Nombre": "DIEGO ANDRES PAREDES",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33783",
+        "Nombre": "LEONARDO GABRIEL RODRIGUEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "17342",
+        "Nombre": "LEANDRO AGOSTO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20987",
+        "Nombre": "MAXIMILIANO SANTIAGO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "25363",
+        "Nombre": "GUILLERMO KASDORF",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28370",
+        "Jug_Sale": "PABLO CESAR CABRERA",
+        "CarneEntra": "11241",
+        "Jug_Entra": "FRANCISCO FOSSATI",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25363",
+        "Jug_Sale": "GUILLERMO KASDORF",
+        "CarneEntra": "22120",
+        "Jug_Entra": "SANTIAGO ESCOBAR",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17342",
+        "Jug_Sale": "LEANDRO AGOSTO",
+        "CarneEntra": "22897",
+        "Jug_Entra": "JOSE IGNACIO NEGRIN",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23958",
+        "Jug_Sale": "SEBASTIAN FEDERICO BRUZZESE",
+        "CarneEntra": "14793",
+        "Jug_Entra": "GASTON CHIFFLET",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22897",
+        "Nombre": "JOSE IGNACIO NEGRIN",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO RODRIGO MADEIRO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "LEONARDO GABRIEL RODRIGUEZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

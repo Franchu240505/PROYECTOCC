@@ -1,0 +1,274 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Torneo de Honor Sub 20",
+  "fecha": "2",
+  "partido_id": "12039",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2006-11-25 18:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD IVY",
+    "GV": "5",
+    "ID": "12039"
+  },
+  "detalles": {
+    "nro_partido": "488",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "3",
+    "Divisional": "Torneo de Honor Sub 20",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2006-11-25 19:50:00",
+    "Fecha_fin": "2006-11-25 19:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD IVY",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23981",
+        "Jug_Sale": "NICOLAS NAYA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24571",
+        "Nombre": "IGNACIO DIEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23550",
+        "Nombre": "RAFAEL COMAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22431",
+        "Nombre": "PEDRO ANDRES LAPI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22430",
+        "Nombre": "RODRIGO DANIEL PUJOL",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22432",
+        "Nombre": "GERARDO MARTIN BARRENECHE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22585",
+        "Nombre": "FRANCISCO BOSCH",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24655",
+        "Nombre": "MARCELO GARCIA PINTOS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22426",
+        "Nombre": "GUZMAN VIDAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21327",
+        "Nombre": "FELIPE LECUEDER",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "20291",
+        "Nombre": "JUAN MANUEL FERRES",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "20292",
+        "Nombre": "FRANCISCO FORNELLA",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22430",
+        "Jug_Sale": "RODRIGO DANIEL PUJOL",
+        "CarneEntra": "23731",
+        "Jug_Entra": "FRANCISCO ALVARO MARQUES",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20292",
+        "Jug_Sale": "FRANCISCO FORNELLA",
+        "CarneEntra": "22603",
+        "Jug_Entra": "RAFAEL DE YEREGUI",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20291",
+        "Nombre": "JUAN MANUEL FERRES",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20291",
+        "Nombre": "JUAN MANUEL FERRES",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20292",
+        "Nombre": "FRANCISCO FORNELLA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20292",
+        "Nombre": "FRANCISCO FORNELLA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20292",
+        "Nombre": "FRANCISCO FORNELLA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

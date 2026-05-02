@@ -1,0 +1,292 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "92972",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2025-05-24 11:15:00",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Locatario": "CLUB SEMINARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "92972"
+  },
+  "detalles": {
+    "nro_partido": "42",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "PARQUE CUPRA - CLUB SEMINARIO",
+    "Fecha_Inicio": "2025-05-24 12:55:00",
+    "Fecha_fin": "2025-05-24 12:55:00",
+    "Locatario": "CLUB SEMINARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "49263",
+        "Nombre": "MARTIN MURAÑA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44910",
+        "Nombre": "SANTIAGO RAPPA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42555",
+        "Nombre": "RODRIGO VAZQUEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "59121",
+        "Nombre": "ARIEL YONHATAN PACHECO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "50801",
+        "Nombre": "JUAN MANUEL DÌAZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "50806",
+        "Nombre": "FACUNDO VAZQUEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "47800",
+        "Nombre": "MATIAS GARRIDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "47678",
+        "Nombre": "PEDRO MACKINNON",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "53659",
+        "Nombre": "ANDRES HERRERA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "50787",
+        "Nombre": "JUAN PEDRO ABELLA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48141",
+        "Nombre": "NICOLAS ANGEL DE LA PEÑA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "53659",
+        "Jug_Sale": "ANDRES HERRERA",
+        "CarneEntra": "64647",
+        "Jug_Entra": "FABRIZIO OSCAR PAGLIA",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50806",
+        "Jug_Sale": "FACUNDO VAZQUEZ",
+        "CarneEntra": "48063",
+        "Jug_Entra": "GENARO CARUSO",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50787",
+        "Jug_Sale": "JUAN PEDRO ABELLA",
+        "CarneEntra": "47696",
+        "Jug_Entra": "IGNACIO TOMAS ESTEFAN",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44910",
+        "Jug_Sale": "SANTIAGO RAPPA",
+        "CarneEntra": "56212",
+        "Jug_Entra": "JUAN LUIS FERNANDEZ",
+        "camiseta": "4",
+        "minutos": "52"
+      },
+      {
+        "CarneSale": "47678",
+        "Jug_Sale": "PEDRO MACKINNON",
+        "CarneEntra": "52457",
+        "Jug_Entra": "SANTIAGO RAUL MAY",
+        "camiseta": "20",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "50801",
+        "Jug_Sale": "JUAN MANUEL DÌAZ",
+        "CarneEntra": "46261",
+        "Jug_Entra": "BRUNO MARTIN MINASIAN",
+        "camiseta": "22",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "47800",
+        "Jug_Sale": "MATIAS GARRIDO",
+        "CarneEntra": "43550",
+        "Jug_Entra": "ISAAC PEREZ",
+        "camiseta": "15",
+        "minutos": "75"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "33846",
+        "Nombre": "MANUEL MARTIN BLENGIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "56908",
+        "Jug_Entra": "GUILLERMO HOUNIE",
+        "camiseta": "77",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50902",
+        "Jug_Sale": "SANTIAGO VINCENT",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "22"
+      },
+      {
+        "CarneSale": "33846",
+        "Jug_Sale": "MANUEL MARTIN BLENGIO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "minutos": "83",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

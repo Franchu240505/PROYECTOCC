@@ -1,0 +1,292 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "15",
+  "partido_id": "45770",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2015-09-06 09:00:00",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Locatario": "LA 12 UNIVERSITARIA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "45770"
+  },
+  "detalles": {
+    "nro_partido": "1005",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Fecha_Inicio": "2015-09-06 11:00:00",
+    "Fecha_fin": "2015-09-06 11:00:00",
+    "Locatario": "LA 12 UNIVERSITARIA",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "29486",
+        "Nombre": "ENZO SEBASTIAN TRILLAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44194",
+        "Nombre": "HECTOR ANTONIO COCERES",
+        "camiseta": "213",
+        "Capitan": ""
+      },
+      {
+        "carne": "38683",
+        "Nombre": "BRUNO CRISTIAN PEREYRA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "38966",
+        "Nombre": "BRUNO GASTON REPETTO",
+        "camiseta": "103",
+        "Capitan": ""
+      },
+      {
+        "carne": "38775",
+        "Nombre": "LEONARDO ALBERTO CORREA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21208",
+        "Nombre": "ARTURO KEUSHKERIAN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41172",
+        "Nombre": "MATHIAS MORILLAS",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "26224",
+        "Nombre": "FEDERICO MARTIN MARROCHE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38340",
+        "Nombre": "MAXIMILIANO MAGGIOLI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42431",
+        "Nombre": "ALEJANDRO DANIEL MARTINEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "42745",
+        "Nombre": "FRANCO MARIO VILLA",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38683",
+        "Jug_Sale": "BRUNO CRISTIAN PEREYRA",
+        "CarneEntra": "30618",
+        "Jug_Entra": "PEDRO FERNANDO ARES",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21208",
+        "Jug_Sale": "ARTURO KEUSHKERIAN",
+        "CarneEntra": "19573",
+        "Jug_Entra": "MARCELO GERMAN MARROCHE",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38775",
+        "Jug_Sale": "LEONARDO ALBERTO CORREA",
+        "CarneEntra": "32042",
+        "Jug_Entra": "RODRIGO ERNESTO CAPRARIO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42431",
+        "Jug_Sale": "ALEJANDRO DANIEL MARTINEZ",
+        "CarneEntra": "17557",
+        "Jug_Entra": "IGNACIO CALVELO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42745",
+        "Jug_Sale": "FRANCO MARIO VILLA",
+        "CarneEntra": "43674",
+        "Jug_Entra": "JUAN PABLO OLIVERA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "38340",
+        "Nombre": "MAXIMILIANO MAGGIOLI",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42745",
+        "Nombre": "FRANCO MARIO VILLA",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATHIAS MORILLAS",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "25636",
+        "Nombre": "MATEO DANIEL GARCIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "38867",
+        "Jug_Entra": "MATEO PALLARES",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "25305",
+        "Jug_Entra": "IGNACIO LUSSICH",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

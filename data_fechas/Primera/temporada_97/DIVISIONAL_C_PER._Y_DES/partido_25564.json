@@ -1,0 +1,285 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. Y DES",
+  "fecha": "5",
+  "partido_id": "25564",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2010-11-21 10:05:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "GV": "2",
+    "ID": "25564"
+  },
+  "detalles": {
+    "nro_partido": "1411",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. Y DES",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-11-21 11:55:00",
+    "Fecha_fin": "2010-11-21 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23766",
+        "Nombre": "SEBASTIAN DE MARTINO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29477",
+        "Nombre": "IGNACIO ETCHEVERS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18700",
+        "Nombre": "DARDO FERNANDO CABALLERO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "17861",
+        "Nombre": "FERNANDO BOMBAU",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "14943",
+        "Nombre": "FABIAN SOSA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "31778",
+        "Nombre": "LUIS ANDRES LOPEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "20659",
+        "Nombre": "YAMANDU NICOLAS SAMURIO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "27186",
+        "Nombre": "PABLO ESTEBAN FAGUNDEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "32161",
+        "Nombre": "DIEGO SEBASTIAN ROSSI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "12682",
+        "Nombre": "PABLO DANIEL BURDIN",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "14545",
+        "Nombre": "MAURO EDUARDO COSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "12682",
+        "Jug_Sale": "PABLO DANIEL BURDIN",
+        "CarneEntra": "19818",
+        "Jug_Entra": "FEDERICO ALEJANDRO OLIVERA",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32161",
+        "Jug_Sale": "DIEGO SEBASTIAN ROSSI",
+        "CarneEntra": "30421",
+        "Jug_Entra": "JAVIER FEDERICO RODRIGUEZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14943",
+        "Jug_Sale": "FABIAN SOSA",
+        "CarneEntra": "15634",
+        "Jug_Entra": "GONZALO JAVIER BURDIN",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14545",
+        "Nombre": "MAURO EDUARDO COSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "14545",
+        "Nombre": "MAURO EDUARDO COSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

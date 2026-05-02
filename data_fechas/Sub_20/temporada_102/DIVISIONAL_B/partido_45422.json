@@ -1,0 +1,302 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "12",
+  "partido_id": "45422",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2015-08-22 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "8",
+    "Visitante": "JUAN XXIII",
+    "GV": "1",
+    "ID": "45422"
+  },
+  "detalles": {
+    "nro_partido": "270",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-08-22 15:15:00",
+    "Fecha_fin": "2015-08-22 15:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "8",
+    "puntos_locatario": "3",
+    "Visitante": "JUAN XXIII",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39427",
+        "Nombre": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37170",
+        "Jug_Sale": "SEBASTIAN REGULES",
+        "CarneEntra": "42178",
+        "Jug_Entra": "JUAN MIGUEL ALVAREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39424",
+        "Jug_Sale": "JUAN MARTIN CALABUIG",
+        "CarneEntra": "35673",
+        "Jug_Entra": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40068",
+        "Nombre": "SANTIAGO BOUSO",
+        "camiseta": "0",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44014",
+        "Nombre": "AGUSTIN FERREIRA",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "43186",
+        "Nombre": "FELIPE TOMAS DEANA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43183",
+        "Nombre": "GASTON BAUER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39145",
+        "Nombre": "MARTIN GHIOLDI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "36387",
+        "Nombre": "RODRIGO FASCIOLI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43184",
+        "Nombre": "JUAN PABLO CAJIGAS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "41317",
+        "Nombre": "JUAN DIEGO PLATERO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "38548",
+        "Nombre": "JOAQUIN VETTORAZZI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "37248",
+        "Nombre": "SERGIO MARTIN OLIVERA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44158",
+        "Nombre": "FRANCO ANTONIO BARBERIA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37248",
+        "Jug_Sale": "SERGIO MARTIN OLIVERA",
+        "CarneEntra": "44016",
+        "Jug_Entra": "EMILIANO ANTONIO VAZQUEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44014",
+        "Jug_Sale": "AGUSTIN FERREIRA",
+        "CarneEntra": "44487",
+        "Jug_Entra": "GERMAN BERRUETA",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44016",
+        "Jug_Sale": "EMILIANO ANTONIO VAZQUEZ",
+        "CarneEntra": "37248",
+        "Jug_Entra": "SERGIO MARTIN OLIVERA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44158",
+        "Jug_Sale": "FRANCO ANTONIO BARBERIA",
+        "CarneEntra": "44016",
+        "Jug_Entra": "EMILIANO ANTONIO VAZQUEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "44158",
+        "Nombre": "FRANCO ANTONIO BARBERIA",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GASTON BAUER",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "FELIPE TOMAS DEANA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

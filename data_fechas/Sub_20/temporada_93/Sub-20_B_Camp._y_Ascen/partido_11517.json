@@ -1,0 +1,263 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub-20 B Camp. y Ascen.",
+  "fecha": "4",
+  "partido_id": "11517",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2006-10-21 17:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "J.M.L.M",
+    "GV": "1",
+    "ID": "11517"
+  },
+  "detalles": {
+    "nro_partido": "405",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "Sub-20 B Camp. y Ascen.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-10-21 18:50:00",
+    "Fecha_fin": "2006-10-21 18:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "25244",
+        "Nombre": "RODRIGO GARCIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "23981",
+        "Jug_Entra": "NICOLAS NAYA",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26631",
+        "Nombre": "PEDRO RAUL DA COSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26068",
+        "Nombre": "CARLOS FEDERICO VESPERONI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "24167",
+        "Nombre": "IGNACIO PRIETO",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25047",
+        "Nombre": "DIEGO ANTONIO TRIPODI",
+        "camiseta": "48",
+        "Capitan": ""
+      },
+      {
+        "carne": "25746",
+        "Nombre": "RODRIGO SILVEIRA",
+        "camiseta": "43",
+        "Capitan": ""
+      },
+      {
+        "carne": "26580",
+        "Nombre": "RODRIGO MIGUEL GARCIA",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "25205",
+        "Nombre": "BRUNO PASCARETTA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "25348",
+        "Nombre": "PATRICIO RUSSO",
+        "camiseta": "45",
+        "Capitan": ""
+      },
+      {
+        "carne": "26611",
+        "Nombre": "PABLO MAURICIO GRAPPIOLO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "25395",
+        "Nombre": "FEDERICO MATIAS BONILLA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "24271",
+        "Nombre": "ANDRES GRASSO",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25395",
+        "Jug_Sale": "FEDERICO MATIAS BONILLA",
+        "CarneEntra": "25395",
+        "Jug_Entra": "FEDERICO MATIAS BONILLA",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26580",
+        "Jug_Sale": "RODRIGO MIGUEL GARCIA",
+        "CarneEntra": "20670",
+        "Jug_Entra": "MARTIN MUSACCO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25348",
+        "Jug_Sale": "PATRICIO RUSSO",
+        "CarneEntra": "25232",
+        "Jug_Entra": "JAVIER OSVALDO SCHELOTTO",
+        "camiseta": "40",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24271",
+        "Nombre": "ANDRES GRASSO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

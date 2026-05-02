@@ -1,0 +1,285 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "12",
+  "partido_id": "64095",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2019-07-07 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "OLD IVY",
+    "GV": "2",
+    "ID": "64095"
+  },
+  "detalles": {
+    "nro_partido": "92",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-07-07 10:51:00",
+    "Fecha_fin": "2019-07-07 10:51:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD IVY",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "30",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "6",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "35115",
+        "Jug_Entra": "JUAN PEDRO BELO",
+        "camiseta": "28",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "39",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "minutos": "25",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "52",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "9",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24571",
+        "Nombre": "IGNACIO DIEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18671",
+        "Nombre": "SANTIAGO COTELO",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27041",
+        "Nombre": "JOAQUIN JOSE FERNANDEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "35201",
+        "Nombre": "PEDRO VAZQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "37430",
+        "Nombre": "MARTIN VAZQUEZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "23240",
+        "Nombre": "RUBEN DARIO NAVARRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18955",
+        "Nombre": "CARLOS SEBASTIAN CAMPOS",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "35857",
+        "Nombre": "JOSE MANUEL BRIT",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "41528",
+        "Nombre": "JOSE ANDRES DIAZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "33530",
+        "Nombre": "MATHIAS COSTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23240",
+        "Jug_Sale": "RUBEN DARIO NAVARRO",
+        "CarneEntra": "30705",
+        "Jug_Entra": "IGNACIO NADAL",
+        "camiseta": "14",
+        "minutos": "44"
+      },
+      {
+        "CarneSale": "33530",
+        "Jug_Sale": "MATHIAS COSTA",
+        "CarneEntra": "35865",
+        "Jug_Entra": "SEBASTIAN MENGOT",
+        "camiseta": "70",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "37430",
+        "Jug_Sale": "MARTIN VAZQUEZ",
+        "CarneEntra": "37262",
+        "Jug_Entra": "FRANCISCO VILLARONGA",
+        "camiseta": "13",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "41528",
+        "Jug_Sale": "JOSE ANDRES DIAZ",
+        "CarneEntra": "33530",
+        "Jug_Entra": "MATHIAS COSTA",
+        "camiseta": "9",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21269",
+        "Nombre": "ALFONSO LUIS VIDAL",
+        "minutos": "70",
+        "EnContra": "1"
+      },
+      {
+        "carne": "35865",
+        "Nombre": "SEBASTIAN MENGOT",
+        "minutos": "68",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

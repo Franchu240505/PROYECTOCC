@@ -1,0 +1,286 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "7",
+  "partido_id": "4332",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2004-06-13 11:00:00",
+    "Cancha": "S.C.S",
+    "Locatario": "OLD SANCA",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "4332"
+  },
+  "detalles": {
+    "nro_partido": "405",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "S.C.S",
+    "Fecha_Inicio": "2004-06-13 12:49:00",
+    "Fecha_fin": "2004-06-13 12:49:00",
+    "Locatario": "OLD SANCA",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16113",
+        "Nombre": "DIEGO ANDRES ACOSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "19693",
+        "Nombre": "FELIPE REBOLLO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15440",
+        "Nombre": "SANTIAGO PABLO REY",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16124",
+        "Nombre": "JORGE ZAMBRA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "15546",
+        "Nombre": "FEDERICO PARRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16347",
+        "Nombre": "JORGE ANDRES TROCCOLI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18673",
+        "Nombre": "IGNACIO VAGO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "18674",
+        "Nombre": "MATIAS GRAETZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "19330",
+        "Nombre": "MATIAS PREVE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20011",
+        "Nombre": "MARCOS EMILIO LESSA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "16122",
+        "Nombre": "DANIEL MARIO SPAGNUOLO",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16122",
+        "Jug_Sale": "DANIEL MARIO SPAGNUOLO",
+        "CarneEntra": "19796",
+        "Jug_Entra": "MATIAS DANIEL REBOLEDO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19330",
+        "Jug_Sale": "MATIAS PREVE",
+        "CarneEntra": "23761",
+        "Jug_Entra": "SANTIAGO BRENA",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18674",
+        "Jug_Sale": "MATIAS GRAETZ",
+        "CarneEntra": "17127",
+        "Jug_Entra": "JUAN ACHE",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16122",
+        "Nombre": "DANIEL MARIO SPAGNUOLO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16124",
+        "Nombre": "JORGE ZAMBRA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "17127",
+        "Nombre": "JUAN ACHE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO PARRA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "88",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20077",
+        "Jug_Sale": "ANDRES SUPERVIELLE",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "14315",
+        "Jug_Entra": "GUILLERMO DIEGO HUGHES",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "41",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

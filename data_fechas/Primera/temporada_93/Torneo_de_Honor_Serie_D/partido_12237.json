@@ -1,0 +1,253 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Torneo de Honor Serie \"D\"",
+  "fecha": "3",
+  "partido_id": "12237",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2007-03-18 16:00:00",
+    "Cancha": "MVCC",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "GV": "4",
+    "ID": "12237"
+  },
+  "detalles": {
+    "nro_partido": "2364",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "5",
+    "Divisional": "Torneo de Honor Serie \"D\"",
+    "Cancha": "MVCC",
+    "Fecha_Inicio": "2007-03-18 17:50:00",
+    "Fecha_fin": "2007-03-18 17:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "17528",
+        "Nombre": "MATIAS EMETERIO BALPARDA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "14307",
+        "Nombre": "GUILLERMO DANIEL VERA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19180",
+        "Nombre": "NICOLAS MARCELO LONGINOTTO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "17777",
+        "Nombre": "ARON SOLODUCHO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "19178",
+        "Nombre": "ALEJANDRO NICOLAS KAPLAN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "15418",
+        "Nombre": "ALEX MICHEL DICHTENBERG",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15031",
+        "Nombre": "JULIO HERMAN BANEWUR",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23109",
+        "Nombre": "MAURICIO ALBERICO MARQUEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "19177",
+        "Nombre": "ANDRES LEONARDO PICOVSKY",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "18332",
+        "Nombre": "MARCELO MEYER CHERTOK",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "20627",
+        "Nombre": "MARTIN BERENSTEIN",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19096",
+        "Nombre": "ARI KACZKA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18332",
+        "Jug_Sale": "MARCELO MEYER CHERTOK",
+        "CarneEntra": "19092",
+        "Jug_Entra": "IUVAL OSCAR OLESKER",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19096",
+        "Jug_Sale": "ARI KACZKA",
+        "CarneEntra": "18133",
+        "Jug_Entra": "NICOLAS ARTURO FUKS",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17777",
+        "Nombre": "ARON SOLODUCHO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17777",
+        "Nombre": "ARON SOLODUCHO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18133",
+        "Nombre": "NICOLAS ARTURO FUKS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "18332",
+        "Nombre": "MARCELO MEYER CHERTOK",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

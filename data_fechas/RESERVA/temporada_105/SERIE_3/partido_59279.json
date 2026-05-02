@@ -1,0 +1,298 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SERIE \"3\"",
+  "fecha": "1",
+  "partido_id": "59279",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2018-09-01 11:15:00",
+    "Cancha": "EL FUTURO ( RUBEN MARTINEZ)",
+    "Locatario": "LA BLANQUEADA",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "59279"
+  },
+  "detalles": {
+    "nro_partido": "183",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "SERIE \"3\"",
+    "Cancha": "EL FUTURO ( RUBEN MARTINEZ)",
+    "Fecha_Inicio": "2018-09-01 12:49:00",
+    "Fecha_fin": "2018-09-01 12:49:00",
+    "Locatario": "LA BLANQUEADA",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "40480",
+        "Nombre": "NICOLAS NAHUEL GALEANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45050",
+        "Nombre": "NICOLAS HERNANDEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "34486",
+        "Nombre": "RODRIGO FEDERICO DAUFIN",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "39193",
+        "Nombre": "FRANCO JAVIER VETRALE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35220",
+        "Nombre": "LUCIANO LOPEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "38026",
+        "Nombre": "GERARDO MURES",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44550",
+        "Nombre": "FEDERICO JAVIER DE SIANO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35699",
+        "Nombre": "MAURO BASILE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "49357",
+        "Nombre": "ANTONIO DANIEL MURES",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39880",
+        "Nombre": "JUAN MANUEL ARANDA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39881",
+        "Nombre": "GERMAN MARTINEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45050",
+        "Jug_Sale": "NICOLAS HERNANDEZ",
+        "CarneEntra": "46423",
+        "Jug_Entra": "GUILLERMO ANDRES ALVAREZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49357",
+        "Jug_Sale": "ANTONIO DANIEL MURES",
+        "CarneEntra": "49915",
+        "Jug_Entra": "GASTON GUTIERREZ",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34486",
+        "Jug_Sale": "RODRIGO FEDERICO DAUFIN",
+        "CarneEntra": "31731",
+        "Jug_Entra": "FABIAN LOMBARDO",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44550",
+        "Jug_Sale": "FEDERICO JAVIER DE SIANO",
+        "CarneEntra": "45940",
+        "Jug_Entra": "OMAR IGNACIO OSORIO",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38026",
+        "Jug_Sale": "GERARDO MURES",
+        "CarneEntra": "49357",
+        "Jug_Entra": "ANTONIO DANIEL MURES",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "0",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33117",
+        "Jug_Sale": "IGNACIO AGUSTIN KROGER",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35673",
+        "Jug_Sale": "ALBERTO JERONIMO NOGUERA",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35640",
+        "Jug_Sale": "JUAN MANUEL ALONSO",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "85",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "26",
+        "EnContra": "1"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "65",
+        "EnContra": "1"
+      },
+      {
+        "carne": "35640",
+        "Nombre": "JUAN MANUEL ALONSO",
+        "minutos": "44",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "IGNACIO NOGUEIRA"
+      }
+    ],
+    "expulsados": []
+  }
+}

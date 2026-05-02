@@ -1,0 +1,298 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "TITULO \"A\"",
+  "fecha": "1",
+  "partido_id": "60688",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2018-10-27 14:30:00",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Locatario": "E.L.F.",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "60688"
+  },
+  "detalles": {
+    "nro_partido": "332",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "TITULO \"A\"",
+    "Cancha": "ELF (LICEO FRANCES)",
+    "Fecha_Inicio": "2018-10-27 16:15:00",
+    "Fecha_fin": "2018-10-27 16:15:00",
+    "Locatario": "E.L.F.",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "41367",
+        "Nombre": "FRANCISCO BARTESAGHI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44979",
+        "Nombre": "JUAN ANDRES VANRELL",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "47715",
+        "Nombre": "PHILIPPE CHAPT",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "45411",
+        "Nombre": "MAXIMILIANO PARODI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42787",
+        "Nombre": "MARTIN GRAU PEREZ",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43958",
+        "Nombre": "JUAN MARTIN STARICCO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "43672",
+        "Nombre": "ALEJO CORRADI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "43800",
+        "Nombre": "JUAN SEBASTIAN STELLA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "41928",
+        "Nombre": "LUCAS MACHADO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "49456",
+        "Nombre": "IGNACIO ANTONIO CARNEIRO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "44457",
+        "Nombre": "BRUNO GIORDANO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "44979",
+        "Jug_Sale": "JUAN ANDRES VANRELL",
+        "CarneEntra": "45878",
+        "Jug_Entra": "NICOLAS PEREZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41928",
+        "Jug_Sale": "LUCAS MACHADO",
+        "CarneEntra": "44977",
+        "Jug_Entra": "FABIO PADULA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45411",
+        "Jug_Sale": "MAXIMILIANO PARODI",
+        "CarneEntra": "43963",
+        "Jug_Entra": "MANUEL WAS",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49456",
+        "Jug_Sale": "IGNACIO ANTONIO CARNEIRO",
+        "CarneEntra": "46325",
+        "Jug_Entra": "FRANCO SUBIRAN",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42787",
+        "Jug_Sale": "MARTIN GRAU PEREZ",
+        "CarneEntra": "43952",
+        "Jug_Entra": "MARTIN KRUCHINSKI",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41928",
+        "Nombre": "LUCAS MACHADO",
+        "minutos": "60",
+        "EnContra": "0"
+      },
+      {
+        "carne": "44457",
+        "Nombre": "BRUNO GIORDANO",
+        "minutos": "56",
+        "EnContra": "0"
+      },
+      {
+        "carne": "44457",
+        "Nombre": "BRUNO GIORDANO",
+        "minutos": "67",
+        "EnContra": "0"
+      },
+      {
+        "carne": "44977",
+        "Nombre": "FABIO PADULA",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN SEBASTIAN STELLA"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "47120",
+        "Nombre": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "42262",
+        "Nombre": "FELIPE LOPEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "41000",
+        "Jug_Entra": "NICOLAS ARIGON",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "47120",
+        "Jug_Sale": "TOBIAS FEDERICO HOUNIE",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42262",
+        "Jug_Sale": "FELIPE LOPEZ",
+        "CarneEntra": "46346",
+        "Jug_Entra": "FELIPE BARRERE",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "44033",
+        "Jug_Entra": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "46224",
+        "Jug_Entra": "MATIAS RUVIRA",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

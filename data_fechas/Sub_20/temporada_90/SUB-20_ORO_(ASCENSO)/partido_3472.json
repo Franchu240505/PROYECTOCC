@@ -1,0 +1,53 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 \"ORO\" (ASCENSO)",
+  "fecha": "7",
+  "partido_id": "3472",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2003-11-28 16:30:00",
+    "Cancha": "WALKOVER",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "DEFENSOR SPORTING",
+    "GV": "0",
+    "ID": "3472"
+  },
+  "detalles": {
+    "nro_partido": "382",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "3",
+    "Divisional": "SUB-20 \"ORO\" (ASCENSO)",
+    "Cancha": "WALKOVER",
+    "Fecha_Inicio": "2003-11-28 18:30:00",
+    "Fecha_fin": "2003-11-28 18:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "DEFENSOR SPORTING",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "1",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

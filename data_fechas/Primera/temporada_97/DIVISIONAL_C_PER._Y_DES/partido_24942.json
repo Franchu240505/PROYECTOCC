@@ -1,0 +1,282 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. Y DES",
+  "fecha": "2",
+  "partido_id": "24942",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2010-10-24 10:00:00",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Locatario": "LA 12 UNIVERSITARIA",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "24942"
+  },
+  "detalles": {
+    "nro_partido": "1192",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. Y DES",
+    "Cancha": "PARQUE O.CESTAU (EX VELODROMO)",
+    "Fecha_Inicio": "2010-10-24 11:45:00",
+    "Fecha_fin": "2010-10-24 11:45:00",
+    "Locatario": "LA 12 UNIVERSITARIA",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34491",
+        "Nombre": "STTEFANO ABANONI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23827",
+        "Nombre": "IGNACIO DANIEL PEREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18646",
+        "Nombre": "PABLO ALONSO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "13587",
+        "Nombre": "CARLOS ANDRES TRONCOSO",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21208",
+        "Nombre": "ARTURO KEUSHKERIAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "31175",
+        "Nombre": "MATHIAS VIERA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26224",
+        "Nombre": "FEDERICO MARTIN MARROCHE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19573",
+        "Nombre": "MARCELO GERMAN MARROCHE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "30374",
+        "Nombre": "SANTIAGO ERNESTO ROMERO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23868",
+        "Nombre": "GONZALO ANDRES GUTIERREZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "17555",
+        "Nombre": "ALVARO PAMOUKZAGHLIAN",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19573",
+        "Jug_Sale": "MARCELO GERMAN MARROCHE",
+        "CarneEntra": "11921",
+        "Jug_Entra": "ALVARO FIGUEIRA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23868",
+        "Jug_Sale": "GONZALO ANDRES GUTIERREZ",
+        "CarneEntra": "23104",
+        "Jug_Entra": "SEBASTIAN SANGENIS",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21208",
+        "Jug_Sale": "ARTURO KEUSHKERIAN",
+        "CarneEntra": "30618",
+        "Jug_Entra": "PEDRO FERNANDO ARES",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17555",
+        "Jug_Sale": "ALVARO PAMOUKZAGHLIAN",
+        "CarneEntra": "32042",
+        "Jug_Entra": "RODRIGO ERNESTO CAPRARIO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30374",
+        "Jug_Sale": "SANTIAGO ERNESTO ROMERO",
+        "CarneEntra": "17704",
+        "Jug_Entra": "MARTIN FEDERICO RODRIGUEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23868",
+        "Nombre": "GONZALO ANDRES GUTIERREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "30618",
+        "Nombre": "PEDRO FERNANDO ARES",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

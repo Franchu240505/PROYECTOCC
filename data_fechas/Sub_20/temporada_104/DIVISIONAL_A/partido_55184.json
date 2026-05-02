@@ -1,0 +1,287 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "15",
+  "partido_id": "55184",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2017-09-23 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "2",
+    "ID": "55184"
+  },
+  "detalles": {
+    "nro_partido": "319",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-09-23 15:30:00",
+    "Fecha_fin": "2017-09-23 15:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45827",
+        "Nombre": "NICOLAS MUZI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "44033",
+        "Jug_Entra": "FACUNDO ALONSO",
+        "camiseta": "18",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "37178",
+        "Jug_Entra": "FELIPE BUYSAN",
+        "camiseta": "0",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "44029",
+        "Jug_Entra": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "41003",
+        "Jug_Sale": "FEDERICO BARRIOS",
+        "CarneEntra": "46346",
+        "Jug_Entra": "FELIPE BARRERE",
+        "camiseta": "15",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "minutos": "8",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS MUZI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "40031",
+        "Nombre": "MATEO GUERRA",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "40110",
+        "Nombre": "FABIAN ANDRES MACHADO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "40530",
+        "Nombre": "IGNACIO DEGENER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "45488",
+        "Nombre": "MARCOS ALEXANDER BON",
+        "camiseta": "73",
+        "Capitan": ""
+      },
+      {
+        "carne": "39701",
+        "Nombre": "ALEN CEDES",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "25",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39169",
+        "Nombre": "GONZALO FEDERICO PRADA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "47872",
+        "Nombre": "HERNAN LORENZO",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "39002",
+        "Nombre": "FEDERICO LOURTET",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "38029",
+        "Nombre": "NICOLAS AMOEDO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "38988",
+        "Nombre": "MATIAS NICOLAS GONZALEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40530",
+        "Jug_Sale": "IGNACIO DEGENER",
+        "CarneEntra": "44912",
+        "Jug_Entra": "IMANOL PEREZ",
+        "camiseta": "22",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "39169",
+        "Jug_Sale": "GONZALO FEDERICO PRADA",
+        "CarneEntra": "40761",
+        "Jug_Entra": "MAXIMILIANO SIENRA",
+        "camiseta": "77",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "47872",
+        "Jug_Sale": "HERNAN LORENZO",
+        "CarneEntra": "40465",
+        "Jug_Entra": "FRANCO DANIEL LUBRANO",
+        "camiseta": "24",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "38029",
+        "Nombre": "NICOLAS AMOEDO",
+        "minutos": "30",
+        "EnContra": "1"
+      },
+      {
+        "carne": "38029",
+        "Nombre": "NICOLAS AMOEDO",
+        "minutos": "56",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATIAS NICOLAS GONZALEZ"
+      },
+      {
+        "Nombre": "FEDERICO LOURTET"
+      },
+      {
+        "Nombre": "GONZALO FEDERICO PRADA"
+      }
+    ],
+    "expulsados": []
+  }
+}

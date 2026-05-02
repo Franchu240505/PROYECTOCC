@@ -1,0 +1,255 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RES. DIV. \"A\" TITULO",
+  "fecha": "2",
+  "partido_id": "73644",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2021-10-30 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "1",
+    "ID": "73644"
+  },
+  "detalles": {
+    "nro_partido": "396",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RES. DIV. \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-10-30 10:56:00",
+    "Fecha_fin": "2021-10-30 10:56:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "32",
+        "minutos": "33"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "28",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "37322",
+        "Jug_Entra": "ANDRES ENRIQUE URIOSTE",
+        "camiseta": "22",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "67",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "41178",
+        "Nombre": "FEDERICO ANDRES PRADO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44034",
+        "Nombre": "HORACIO RODRIGUEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35552",
+        "Nombre": "JORGE MATIAS AMATO",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39313",
+        "Nombre": "AGUSTIN PEREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33714",
+        "Nombre": "NATHAN PERLA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43774",
+        "Nombre": "FELIPE HEIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "34231",
+        "Nombre": "SEBASTIAN NICOLAS RODRIGUEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "43439",
+        "Nombre": "FACUNDO GARCIA",
+        "camiseta": "79",
+        "Capitan": ""
+      },
+      {
+        "carne": "46217",
+        "Nombre": "SIMON RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "46974",
+        "Nombre": "FACUNDO TEJERA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43504",
+        "Nombre": "IGNACIO PORCILE",
+        "camiseta": "31",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43774",
+        "Jug_Sale": "FELIPE HEIN",
+        "CarneEntra": "48953",
+        "Jug_Entra": "RENZO FEDERICO FANTONI",
+        "camiseta": "24",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "46974",
+        "Jug_Sale": "FACUNDO TEJERA",
+        "CarneEntra": "45360",
+        "Jug_Entra": "IVO THIAGO PEREZ",
+        "camiseta": "40",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "33714",
+        "Jug_Sale": "NATHAN PERLA",
+        "CarneEntra": "43314",
+        "Jug_Entra": "CONRADO GAMBETTA",
+        "camiseta": "61",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41178",
+        "Nombre": "FEDERICO ANDRES PRADO",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "HORACIO RODRIGUEZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

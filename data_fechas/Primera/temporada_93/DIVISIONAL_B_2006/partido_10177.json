@@ -1,0 +1,258 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2006",
+  "fecha": "8",
+  "partido_id": "10177",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2006-07-16 10:00:00",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Locatario": "TAPE",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "10177"
+  },
+  "detalles": {
+    "nro_partido": "464",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2006",
+    "Cancha": "MONTE VI \"LOS CEIBOS\"",
+    "Fecha_Inicio": "2006-07-16 11:50:00",
+    "Fecha_fin": "2006-07-16 11:50:00",
+    "Locatario": "TAPE",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "9622",
+        "Nombre": "MARCELO PABLO RACHETTI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "12441",
+        "Nombre": "ALFREDO FARACO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "14507",
+        "Nombre": "JOSE MARIA OBES",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "17786",
+        "Nombre": "RODRIGO LUSSICH",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "15491",
+        "Nombre": "ALBERTO CARRACEDO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "17827",
+        "Nombre": "PABLO SCIARRA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "18098",
+        "Nombre": "CARLOS JAVIER MORALES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "14291",
+        "Nombre": "MARTIN FARACO",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27187",
+        "Nombre": "ALFREDO INCIARTE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "21644",
+        "Nombre": "GUSTAVO INCIARTE",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22542",
+        "Nombre": "TOMAS INCIARTE",
+        "camiseta": "30",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17827",
+        "Jug_Sale": "PABLO SCIARRA",
+        "CarneEntra": "18769",
+        "Jug_Entra": "JOAQUIN AROCENA",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21644",
+        "Jug_Sale": "GUSTAVO INCIARTE",
+        "CarneEntra": "20734",
+        "Jug_Entra": "JEAN PAUL BRAGARD",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18098",
+        "Jug_Sale": "CARLOS JAVIER MORALES",
+        "CarneEntra": "14446",
+        "Jug_Entra": "RODRIGO LUIS FALCON",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOSE MARIA OBES",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "ALFREDO INCIARTE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "14059",
+        "Jug_Entra": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MARTIN JOSE COMAS",
+        "observaciones": ""
+      }
+    ]
+  }
+}

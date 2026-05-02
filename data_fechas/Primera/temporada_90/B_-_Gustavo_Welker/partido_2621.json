@@ -1,0 +1,281 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B - Gustavo Welker",
+  "fecha": "14",
+  "partido_id": "2621",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2003-09-21 10:00:00",
+    "Cancha": "ETA",
+    "Locatario": "RACING UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "2621"
+  },
+  "detalles": {
+    "nro_partido": "815",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B - Gustavo Welker",
+    "Cancha": "ETA",
+    "Fecha_Inicio": "2003-09-21 12:07:00",
+    "Fecha_fin": "2003-09-21 12:07:00",
+    "Locatario": "RACING UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23130",
+        "Nombre": "ANIBAL FERNANDO DUARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23104",
+        "Nombre": "SEBASTIAN SANGENIS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18533",
+        "Nombre": "ALEJANDRO SEBASTIAN FRAQUIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18986",
+        "Nombre": "MAURO FERRARI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21176",
+        "Nombre": "JORGE GABRIEL VARGAS",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "15925",
+        "Nombre": "ALEJANDRO BENTANCOR",
+        "camiseta": "29",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "8416",
+        "Nombre": "NESTOR ANTONIO LAVANCA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22255",
+        "Nombre": "ADRIAN EDUARDO TIO",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "12977",
+        "Nombre": "GUSTAVO ALFREDO MARENCO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "12456",
+        "Nombre": "GABRIEL BENTANCOR",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "20575",
+        "Nombre": "GERMAN ESTEBAN MARTINEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21176",
+        "Jug_Sale": "JORGE GABRIEL VARGAS",
+        "CarneEntra": "22012",
+        "Jug_Entra": "ALBERTO GONZALEZ",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "8416",
+        "Jug_Sale": "NESTOR ANTONIO LAVANCA",
+        "CarneEntra": "18986",
+        "Jug_Entra": "MAURO FERRARI",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22255",
+        "Jug_Sale": "ADRIAN EDUARDO TIO",
+        "CarneEntra": "11408",
+        "Jug_Entra": "SERGIO ADOLFO BASSO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18986",
+        "Jug_Sale": "MAURO FERRARI",
+        "CarneEntra": "8118",
+        "Jug_Entra": "JAVIER HUGO LORENZO",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12977",
+        "Jug_Sale": "GUSTAVO ALFREDO MARENCO",
+        "CarneEntra": "11505",
+        "Jug_Entra": "ALEJANDRO GERMAN SANCHIS",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "12977",
+        "Nombre": "GUSTAVO ALFREDO MARENCO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "15925",
+        "Nombre": "ALEJANDRO BENTANCOR",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9067",
+        "Nombre": "DIEGO ANTONIO KENNY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "14315",
+        "Nombre": "GUILLERMO DIEGO HUGHES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "17309",
+        "Nombre": "GUSTAVO FERRES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18687",
+        "Nombre": "DIEGO ANDRES SZILAGYI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18687",
+        "Jug_Sale": "DIEGO ANDRES SZILAGYI",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10800",
+        "Jug_Sale": "FEDERICO PINTOS",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10626",
+        "Jug_Sale": "GUSTAVO RUBEN TRELLES",
+        "CarneEntra": "18661",
+        "Jug_Entra": "GUZMAN BARREIRO",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20077",
+        "Jug_Sale": "ANDRES SUPERVIELLE",
+        "CarneEntra": "13969",
+        "Jug_Entra": "NICOLAS CERVIÑO",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"SERIE 2\"",
+  "fecha": "2",
+  "partido_id": "62354",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2019-04-06 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "7",
+    "Visitante": "BODY FACTORY",
+    "GV": "0",
+    "ID": "62354"
+  },
+  "detalles": {
+    "nro_partido": "132",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA \"SERIE 2\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2019-04-06 13:15:00",
+    "Fecha_fin": "2019-04-06 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "7",
+    "puntos_locatario": "3",
+    "Visitante": "BODY FACTORY",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "50846",
+        "Nombre": "AGUSTIN GUGELMEIER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "41",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "34230",
+        "Nombre": "ENRIQUE BELO",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "camiseta": "40",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "41003",
+        "Jug_Entra": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34230",
+        "Jug_Sale": "ENRIQUE BELO",
+        "CarneEntra": "42069",
+        "Jug_Entra": "MATEO GIOIA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32431",
+        "Jug_Sale": "BENJAMIN BUNGE",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "16",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "26",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "minutos": "59",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "75",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "83",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "90",
+        "EnContra": "0"
+      },
+      {
+        "carne": "51698",
+        "Nombre": "FEDERICO NICOLAS MONTIEL",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50487",
+        "Nombre": "IGNACIO SERGIO BURGUEÑO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "51698",
+        "Nombre": "FEDERICO NICOLAS MONTIEL",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51695",
+        "Nombre": "EZEQUIEL NAHUEL MENDEZ",
+        "camiseta": "91",
+        "Capitan": ""
+      },
+      {
+        "carne": "49434",
+        "Nombre": "JHON ANDRES CONCILIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43237",
+        "Nombre": "CHRISTOPHER LEONEL CACERES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "38012",
+        "Nombre": "FEDERICO DANIEL BENTANCOR",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33254",
+        "Nombre": "MARIO ANDRES PEREZ",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38572",
+        "Nombre": "JOAQUIN FRANCISCO OLIVA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "50982",
+        "Nombre": "NAHUEL GONZALEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "49416",
+        "Nombre": "AGUSTIN COLINA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "49403",
+        "Nombre": "RICARDO RAMA",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49403",
+        "Jug_Sale": "RICARDO RAMA",
+        "CarneEntra": "37876",
+        "Jug_Entra": "FRANCO GABRIEL CASARINO",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "49416",
+        "Jug_Sale": "AGUSTIN COLINA",
+        "CarneEntra": "33420",
+        "Jug_Entra": "MARTIN ENRIQUE AZURICA",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "50982",
+        "Jug_Sale": "NAHUEL GONZALEZ",
+        "CarneEntra": "49583",
+        "Jug_Entra": "DIEGO NICOLAS NOTARO",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "EZEQUIEL NAHUEL MENDEZ"
+      }
+    ],
+    "expulsados": []
+  }
+}

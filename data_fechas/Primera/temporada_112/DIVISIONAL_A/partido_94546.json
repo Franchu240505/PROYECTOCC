@@ -1,0 +1,309 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "13",
+  "partido_id": "94546",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2025-08-03 11:20:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "0",
+    "ID": "94546"
+  },
+  "detalles": {
+    "nro_partido": "100",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-08-03 13:20:00",
+    "Fecha_fin": "2025-08-03 13:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39595",
+        "Nombre": "JUAN MANUEL CADENAS",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "94",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "16",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "51657",
+        "Jug_Sale": "FELIPE PEREYRA",
+        "CarneEntra": "53249",
+        "Jug_Entra": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "43345",
+        "Jug_Sale": "SANTIAGO PALLARES",
+        "CarneEntra": "55118",
+        "Jug_Entra": "JUAN PABLO MOREIRA",
+        "camiseta": "19",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "52602",
+        "Jug_Sale": "JUAN DIEGO DE CASTRO",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "46070",
+        "Jug_Sale": "DANIEL GONZALO PEREZ",
+        "CarneEntra": "51050",
+        "Jug_Entra": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "minutos": "87"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "14",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "38",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "90",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "49084",
+        "Nombre": "GIULIANO CARDOZO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40246",
+        "Nombre": "LUCAS NERY CALCAGNO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "31952",
+        "Nombre": "JOAQUIN REBELLATO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44809",
+        "Nombre": "TOMAS JOSE SANZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22166",
+        "Nombre": "FEDERICO PUA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "31878",
+        "Nombre": "MAXIMILIANO SALA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "43969",
+        "Nombre": "MAURO DONNANGELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "58673",
+        "Nombre": "ALEJO FERRES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "57946",
+        "Nombre": "MAXIMO BORN",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "29653",
+        "Nombre": "MARTIN MUSETTI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43969",
+        "Jug_Sale": "MAURO DONNANGELO",
+        "CarneEntra": "58916",
+        "Jug_Entra": "FELIPE BORDOLI",
+        "camiseta": "76",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "31878",
+        "Jug_Sale": "MAXIMILIANO SALA",
+        "CarneEntra": "50239",
+        "Jug_Entra": "FRANCISCO AGUSTIN PERTUSSO",
+        "camiseta": "9",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "57946",
+        "Jug_Sale": "MAXIMO BORN",
+        "CarneEntra": "45118",
+        "Jug_Entra": "LUCAS MARIA PEREIRA",
+        "camiseta": "14",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "58673",
+        "Jug_Sale": "ALEJO FERRES",
+        "CarneEntra": "44899",
+        "Jug_Entra": "JUAN MARTIN DEFFEMINIS",
+        "camiseta": "3",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "44809",
+        "Jug_Sale": "TOMAS JOSE SANZ",
+        "CarneEntra": "28144",
+        "Jug_Entra": "ANDRES ANTONIO BESIO",
+        "camiseta": "16",
+        "minutos": "86"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "LUCAS NERY CALCAGNO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

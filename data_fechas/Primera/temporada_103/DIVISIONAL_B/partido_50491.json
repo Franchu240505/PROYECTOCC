@@ -1,0 +1,285 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "10",
+  "partido_id": "50491",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2016-09-11 09:00:00",
+    "Cancha": "SAN EUGENIO",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "50491"
+  },
+  "detalles": {
+    "nro_partido": "641",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "SAN EUGENIO",
+    "Fecha_Inicio": "2016-09-11 11:00:00",
+    "Fecha_fin": "2016-09-11 11:00:00",
+    "Locatario": "UNIVERSITARIO VERONES",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22553",
+        "Nombre": "GONZALO DANIEL PALAU",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "34955",
+        "Nombre": "MATHIAS ARTURO SANCHEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19369",
+        "Nombre": "LUIS IGNACIO FORTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "28265",
+        "Nombre": "SANTIAGO GASTON GIUFFRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "43764",
+        "Nombre": "PABLO CAMILO CHAPARRO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "26778",
+        "Nombre": "PABLO YAMANDU TORRANO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "31340",
+        "Nombre": "ADRIAN CRHISTIAN DELEON",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45449",
+        "Nombre": "MANUEL QUINTANA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "16880",
+        "Nombre": "JUAN PABLO FORTE",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42931",
+        "Nombre": "BRUNO POSE",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18192",
+        "Nombre": "JUAN PABLO TORTAJADA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28265",
+        "Jug_Sale": "SANTIAGO GASTON GIUFFRA",
+        "CarneEntra": "30933",
+        "Jug_Entra": "JORGE MARTIN CORREA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26778",
+        "Jug_Sale": "PABLO YAMANDU TORRANO",
+        "CarneEntra": "14816",
+        "Jug_Entra": "JORGE FERNANDO BENTANCOR",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31340",
+        "Jug_Sale": "ADRIAN CRHISTIAN DELEON",
+        "CarneEntra": "39514",
+        "Jug_Entra": "GUILLERMO QUINTANA",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26778",
+        "Nombre": "PABLO YAMANDU TORRANO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "26778",
+        "Nombre": "PABLO YAMANDU TORRANO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31340",
+        "Nombre": "ADRIAN CRHISTIAN DELEON",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "14693",
+        "Nombre": "DIEGO JALMA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "62",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "26731",
+        "Nombre": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26731",
+        "Jug_Sale": "JOSE PEDRO ARAMENDIA",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14693",
+        "Nombre": "DIEGO JALMA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

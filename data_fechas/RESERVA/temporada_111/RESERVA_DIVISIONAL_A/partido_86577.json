@@ -1,0 +1,250 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "86577",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2024-05-11 11:15:00",
+    "Cancha": "COMPLEJO AZULGRANA",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "86577"
+  },
+  "detalles": {
+    "nro_partido": "39",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO AZULGRANA",
+    "Fecha_Inicio": "2024-05-11 13:00:00",
+    "Fecha_fin": "2024-05-11 13:00:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "59470",
+        "Nombre": "FABRICIO OLIVERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33559",
+        "Nombre": "JULIO ALEXANDER GURIDI",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "48390",
+        "Nombre": "GERONIMO ALVARES",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "41063",
+        "Nombre": "PHILLIP TATTON",
+        "camiseta": "94",
+        "Capitan": ""
+      },
+      {
+        "carne": "47505",
+        "Nombre": "NICOLAS MARTIN DECKER",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "45980",
+        "Nombre": "ZENON CAPELLI",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "48917",
+        "Nombre": "FRANCISCO ALGORTA",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "47503",
+        "Nombre": "FRANCO CHIAPPARA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "51137",
+        "Nombre": "JULIO FERMIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "45769",
+        "Nombre": "JUAN MARIA ANSELMI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "45241",
+        "Nombre": "JUAN FERMIN REMEDI",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45769",
+        "Jug_Sale": "JUAN MARIA ANSELMI",
+        "CarneEntra": "19341",
+        "Jug_Entra": "NICOLAS CONSTANTINIDI",
+        "camiseta": "10",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "47503",
+        "Jug_Sale": "FRANCO CHIAPPARA",
+        "CarneEntra": "48486",
+        "Jug_Entra": "SANTIAGO MARIA FILIPPELLI",
+        "camiseta": "20",
+        "minutos": "96"
+      },
+      {
+        "CarneSale": "41063",
+        "Jug_Sale": "PHILLIP TATTON",
+        "CarneEntra": "26200",
+        "Jug_Entra": "FERNANDO PONCE DE LEON",
+        "camiseta": "3",
+        "minutos": "99"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JULIO ALEXANDER GURIDI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52249",
+        "Nombre": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "26727",
+        "Jug_Entra": "CARLOS EDUARDO SCHECK",
+        "camiseta": "23",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "52249",
+        "Jug_Sale": "JUAN GERVASIO ETCHEVERRY",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "90"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "minutos": "98"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

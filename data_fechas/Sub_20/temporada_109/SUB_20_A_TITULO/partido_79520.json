@@ -1,0 +1,284 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 \"A\" TITULO",
+  "fecha": "5",
+  "partido_id": "79520",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2022-09-23 20:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "3",
+    "ID": "79520"
+  },
+  "detalles": {
+    "nro_partido": "349",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB 20 \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-09-23 22:00:00",
+    "Fecha_fin": "2022-09-23 22:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50877",
+        "Nombre": "LAUTARO NEMIÑA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "58110",
+        "Nombre": "JOAQUIN CABANELAS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51502",
+        "Nombre": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "50877",
+        "Jug_Sale": "LAUTARO NEMIÑA",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "22",
+        "minutos": "38"
+      },
+      {
+        "CarneSale": "56976",
+        "Jug_Sale": "JUAN MANUEL STRAUCH",
+        "CarneEntra": "58078",
+        "Jug_Entra": "JUAN CORTABARRIA",
+        "camiseta": "11",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "51502",
+        "Jug_Sale": "DIEGO VIGORITO",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "7",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "55392",
+        "Jug_Sale": "SANTIAGO COSTA",
+        "CarneEntra": "51886",
+        "Jug_Entra": "LUCAS ALONSO",
+        "camiseta": "15",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "58110",
+        "Jug_Sale": "JOAQUIN CABANELAS",
+        "CarneEntra": "52605",
+        "Jug_Entra": "FELIPE ARECHAVALETA",
+        "camiseta": "21",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51502",
+        "Nombre": "DIEGO VIGORITO",
+        "minutos": "2",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS ARROSPIDE",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "49084",
+        "Nombre": "GIULIANO CARDOZO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "49606",
+        "Nombre": "ALEJO MONTERROSO",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "48917",
+        "Nombre": "FRANCISCO ALGORTA",
+        "camiseta": "65",
+        "Capitan": ""
+      },
+      {
+        "carne": "49030",
+        "Nombre": "FRANCISCO MARTINEZ",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "52996",
+        "Nombre": "JUAN DIEGO DOMINGUEZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "49610",
+        "Nombre": "MARTIN SUAYA",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "48826",
+        "Nombre": "JOAQUIN PODESTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51940",
+        "Nombre": "AGUSTIN MATOS",
+        "camiseta": "46",
+        "Capitan": ""
+      },
+      {
+        "carne": "49789",
+        "Nombre": "ALEJO MATOS",
+        "camiseta": "62",
+        "Capitan": ""
+      },
+      {
+        "carne": "53032",
+        "Nombre": "FACUNDO AGUSTIN GOLOUBINTSEFF",
+        "camiseta": "59",
+        "Capitan": ""
+      },
+      {
+        "carne": "54011",
+        "Nombre": "ALFONSO PEREZ",
+        "camiseta": "61",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52996",
+        "Jug_Sale": "JUAN DIEGO DOMINGUEZ",
+        "CarneEntra": "53033",
+        "Jug_Entra": "SANTIAGO GEISINGER",
+        "camiseta": "36",
+        "minutos": "26"
+      },
+      {
+        "CarneSale": "49030",
+        "Jug_Sale": "FRANCISCO MARTINEZ",
+        "CarneEntra": "54767",
+        "Jug_Entra": "BAUTISTA PEREZ DEL CASTILLO",
+        "camiseta": "52",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "49789",
+        "Jug_Sale": "ALEJO MATOS",
+        "CarneEntra": "57067",
+        "Jug_Entra": "JUAN BAUTISTA ALGORTA",
+        "camiseta": "17",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49789",
+        "Nombre": "ALEJO MATOS",
+        "minutos": "6",
+        "EnContra": "1"
+      },
+      {
+        "carne": "53032",
+        "Nombre": "FACUNDO AGUSTIN GOLOUBINTSEFF",
+        "minutos": "10",
+        "EnContra": "1"
+      },
+      {
+        "carne": "54011",
+        "Nombre": "ALFONSO PEREZ",
+        "minutos": "52",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

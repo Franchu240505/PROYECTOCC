@@ -1,0 +1,286 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" C \" Serie 1",
+  "fecha": "9",
+  "partido_id": "31564",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2012-07-21 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "4",
+    "Visitante": "PRE.UNIVERSITARIO",
+    "GV": "0",
+    "ID": "31564"
+  },
+  "detalles": {
+    "nro_partido": "220",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \" Serie 1",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-07-21 17:15:00",
+    "Fecha_fin": "2012-07-21 17:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "PRE.UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "32041",
+        "Nombre": "ALEJANDRO UBILLA",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "38414",
+        "Nombre": "ALEJO APARICIO DURAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32278",
+        "Jug_Sale": "JAVIER LUSSICH",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33524",
+        "Jug_Sale": "NICOLAS CHIANCONE",
+        "CarneEntra": "33837",
+        "Jug_Entra": "MARTIN GUIDOBONO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32041",
+        "Jug_Sale": "ALEJANDRO UBILLA",
+        "CarneEntra": "30216",
+        "Jug_Entra": "JOAQUIN MARQUES",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38414",
+        "Jug_Sale": "ALEJO APARICIO DURAN",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "44",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32278",
+        "Nombre": "JAVIER LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "37585",
+        "Nombre": "FEDERICO ROBERTO ASIAIN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "36239",
+        "Nombre": "AGUSTIN REGUSCI",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35390",
+        "Nombre": "MARTIN MARCELO PUIG",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "36443",
+        "Nombre": "MATIAS ANDRES FULCO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "38138",
+        "Nombre": "JAVIER CAVERZAGHI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "34493",
+        "Nombre": "SEBASTIAN CASTRO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "29645",
+        "Nombre": "BRUNO DANIEL DI BELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "33777",
+        "Nombre": "LEANDRO MEDINA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "35030",
+        "Nombre": "DIEGO TOSAR",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37346",
+        "Nombre": "SANTIAGO AGUSTIN FULCO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35889",
+        "Nombre": "CHRISTIAN BARRAN",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37346",
+        "Jug_Sale": "SANTIAGO AGUSTIN FULCO",
+        "CarneEntra": "34974",
+        "Jug_Entra": "FRANCO COLELLA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38138",
+        "Jug_Sale": "JAVIER CAVERZAGHI",
+        "CarneEntra": "33822",
+        "Jug_Entra": "GASTON VALDES",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35889",
+        "Jug_Sale": "CHRISTIAN BARRAN",
+        "CarneEntra": "33878",
+        "Jug_Entra": "NICOLAS ALVARO MARTINEZ",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35030",
+        "Jug_Sale": "DIEGO TOSAR",
+        "CarneEntra": "38417",
+        "Jug_Entra": "NICOLAS GABRIEL LOIS",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34493",
+        "Jug_Sale": "SEBASTIAN CASTRO",
+        "CarneEntra": "37346",
+        "Jug_Entra": "SANTIAGO AGUSTIN FULCO",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "temporada": "113",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "2",
+      "PG": "2",
+      "PE": "0",
+      "PP": "0",
+      "GF": "8",
+      "GC": "0",
+      "Puntos": "6"
+    },
+    {
+      "Institucion": "CEIBOS CLUB",
+      "PJ": "2",
+      "PG": "2",
+      "PE": "0",
+      "PP": "0",
+      "GF": "7",
+      "GC": "2",
+      "Puntos": "6"
+    },
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "6",
+      "GC": "2",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "E.L.F.",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "3",
+      "GC": "2",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "J.M.L.M",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "4",
+      "GC": "3",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "1",
+      "PP": "0",
+      "GF": "4",
+      "GC": "3",
+      "Puntos": "4"
+    },
+    {
+      "Institucion": "SAN PABLO UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "4",
+      "GC": "7",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "2",
+      "GC": "2",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "SAN JUAN BAUTISTA",
+      "PJ": "2",
+      "PG": "1",
+      "PE": "0",
+      "PP": "1",
+      "GF": "6",
+      "GC": "10",
+      "Puntos": "3"
+    },
+    {
+      "Institucion": "PLAYA HONDA UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "1",
+      "GC": "2",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "5",
+      "GC": "7",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "2",
+      "GC": "4",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "MATURANA UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "1",
+      "GC": "2",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "OLD BRENDANS CLUB",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "1",
+      "GC": "3",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "1",
+      "PP": "1",
+      "GF": "3",
+      "GC": "4",
+      "Puntos": "1"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "2",
+      "PG": "0",
+      "PE": "0",
+      "PP": "2",
+      "GF": "3",
+      "GC": "7",
+      "Puntos": "0"
+    }
+  ]
+}

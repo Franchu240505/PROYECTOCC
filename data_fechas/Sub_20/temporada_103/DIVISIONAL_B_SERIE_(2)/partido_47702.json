@@ -1,0 +1,319 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\" SERIE (2)",
+  "fecha": "1",
+  "partido_id": "47702",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2016-04-30 19:00:00",
+    "Cancha": "LOS HORNEROS",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "47702"
+  },
+  "detalles": {
+    "nro_partido": "16",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" SERIE (2)",
+    "Cancha": "LOS HORNEROS",
+    "Fecha_Inicio": "2016-04-30 21:30:00",
+    "Fecha_fin": "2016-04-30 21:30:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Se deja constancia que en la cancha no había cuarda perimetral. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39312",
+        "Nombre": "MANUEL HORACIO VILARO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37274",
+        "Nombre": "SANTIAGO JUAN STRAUCH",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "37275",
+        "Nombre": "JOSE MARIA MAÑE",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41603",
+        "Nombre": "RODRIGO AGUERRONDO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "39220",
+        "Nombre": "RAFAEL JULIO MAILHOS",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "34990",
+        "Nombre": "MARTIN SORONDO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "43722",
+        "Nombre": "WILLIAM GOEDBLOED",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "34994",
+        "Nombre": "SANTIAGO CESAR ALCURI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "44982",
+        "Nombre": "FEDERICO RUIZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "45241",
+        "Nombre": "JUAN FERMIN REMEDI",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41603",
+        "Jug_Sale": "RODRIGO AGUERRONDO",
+        "CarneEntra": "39045",
+        "Jug_Entra": "SANTIAGO ASTIGARRAGA",
+        "camiseta": "4",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "34990",
+        "Jug_Sale": "MARTIN SORONDO",
+        "CarneEntra": "34988",
+        "Jug_Entra": "SEBASTIAN RAUL DE HAEDO",
+        "camiseta": "11",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "45241",
+        "Jug_Sale": "JUAN FERMIN REMEDI",
+        "CarneEntra": "37276",
+        "Jug_Entra": "BERCH RUPENIAN",
+        "camiseta": "9",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "44982",
+        "Jug_Sale": "FEDERICO RUIZ",
+        "CarneEntra": "41581",
+        "Jug_Entra": "ALFONSO SIMETO",
+        "camiseta": "5",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "34994",
+        "Jug_Sale": "SANTIAGO CESAR ALCURI",
+        "CarneEntra": "37269",
+        "Jug_Entra": "LUCAS COBHAM",
+        "camiseta": "6",
+        "minutos": "88"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34988",
+        "Nombre": "SEBASTIAN RAUL DE HAEDO",
+        "minutos": "89",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "minutos": "82",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43722",
+        "Nombre": "WILLIAM GOEDBLOED",
+        "minutos": "39",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45241",
+        "Nombre": "JUAN FERMIN REMEDI",
+        "minutos": "45",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "RODRIGO AGUERRONDO"
+      },
+      {
+        "Nombre": "JUAN FERMIN REMEDI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45420",
+        "Nombre": "NICOLAS MALET",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "37187",
+        "Jug_Entra": "GUILLERMO DEAL",
+        "camiseta": "45",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37132",
+        "Jug_Sale": "GUILLERMO VAZQUEZ",
+        "CarneEntra": "39604",
+        "Jug_Entra": "ALFONSO ENRIQUE FAVARO",
+        "camiseta": "8",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "30",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "39424",
+        "Jug_Sale": "JUAN MARTIN CALABUIG",
+        "CarneEntra": "37180",
+        "Jug_Entra": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "19",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37132",
+        "Nombre": "GUILLERMO VAZQUEZ",
+        "minutos": "23",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "76",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "SANTIAGO MANUEL NARANCIO"
+      },
+      {
+        "Nombre": "SEBASTIAN REGULES"
+      },
+      {
+        "Nombre": "JUAN MARTIN CALABUIG"
+      },
+      {
+        "Nombre": "SANTIAGO MARAFFI"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "11",
+  "partido_id": "7594",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2005-08-20 15:30:00",
+    "Cancha": "CANCHA A FIJAR",
+    "Locatario": "CLUB SEMINARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "7594"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25301",
+        "Nombre": "GERONIMO METHOL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23311",
+        "Nombre": "IGNACIO ILLA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "25330",
+        "Nombre": "ANTONIO MANUEL ELHORDOY",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25126",
+        "Nombre": "GONZALO DAMIAN LARROSA",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "25127",
+        "Nombre": "JUAN MANUEL URIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24710",
+        "Nombre": "SEBASTIAN ROBAINA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22357",
+        "Nombre": "RODRIGO GAMARRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "25265",
+        "Nombre": "MARTIN DANIEL ESTEVEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22358",
+        "Nombre": "RODRIGO OTEGUI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24772",
+        "Nombre": "DANIEL ANTONIO MARTINEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23563",
+        "Nombre": "JOSE LUIS OLIVERA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24710",
+        "Jug_Sale": "SEBASTIAN ROBAINA",
+        "CarneEntra": "24752",
+        "Jug_Entra": "JUAN MIGUEL DEL CASTILLO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24772",
+        "Jug_Sale": "DANIEL ANTONIO MARTINEZ",
+        "CarneEntra": "21913",
+        "Jug_Entra": "GUSTAVO LUIS VARELA",
+        "camiseta": "40",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25126",
+        "Jug_Sale": "GONZALO DAMIAN LARROSA",
+        "CarneEntra": "25155",
+        "Jug_Entra": "SANTIAGO HEREDIA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25127",
+        "Jug_Sale": "JUAN MANUEL URIA",
+        "CarneEntra": "23308",
+        "Jug_Entra": "JUAN ANDRES SCALISE",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21913",
+        "Jug_Sale": "GUSTAVO LUIS VARELA",
+        "CarneEntra": "25266",
+        "Jug_Entra": "ALEJANDRO IGNACIO BONSIGNORE",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22358",
+        "Nombre": "RODRIGO OTEGUI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22358",
+        "Nombre": "RODRIGO OTEGUI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO ILLA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25425",
+        "Nombre": "FACUNDO RICARDO SILVEIRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22436",
+        "Nombre": "FELIPE PELZEL",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "21862",
+        "Nombre": "JUAN PABLO TERNANDE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22436",
+        "Jug_Sale": "FELIPE PELZEL",
+        "CarneEntra": "24994",
+        "Jug_Entra": "ALEJANDRO DEMARCO",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18031",
+        "Jug_Sale": "GASTON DANIEL GONZALEZ",
+        "CarneEntra": "18311",
+        "Jug_Entra": "DANIEL NICOLAS RUBIO",
+        "camiseta": "87",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21862",
+        "Jug_Sale": "JUAN PABLO TERNANDE",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18311",
+        "Jug_Sale": "DANIEL NICOLAS RUBIO",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "1",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN MARTIN RUBIO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "MATIAS CROSTA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

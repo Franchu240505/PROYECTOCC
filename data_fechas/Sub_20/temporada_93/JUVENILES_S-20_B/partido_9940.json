@@ -1,0 +1,273 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "6",
+  "partido_id": "9940",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2006-06-17 15:30:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "JUAN XXIII",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "5",
+    "ID": "9940"
+  },
+  "detalles": {
+    "nro_partido": "125",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2006-06-17 17:20:00",
+    "Fecha_fin": "2006-06-17 17:20:00",
+    "Locatario": "JUAN XXIII",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "24842",
+        "Nombre": "ALEJANDRO ANDRES SOCA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24676",
+        "Nombre": "MAXIMILIANO HUMBERTO CORRALES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "22496",
+        "Nombre": "DIEGO SEBASTIAN PENELA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26194",
+        "Nombre": "ALFONSO ROSSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23665",
+        "Nombre": "FERMIN SOLARI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22024",
+        "Nombre": "MARTIN DE SOUZA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21496",
+        "Nombre": "AGUSTIN GABRIEL PANGALLO",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24911",
+        "Nombre": "RODRIGO GERMAN REGE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25658",
+        "Nombre": "FERNANDO POSADA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22495",
+        "Nombre": "IGNACIO BURGOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "23668",
+        "Nombre": "MAURO ANDRES SERRA",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24676",
+        "Jug_Sale": "MAXIMILIANO HUMBERTO CORRALES",
+        "CarneEntra": "26192",
+        "Jug_Entra": "JULIAN ARSUAGA",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25658",
+        "Jug_Sale": "FERNANDO POSADA",
+        "CarneEntra": "25041",
+        "Jug_Entra": "FEDERICO MIRES",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22024",
+        "Jug_Sale": "MARTIN DE SOUZA",
+        "CarneEntra": "21093",
+        "Jug_Entra": "PABLO RAFAEL VERDE",
+        "camiseta": "91",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23668",
+        "Nombre": "MAURO ANDRES SERRA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23668",
+        "Nombre": "MAURO ANDRES SERRA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24994",
+        "Jug_Sale": "ALEJANDRO DEMARCO",
+        "CarneEntra": "24930",
+        "Jug_Entra": "MATIAS CERVIÑO",
+        "camiseta": "70",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "10",
+        "minutos": "1"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

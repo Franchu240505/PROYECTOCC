@@ -1,0 +1,288 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "MAYORES DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "88066",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2024-07-21 11:15:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "88066"
+  },
+  "detalles": {
+    "nro_partido": "96",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "MAYORES DIVISIONAL \"A\"",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2024-07-21 13:05:00",
+    "Fecha_fin": "2024-07-21 13:05:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22548",
+        "Nombre": "FRANCISCO MARIA BOSCH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37275",
+        "Nombre": "JOSE MARIA MAÑE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42812",
+        "Nombre": "AGUSTIN WELTERS",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "39045",
+        "Nombre": "SANTIAGO ASTIGARRAGA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42071",
+        "Nombre": "SANTIAGO ALGORTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "37276",
+        "Nombre": "BERCH RUPENIAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "42815",
+        "Nombre": "ALFONSO JOSE MARTINELLI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49786",
+        "Nombre": "JUAN IGNACIO HARDOY",
+        "camiseta": "85",
+        "Capitan": ""
+      },
+      {
+        "carne": "47515",
+        "Nombre": "JUAN MARIA SEIZER",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "48369",
+        "Nombre": "LUCA BERTINI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48369",
+        "Jug_Sale": "LUCA BERTINI",
+        "CarneEntra": "45241",
+        "Jug_Entra": "JUAN FERMIN REMEDI",
+        "camiseta": "7",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "37276",
+        "Jug_Sale": "BERCH RUPENIAN",
+        "CarneEntra": "58231",
+        "Jug_Entra": "FACUNDO VALENTTI",
+        "camiseta": "29",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "37275",
+        "Jug_Sale": "JOSE MARIA MAÑE",
+        "CarneEntra": "39036",
+        "Jug_Entra": "MANUEL LEIVA",
+        "camiseta": "34",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "47515",
+        "Jug_Sale": "JUAN MARIA SEIZER",
+        "CarneEntra": "29671",
+        "Jug_Entra": "MARTIN GUSTAVO GUERRA",
+        "camiseta": "22",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "29955",
+        "Jug_Sale": "NICOLAS CASAROTTI",
+        "CarneEntra": "38391",
+        "Jug_Entra": "NICOLAS MARIA RODRIGUEZ",
+        "camiseta": "6",
+        "minutos": "73"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46070",
+        "Nombre": "DANIEL GONZALO PEREZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "7",
+        "minutos": "54"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "46070",
+        "Jug_Sale": "DANIEL GONZALO PEREZ",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "1",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "minutos": "24",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "8",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "53",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "55072",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2017-09-17 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "GV": "0",
+    "ID": "55072"
+  },
+  "detalles": {
+    "nro_partido": "280",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-09-17 13:20:00",
+    "Fecha_fin": "2017-09-17 13:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "33117",
+        "Jug_Entra": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "23",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "22",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "34230",
+        "Jug_Entra": "ENRIQUE BELO",
+        "camiseta": "55",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "48195",
+        "Jug_Entra": "GUILLERMO PIREZ",
+        "camiseta": "48",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "minutos": "3",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "29",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JAVIER SARTORI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19616",
+        "Nombre": "BRUNO CARLOS VOLONTERIO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "32100",
+        "Nombre": "FEDERICO FARACHIO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46236",
+        "Nombre": "HERNAN QUEIROZ",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "21682",
+        "Nombre": "PEDRO LAMAS",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "41550",
+        "Nombre": "SEBASTIAN EIRALDI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "35178",
+        "Nombre": "ANDRES GARCIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23530",
+        "Nombre": "SANTIAGO LUIS GOMEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35139",
+        "Nombre": "NICOLAS LANDEIRA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35182",
+        "Nombre": "RODRIGO SASTRE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "45433",
+        "Nombre": "FELIPE BENZANO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "31447",
+        "Nombre": "DAVID PEREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23530",
+        "Jug_Sale": "SANTIAGO LUIS GOMEZ",
+        "CarneEntra": "31343",
+        "Jug_Entra": "JUAN FRANCISCO INSA",
+        "camiseta": "16",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35182",
+        "Jug_Sale": "RODRIGO SASTRE",
+        "CarneEntra": "26703",
+        "Jug_Entra": "ANDRES CAZALES",
+        "camiseta": "14",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46236",
+        "Jug_Sale": "HERNAN QUEIROZ",
+        "CarneEntra": "37683",
+        "Jug_Entra": "PABLO GASTON OLIVERA",
+        "camiseta": "23",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "41550",
+        "Jug_Sale": "SEBASTIAN EIRALDI",
+        "CarneEntra": "47924",
+        "Jug_Entra": "NICOLAS CARDOZO",
+        "camiseta": "21",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "31447",
+        "Jug_Sale": "DAVID PEREZ",
+        "CarneEntra": "24761",
+        "Jug_Entra": "JOAQUIN RIVAS",
+        "camiseta": "12",
+        "minutos": "65"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

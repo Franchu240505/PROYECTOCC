@@ -1,0 +1,284 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "97282",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2025-11-02 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "GV": "0",
+    "ID": "97282"
+  },
+  "detalles": {
+    "nro_partido": "866",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-11-02 13:10:00",
+    "Fecha_fin": "2025-11-02 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulsado DT de Old Christians, se eleva nota."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53416",
+        "Nombre": "JUAN MUGUERZA",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "33189",
+        "Jug_Entra": "THOMAS SCHIMDT",
+        "camiseta": "7",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "21",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "56866",
+        "Jug_Entra": "MATEO AGUIRRE",
+        "camiseta": "12",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "56864",
+        "Jug_Entra": "NICOLAS HARGUINDEGUY",
+        "camiseta": "14",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "47",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "minutos": "58",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45400",
+        "Nombre": "DANIEL DEGEN",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39120",
+        "Nombre": "NURIEL LEWIN",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "43323",
+        "Nombre": "MATIAS LIJTENSTEIN",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "61200",
+        "Nombre": "ARY GUSTAVO RABINO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "37385",
+        "Nombre": "FEDERICO BRENER",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "43319",
+        "Nombre": "ALAN GARFINKEL",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "28319",
+        "Nombre": "MIKAEL LIJTENSTEIN",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52041",
+        "Nombre": "AGUSTIN OLDAK",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "44310",
+        "Nombre": "LUCAS ARON NAHMIAS",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "35092",
+        "Nombre": "NICOLAS POZIOMEK",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "34392",
+        "Nombre": "JUAN PEDRO PEREYRA",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39120",
+        "Jug_Sale": "NURIEL LEWIN",
+        "CarneEntra": "49164",
+        "Jug_Entra": "SEBASTIAN AKERMAN",
+        "camiseta": "5",
+        "minutos": "26"
+      },
+      {
+        "CarneSale": "44310",
+        "Jug_Sale": "LUCAS ARON NAHMIAS",
+        "CarneEntra": "41733",
+        "Jug_Entra": "SEBASTIAN MARTINS",
+        "camiseta": "21",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "43319",
+        "Jug_Sale": "ALAN GARFINKEL",
+        "CarneEntra": "52946",
+        "Jug_Entra": "SEBASTIAN LICHT",
+        "camiseta": "3",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "49164",
+        "Jug_Sale": "SEBASTIAN AKERMAN",
+        "CarneEntra": "52947",
+        "Jug_Entra": "TOMAS BARNETT",
+        "camiseta": "47",
+        "minutos": "83"
+      },
+      {
+        "CarneSale": "35092",
+        "Jug_Sale": "NICOLAS POZIOMEK",
+        "CarneEntra": "24718",
+        "Jug_Entra": "NICOLAS OPER",
+        "camiseta": "11",
+        "minutos": "89"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

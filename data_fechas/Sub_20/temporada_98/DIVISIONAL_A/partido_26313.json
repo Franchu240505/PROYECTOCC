@@ -1,0 +1,268 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" A \"",
+  "fecha": "2",
+  "partido_id": "26313",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2011-05-14 16:00:00",
+    "Cancha": "MICROSULES",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "26313"
+  },
+  "detalles": {
+    "nro_partido": "31",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" A \"",
+    "Cancha": "MICROSULES",
+    "Fecha_Inicio": "2011-05-14 17:45:00",
+    "Fecha_fin": "2011-05-14 17:45:00",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26262",
+        "Nombre": "NICOLAS AGUIRREGARAY",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29460",
+        "Nombre": "MATIAS GIANNI PECORA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33256",
+        "Nombre": "FEDERICO ROGNONI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26828",
+        "Nombre": "JUAN IGNACIO MANERA",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30306",
+        "Nombre": "FACUNDO MIGUEL BUENO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "33796",
+        "Nombre": "HERNAN NUÑEZ",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "29443",
+        "Nombre": "SEBASTIAN GRANOTICH",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "30329",
+        "Nombre": "HERNAN GONZALEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26709",
+        "Nombre": "JOAQUIN ABOAL",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "32471",
+        "Nombre": "PABLO FABIAN VELAZQUEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "27956",
+        "Nombre": "DIEGO MARTIN GOITIA",
+        "camiseta": "31",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29443",
+        "Jug_Sale": "SEBASTIAN GRANOTICH",
+        "CarneEntra": "30697",
+        "Jug_Entra": "DIEGO RODRIGUEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32471",
+        "Jug_Sale": "PABLO FABIAN VELAZQUEZ",
+        "CarneEntra": "34937",
+        "Jug_Entra": "MAXIMILIANO GONZALEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26709",
+        "Jug_Sale": "JOAQUIN ABOAL",
+        "CarneEntra": "26933",
+        "Jug_Entra": "RODRIGO LAURINO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27956",
+        "Jug_Sale": "DIEGO MARTIN GOITIA",
+        "CarneEntra": "34936",
+        "Jug_Entra": "ALEJANDRO DIEGO FACAL",
+        "camiseta": "27",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26933",
+        "Nombre": "RODRIGO LAURINO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27196",
+        "Nombre": "LUIS IGNACIO RAFFO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "32831",
+        "Nombre": "IGNACIO ANDRES PONTE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26731",
+        "Nombre": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30140",
+        "Nombre": "GUZMAN JOSE ALFONSO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "28996",
+        "Nombre": "FRANCISCO INCIARTE",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "32831",
+        "Jug_Sale": "IGNACIO ANDRES PONTE",
+        "CarneEntra": "32278",
+        "Jug_Entra": "JAVIER LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28996",
+        "Jug_Sale": "FRANCISCO INCIARTE",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26731",
+        "Jug_Sale": "JOSE PEDRO ARAMENDIA",
+        "CarneEntra": "33182",
+        "Jug_Entra": "EDUARDO BLENGIO",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

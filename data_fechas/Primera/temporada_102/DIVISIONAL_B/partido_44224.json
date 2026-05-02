@@ -1,0 +1,275 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "7",
+  "partido_id": "44224",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2015-06-14 11:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "OLD SANCA",
+    "GV": "1",
+    "ID": "44224"
+  },
+  "detalles": {
+    "nro_partido": "437",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-06-14 13:00:00",
+    "Fecha_fin": "2015-06-14 13:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD SANCA",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "25",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "28298",
+        "Jug_Entra": "IGNACIO FEDERICO TORRES",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25307",
+        "Jug_Sale": "RAFAEL MARASCIO",
+        "CarneEntra": "25636",
+        "Jug_Entra": "MATEO DANIEL GARCIA",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18570",
+        "Jug_Sale": "SANTIAGO DE VITTA",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20286",
+        "Nombre": "ISMAEL PIGNATTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20294",
+        "Nombre": "SANTIAGO RIANI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "21424",
+        "Nombre": "ALEJANDRO MAÑE",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27083",
+        "Nombre": "NICOLAS DIEGO MOURE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20802",
+        "Nombre": "ALFONSO LICIO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "25769",
+        "Nombre": "FABRICIO RIANI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "26958",
+        "Nombre": "JOAQUIN TRIÑANES",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "26753",
+        "Nombre": "DIEGO MARTIN RIENZI",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "27950",
+        "Nombre": "FEDERICO PIGNATARO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "27153",
+        "Nombre": "RAFAEL OMAR NIETO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21429",
+        "Nombre": "LUCIANO PELUFFO",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26753",
+        "Jug_Sale": "DIEGO MARTIN RIENZI",
+        "CarneEntra": "28773",
+        "Jug_Entra": "SEBASTIAN SCHWARTZ",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26958",
+        "Jug_Sale": "JOAQUIN TRIÑANES",
+        "CarneEntra": "26989",
+        "Jug_Entra": "MARTIN SEBASTIAN RODRIGUEZ",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27950",
+        "Jug_Sale": "FEDERICO PIGNATARO",
+        "CarneEntra": "16122",
+        "Jug_Entra": "DANIEL MARIO SPAGNUOLO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21429",
+        "Jug_Sale": "LUCIANO PELUFFO",
+        "CarneEntra": "25623",
+        "Jug_Entra": "BRUNO ENRICO RUGGIERO",
+        "camiseta": "28",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21429",
+        "Nombre": "LUCIANO PELUFFO",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

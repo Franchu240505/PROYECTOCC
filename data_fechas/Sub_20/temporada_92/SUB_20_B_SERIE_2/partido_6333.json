@@ -1,0 +1,293 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "1",
+  "partido_id": "6333",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2005-04-23 15:35:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "7",
+    "Visitante": "DEPORTIVO MORON",
+    "GV": "0",
+    "ID": "6333"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24051",
+        "Nombre": "MARTIN DE FERRARI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23232",
+        "Jug_Sale": "PEDRO VIERA",
+        "CarneEntra": "18031",
+        "Jug_Entra": "GASTON DANIEL GONZALEZ",
+        "camiseta": "77",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "24191",
+        "Jug_Entra": "FRANCISCO JAVIER ITURRIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23297",
+        "Jug_Sale": "NICOLAS PLATERO",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24191",
+        "Nombre": "FRANCISCO JAVIER ITURRIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25271",
+        "Nombre": "PABLO ANDRES RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "19350",
+        "Nombre": "FEDERICO GONZALEZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22624",
+        "Nombre": "SEBASTIAN GUICHON",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23948",
+        "Nombre": "ALEJANDRO ELIAS MORON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23743",
+        "Nombre": "FEDERICO BOIX",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24180",
+        "Nombre": "FRANCISCO JOSE ERRAZQUIN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24666",
+        "Nombre": "MARTIN OSVALDO AZAMBUJA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24185",
+        "Nombre": "MAXIMILIANO CAAMAÑO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24725",
+        "Nombre": "ANDRES MATIAS MATONTE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22676",
+        "Nombre": "JUAN IGANCIO GARAT",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23958",
+        "Nombre": "SEBASTIAN FEDERICO BRUZZESE",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24666",
+        "Jug_Sale": "MARTIN OSVALDO AZAMBUJA",
+        "CarneEntra": "24185",
+        "Jug_Entra": "MAXIMILIANO CAAMAÑO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24725",
+        "Jug_Sale": "ANDRES MATIAS MATONTE",
+        "CarneEntra": "25317",
+        "Jug_Entra": "GUZMAN FOSALBA",
+        "camiseta": "66",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23948",
+        "Jug_Sale": "ALEJANDRO ELIAS MORON",
+        "CarneEntra": "24148",
+        "Jug_Entra": "PABLO APEZTEGUIA",
+        "camiseta": "99",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23958",
+        "Jug_Sale": "SEBASTIAN FEDERICO BRUZZESE",
+        "CarneEntra": "23780",
+        "Jug_Entra": "JAIME EDMUNDO FERRES",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24185",
+        "Jug_Sale": "MAXIMILIANO CAAMAÑO",
+        "CarneEntra": "24465",
+        "Jug_Entra": "DIEGO NELSON PENONE",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

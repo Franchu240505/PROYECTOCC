@@ -1,0 +1,289 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "96365",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2025-10-04 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "1",
+    "ID": "96365"
+  },
+  "detalles": {
+    "nro_partido": "368",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-10-04 17:25:00",
+    "Fecha_fin": "2025-10-04 17:25:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52697",
+        "Nombre": "JOAQUIN DAVID LEAO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "55223",
+        "Nombre": "SANTINO LAVENTURE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "56856",
+        "Nombre": "JOAQUIN FLEURQUIN",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "52607",
+        "Nombre": "GUZMAN ARECHAVALETA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55250",
+        "Nombre": "TOMAS PEREYRA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "64835",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "56317",
+        "Nombre": "PABLO EZEQUIEL BARRETO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "55212",
+        "Nombre": "PEDRO TORRENDELL",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52688",
+        "Nombre": "FRANCO RAUL CORREA",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52688",
+        "Jug_Sale": "FRANCO RAUL CORREA",
+        "CarneEntra": "54771",
+        "Jug_Entra": "MARTIN MIHALIK",
+        "camiseta": "59",
+        "minutos": "28"
+      },
+      {
+        "CarneSale": "55212",
+        "Jug_Sale": "PEDRO TORRENDELL",
+        "CarneEntra": "55219",
+        "Jug_Entra": "AGUSTIN REBAGLIATTI",
+        "camiseta": "11",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "55250",
+        "Jug_Sale": "TOMAS PEREYRA",
+        "CarneEntra": "62365",
+        "Jug_Entra": "JOSE AGUSTIN BÖCKING",
+        "camiseta": "80",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "55223",
+        "Jug_Sale": "SANTINO LAVENTURE",
+        "CarneEntra": "55225",
+        "Jug_Entra": "FEDERICO JUAN PABLO ALVAREZ",
+        "camiseta": "2",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "52697",
+        "Jug_Sale": "JOAQUIN DAVID LEAO",
+        "CarneEntra": "52622",
+        "Jug_Entra": "NICOLAS CLEMENTE",
+        "camiseta": "77",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "56317",
+        "Jug_Sale": "PABLO EZEQUIEL BARRETO",
+        "CarneEntra": "55211",
+        "Jug_Entra": "SANTIAGO BOUTMY",
+        "camiseta": "8",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "56856",
+        "Jug_Sale": "JOAQUIN FLEURQUIN",
+        "CarneEntra": "65751",
+        "Jug_Entra": "SANTIAGO GOSSWEILER",
+        "camiseta": "42",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52688",
+        "Nombre": "FRANCO RAUL CORREA",
+        "minutos": "5",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56317",
+        "Nombre": "PABLO EZEQUIEL BARRETO",
+        "minutos": "39",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "64758",
+        "Nombre": "SAMUEL VALENTIN RODRIGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53624",
+        "Nombre": "MATEO OURTHE",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "56547",
+        "Nombre": "JUAN FRANCISCO PEREIRO",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "55258",
+        "Nombre": "SANTIAGO GADEA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "52635",
+        "Nombre": "JULIAN ALFONSO SAFI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "54738",
+        "Nombre": "THIAGO MORLAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "51094",
+        "Nombre": "DAMIAN ALMIRON",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "55150",
+        "Nombre": "MANUEL MAZZILLI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "55476",
+        "Nombre": "IGNACIO MELLO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "54737",
+        "Nombre": "LUCAS ALVAREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "54727",
+        "Nombre": "NICOLAS LUCA CALABOZO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55258",
+        "Jug_Sale": "SANTIAGO GADEA",
+        "CarneEntra": "61039",
+        "Jug_Entra": "FELIPE SOBRAL",
+        "camiseta": "50",
+        "minutos": "50"
+      },
+      {
+        "CarneSale": "55150",
+        "Jug_Sale": "MANUEL MAZZILLI",
+        "CarneEntra": "55602",
+        "Jug_Entra": "CAETANO MARRONE",
+        "camiseta": "11",
+        "minutos": "61"
+      },
+      {
+        "CarneSale": "51094",
+        "Jug_Sale": "DAMIAN ALMIRON",
+        "CarneEntra": "65529",
+        "Jug_Entra": "GONZALO CASTILLO",
+        "camiseta": "66",
+        "minutos": "70"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "54727",
+        "Nombre": "NICOLAS LUCA CALABOZO",
+        "minutos": "24",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

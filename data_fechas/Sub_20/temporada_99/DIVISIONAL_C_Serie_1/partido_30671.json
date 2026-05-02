@@ -1,0 +1,266 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \" C \" Serie 1",
+  "fecha": "4",
+  "partido_id": "30671",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2012-05-26 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "COLEGIO Y LICEO INGLES",
+    "GV": "0",
+    "ID": "30671"
+  },
+  "detalles": {
+    "nro_partido": "92",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \" Serie 1",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-05-26 17:40:00",
+    "Fecha_fin": "2012-05-26 17:40:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "COLEGIO Y LICEO INGLES",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "28703",
+        "Nombre": "JUAN MARIA DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33881",
+        "Nombre": "JUAN URIA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30216",
+        "Nombre": "JOAQUIN MARQUES",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33117",
+        "Nombre": "IGNACIO AGUSTIN KROGER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28421",
+        "Nombre": "JOSE JAOQUIN BOIX",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "30908",
+        "Nombre": "DIEGO CLAVERA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "33524",
+        "Nombre": "NICOLAS CHIANCONE",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30216",
+        "Jug_Sale": "JOAQUIN MARQUES",
+        "CarneEntra": "32366",
+        "Jug_Entra": "FELIPE ALONSO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "30908",
+        "Jug_Sale": "DIEGO CLAVERA",
+        "CarneEntra": "28240",
+        "Jug_Entra": "ALBERTO JUAN BOCKING",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33524",
+        "Jug_Sale": "NICOLAS CHIANCONE",
+        "CarneEntra": "31289",
+        "Jug_Entra": "NICOLAS DELAFOND",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28421",
+        "Jug_Sale": "JOSE JAOQUIN BOIX",
+        "CarneEntra": "32831",
+        "Jug_Entra": "IGNACIO ANDRES PONTE",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32809",
+        "Nombre": "NICOLAS PENA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35012",
+        "Nombre": "FELIPE BRUSCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37888",
+        "Nombre": "NICOLAS ALBERTO MARTEGANI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "36144",
+        "Nombre": "MAURICIO SPERANZA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "30328",
+        "Nombre": "FACUNDO KACHELE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37576",
+        "Nombre": "AGUSTIN ROGNONI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "30184",
+        "Nombre": "PEDRO BOADO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "30835",
+        "Nombre": "RODRIGO LUIS PASTOR",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "30121",
+        "Nombre": "FACUNDO BERHOUET",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "30238",
+        "Nombre": "SANTIAGO FERRARI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35774",
+        "Nombre": "FRANCISCOA RENZO PASTOR",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35135",
+        "Nombre": "JULIAN PINTOS",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30835",
+        "Jug_Sale": "RODRIGO LUIS PASTOR",
+        "CarneEntra": "30192",
+        "Jug_Entra": "JUAN IGNACIO SCHMIDT",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37888",
+        "Jug_Sale": "NICOLAS ALBERTO MARTEGANI",
+        "CarneEntra": "30885",
+        "Jug_Entra": "AGUSTIN IGLESIAS",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35135",
+        "Jug_Sale": "JULIAN PINTOS",
+        "CarneEntra": "30835",
+        "Jug_Entra": "RODRIGO LUIS PASTOR",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

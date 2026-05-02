@@ -1,0 +1,237 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "76462",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2022-05-29 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "5",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "3",
+    "ID": "76462"
+  },
+  "detalles": {
+    "nro_partido": "42",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-05-29 13:33:00",
+    "Fecha_fin": "2022-05-29 13:33:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "33",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "39",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "47",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "50",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "minutos": "20",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50503",
+        "Nombre": "AGUSTIN NADAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53095",
+        "Nombre": "MARTIN PEZZATTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40685",
+        "Nombre": "DIEGO GASTON COLL",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "53352",
+        "Nombre": "DIEGO FEDERICO CAMPS",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "40073",
+        "Nombre": "JOAQUIN AVEDISIAN",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "31037",
+        "Nombre": "JOHN CHRISTOPHER AYALA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "41486",
+        "Nombre": "MATIAS GABRIEL PRADO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "29449",
+        "Nombre": "JAVIER MAGNONE",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "44034",
+        "Nombre": "HORACIO RODRIGUEZ",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "41326",
+        "Nombre": "FRANCO POLACCHINI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24833",
+        "Nombre": "PABLO SASIAIN",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "24833",
+        "Nombre": "PABLO SASIAIN",
+        "minutos": "89",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40073",
+        "Nombre": "JOAQUIN AVEDISIAN",
+        "minutos": "65",
+        "EnContra": "1"
+      },
+      {
+        "carne": "41326",
+        "Nombre": "FRANCO POLACCHINI",
+        "minutos": "59",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "11",
+  "partido_id": "20355",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2009-08-23 10:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "SUDAMERICA UNIVERSITARIO",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "20355"
+  },
+  "detalles": {
+    "nro_partido": "734",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2009-08-23 11:50:00",
+    "Fecha_fin": "2009-08-23 11:50:00",
+    "Locatario": "SUDAMERICA UNIVERSITARIO",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23541",
+        "Nombre": "MANUEL PEREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20424",
+        "Nombre": "FEDERICO GONZALO GOMEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26843",
+        "Nombre": "JERONIMO JUAN TOYOS",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21491",
+        "Nombre": "DIEGO ESTAVILLO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24018",
+        "Nombre": "CESAR FERNANDO CACERES",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25896",
+        "Nombre": "HERNAN ARCAUS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28714",
+        "Nombre": "GABRIEL ARRUTI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "24676",
+        "Nombre": "MAXIMILIANO HUMBERTO CORRALES",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22243",
+        "Nombre": "JOAQUIN TOYOS",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24600",
+        "Nombre": "GABRIEL ANTONIO FARCILLI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "32202",
+        "Nombre": "DARIO MARTIN PIZANO",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25896",
+        "Jug_Sale": "HERNAN ARCAUS",
+        "CarneEntra": "32692",
+        "Jug_Entra": "FERNANDO ANDRES LOPEZ",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22243",
+        "Jug_Sale": "JOAQUIN TOYOS",
+        "CarneEntra": "16897",
+        "Jug_Entra": "ALVARO MARTIN VIERA",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21491",
+        "Nombre": "DIEGO ESTAVILLO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22243",
+        "Nombre": "JOAQUIN TOYOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25896",
+        "Nombre": "HERNAN ARCAUS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21639",
+        "Jug_Sale": "EDUARDO GABRIEL PEIRANO",
+        "CarneEntra": "32615",
+        "Jug_Entra": "HORACIO FERNANDEZ",
+        "camiseta": "25",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

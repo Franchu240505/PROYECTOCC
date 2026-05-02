@@ -1,0 +1,291 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub-20 B Camp. y Ascen.",
+  "fecha": "5",
+  "partido_id": "11636",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2006-10-30 20:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "OLD SAMPA CLUB",
+    "GV": "4",
+    "ID": "11636"
+  },
+  "detalles": {
+    "nro_partido": "430",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "Sub-20 B Camp. y Ascen.",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-10-30 22:20:00",
+    "Fecha_fin": "2006-10-30 22:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "OLD SAMPA CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "25121",
+        "Jug_Entra": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "23981",
+        "Jug_Entra": "NICOLAS NAYA",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25121",
+        "Nombre": "AGUSTIN GIOSCIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27086",
+        "Nombre": "PEDRO REGA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24413",
+        "Nombre": "ISMAEL JORGE FRANCO",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23414",
+        "Nombre": "MARTIN JOSE GARI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21633",
+        "Nombre": "MARTIN DURAN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23714",
+        "Nombre": "MAURICIO DANIEL MEDINA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22533",
+        "Nombre": "DIEGO BORJA CARBON",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21634",
+        "Nombre": "MATIAS CALACHA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23363",
+        "Nombre": "ALEJANDRO CALACHA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23369",
+        "Nombre": "ALFONSO TOMAS ROSSI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24995",
+        "Nombre": "SANTIAGO AROCENA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23364",
+        "Nombre": "GASTON HORACIO GIBERNAU",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23369",
+        "Jug_Sale": "ALFONSO TOMAS ROSSI",
+        "CarneEntra": "23361",
+        "Jug_Entra": "ALEJANDRO REYES",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21634",
+        "Nombre": "MATIAS CALACHA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23414",
+        "Nombre": "MARTIN JOSE GARI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23414",
+        "Nombre": "MARTIN JOSE GARI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23714",
+        "Nombre": "MAURICIO DANIEL MEDINA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

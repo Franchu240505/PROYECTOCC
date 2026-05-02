@@ -1,0 +1,228 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "8",
+  "partido_id": "44106",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2015-06-06 13:30:00",
+    "Cancha": "CITY PARK",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "WANDERERS",
+    "GV": "0",
+    "ID": "44106"
+  },
+  "detalles": {
+    "nro_partido": "168",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "CITY PARK",
+    "Fecha_Inicio": "2015-06-06 15:30:00",
+    "Fecha_fin": "2015-06-06 15:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "WANDERERS",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "39427",
+        "Nombre": "JUAN PEDRO CALANDRA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42273",
+        "Nombre": "RODRIGO SEBASTIAN BECERRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40787",
+        "Nombre": "ALVARO AGUSTIN QUINTANA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37220",
+        "Nombre": "ENZO FEDERICO GROSSO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "38496",
+        "Nombre": "NICOLAS OTERO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "42780",
+        "Nombre": "IGNACIO DARWIN GONZALEZ",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "37235",
+        "Nombre": "FEDERICO TOMAS CASTRO",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39475",
+        "Nombre": "GONZALO POU",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "44195",
+        "Nombre": "FABIAN PEREYRA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "39692",
+        "Nombre": "SEBASTIAN DAVID IBARRA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "37182",
+        "Nombre": "SANTIAGO MALLO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "44196",
+        "Nombre": "CAIA RODOLFO MORALES",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "38496",
+        "Jug_Sale": "NICOLAS OTERO",
+        "CarneEntra": "42273",
+        "Jug_Entra": "RODRIGO SEBASTIAN BECERRA",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "44196",
+        "Jug_Sale": "CAIA RODOLFO MORALES",
+        "CarneEntra": "40689",
+        "Jug_Entra": "DIEGO COITIÑO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37182",
+        "Jug_Sale": "SANTIAGO MALLO",
+        "CarneEntra": "39475",
+        "Jug_Entra": "GONZALO POU",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

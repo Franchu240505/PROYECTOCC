@@ -1,0 +1,253 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"B\" PERMANENCIA",
+  "fecha": "5",
+  "partido_id": "46813",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2015-10-24 16:30:00",
+    "Cancha": "LANDIA",
+    "Locatario": "BODY FACTORY",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "5",
+    "ID": "46813"
+  },
+  "detalles": {
+    "nro_partido": "450",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"B\" PERMANENCIA",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2015-10-24 18:15:00",
+    "Fecha_fin": "2015-10-24 18:15:00",
+    "Locatario": "BODY FACTORY",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44542",
+        "Nombre": "EUGENIO ALEXANDER RODRIGUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "44707",
+        "Nombre": "MAXIMILIANO RODRIGUEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "41758",
+        "Nombre": "GASTON NICOLAS BEMUDEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "44508",
+        "Nombre": "NAHUEL BEGUE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "43508",
+        "Nombre": "JHOJAN JLEANDRO OMAÑA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "43511",
+        "Nombre": "FABIAN AUGUSTO SUAREZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43237",
+        "Nombre": "CHRISTOPHER LEONEL CACERES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44708",
+        "Nombre": "NICOLAS MARTELLI",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "41735",
+        "Nombre": "OSCAR GASTON PEREYRA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "44640",
+        "Nombre": "LUCAS GRAÑA",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39427",
+        "Nombre": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "36002",
+        "Jug_Sale": "SANTIAGO MANUEL NARANCIO",
+        "CarneEntra": "37187",
+        "Jug_Entra": "GUILLERMO DEAL",
+        "camiseta": "97",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39424",
+        "Jug_Sale": "JUAN MARTIN CALABUIG",
+        "CarneEntra": "43762",
+        "Jug_Entra": "ALFONSO MARQUES",
+        "camiseta": "31",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37170",
+        "Jug_Sale": "SEBASTIAN REGULES",
+        "CarneEntra": "42178",
+        "Jug_Entra": "JUAN MIGUEL ALVAREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "41900",
+        "Jug_Entra": "TOMAS RODRIGUEZ",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "38559",
+        "Nombre": "JUAN PABLO GARCIA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

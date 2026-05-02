@@ -1,0 +1,272 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "6",
+  "partido_id": "23067",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2010-06-20 10:10:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CENTRO GALLEGO",
+    "GV": "1",
+    "ID": "23067"
+  },
+  "detalles": {
+    "nro_partido": "384",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-06-20 12:00:00",
+    "Fecha_fin": "2010-06-20 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "CENTRO GALLEGO",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "18061",
+        "Jug_Entra": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23721",
+        "Nombre": "RODRIGO ALVAREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23018",
+        "Nombre": "AGUSTIN MARTELLA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28087",
+        "Nombre": "GONZALO HARO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21127",
+        "Nombre": "JOSE AGUSTIN ALVAREZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21126",
+        "Nombre": "SEBASTIAN MANGGINI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "19234",
+        "Nombre": "GABRIEL FAGETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "28093",
+        "Nombre": "JORGE RODRIGO SERE",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "25255",
+        "Nombre": "BRUNNO GABRIEL ZUPPARDI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "30580",
+        "Nombre": "MARTIN FAGALDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "31869",
+        "Nombre": "JUAN ANDRES NIN",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "22828",
+        "Nombre": "BRUNO IGNACIO FIORENTINO",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30580",
+        "Jug_Sale": "MARTIN FAGALDE",
+        "CarneEntra": "22827",
+        "Jug_Entra": "XAN ISMAEL GONZALEZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25255",
+        "Jug_Sale": "BRUNNO GABRIEL ZUPPARDI",
+        "CarneEntra": "17816",
+        "Jug_Entra": "CARLOS LEANDRO MARTINEZ",
+        "camiseta": "36",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22828",
+        "Jug_Sale": "BRUNO IGNACIO FIORENTINO",
+        "CarneEntra": "26372",
+        "Jug_Entra": "PABLO COSTANIAN",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21126",
+        "Jug_Sale": "SEBASTIAN MANGGINI",
+        "CarneEntra": "18763",
+        "Jug_Entra": "LEONARDO GASTON DIAZ",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18763",
+        "Nombre": "LEONARDO GASTON DIAZ",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

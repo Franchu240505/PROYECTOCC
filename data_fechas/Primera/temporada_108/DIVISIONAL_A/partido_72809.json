@@ -1,0 +1,255 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "13",
+  "partido_id": "72809",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2021-10-03 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "CIRCULO DE TENIS MONTEVIDEO",
+    "GV": "0",
+    "ID": "72809"
+  },
+  "detalles": {
+    "nro_partido": "98",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-10-03 12:49:00",
+    "Fecha_fin": "2021-10-03 12:49:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "minutos": "60",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "22",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "31382",
+        "Nombre": "NICOLAS VICENTE DE TORO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "45391",
+        "Nombre": "FELIPE MOROSOFF",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "54875",
+        "Nombre": "DANIEL SILVERA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23446",
+        "Nombre": "DIEGO GIMENEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "41612",
+        "Nombre": "NICOLAS VARELA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42648",
+        "Nombre": "AGUSTIN JOSE PODESTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21536",
+        "Nombre": "FRANCISCO SEBASTIAN FRONTINI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20875",
+        "Nombre": "JUAN ANDRES AREOSA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "53909",
+        "Nombre": "LUCAS EZEQUIEL BARIETTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "34891",
+        "Nombre": "NICOLAS CHAIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "43095",
+        "Nombre": "FACUNDO SEBASTIAN LÒPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45391",
+        "Jug_Sale": "FELIPE MOROSOFF",
+        "CarneEntra": "42509",
+        "Jug_Entra": "JUAN PABLO MUÑOZ",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "21536",
+        "Jug_Sale": "FRANCISCO SEBASTIAN FRONTINI",
+        "CarneEntra": "49436",
+        "Jug_Entra": "FRANCISCO LEGORBURU",
+        "camiseta": "11",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "43095",
+        "Jug_Sale": "FACUNDO SEBASTIAN LÒPEZ",
+        "CarneEntra": "48462",
+        "Jug_Entra": "JUAN MIGUEL NOCETTI",
+        "camiseta": "26",
+        "minutos": "75"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "NICOLAS VICENTE DE TORO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

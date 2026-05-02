@@ -1,0 +1,241 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Final Sub-20 Plata",
+  "fecha": "1",
+  "partido_id": "12142",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2006-12-09 19:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "GV": "2",
+    "ID": "12142"
+  },
+  "detalles": {
+    "nro_partido": "503",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "4",
+    "Divisional": "Final Sub-20 Plata",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2006-12-09 20:50:00",
+    "Fecha_fin": "2006-12-09 20:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "24317",
+        "Nombre": "DIEGO IGNACIO PUPPO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19607",
+        "Nombre": "NICOLAS GRANDAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26224",
+        "Nombre": "FEDERICO MARTIN MARROCHE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "25038",
+        "Nombre": "MATIAS CANEPA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "26532",
+        "Nombre": "JUAN BAUTISTA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "25185",
+        "Nombre": "MATIAS IGNACIO OBELAR",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27521",
+        "Nombre": "JUAN MANUEL SAVIO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "25234",
+        "Nombre": "SANTIAGO NICOLAS MORATORIO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25129",
+        "Nombre": "ALEJANDRO AGUSTIN LEMOS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22252",
+        "Nombre": "JUAN PABLO DIAZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "19616",
+        "Nombre": "BRUNO CARLOS VOLONTERIO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "25371",
+        "Nombre": "SANTIAGO RAMIS",
+        "camiseta": "4",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25234",
+        "Jug_Sale": "SANTIAGO NICOLAS MORATORIO",
+        "CarneEntra": "26732",
+        "Jug_Entra": "MAXIMILIANO FALCON",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25129",
+        "Jug_Sale": "ALEJANDRO AGUSTIN LEMOS",
+        "CarneEntra": "19695",
+        "Jug_Entra": "JUAN ANDRES HONTAN",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25185",
+        "Jug_Sale": "MATIAS IGNACIO OBELAR",
+        "CarneEntra": "27523",
+        "Jug_Entra": "JUAN FRANCISCO PEDROZO",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19695",
+        "Nombre": "JUAN ANDRES HONTAN",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "25129",
+        "Nombre": "ALEJANDRO AGUSTIN LEMOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

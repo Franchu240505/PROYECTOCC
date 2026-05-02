@@ -1,0 +1,275 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "8",
+  "partido_id": "8641",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2005-10-22 18:10:00",
+    "Cancha": "FUERZA AEREA",
+    "Locatario": "CLUB FUERZA AEREA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "8641"
+  },
+  "detalles": {
+    "nro_partido": "324",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "FUERZA AEREA",
+    "Fecha_Inicio": "2005-10-22 19:55:00",
+    "Fecha_fin": "2005-10-22 19:55:00",
+    "Locatario": "CLUB FUERZA AEREA",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25208",
+        "Nombre": "DIEGO MARTIN NOBLE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21330",
+        "Nombre": "IGNACIO CAIRUS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24555",
+        "Nombre": "DIEGO TARAMASCO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25991",
+        "Nombre": "FEDERICO BARDIER",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21333",
+        "Nombre": "GUSTAVO DANIEL GESTIDO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "21451",
+        "Nombre": "DIEGO FERNANDO ELIZONDO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "19536",
+        "Nombre": "PABLO FEDERICO SAVIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "25894",
+        "Nombre": "SEBASTIAN AMIR OLIVERA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "21319",
+        "Nombre": "MARCELO TARAMASCO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "21705",
+        "Nombre": "LUIS MATHIAS CANO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "21318",
+        "Nombre": "PABLO DANIEL REINOSO",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25991",
+        "Jug_Sale": "FEDERICO BARDIER",
+        "CarneEntra": "25621",
+        "Jug_Entra": "FABRICE ALBERT DESMULLIER",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21451",
+        "Jug_Sale": "DIEGO FERNANDO ELIZONDO",
+        "CarneEntra": "20832",
+        "Jug_Entra": "DARIO LEANDRO GOMEZ",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25894",
+        "Jug_Sale": "SEBASTIAN AMIR OLIVERA",
+        "CarneEntra": "23228",
+        "Jug_Entra": "NICOLAS BELLA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21319",
+        "Jug_Sale": "MARCELO TARAMASCO",
+        "CarneEntra": "25130",
+        "Jug_Entra": "FABRIZIO APELLANIZ",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19536",
+        "Jug_Sale": "PABLO FEDERICO SAVIA",
+        "CarneEntra": "25133",
+        "Jug_Entra": "RODOLFO JAVIER CAMARA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21318",
+        "Nombre": "PABLO DANIEL REINOSO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO CAIRUS",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "GUSTAVO DANIEL GESTIDO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "25121",
+        "Nombre": "AGUSTIN GIOSCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25121",
+        "Jug_Sale": "AGUSTIN GIOSCIA",
+        "CarneEntra": "22164",
+        "Jug_Entra": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

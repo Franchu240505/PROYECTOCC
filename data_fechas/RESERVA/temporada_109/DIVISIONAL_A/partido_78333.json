@@ -1,0 +1,245 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "13",
+  "partido_id": "78333",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2022-08-13 11:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "TENIS EL PINAR",
+    "GV": "1",
+    "ID": "78333"
+  },
+  "detalles": {
+    "nro_partido": "97",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-08-13 13:20:00",
+    "Fecha_fin": "2022-08-13 13:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "TENIS EL PINAR",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "77",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "minutos": "60",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45220",
+        "Nombre": "THOMAS SHEPPARD",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "34812",
+        "Nombre": "FELIPE MOTTA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40530",
+        "Nombre": "IGNACIO DEGENER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "50898",
+        "Nombre": "SANTIAGO MARTIN CASENAVE",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "45225",
+        "Nombre": "LAUTARO PEREZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35020",
+        "Nombre": "FEDERICO YANNUZZI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "39002",
+        "Nombre": "FEDERICO LOURTET",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45224",
+        "Nombre": "MARTIN NUÑEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39703",
+        "Nombre": "GUILLERMO DANIEL TENCA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "45505",
+        "Nombre": "SANTIAGO DANIEL TORRES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "36992",
+        "Nombre": "AGUSTIN RAMOS",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39002",
+        "Jug_Sale": "FEDERICO LOURTET",
+        "CarneEntra": "38029",
+        "Jug_Entra": "NICOLAS AMOEDO",
+        "camiseta": "20",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "50898",
+        "Jug_Sale": "SANTIAGO MARTIN CASENAVE",
+        "CarneEntra": "40761",
+        "Jug_Entra": "MAXIMILIANO SIENRA",
+        "camiseta": "16",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "40530",
+        "Jug_Sale": "IGNACIO DEGENER",
+        "CarneEntra": "46219",
+        "Jug_Entra": "SANTIAGO SCAFFO",
+        "camiseta": "6",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "45225",
+        "Jug_Sale": "LAUTARO PEREZ",
+        "CarneEntra": "39911",
+        "Jug_Entra": "LORENZO RAUL TENCA",
+        "camiseta": "23",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "45505",
+        "Nombre": "SANTIAGO DANIEL TORRES",
+        "minutos": "61",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

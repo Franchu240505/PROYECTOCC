@@ -1,0 +1,301 @@
+{
+  "temporada": "99",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "2",
+  "partido_id": "30160",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2012-05-06 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "GV": "2",
+    "ID": "30160"
+  },
+  "detalles": {
+    "nro_partido": "99",
+    "temporada": "AÑO 2012",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2012-05-06 11:55:00",
+    "Fecha_fin": "2012-05-06 11:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "ODONTOLOGIA UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "18068",
+        "Nombre": "DIEGO BERCIANOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35280",
+        "Jug_Sale": "FELIPE ARTAGAVEYTIA",
+        "CarneEntra": "25307",
+        "Jug_Entra": "RAFAEL MARASCIO",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26433",
+        "Jug_Sale": "FEDERICO DE LEON",
+        "CarneEntra": "29224",
+        "Jug_Entra": "FRANCISCO MARTIN ASTIGARRAGA",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "35280",
+        "Nombre": "FELIPE ARTAGAVEYTIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27894",
+        "Nombre": "JOAQUIN STEBRICH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35517",
+        "Nombre": "GONZALO GASTON CROSI",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "12682",
+        "Nombre": "PABLO DANIEL BURDIN",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19235",
+        "Nombre": "JAVIER ANDRES PEÑALOZA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "37675",
+        "Nombre": "JUAN MANUEL DENIS",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "20659",
+        "Nombre": "YAMANDU NICOLAS SAMURIO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "31778",
+        "Nombre": "LUIS ANDRES LOPEZ",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "33096",
+        "Nombre": "DIEGO MARTIN ALOY",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "14545",
+        "Nombre": "MAURO EDUARDO COSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19945",
+        "Nombre": "MARCELO CID DE LA PAZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32161",
+        "Nombre": "DIEGO SEBASTIAN ROSSI",
+        "camiseta": "20",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19235",
+        "Jug_Sale": "JAVIER ANDRES PEÑALOZA",
+        "CarneEntra": "31089",
+        "Jug_Entra": "SANTIAGO MOREIRA",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20659",
+        "Jug_Sale": "YAMANDU NICOLAS SAMURIO",
+        "CarneEntra": "30285",
+        "Jug_Entra": "GONZALO MENONI",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19945",
+        "Jug_Sale": "MARCELO CID DE LA PAZ",
+        "CarneEntra": "23766",
+        "Jug_Entra": "SEBASTIAN DE MARTINO",
+        "camiseta": "45",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33096",
+        "Jug_Sale": "DIEGO MARTIN ALOY",
+        "CarneEntra": "27239",
+        "Jug_Entra": "RODRIGO SEBASTIAN PINTOS",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35517",
+        "Jug_Sale": "GONZALO GASTON CROSI",
+        "CarneEntra": "19945",
+        "Jug_Entra": "MARCELO CID DE LA PAZ",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31778",
+        "Nombre": "LUIS ANDRES LOPEZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "32161",
+        "Nombre": "DIEGO SEBASTIAN ROSSI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

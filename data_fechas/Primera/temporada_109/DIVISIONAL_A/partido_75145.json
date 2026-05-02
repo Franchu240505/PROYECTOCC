@@ -1,0 +1,306 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "1",
+  "partido_id": "75145",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2022-04-03 09:00:00",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Locatario": "A.E.B.U",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "75145"
+  },
+  "detalles": {
+    "nro_partido": "5",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "CAMPO DEP. COLEGIO INGLES",
+    "Fecha_Inicio": "2022-04-03 11:00:00",
+    "Fecha_fin": "2022-04-03 11:00:00",
+    "Locatario": "A.E.B.U",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44959",
+        "Nombre": "FEDERICO NICOLAS COLMAN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28272",
+        "Nombre": "SERGIO IGNACIO VICO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23379",
+        "Nombre": "GONZALO REYES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "28388",
+        "Nombre": "JOAQUIN LIPSKIND",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "26213",
+        "Nombre": "IVAN BOUISSA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "26539",
+        "Nombre": "JUAN IGNACIO RAMOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "31386",
+        "Nombre": "IGNACIO MORATORIO",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22171",
+        "Nombre": "MARTIN JAVIER SOSA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "26107",
+        "Nombre": "ISMAEL RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "47563",
+        "Nombre": "EMILIANO MESONES",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22171",
+        "Jug_Sale": "MARTIN JAVIER SOSA",
+        "CarneEntra": "32792",
+        "Jug_Entra": "RODRIGO RISSOTTO",
+        "camiseta": "7",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "28272",
+        "Jug_Sale": "SERGIO IGNACIO VICO",
+        "CarneEntra": "48154",
+        "Jug_Entra": "AGUSTIN ALBONIGA MAYOR",
+        "camiseta": "23",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "31386",
+        "Jug_Sale": "IGNACIO MORATORIO",
+        "CarneEntra": "28706",
+        "Jug_Entra": "GONZALO DE PENA",
+        "camiseta": "19",
+        "minutos": "82"
+      },
+      {
+        "CarneSale": "44959",
+        "Jug_Sale": "FEDERICO NICOLAS COLMAN",
+        "CarneEntra": "48538",
+        "Jug_Entra": "GONZALO CARRERA",
+        "camiseta": "8",
+        "minutos": "82"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "28388",
+        "Nombre": "JOAQUIN LIPSKIND",
+        "minutos": "34",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31386",
+        "Nombre": "IGNACIO MORATORIO",
+        "minutos": "73",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MARTIN JAVIER SOSA"
+      },
+      {
+        "Nombre": "SERGIO IGNACIO VICO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "22",
+        "minutos": "20"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "28",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "78",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "8",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "30",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATIAS HAM"
+      }
+    ],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "temporada": "101",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" B \"",
+  "fecha": "8",
+  "partido_id": "39288",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2014-06-22 11:00:00",
+    "Cancha": "RACING PARQUE UNIVERSITARIO",
+    "Locatario": "CRANDON UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "39288"
+  },
+  "detalles": {
+    "nro_partido": "536",
+    "temporada": "AÑO 2014",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" B \"",
+    "Cancha": "RACING PARQUE UNIVERSITARIO",
+    "Fecha_Inicio": "2014-06-22 13:00:00",
+    "Fecha_fin": "2014-06-22 13:00:00",
+    "Locatario": "CRANDON UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": "El jugador Nº19 de Crandon Sr. Matias Livchich (NºCédula 4869255-2), quien disputó el partido ingresando en el segundo tiempo, no está fichado en dicho club, sino en Montevideo Cricket."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "28362",
+        "Nombre": "JUAN PABLO MARSICANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41022",
+        "Nombre": "SANTIAGO ROSSO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "19298",
+        "Nombre": "GERMAN FEDERICO MOTTOLA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16179",
+        "Nombre": "MARTIN BARRENECHEA",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "27667",
+        "Nombre": "HUGO AGUSTIN NIETO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27517",
+        "Nombre": "GONZALO BORGES",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21440",
+        "Nombre": "GONZALO RIENZI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "36170",
+        "Nombre": "MAURICIO ANDRES GONZALEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "27057",
+        "Nombre": "MAXIMILIANO AREL JACHOIAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "27641",
+        "Nombre": "MAXIMILIANO CESAR PARDO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "30232",
+        "Nombre": "MATIAS COPPOLA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30232",
+        "Jug_Sale": "MATIAS COPPOLA",
+        "CarneEntra": "35022",
+        "Jug_Entra": "IGNACIO RAMON GONZALEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27641",
+        "Jug_Sale": "MAXIMILIANO CESAR PARDO",
+        "CarneEntra": "27151",
+        "Jug_Entra": "AGUSTIN MONTEVERDI",
+        "camiseta": "2",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MARTIN BARRENECHEA",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29796",
+        "Nombre": "JUAN IGNACIO PUPPO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "3",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29796",
+        "Jug_Sale": "JUAN IGNACIO PUPPO",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28042",
+        "Jug_Sale": "ALFONSO ROBERTO PAULLIER",
+        "CarneEntra": "38867",
+        "Jug_Entra": "MATEO PALLARES",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "32809",
+        "Jug_Entra": "NICOLAS PENA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "30140",
+        "Jug_Entra": "GUZMAN JOSE ALFONSO",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

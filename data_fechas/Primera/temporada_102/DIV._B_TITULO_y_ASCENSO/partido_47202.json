@@ -1,0 +1,298 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV. \"B\" TITULO y ASCENSO",
+  "fecha": "4",
+  "partido_id": "47202",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2015-11-21 19:00:00",
+    "Cancha": "BRITISH SCHOOL",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "47202"
+  },
+  "detalles": {
+    "nro_partido": "1290",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV. \"B\" TITULO y ASCENSO",
+    "Cancha": "BRITISH SCHOOL",
+    "Fecha_Inicio": "2015-11-21 21:00:00",
+    "Fecha_fin": "2015-11-21 21:00:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Al termianar el partido, parciales de OCC ingresan al campo de juego a protestar, insultar y amenazar con golpear al arbitro. El delegado no firmó el formualrio porque denuncia que el arbitro insultó a un jugador, y eso no sucedió. "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26399",
+        "Nombre": "SEBASTIAN MERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "26389",
+        "Nombre": "MARTIN JOSE DONAGARAY",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "26390",
+        "Nombre": "ROBERTO MATIAS GIMENEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22762",
+        "Nombre": "SEBASTIAN CERSOSIMO",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20192",
+        "Nombre": "MARTIN RAFAEL CARDOSO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26849",
+        "Nombre": "SANTIAGO JAVIER HERBON",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "26395",
+        "Nombre": "SANTIAGO JOSE DE HAEDO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32038",
+        "Nombre": "LUCAS MARIA GARCIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21640",
+        "Nombre": "FEDERICO VILASECA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26972",
+        "Nombre": "JUAN MANUEL MUSETTI",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21640",
+        "Jug_Sale": "FEDERICO VILASECA",
+        "CarneEntra": "28946",
+        "Jug_Entra": "GUSTAVO JUAN HEBER",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "32038",
+        "Jug_Sale": "LUCAS MARIA GARCIA",
+        "CarneEntra": "36101",
+        "Jug_Entra": "SANTIAGO AGUSTIN GARAT",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26972",
+        "Jug_Sale": "JUAN MANUEL MUSETTI",
+        "CarneEntra": "16225",
+        "Jug_Entra": "NICOLAS JUAN BRAUSE",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26849",
+        "Nombre": "SANTIAGO JAVIER HERBON",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "33361",
+        "Nombre": "GERONIMO CASSONI",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25636",
+        "Nombre": "MATEO DANIEL GARCIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "15398",
+        "Nombre": "PABLO CRISTOBO",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25307",
+        "Nombre": "RAFAEL MARASCIO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "99",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "29797",
+        "Jug_Entra": "JAVIER SARTORI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25307",
+        "Jug_Sale": "RAFAEL MARASCIO",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24947",
+        "Jug_Sale": "GONZALO NAYA",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "38867",
+        "Jug_Entra": "MATEO PALLARES",
+        "camiseta": "4",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "MATIAS CROSTA",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "PABLO CRISTOBO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

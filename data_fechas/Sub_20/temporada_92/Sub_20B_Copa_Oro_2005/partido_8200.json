@@ -1,0 +1,245 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Sub 20B Copa Oro 2005",
+  "fecha": "4",
+  "partido_id": "8200",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2005-09-28 20:00:00",
+    "Cancha": "CANCHA A FIJAR",
+    "Locatario": "CLUB DE GOLF",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "8200"
+  },
+  "detalles": {
+    "nro_partido": "278",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "99",
+    "Divisional": "Sub 20B Copa Oro 2005",
+    "Cancha": "CANCHA A FIJAR",
+    "Fecha_Inicio": "2005-09-28 21:50:00",
+    "Fecha_fin": "2005-09-28 21:50:00",
+    "Locatario": "CLUB DE GOLF",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20995",
+        "Nombre": "PABLO SEBASTIAN FUENTES",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21956",
+        "Nombre": "AGUSTIN DE FREITAS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22586",
+        "Nombre": "MAURICIO NIN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "25297",
+        "Nombre": "MAXIMILIANO GARCIA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21258",
+        "Nombre": "GERMAN TRECCA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "23018",
+        "Nombre": "AGUSTIN MARTELLA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "25224",
+        "Nombre": "HECTOR JULIO GARCILAZO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18316",
+        "Nombre": "ANDRES AITCIN",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "22616",
+        "Nombre": "LUIS IGNACIO CHIFTEIAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22598",
+        "Nombre": "CAMILO ANIBAL GUTIERREZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21259",
+        "Nombre": "JAVIER BLANCO",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25224",
+        "Jug_Sale": "HECTOR JULIO GARCILAZO",
+        "CarneEntra": "25805",
+        "Jug_Entra": "LIBER MANUEL GUTIERREZ",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25297",
+        "Jug_Sale": "MAXIMILIANO GARCIA",
+        "CarneEntra": "22727",
+        "Jug_Entra": "DIEGO HARO",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "22436",
+        "Nombre": "FELIPE PELZEL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "18311",
+        "Nombre": "DANIEL NICOLAS RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18031",
+        "Jug_Sale": "GASTON DANIEL GONZALEZ",
+        "CarneEntra": "24947",
+        "Jug_Entra": "GONZALO NAYA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23232",
+        "Jug_Sale": "PEDRO VIERA",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18311",
+        "Jug_Sale": "DANIEL NICOLAS RUBIO",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22436",
+        "Jug_Sale": "FELIPE PELZEL",
+        "CarneEntra": "18376",
+        "Jug_Entra": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

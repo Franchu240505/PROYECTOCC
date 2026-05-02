@@ -1,0 +1,320 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "87394",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2024-06-01 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "ELBIO FERNANDEZ",
+    "GV": "0",
+    "ID": "87394"
+  },
+  "detalles": {
+    "nro_partido": "57",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-06-01 13:05:00",
+    "Fecha_fin": "2024-06-01 13:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "ELBIO FERNANDEZ",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "30724",
+        "Jug_Sale": "FEDERICO RICARDO MOLINS",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "10",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "77",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "99",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "39425",
+        "Jug_Entra": "SANTIAGO MARAFFI",
+        "camiseta": "31",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "38",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "minutos": "90",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "13",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50489",
+        "Nombre": "AGUSTIN FERREIRA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "56779",
+        "Nombre": "JOAQUIN ELOLA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "55630",
+        "Nombre": "SEBASTIAN ALEXIS YANES",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "57116",
+        "Nombre": "JUAN MANUEL ATTUN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "53447",
+        "Nombre": "SANTIAGO RAMON URQUIZA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "40793",
+        "Nombre": "FERNANDO ABDO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "55606",
+        "Nombre": "GONZALO CHIESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "49781",
+        "Nombre": "TADEO BERTOLOTTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50490",
+        "Nombre": "PATRICIO EMANUEL BRITOS",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "53458",
+        "Nombre": "SANTIAGO SPARKOV",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "51793",
+        "Nombre": "GERONIMO BREMERMANN",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "56779",
+        "Jug_Sale": "JOAQUIN ELOLA",
+        "CarneEntra": "52496",
+        "Jug_Entra": "JUAN ANDRES PERA",
+        "camiseta": "5",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "55630",
+        "Jug_Sale": "SEBASTIAN ALEXIS YANES",
+        "CarneEntra": "49428",
+        "Jug_Entra": "MATIAS SIMON",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "55606",
+        "Jug_Sale": "GONZALO CHIESA",
+        "CarneEntra": "49808",
+        "Jug_Entra": "BRUNO FERNANDEZ",
+        "camiseta": "14",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "51793",
+        "Jug_Sale": "GERONIMO BREMERMANN",
+        "CarneEntra": "47461",
+        "Jug_Entra": "AGUSTIN DE LOS SALNTOS",
+        "camiseta": "9",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "53458",
+        "Jug_Sale": "SANTIAGO SPARKOV",
+        "CarneEntra": "53999",
+        "Jug_Entra": "JUAN IGNACIO PORTA",
+        "camiseta": "18",
+        "minutos": "71"
+      },
+      {
+        "CarneSale": "40793",
+        "Jug_Sale": "FERNANDO ABDO",
+        "CarneEntra": "40730",
+        "Jug_Entra": "JUAN ANDRES BRUSCO",
+        "camiseta": "16",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "50490",
+        "Jug_Sale": "PATRICIO EMANUEL BRITOS",
+        "CarneEntra": "62568",
+        "Jug_Entra": "FRANCO CHIOZZA",
+        "camiseta": "15",
+        "minutos": "86"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

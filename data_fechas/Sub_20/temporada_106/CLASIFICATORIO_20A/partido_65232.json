@@ -1,0 +1,320 @@
+{
+  "temporada": "106",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "13",
+  "partido_id": "65232",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2019-09-14 15:50:00",
+    "Cancha": "COMPLEJO UNIVERSITARIO RUTA101",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "65232"
+  },
+  "detalles": {
+    "nro_partido": "99",
+    "temporada": "AÑO 2019",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMPLEJO UNIVERSITARIO RUTA101",
+    "Fecha_Inicio": "2019-09-14 17:40:00",
+    "Fecha_fin": "2019-09-14 17:40:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulsado parcial y director técnico de Old Christians.  "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "50524",
+        "Nombre": "JUNA MARTIN GODIÑO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40728",
+        "Nombre": "JOAQUIN RODRIGUEZ",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43899",
+        "Nombre": "MATIAS KOHN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50470",
+        "Nombre": "RONALDO ALEXANDER FAUST",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "40642",
+        "Nombre": "JOSE HUBERTO MALLO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "40726",
+        "Nombre": "MARTIN AGUSTIN GALIZIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46923",
+        "Nombre": "MATEO PARPAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39099",
+        "Nombre": "MATHIAS ENRIQUE BOZZOLASCO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40695",
+        "Nombre": "MARTIN SCHMIDT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42097",
+        "Nombre": "JUAN MANUEL LEIZA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40692",
+        "Nombre": "NICOLAS COLLINS",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40692",
+        "Jug_Sale": "NICOLAS COLLINS",
+        "CarneEntra": "40963",
+        "Jug_Entra": "JUAN DIEGO GOMEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43899",
+        "Jug_Sale": "MATIAS KOHN",
+        "CarneEntra": "51420",
+        "Jug_Entra": "LORENZO FODERE",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40692",
+        "Jug_Sale": "NICOLAS COLLINS",
+        "CarneEntra": "51419",
+        "Jug_Entra": "DIEGO MARTIN GONZALEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42097",
+        "Jug_Sale": "JUAN MANUEL LEIZA",
+        "CarneEntra": "52500",
+        "Jug_Entra": "EMANUEL DA ROSA",
+        "camiseta": "33",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40728",
+        "Jug_Sale": "JOAQUIN RODRIGUEZ",
+        "CarneEntra": "47998",
+        "Jug_Entra": "MATEO ABEIJON",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40692",
+        "Nombre": "NICOLAS COLLINS",
+        "minutos": "19",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42097",
+        "Nombre": "JUAN MANUEL LEIZA",
+        "minutos": "7",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42097",
+        "Nombre": "JUAN MANUEL LEIZA",
+        "minutos": "38",
+        "EnContra": "0"
+      },
+      {
+        "carne": "42097",
+        "Nombre": "JUAN MANUEL LEIZA",
+        "minutos": "51",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JOSE HUBERTO MALLO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47086",
+        "Nombre": "LUCAS NAHUEL TORTEROLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "49487",
+        "Nombre": "FACUNDO MARTIN CRUCE",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "42800",
+        "Nombre": "FEDERICO  IGNACIO HERMIDA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "46003",
+        "Nombre": "MARTIN VIGORITO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40765",
+        "Jug_Sale": "JUAN DIEGO GONZALEZ",
+        "CarneEntra": "40992",
+        "Jug_Entra": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "51504",
+        "Jug_Sale": "JUAN PEDRO TITO",
+        "CarneEntra": "42911",
+        "Jug_Entra": "SANTIAGO BELDERRAIN",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46003",
+        "Jug_Sale": "MARTIN VIGORITO",
+        "CarneEntra": "47120",
+        "Jug_Entra": "TOBIAS FEDERICO HOUNIE",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40763",
+        "Jug_Sale": "MATEO VINCENT",
+        "CarneEntra": "51237",
+        "Jug_Entra": "SANTIAGO RUETE",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "46266",
+        "Jug_Sale": "FRANCISCO MUSSIO",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "18",
+        "EnContra": "1"
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "minutos": "10",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FRANCISCO GUADALUPE",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "JUAN MARTIN FAVARO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

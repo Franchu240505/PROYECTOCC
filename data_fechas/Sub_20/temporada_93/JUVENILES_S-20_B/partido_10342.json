@@ -1,0 +1,241 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "10",
+  "partido_id": "10342",
+  "resumen": {
+    "Fecha": "10",
+    "Fecha_Hora": "2006-07-22 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "ESTUDIANTES ESPAÑOLES",
+    "GV": "2",
+    "ID": "10342"
+  },
+  "detalles": {
+    "nro_partido": "211",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-07-22 17:20:00",
+    "Fecha_fin": "2006-07-22 17:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "ESTUDIANTES ESPAÑOLES",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "24994",
+        "Jug_Entra": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23719",
+        "Nombre": "MARTIN DANIEL DELFINER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "27111",
+        "Nombre": "DIEGO PEREIRA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "27220",
+        "Nombre": "LEANDRO MARTINELLI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "23685",
+        "Nombre": "SEBASTIAN JOSE DELGADO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "27113",
+        "Nombre": "DAMIAN PEREIRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "27584",
+        "Nombre": "DANILO SORIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23866",
+        "Nombre": "JEREMY SANTURIO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23686",
+        "Nombre": "GUILLERMO FABIAN GAGLIARDI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27112",
+        "Nombre": "SANTIAGO PEDRO ECHARTEA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23497",
+        "Nombre": "GERARDO ANDRES BARINDELLI",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23946",
+        "Nombre": "ALEJANDRO AGUSTIN DIAZ",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "27584",
+        "Jug_Sale": "DANILO SORIA",
+        "CarneEntra": "23963",
+        "Jug_Entra": "RICARDO ARIEL DIAZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27220",
+        "Jug_Sale": "LEANDRO MARTINELLI",
+        "CarneEntra": "27266",
+        "Jug_Entra": "GASTON JAVIER PEREZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "27112",
+        "Jug_Sale": "SANTIAGO PEDRO ECHARTEA",
+        "CarneEntra": "23601",
+        "Jug_Entra": "FEDERICO MATHIAS IRLAND",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "23497",
+        "Nombre": "GERARDO ANDRES BARINDELLI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23866",
+        "Nombre": "JEREMY SANTURIO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

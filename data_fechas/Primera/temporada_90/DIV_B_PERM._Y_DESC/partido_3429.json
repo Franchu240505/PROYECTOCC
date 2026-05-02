@@ -1,0 +1,53 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM. Y DESC.",
+  "fecha": "6",
+  "partido_id": "3429",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2003-11-09 10:00:00",
+    "Cancha": "ETA",
+    "Locatario": "RACING UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "3429"
+  },
+  "detalles": {
+    "nro_partido": "1256",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM. Y DESC.",
+    "Cancha": "ETA",
+    "Fecha_Inicio": "2003-11-09 12:00:00",
+    "Fecha_fin": "2003-11-09 12:00:00",
+    "Locatario": "RACING UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "1",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

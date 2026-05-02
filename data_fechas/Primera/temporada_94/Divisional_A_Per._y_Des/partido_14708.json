@@ -1,0 +1,298 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \"A\" Per. y Des",
+  "fecha": "3",
+  "partido_id": "14708",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2007-10-28 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "6",
+    "ID": "14708"
+  },
+  "detalles": {
+    "nro_partido": "1163",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional \"A\" Per. y Des",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2007-10-28 12:00:00",
+    "Fecha_fin": "2007-10-28 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "goles_visitante": "6",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "59",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "15739",
+        "Jug_Entra": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "51",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18061",
+        "Jug_Sale": "JOSE MARIA PICERNO",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "18068",
+        "Nombre": "DIEGO BERCIANOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16228",
+        "Nombre": "MAURIZIO GERMAN SCAMPINI",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "12621",
+        "Nombre": "CHAHIN ANDRES TCHAKIRIAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20439",
+        "Nombre": "RODRIGO PABLO BAUBETA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "18055",
+        "Nombre": "AUGUSTO RODRIGUEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "19620",
+        "Nombre": "SAUL MARKOWICZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24212",
+        "Nombre": "LUIGI PAOLO CONTIN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20675",
+        "Nombre": "RODRIGO RAUL TURNES",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "14036",
+        "Nombre": "DIEGO ITURBURU",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26011",
+        "Nombre": "MAURO GIAMMARCHI",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20439",
+        "Jug_Sale": "RODRIGO PABLO BAUBETA",
+        "CarneEntra": "27102",
+        "Jug_Entra": "SALVADOR VICTOR SASSON",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "12621",
+        "Jug_Sale": "CHAHIN ANDRES TCHAKIRIAN",
+        "CarneEntra": "13676",
+        "Jug_Entra": "IGNACIO GALEANO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24212",
+        "Jug_Sale": "LUIGI PAOLO CONTIN",
+        "CarneEntra": "13497",
+        "Jug_Entra": "IGNACIO ITURBURU",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14036",
+        "Jug_Sale": "DIEGO ITURBURU",
+        "CarneEntra": "19268",
+        "Jug_Entra": "ANDRES WALTER AIRALDI",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19268",
+        "Nombre": "ANDRES WALTER AIRALDI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19944",
+        "Nombre": "MAURICIO JAVIER GENINAZZI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20439",
+        "Nombre": "RODRIGO PABLO BAUBETA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20439",
+        "Nombre": "RODRIGO PABLO BAUBETA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26011",
+        "Nombre": "MAURO GIAMMARCHI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27102",
+        "Nombre": "SALVADOR VICTOR SASSON",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

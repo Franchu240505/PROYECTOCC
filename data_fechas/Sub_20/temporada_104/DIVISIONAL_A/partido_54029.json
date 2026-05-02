@@ -1,0 +1,303 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "14",
+  "partido_id": "54029",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2017-07-22 15:30:00",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "54029"
+  },
+  "detalles": {
+    "nro_partido": "300",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO PEÑAROL UNIVERSITARIO",
+    "Fecha_Inicio": "2017-07-22 17:20:00",
+    "Fecha_fin": "2017-07-22 17:20:00",
+    "Locatario": "PEÑAROL UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44940",
+        "Nombre": "AUGUSTO LOPEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40775",
+        "Nombre": "AGUSTIN MARTIN BENTANCUR",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "47344",
+        "Nombre": "JONATHAN ANDRES NETTO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "45150",
+        "Nombre": "ALEXIS MARTIN RODRIGUEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "41464",
+        "Nombre": "LUCIO BRENO SCHIAVONI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "45932",
+        "Nombre": "AGUSTIN ARAUJO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "40642",
+        "Nombre": "JOSE HUBERTO MALLO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "41725",
+        "Nombre": "GABRIEL IGNACIO QUIROGA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "44936",
+        "Nombre": "MAURO LIBOVICH",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41461",
+        "Nombre": "FEDERICO TOSANOTTO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "40778",
+        "Nombre": "LUCIANO ANTONIO ARRIGONI",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "45932",
+        "Jug_Sale": "AGUSTIN ARAUJO",
+        "CarneEntra": "40927",
+        "Jug_Entra": "MATIAS NAHUEL NUÑEZ",
+        "camiseta": "5",
+        "minutos": "33"
+      },
+      {
+        "CarneSale": "41725",
+        "Jug_Sale": "GABRIEL IGNACIO QUIROGA",
+        "CarneEntra": "46322",
+        "Jug_Entra": "GASTON ALVAREZ",
+        "camiseta": "16",
+        "minutos": "39"
+      },
+      {
+        "CarneSale": "40775",
+        "Jug_Sale": "AGUSTIN MARTIN BENTANCUR",
+        "CarneEntra": "45463",
+        "Jug_Entra": "RODRIGO EMILIANO VERES",
+        "camiseta": "26",
+        "minutos": "41"
+      },
+      {
+        "CarneSale": "40642",
+        "Jug_Sale": "JOSE HUBERTO MALLO",
+        "CarneEntra": "47908",
+        "Jug_Entra": "NAHUEL CASTIGLIONI",
+        "camiseta": "21",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "45150",
+        "Jug_Sale": "ALEXIS MARTIN RODRIGUEZ",
+        "CarneEntra": "45151",
+        "Jug_Entra": "GEANLUCA ARRIETA",
+        "camiseta": "0",
+        "minutos": "78"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40778",
+        "Nombre": "LUCIANO ANTONIO ARRIGONI",
+        "minutos": "29",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40778",
+        "Nombre": "LUCIANO ANTONIO ARRIGONI",
+        "minutos": "82",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "LUCIO BRENO SCHIAVONI"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "43758",
+        "Nombre": "JUAN DIEGO OTEGUI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "44033",
+        "Nombre": "FACUNDO ALONSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43758",
+        "Jug_Sale": "JUAN DIEGO OTEGUI",
+        "CarneEntra": "48346",
+        "Jug_Entra": "LUCIANO BERNINI",
+        "camiseta": "22",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44029",
+        "Jug_Sale": "TOMAS SANTIAGO SLINGER",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44039",
+        "Jug_Sale": "ALEJANDRO FYNN",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "14",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "42262",
+        "Jug_Entra": "FELIPE LOPEZ",
+        "camiseta": "22",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "44033",
+        "Jug_Sale": "FACUNDO ALONSO",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "2",
+        "minutos": "73"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "minutos": "35",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42262",
+        "Nombre": "FELIPE LOPEZ",
+        "minutos": "90",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JOAQUIN ARTAGAVEYTIA"
+      }
+    ],
+    "expulsados": []
+  }
+}

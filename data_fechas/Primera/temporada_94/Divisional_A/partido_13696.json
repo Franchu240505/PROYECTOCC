@@ -1,0 +1,243 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" A \"",
+  "fecha": "11",
+  "partido_id": "13696",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2007-07-29 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD SANCA",
+    "GV": "2",
+    "ID": "13696"
+  },
+  "detalles": {
+    "nro_partido": "686",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" A \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2007-07-29 11:50:00",
+    "Fecha_fin": "2007-07-29 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD SANCA",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "15739",
+        "Nombre": "DANIEL ANDRES DE CASTRO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "36",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "20286",
+        "Nombre": "ISMAEL PIGNATTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23757",
+        "Nombre": "JUAN MANUEL LISSIGNOLI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "20011",
+        "Nombre": "MARCOS EMILIO LESSA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21426",
+        "Nombre": "RODRIGO DANIEL RISO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20802",
+        "Nombre": "ALFONSO LICIO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25769",
+        "Nombre": "FABRICIO RIANI",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "20622",
+        "Nombre": "TAREK EL YAMANI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "18673",
+        "Nombre": "IGNACIO VAGO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16118",
+        "Nombre": "IGNACIO PORTELA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "26753",
+        "Nombre": "DIEGO MARTIN RIENZI",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "18183",
+        "Nombre": "TAIMUR EL YAMANI",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20622",
+        "Jug_Sale": "TAREK EL YAMANI",
+        "CarneEntra": "16122",
+        "Jug_Entra": "DANIEL MARIO SPAGNUOLO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23757",
+        "Jug_Sale": "JUAN MANUEL LISSIGNOLI",
+        "CarneEntra": "18875",
+        "Jug_Entra": "DIEGO ANDRES MUIÑO",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18183",
+        "Jug_Sale": "TAIMUR EL YAMANI",
+        "CarneEntra": "19330",
+        "Jug_Entra": "MATIAS PREVE",
+        "camiseta": "99",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19330",
+        "Nombre": "MATIAS PREVE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20802",
+        "Nombre": "ALFONSO LICIO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "RODRIGO DANIEL RISO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

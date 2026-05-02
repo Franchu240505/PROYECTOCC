@@ -1,0 +1,279 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2005",
+  "fecha": "1",
+  "partido_id": "6436",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2005-05-22 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "O.C.C Jrs.",
+    "GV": "0",
+    "ID": "6436"
+  },
+  "detalles": {
+    "nro_partido": "9",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2005",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-05-22 11:49:00",
+    "Fecha_fin": "2005-05-22 11:49:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "O.C.C Jrs.",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "14059",
+        "Jug_Entra": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "16597",
+        "Jug_Entra": "JUAN IGNACIO RACHETTI",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9116",
+        "Nombre": "GONZALO VIÑAS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "17323",
+        "Nombre": "PAUL NICHOLAS ELLIS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "9624",
+        "Nombre": "LUIS EDUARDO CASARETTO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "13704",
+        "Nombre": "SANTIAGO FERNANDEZ",
+        "camiseta": "12",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "11399",
+        "Nombre": "DIEGO ARAMENDIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "17775",
+        "Nombre": "JUAN LUIS GRANATO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21431",
+        "Nombre": "MICHAEL GEORGE ELLIS",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "13460",
+        "Nombre": "GUSTAVO MANUEL PERRIER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "16902",
+        "Nombre": "AGUSTIN FERNANDEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "11077",
+        "Nombre": "ALVARO RAFAEL BERRETA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "14917",
+        "Nombre": "FEDERICO SASSI",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "11399",
+        "Jug_Sale": "DIEGO ARAMENDIA",
+        "CarneEntra": "11594",
+        "Jug_Entra": "RICARDO ERNESTO QUINCKE",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21431",
+        "Jug_Sale": "MICHAEL GEORGE ELLIS",
+        "CarneEntra": "6222",
+        "Jug_Entra": "AUGUSTO CARLOS PAULLIER",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16902",
+        "Jug_Sale": "AGUSTIN FERNANDEZ",
+        "CarneEntra": "11069",
+        "Jug_Entra": "GUILLERMO LEANDRO ARROSPIDE",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11077",
+        "Jug_Sale": "ALVARO RAFAEL BERRETA",
+        "CarneEntra": "16670",
+        "Jug_Entra": "IGNACIO JOSE GARCIA",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13460",
+        "Jug_Sale": "GUSTAVO MANUEL PERRIER",
+        "CarneEntra": "22203",
+        "Jug_Entra": "IAN CHRISTOPHER ELLIS",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

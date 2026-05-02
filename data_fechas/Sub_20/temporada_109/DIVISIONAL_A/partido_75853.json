@@ -1,0 +1,219 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "75853",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2022-05-12 18:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "J.M.L.M",
+    "GV": "2",
+    "ID": "75853"
+  },
+  "detalles": {
+    "nro_partido": "37",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-05-12 19:50:00",
+    "Fecha_fin": "2022-05-12 19:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "J.M.L.M",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50877",
+        "Nombre": "LAUTARO NEMIÑA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "minutos": "30",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "minutos": "40",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "minutos": "71",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "53190",
+        "Nombre": "SANTINO CARASSALE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53105",
+        "Nombre": "FELIPE FRIGERIO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "53184",
+        "Nombre": "DIEGO DOMINGUEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "53181",
+        "Nombre": "LUCAS ANDRES MARSIGLIA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "53189",
+        "Nombre": "FEDERICO VIDAL",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "49501",
+        "Nombre": "TOMAS PARPAL",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "48839",
+        "Nombre": "MARTIN FERNANDEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "49009",
+        "Nombre": "FACUNDO ACUÑA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51589",
+        "Nombre": "LUCAS TROVO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52806",
+        "Nombre": "SANTIAGO LUIS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "47379",
+        "Nombre": "FEDERICO DANIEL GONZALEZ",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [
+      {
+        "carne": "47379",
+        "Nombre": "FEDERICO DANIEL GONZALEZ",
+        "minutos": "2",
+        "EnContra": "1"
+      },
+      {
+        "carne": "51589",
+        "Nombre": "LUCAS TROVO",
+        "minutos": "8",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

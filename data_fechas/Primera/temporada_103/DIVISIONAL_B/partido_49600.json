@@ -1,0 +1,287 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "14",
+  "partido_id": "49600",
+  "resumen": {
+    "Fecha": "14",
+    "Fecha_Hora": "2016-08-07 09:00:00",
+    "Cancha": "FUERZA AEREA",
+    "Locatario": "CLUB FUERZA AEREA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "7",
+    "ID": "49600"
+  },
+  "detalles": {
+    "nro_partido": "911",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "FUERZA AEREA",
+    "Fecha_Inicio": "2016-08-07 11:00:00",
+    "Fecha_fin": "2016-08-07 11:00:00",
+    "Locatario": "CLUB FUERZA AEREA",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "7",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39799",
+        "Nombre": "FEDERICO GASTON CERVIÑO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "31244",
+        "Nombre": "MAXIMILIANO AGUSTIN ABELLA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "30093",
+        "Nombre": "FERNANDO GABRIEL DE MEDINA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "25991",
+        "Nombre": "FEDERICO BARDIER",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "43729",
+        "Nombre": "FEDERICO DANIEL MARTINEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "32521",
+        "Nombre": "MATIAS ANDRES MORENO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "29852",
+        "Nombre": "ANDRES ALESSANDRO SCARPITTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "44653",
+        "Nombre": "LUIS ANGEL FERNANDEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26411",
+        "Nombre": "JOAQUIN ANTONACCI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "27563",
+        "Nombre": "ALVARO MARTIN BARDIER",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39497",
+        "Nombre": "RODRIGO GUILLERMO MUÑOZ",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "30093",
+        "Jug_Sale": "FERNANDO GABRIEL DE MEDINA",
+        "CarneEntra": "40405",
+        "Jug_Entra": "GERMAN LORENZO ARANDA",
+        "camiseta": "52",
+        "minutos": "1"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39497",
+        "Nombre": "RODRIGO GUILLERMO MUÑOZ",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "70",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "24441",
+        "Jug_Entra": "NICOLAS GARCIA PINTOS",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "23395",
+        "Jug_Entra": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "43345",
+        "Nombre": "SANTIAGO PALLARES",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

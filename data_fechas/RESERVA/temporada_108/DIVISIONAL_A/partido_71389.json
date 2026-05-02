@@ -1,0 +1,290 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "6",
+  "partido_id": "71389",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2021-08-14 11:15:00",
+    "Cancha": "CANCHA URUNDAY UNIV. (PRADO)",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "71389"
+  },
+  "detalles": {
+    "nro_partido": "42",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "CANCHA URUNDAY UNIV. (PRADO)",
+    "Fecha_Inicio": "2021-08-14 13:03:00",
+    "Fecha_fin": "2021-08-14 13:03:00",
+    "Locatario": "URUNDAY UNIVERSITARIO",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "28315",
+        "Nombre": "EMILIANO DE LOS SANTOS",
+        "camiseta": "27",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39222",
+        "Nombre": "BRUNO CABRERA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "44763",
+        "Nombre": "FEDERICO BELLO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "43121",
+        "Nombre": "SIRO PIALI",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "43112",
+        "Nombre": "MATHIAS CABRERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35829",
+        "Nombre": "FEDERICO MARTIN LAITANO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "43747",
+        "Nombre": "FACUNDO BALLESTA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "34930",
+        "Nombre": "SEBASTIAN ANDRES JAVIER",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "44764",
+        "Nombre": "SANTIAGO CASTIGLIONI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "51609",
+        "Nombre": "ALEM OTORMIN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "45277",
+        "Nombre": "JOSE MORTIMER PEDREIRA",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43121",
+        "Jug_Sale": "SIRO PIALI",
+        "CarneEntra": "52078",
+        "Jug_Entra": "JUAN IGNACIO MENDEZ",
+        "camiseta": "0",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "44763",
+        "Jug_Sale": "FEDERICO BELLO",
+        "CarneEntra": "45130",
+        "Jug_Entra": "SANTIAGO ARIEL PEREZ",
+        "camiseta": "0",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "45277",
+        "Jug_Sale": "JOSE MORTIMER PEDREIRA",
+        "CarneEntra": "42923",
+        "Jug_Entra": "JULIO GABRIEL PRIEU",
+        "camiseta": "7",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "44764",
+        "Jug_Sale": "SANTIAGO CASTIGLIONI",
+        "CarneEntra": "43123",
+        "Jug_Entra": "FRANCISCO JAVIER LEZAMA",
+        "camiseta": "14",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "35829",
+        "Jug_Sale": "FEDERICO MARTIN LAITANO",
+        "CarneEntra": "34448",
+        "Jug_Entra": "CHRISTIAN GABRIEL BELLINI",
+        "camiseta": "16",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "51609",
+        "Jug_Sale": "ALEM OTORMIN",
+        "CarneEntra": "39128",
+        "Jug_Entra": "FEDERICO FURQUE",
+        "camiseta": "51",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "SEBASTIAN ANDRES JAVIER"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "7",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "32513",
+        "Jug_Sale": "FELIPE MARQUES",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "91",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "minutos": "77"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "minutos": "40",
+        "EnContra": "1"
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "73",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE MARQUES"
+      }
+    ],
+    "expulsados": []
+  }
+}

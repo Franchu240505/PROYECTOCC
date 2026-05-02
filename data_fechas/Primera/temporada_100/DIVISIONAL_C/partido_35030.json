@@ -1,0 +1,281 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "8",
+  "partido_id": "35030",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2013-06-09 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "GV": "2",
+    "ID": "35030"
+  },
+  "detalles": {
+    "nro_partido": "535",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2013-06-09 11:50:00",
+    "Fecha_fin": "2013-06-09 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "MONTEVIDEO CRICKET CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "28899",
+        "Nombre": "IGNACIO MUÑOZ",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "30140",
+        "Jug_Entra": "GUZMAN JOSE ALFONSO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "22164",
+        "Jug_Entra": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "81",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "38015",
+        "Jug_Entra": "ALFONSO BARRAGAN",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "13",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "33654",
+        "Nombre": "CARLOS BRUNO MARTINEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29802",
+        "Nombre": "PABLO ANDRES VOITURET",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "33640",
+        "Nombre": "JOAQUIN DEGENER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "20289",
+        "Nombre": "CARLOS ARMANDO ROTTONDO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "16308",
+        "Nombre": "JAVIER JORGE FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "26425",
+        "Nombre": "RODRIGO VERDES",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "30147",
+        "Nombre": "SANTIAGO SORAVILLA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "23908",
+        "Nombre": "CARLOS FABIAN HERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "34252",
+        "Nombre": "MARCELO DANIEL SASSO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26956",
+        "Nombre": "CARLOS ALEJANDRO POMBO",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "25051",
+        "Nombre": "EDMUNDO MIGUEL GRIFFIN",
+        "camiseta": "90",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16308",
+        "Jug_Sale": "JAVIER JORGE FERNANDEZ",
+        "CarneEntra": "26679",
+        "Jug_Entra": "PABLO FREIRE",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26956",
+        "Jug_Sale": "CARLOS ALEJANDRO POMBO",
+        "CarneEntra": "14737",
+        "Jug_Entra": "JOSE MARIA GALLINAL",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20289",
+        "Jug_Sale": "CARLOS ARMANDO ROTTONDO",
+        "CarneEntra": "31706",
+        "Jug_Entra": "MAXIMILIANO BARGAS",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34252",
+        "Jug_Sale": "MARCELO DANIEL SASSO",
+        "CarneEntra": "31517",
+        "Jug_Entra": "ALEJANDRO BAUDO",
+        "camiseta": "83",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25051",
+        "Jug_Sale": "EDMUNDO MIGUEL GRIFFIN",
+        "CarneEntra": "32013",
+        "Jug_Entra": "IGNACIO VALENTE",
+        "camiseta": "31",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31706",
+        "Nombre": "MAXIMILIANO BARGAS",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "34252",
+        "Nombre": "MARCELO DANIEL SASSO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

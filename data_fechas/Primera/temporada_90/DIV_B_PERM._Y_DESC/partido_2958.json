@@ -1,0 +1,319 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM. Y DESC.",
+  "fecha": "2",
+  "partido_id": "2958",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2003-10-12 10:00:00",
+    "Cancha": "HARAS CUC",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "GL": "7",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "2958"
+  },
+  "detalles": {
+    "nro_partido": "1006",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM. Y DESC.",
+    "Cancha": "HARAS CUC",
+    "Fecha_Inicio": "2003-10-12 11:45:00",
+    "Fecha_fin": "2003-10-12 11:45:00",
+    "Locatario": "CLUB UNIVERSIDAD CATOLICA",
+    "goles_locatario": "7",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16125",
+        "Nombre": "JORGE PEDRO DUTOUR",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "14297",
+        "Nombre": "MILTON ARIEL MENDIETA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "13351",
+        "Nombre": "JULIO HERRERA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "10887",
+        "Nombre": "HECTOR ALEJANDRO DEUS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "13676",
+        "Nombre": "IGNACIO GALEANO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "20488",
+        "Nombre": "ROBERTO SEBASTIAN PEREIRA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "14681",
+        "Nombre": "DIEGO ROBINO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21479",
+        "Nombre": "CHRISTIAN FAVIO NUÑEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "21480",
+        "Nombre": "MARCO GASTON GENTINI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "14329",
+        "Nombre": "RAFAEL EDUARDO VALEK",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22363",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22363",
+        "Jug_Sale": "FEDERICO FERNANDEZ",
+        "CarneEntra": "20215",
+        "Jug_Entra": "CLAUDIO DANIEL CABRERA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13676",
+        "Jug_Sale": "IGNACIO GALEANO",
+        "CarneEntra": "19160",
+        "Jug_Entra": "PABLO ANDRES ARREGIN",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14329",
+        "Jug_Sale": "RAFAEL EDUARDO VALEK",
+        "CarneEntra": "17919",
+        "Jug_Entra": "PEDRO MUSLERA",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14297",
+        "Jug_Sale": "MILTON ARIEL MENDIETA",
+        "CarneEntra": "17964",
+        "Jug_Entra": "MARTIN ACOSTA",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10887",
+        "Jug_Sale": "HECTOR ALEJANDRO DEUS",
+        "CarneEntra": "19747",
+        "Jug_Entra": "ENRIQUE HERRERA",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "14329",
+        "Nombre": "RAFAEL EDUARDO VALEK",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "14329",
+        "Nombre": "RAFAEL EDUARDO VALEK",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "14329",
+        "Nombre": "RAFAEL EDUARDO VALEK",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "14681",
+        "Nombre": "DIEGO ROBINO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "14681",
+        "Nombre": "DIEGO ROBINO",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22363",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22363",
+        "Nombre": "FEDERICO FERNANDEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9066",
+        "Nombre": "FELIPE EDUARDO STIRLING",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "10800",
+        "Nombre": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20077",
+        "Nombre": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "10626",
+        "Nombre": "GUSTAVO RUBEN TRELLES",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20077",
+        "Jug_Sale": "ANDRES SUPERVIELLE",
+        "CarneEntra": "16837",
+        "Jug_Entra": "MARTIN JOSE COMAS",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16838",
+        "Jug_Sale": "FERNANDO APARICIO RACHETTI",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "7555",
+        "Jug_Entra": "PABLO LEONARDO BAGOT",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "22111",
+        "Jug_Entra": "NICOLAS EDUARDO GIBERNAU",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "10800",
+        "Jug_Sale": "FEDERICO PINTOS",
+        "CarneEntra": "13969",
+        "Jug_Entra": "NICOLAS CERVIÑO",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

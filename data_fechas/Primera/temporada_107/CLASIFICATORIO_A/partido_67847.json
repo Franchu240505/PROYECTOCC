@@ -1,0 +1,290 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "8",
+  "partido_id": "67847",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2020-09-06 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "2",
+    "ID": "67847"
+  },
+  "detalles": {
+    "nro_partido": "61",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2020-09-06 13:10:00",
+    "Fecha_fin": "2020-09-06 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "21",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "16336",
+        "Jug_Entra": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "minutos": "73"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "JUAN PEDRO TITO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22548",
+        "Nombre": "FRANCISCO MARIA BOSCH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "36432",
+        "Nombre": "ALBERTO FELIZ INCIARTE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "29671",
+        "Nombre": "MARTIN GUSTAVO GUERRA",
+        "camiseta": "53",
+        "Capitan": ""
+      },
+      {
+        "carne": "26390",
+        "Nombre": "ROBERTO MATIAS GIMENEZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41063",
+        "Nombre": "PHILLIP TATTON",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21640",
+        "Nombre": "FEDERICO VILASECA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "34988",
+        "Nombre": "SEBASTIAN RAUL DE HAEDO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37272",
+        "Nombre": "JUAN LUIS IRULEGUY",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42305",
+        "Nombre": "KEONI EDWARD GURIDI",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "45241",
+        "Nombre": "JUAN FERMIN REMEDI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37276",
+        "Nombre": "BERCH RUPENIAN",
+        "camiseta": "64",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42305",
+        "Jug_Sale": "KEONI EDWARD GURIDI",
+        "CarneEntra": "28946",
+        "Jug_Entra": "GUSTAVO JUAN HEBER",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "21640",
+        "Jug_Sale": "FEDERICO VILASECA",
+        "CarneEntra": "42071",
+        "Jug_Entra": "SANTIAGO ALGORTA",
+        "camiseta": "34",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "41063",
+        "Jug_Sale": "PHILLIP TATTON",
+        "CarneEntra": "39220",
+        "Jug_Entra": "RAFAEL JULIO MAILHOS",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37276",
+        "Jug_Sale": "BERCH RUPENIAN",
+        "CarneEntra": "39036",
+        "Jug_Entra": "MANUEL LEIVA",
+        "camiseta": "24",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "34988",
+        "Jug_Sale": "SEBASTIAN RAUL DE HAEDO",
+        "CarneEntra": "32038",
+        "Jug_Entra": "LUCAS MARIA GARCIA",
+        "camiseta": "8",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "22548",
+        "Jug_Sale": "FRANCISCO MARIA BOSCH",
+        "CarneEntra": "43638",
+        "Jug_Entra": "DIEGO MARTIN TORRES",
+        "camiseta": "12",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "29671",
+        "Nombre": "MARTIN GUSTAVO GUERRA",
+        "minutos": "29",
+        "EnContra": "1"
+      },
+      {
+        "carne": "29671",
+        "Nombre": "MARTIN GUSTAVO GUERRA",
+        "minutos": "7",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "ALBERTO FELIZ INCIARTE"
+      },
+      {
+        "Nombre": "PHILLIP TATTON"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "FRANCISCO MARIA BOSCH",
+        "observaciones": ""
+      }
+    ]
+  }
+}

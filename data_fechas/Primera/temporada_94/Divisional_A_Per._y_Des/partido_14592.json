@@ -1,0 +1,292 @@
+{
+  "temporada": "94",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \"A\" Per. y Des",
+  "fecha": "2",
+  "partido_id": "14592",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2007-10-07 10:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "14592"
+  },
+  "detalles": {
+    "nro_partido": "1095",
+    "temporada": "Año 2007",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "Divisional \"A\" Per. y Des",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2007-10-07 12:00:00",
+    "Fecha_fin": "2007-10-07 12:00:00",
+    "Locatario": "PLAYA HONDA UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": "\r\n"
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "11845",
+        "Nombre": "NICOLAS ANDRES SCHIAVONE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "18019",
+        "Nombre": "FEDERICO CARO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "14459",
+        "Nombre": "GUSTAVO MARTINEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "25402",
+        "Nombre": "MAXIMILIANO LIBER ARCE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "13984",
+        "Nombre": "DIEGO VIDAL",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21156",
+        "Nombre": "SEBASTIAN NICOLAS MANEIRO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "14689",
+        "Nombre": "DIEGO MARIA RODRIGO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23199",
+        "Nombre": "JORGE ANDRES MARTINEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "19833",
+        "Nombre": "PABLO CAMPOS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22739",
+        "Nombre": "GUZMAN PANARIO",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "18017",
+        "Nombre": "NICOLAS PIROTTO",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21156",
+        "Jug_Sale": "SEBASTIAN NICOLAS MANEIRO",
+        "CarneEntra": "20180",
+        "Jug_Entra": "JUAN MARTIN COMESAÑA",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23199",
+        "Jug_Sale": "JORGE ANDRES MARTINEZ",
+        "CarneEntra": "25833",
+        "Jug_Entra": "MARCOS CABRERA",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22739",
+        "Jug_Sale": "GUZMAN PANARIO",
+        "CarneEntra": "13985",
+        "Jug_Entra": "LEANDRO VIDAL",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14689",
+        "Jug_Sale": "DIEGO MARIA RODRIGO",
+        "CarneEntra": "16918",
+        "Jug_Entra": "DIEGO FELIPEZ",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19833",
+        "Jug_Sale": "PABLO CAMPOS",
+        "CarneEntra": "19377",
+        "Jug_Entra": "DIEGO SEBASTIAN ZAPATA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "13984",
+        "Nombre": "DIEGO VIDAL",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22739",
+        "Nombre": "GUZMAN PANARIO",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "DIEGO VIDAL",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "59",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11987",
+        "Jug_Sale": "JUAN MANUEL ARROSPIDE",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11987",
+        "Jug_Sale": "JUAN MANUEL ARROSPIDE",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

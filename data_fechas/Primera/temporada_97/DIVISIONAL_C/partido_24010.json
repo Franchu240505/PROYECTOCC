@@ -1,0 +1,290 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "11",
+  "partido_id": "24010",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2010-08-29 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "GV": "2",
+    "ID": "24010"
+  },
+  "detalles": {
+    "nro_partido": "754",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-08-29 11:50:00",
+    "Fecha_fin": "2010-08-29 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "HEBRAICA UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "21797",
+        "Jug_Entra": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "FEDERICO NODAR",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "33914",
+        "Nombre": "JOEL LOZANO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23942",
+        "Nombre": "NATHAN ISAAC SCHORR",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23877",
+        "Nombre": "DANIEL KOPEL",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "19180",
+        "Nombre": "NICOLAS MARCELO LONGINOTTO",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26099",
+        "Nombre": "JOSE PABLO RODRIGUEZ",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "23109",
+        "Nombre": "MAURICIO ALBERICO MARQUEZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "28249",
+        "Nombre": "MAURO RADZINSKI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32888",
+        "Nombre": "DIEGO DAVID SONSOL",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "21884",
+        "Nombre": "MARCEL TETMAN",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "19096",
+        "Nombre": "ARI KACZKA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23097",
+        "Nombre": "MARIO MENDLOWICZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23942",
+        "Jug_Sale": "NATHAN ISAAC SCHORR",
+        "CarneEntra": "19537",
+        "Jug_Entra": "ALEJANDRO MARTIN ROIZNER",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26099",
+        "Jug_Sale": "JOSE PABLO RODRIGUEZ",
+        "CarneEntra": "21377",
+        "Jug_Entra": "MARTIN SEBASTIAN WILDBAUM",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28249",
+        "Jug_Sale": "MAURO RADZINSKI",
+        "CarneEntra": "23882",
+        "Jug_Entra": "FEDERICO JELEN",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19096",
+        "Jug_Sale": "ARI KACZKA",
+        "CarneEntra": "23924",
+        "Jug_Entra": "MARTIN SCHINDLER",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23109",
+        "Jug_Sale": "MAURICIO ALBERICO MARQUEZ",
+        "CarneEntra": "22778",
+        "Jug_Entra": "ALAN GRAUSER",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "21884",
+        "Nombre": "MARCEL TETMAN",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "23882",
+        "Nombre": "FEDERICO JELEN",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

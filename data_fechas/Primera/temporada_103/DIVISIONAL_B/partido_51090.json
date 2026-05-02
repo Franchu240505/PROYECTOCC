@@ -1,0 +1,268 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "13",
+  "partido_id": "51090",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2016-10-09 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "TAPE",
+    "GV": "1",
+    "ID": "51090"
+  },
+  "detalles": {
+    "nro_partido": "847",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-10-09 13:15:00",
+    "Fecha_fin": "2016-10-09 13:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "TAPE",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "52",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "28410",
+        "Jug_Entra": "FELIPE JUAN URIOSTE",
+        "camiseta": "76",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "26731",
+        "Jug_Entra": "JOSE PEDRO ARAMENDIA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "30522",
+        "Nombre": "EMILIO DANIEL HABERLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28999",
+        "Nombre": "ALFONSO INCIARTE",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "33298",
+        "Nombre": "MATEO INCIARTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20367",
+        "Nombre": "NICOLAS ORDOQUI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22441",
+        "Nombre": "SANTIAGO JORGE KIRIAKIDIS",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "27187",
+        "Nombre": "ALFREDO INCIARTE",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20250",
+        "Nombre": "ALEJANDRO MARIA GONZALEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18098",
+        "Nombre": "CARLOS JAVIER MORALES",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22542",
+        "Nombre": "TOMAS INCIARTE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "22639",
+        "Nombre": "SANTIAGO MARIA GONZALEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "14291",
+        "Nombre": "MARTIN FARACO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "14291",
+        "Jug_Sale": "MARTIN FARACO",
+        "CarneEntra": "45426",
+        "Jug_Entra": "JOAQUIN IGNACIO TAFERNABERRY",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22639",
+        "Jug_Sale": "SANTIAGO MARIA GONZALEZ",
+        "CarneEntra": "38748",
+        "Jug_Entra": "MARTIN JAVIER TAFERNABERRY",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22542",
+        "Jug_Sale": "TOMAS INCIARTE",
+        "CarneEntra": "35226",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18098",
+        "Jug_Sale": "CARLOS JAVIER MORALES",
+        "CarneEntra": "21512",
+        "Jug_Entra": "JUAN MARTIN DIAZ",
+        "camiseta": "11",
+        "minutos": "1"
+      },
+      {
+        "CarneSale": "33298",
+        "Jug_Sale": "MATEO INCIARTE",
+        "CarneEntra": "20918",
+        "Jug_Entra": "FELIPE JOSE ALGORTA",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "22542",
+        "Nombre": "TOMAS INCIARTE",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

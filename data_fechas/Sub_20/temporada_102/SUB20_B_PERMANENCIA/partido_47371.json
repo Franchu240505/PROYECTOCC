@@ -1,0 +1,311 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 \"B\" PERMANENCIA",
+  "fecha": "7",
+  "partido_id": "47371",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2015-11-28 16:30:00",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Locatario": "LA BLANQUEADA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "7",
+    "ID": "47371"
+  },
+  "detalles": {
+    "nro_partido": "483",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20 \"B\" PERMANENCIA",
+    "Cancha": "COMPLEJO JUAN XXIII",
+    "Fecha_Inicio": "2015-11-28 18:15:00",
+    "Fecha_fin": "2015-11-28 18:15:00",
+    "Locatario": "LA BLANQUEADA",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "7",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44215",
+        "Nombre": "MICHEL SANTIAGO PORTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "33311",
+        "Nombre": "FRANCISCO GIMENEZ",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39183",
+        "Nombre": "AGUSTIN ZANETTI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "41372",
+        "Nombre": "CARLOS OTERO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "39198",
+        "Nombre": "MAXIMILIANO LUIS NICOLETTA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "42316",
+        "Nombre": "MICHAEL ANDRES PILAR",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "35699",
+        "Nombre": "MAURO BASILE",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41360",
+        "Nombre": "JUAN IGNACIO OLIVERA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33639",
+        "Nombre": "RICARDO ANDRES BAYARDI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "39193",
+        "Nombre": "FRANCO JAVIER VETRALE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41955",
+        "Nombre": "NICOLAS MANUEL GARIN",
+        "camiseta": "78",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39183",
+        "Jug_Sale": "AGUSTIN ZANETTI",
+        "CarneEntra": "42614",
+        "Jug_Entra": "AGUSTIN THOMAS OCAMPO",
+        "camiseta": "98",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33639",
+        "Jug_Sale": "RICARDO ANDRES BAYARDI",
+        "CarneEntra": "44213",
+        "Jug_Entra": "FRANCO GABRIEL CABALLERO",
+        "camiseta": "71",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39198",
+        "Jug_Sale": "MAXIMILIANO LUIS NICOLETTA",
+        "CarneEntra": "39446",
+        "Jug_Entra": "JUAN MARTIN ALVAREZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42316",
+        "Jug_Sale": "MICHAEL ANDRES PILAR",
+        "CarneEntra": "41738",
+        "Jug_Entra": "FERNANDO CSIGI",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39446",
+        "Nombre": "JUAN MARTIN ALVAREZ",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "43762",
+        "Nombre": "ALFONSO MARQUES",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "37171",
+        "Jug_Sale": "MATEO DIEGO BLENGIO",
+        "CarneEntra": "35673",
+        "Jug_Entra": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "36002",
+        "Jug_Entra": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "43762",
+        "Jug_Sale": "ALFONSO MARQUES",
+        "CarneEntra": "39424",
+        "Jug_Entra": "JUAN MARTIN CALABUIG",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "42178",
+        "Jug_Entra": "JUAN MIGUEL ALVAREZ",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "1",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

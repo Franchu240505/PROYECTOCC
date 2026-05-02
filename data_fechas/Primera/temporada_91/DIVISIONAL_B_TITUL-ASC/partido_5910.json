@@ -1,0 +1,263 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL B \" TITUL-ASC\"",
+  "fecha": "5",
+  "partido_id": "5910",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2004-11-07 10:00:00",
+    "Cancha": "SANTA RITA",
+    "Locatario": "HACHE DE FUTBOL",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "5910"
+  },
+  "detalles": {
+    "nro_partido": "1245",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL B \" TITUL-ASC\"",
+    "Cancha": "SANTA RITA",
+    "Fecha_Inicio": "2004-11-07 12:00:00",
+    "Fecha_fin": "2004-11-07 12:00:00",
+    "Locatario": "HACHE DE FUTBOL",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "16749",
+        "Nombre": "GERMAN ANDRES BONANATA",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "19460",
+        "Nombre": "ALEJANDRO SEBASTIAN BONANATA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "16707",
+        "Nombre": "DIEGO HERNANI TOBIAS",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16767",
+        "Nombre": "PABLO DAGLIO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "17218",
+        "Nombre": "PABLO ENRIQUE MARGENAT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "17813",
+        "Nombre": "MATIAS FABIAN URANGA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "14465",
+        "Nombre": "MARCELO JAVIER BONANATA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "18224",
+        "Nombre": "ALEJANDRO VIDAL",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "8861",
+        "Nombre": "DANIEL ALBERTO SZODO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "18014",
+        "Nombre": "IGNACIO BOTTI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16797",
+        "Nombre": "JAVIER IMKEN",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17813",
+        "Jug_Sale": "MATIAS FABIAN URANGA",
+        "CarneEntra": "16767",
+        "Jug_Entra": "PABLO DAGLIO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16767",
+        "Jug_Sale": "PABLO DAGLIO",
+        "CarneEntra": "16797",
+        "Jug_Entra": "JAVIER IMKEN",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16797",
+        "Jug_Sale": "JAVIER IMKEN",
+        "CarneEntra": "10620",
+        "Jug_Entra": "ALEJANDRO ANDRES PASSADORE",
+        "camiseta": "7",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "19964",
+        "Jug_Entra": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22032",
+        "Jug_Sale": "MARTIN DE LEON",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "12",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "13864",
+        "Jug_Entra": "JUAN PABLO JUTGLA",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "observaciones": ""
+      }
+    ]
+  }
+}

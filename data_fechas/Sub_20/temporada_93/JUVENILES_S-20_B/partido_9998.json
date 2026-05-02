@@ -1,0 +1,275 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "JUVENILES S-20 B",
+  "fecha": "7",
+  "partido_id": "9998",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2006-07-01 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "MALVIN 59",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "4",
+    "ID": "9998"
+  },
+  "detalles": {
+    "nro_partido": "141",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "JUVENILES S-20 B",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-07-01 17:20:00",
+    "Fecha_fin": "2006-07-01 17:20:00",
+    "Locatario": "MALVIN 59",
+    "goles_locatario": "2",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "4",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "20894",
+        "Nombre": "RODRIGO CAPURRO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22477",
+        "Nombre": "JUAN MANUEL MOLINA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "24644",
+        "Nombre": "IGNACIO REY",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "24640",
+        "Nombre": "JOSE RAUL PACIEL",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24668",
+        "Nombre": "FABRITZIO CALVETTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26055",
+        "Nombre": "SEBASTIAN MONTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22679",
+        "Nombre": "ARIEL MARTIN CANCIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "26307",
+        "Nombre": "FABIAN ALFREDO DAVID",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "26306",
+        "Nombre": "JUAN ANDRES SITYA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26305",
+        "Nombre": "IGNACIO SCORNAJENGHI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "26310",
+        "Nombre": "LEANDRO RAGGIO",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26307",
+        "Jug_Sale": "FABIAN ALFREDO DAVID",
+        "CarneEntra": "21298",
+        "Jug_Entra": "GABRIEL ALBERTO CAGNO",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24640",
+        "Jug_Sale": "JOSE RAUL PACIEL",
+        "CarneEntra": "21560",
+        "Jug_Entra": "SANTIAGO AMARO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24644",
+        "Jug_Sale": "IGNACIO REY",
+        "CarneEntra": "25189",
+        "Jug_Entra": "FABIO STEVAN BARCIA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26310",
+        "Jug_Sale": "LEANDRO RAGGIO",
+        "CarneEntra": "27021",
+        "Jug_Entra": "DIEGO NICOLAS CIOMPI",
+        "camiseta": "15",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26306",
+        "Nombre": "JUAN ANDRES SITYA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "27021",
+        "Nombre": "DIEGO NICOLAS CIOMPI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21636",
+        "Jug_Sale": "NICOLAS HENDERSON",
+        "CarneEntra": "20036",
+        "Jug_Entra": "MATIAS CROSTA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23981",
+        "Jug_Sale": "NICOLAS NAYA",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "66",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

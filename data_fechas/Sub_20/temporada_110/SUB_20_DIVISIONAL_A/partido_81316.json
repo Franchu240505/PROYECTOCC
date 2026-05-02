@@ -1,0 +1,303 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "5",
+  "partido_id": "81316",
+  "resumen": {
+    "Fecha": "5",
+    "Fecha_Hora": "2023-05-20 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "GV": "1",
+    "ID": "81316"
+  },
+  "detalles": {
+    "nro_partido": "34",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2023-05-20 17:25:00",
+    "Fecha_fin": "2023-05-20 17:25:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "SAN ISIDRO LOMAS UNIVERSITARIO",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "59281",
+        "Nombre": "PABLO JOAQUIN ILAHARREGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "76",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "59283",
+        "Nombre": "MANUEL MOREIRA",
+        "camiseta": "92",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51050",
+        "Jug_Sale": "IGNACIO PIRAS",
+        "CarneEntra": "52606",
+        "Jug_Entra": "JUAN DIEGO CALABUIG",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "59283",
+        "Jug_Sale": "MANUEL MOREIRA",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "59281",
+        "Jug_Sale": "PABLO JOAQUIN ILAHARREGUY",
+        "CarneEntra": "52966",
+        "Jug_Entra": "LUCAS FRANCISCO PRESSO",
+        "camiseta": "28",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "53219",
+        "Jug_Entra": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "55122",
+        "Jug_Entra": "NICOLAS POL",
+        "camiseta": "77",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "51502",
+        "Jug_Entra": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "55125",
+        "Jug_Entra": "JUAN GURMENDEZ",
+        "camiseta": "17",
+        "minutos": "83"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "minutos": "12",
+        "EnContra": "0"
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "minutos": "57",
+        "EnContra": "0"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "75",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52990",
+        "Nombre": "NICOLAS FEDERICO DIAZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "58412",
+        "Nombre": "FRANCO REPETTO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "59868",
+        "Nombre": "LUCAS MARICHAL",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52683",
+        "Nombre": "FRANCO CHEMELLO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "56511",
+        "Nombre": "MAURO PISANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "57708",
+        "Nombre": "VALENTIN CUÑA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "56512",
+        "Nombre": "MATIAS VILA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "56507",
+        "Nombre": "LUCAS OLIVERA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "56516",
+        "Nombre": "FELIPE VERO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "53965",
+        "Nombre": "BRUNO MICHELENA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52991",
+        "Nombre": "FRANCO MICHELENA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "58412",
+        "Jug_Sale": "FRANCO REPETTO",
+        "CarneEntra": "56513",
+        "Jug_Entra": "TADEO BENJAMIN MENDIONDO",
+        "camiseta": "7",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56516",
+        "Jug_Sale": "FELIPE VERO",
+        "CarneEntra": "57472",
+        "Jug_Entra": "AGUSTIN PISANO",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56511",
+        "Jug_Sale": "MAURO PISANO",
+        "CarneEntra": "59865",
+        "Jug_Entra": "MAXIMO PISANO",
+        "camiseta": "11",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "57708",
+        "Jug_Sale": "VALENTIN CUÑA",
+        "CarneEntra": "59869",
+        "Jug_Entra": "LUKAS BERNARD KASEK",
+        "camiseta": "22",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52991",
+        "Nombre": "FRANCO MICHELENA",
+        "minutos": "65",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

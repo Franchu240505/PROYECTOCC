@@ -1,0 +1,168 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "30",
+      "PG": "20",
+      "PE": "8",
+      "PP": "2",
+      "GF": "70",
+      "GC": "36",
+      "Puntos": "68"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "30",
+      "PG": "18",
+      "PE": "7",
+      "PP": "5",
+      "GF": "46",
+      "GC": "18",
+      "Puntos": "61"
+    },
+    {
+      "Institucion": "CARRASCO LAWN TENNIS",
+      "PJ": "31",
+      "PG": "16",
+      "PE": "11",
+      "PP": "4",
+      "GF": "59",
+      "GC": "33",
+      "Puntos": "59"
+    },
+    {
+      "Institucion": "SAGRADA FAMILIA UNIVERSITARIO",
+      "PJ": "30",
+      "PG": "18",
+      "PE": "4",
+      "PP": "8",
+      "GF": "68",
+      "GC": "38",
+      "Puntos": "58"
+    },
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "31",
+      "PG": "17",
+      "PE": "6",
+      "PP": "8",
+      "GF": "71",
+      "GC": "37",
+      "Puntos": "57"
+    },
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "31",
+      "PG": "17",
+      "PE": "6",
+      "PP": "8",
+      "GF": "54",
+      "GC": "40",
+      "Puntos": "57"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "30",
+      "PG": "16",
+      "PE": "8",
+      "PP": "6",
+      "GF": "68",
+      "GC": "36",
+      "Puntos": "56"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "30",
+      "PG": "15",
+      "PE": "9",
+      "PP": "6",
+      "GF": "60",
+      "GC": "36",
+      "Puntos": "54"
+    },
+    {
+      "Institucion": "URUNDAY UNIVERSITARIO",
+      "PJ": "31",
+      "PG": "14",
+      "PE": "5",
+      "PP": "12",
+      "GF": "65",
+      "GC": "47",
+      "Puntos": "47"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "31",
+      "PG": "10",
+      "PE": "9",
+      "PP": "12",
+      "GF": "37",
+      "GC": "43",
+      "Puntos": "39"
+    },
+    {
+      "Institucion": "SAN AGUSTIN",
+      "PJ": "31",
+      "PG": "8",
+      "PE": "11",
+      "PP": "12",
+      "GF": "37",
+      "GC": "47",
+      "Puntos": "35"
+    },
+    {
+      "Institucion": "J.M.L.M",
+      "PJ": "30",
+      "PG": "10",
+      "PE": "2",
+      "PP": "18",
+      "GF": "40",
+      "GC": "58",
+      "Puntos": "32"
+    },
+    {
+      "Institucion": "E.L.F.",
+      "PJ": "30",
+      "PG": "6",
+      "PE": "7",
+      "PP": "17",
+      "GF": "32",
+      "GC": "50",
+      "Puntos": "24"
+    },
+    {
+      "Institucion": "CARRASCO POLO CLUB",
+      "PJ": "30",
+      "PG": "5",
+      "PE": "3",
+      "PP": "22",
+      "GF": "28",
+      "GC": "86",
+      "Puntos": "17"
+    },
+    {
+      "Institucion": "SANTA ELENA LAGOMAR",
+      "PJ": "31",
+      "PG": "4",
+      "PE": "2",
+      "PP": "25",
+      "GF": "31",
+      "GC": "59",
+      "Puntos": "14"
+    },
+    {
+      "Institucion": "SAN PABLO UNIVERSITARIO",
+      "PJ": "31",
+      "PG": "0",
+      "PE": "2",
+      "PP": "29",
+      "GF": "22",
+      "GC": "124",
+      "Puntos": "2"
+    }
+  ]
+}

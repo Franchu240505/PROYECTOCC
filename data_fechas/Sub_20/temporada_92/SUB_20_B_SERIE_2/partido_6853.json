@@ -1,0 +1,262 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 B SERIE 2",
+  "fecha": "6",
+  "partido_id": "6853",
+  "resumen": {
+    "Fecha": "6",
+    "Fecha_Hora": "2005-07-08 20:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "CARRASCO LAWN TENNIS",
+    "GV": "1",
+    "ID": "6853"
+  },
+  "detalles": {},
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "25425",
+        "Nombre": "FACUNDO RICARDO SILVEIRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24191",
+        "Nombre": "FRANCISCO JAVIER ITURRIA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "23232",
+        "Nombre": "PEDRO VIERA",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "18031",
+        "Nombre": "GASTON DANIEL GONZALEZ",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "23297",
+        "Nombre": "NICOLAS PLATERO",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "22436",
+        "Jug_Entra": "FELIPE PELZEL",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22164",
+        "Jug_Sale": "JUAN PEDRO SANGUINETTI",
+        "CarneEntra": "21636",
+        "Jug_Entra": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "20",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "18068",
+        "Nombre": "DIEGO BERCIANOS",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20852",
+        "Nombre": "DIEGO GASTON OLIVA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22062",
+        "Nombre": "AGUSTIN VERNASSA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "23013",
+        "Nombre": "SANTIAGO VERNASSA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20675",
+        "Nombre": "RODRIGO RAUL TURNES",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "22173",
+        "Nombre": "NICOLAS DAMIANI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "19275",
+        "Nombre": "GUILLERMO OLIVER",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21268",
+        "Nombre": "PABLO RODRIGO GARCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "23038",
+        "Nombre": "JERONIMO GIUCCI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "24158",
+        "Nombre": "ENRIQUE NICOLAS HUGHES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "19271",
+        "Nombre": "SANTIAGO JUAN SARNO",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19271",
+        "Jug_Sale": "SANTIAGO JUAN SARNO",
+        "CarneEntra": "21267",
+        "Jug_Entra": "AXEL BOEHM",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21268",
+        "Jug_Sale": "PABLO RODRIGO GARCIA",
+        "CarneEntra": "23708",
+        "Jug_Entra": "LEANDRO JOSE FERNANDEZ",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20675",
+        "Nombre": "RODRIGO RAUL TURNES",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

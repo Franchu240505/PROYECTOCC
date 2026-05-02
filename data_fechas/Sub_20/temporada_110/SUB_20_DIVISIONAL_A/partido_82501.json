@@ -1,0 +1,275 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB 20 DIVISIONAL \"A\"",
+  "fecha": "11",
+  "partido_id": "82501",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2023-07-01 15:30:00",
+    "Cancha": "CAMPUS DEL OESTE",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "82501"
+  },
+  "detalles": {
+    "nro_partido": "83",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB 20 DIVISIONAL \"A\"",
+    "Cancha": "CAMPUS DEL OESTE",
+    "Fecha_Inicio": "2023-07-01 17:38:00",
+    "Fecha_fin": "2023-07-01 17:38:00",
+    "Locatario": "CIRCULO DE TENIS MONTEVIDEO",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "58246",
+        "Nombre": "IGNACIO BARCELO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "54820",
+        "Nombre": "LEONARDO DANIEL VIDART",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "55138",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "53796",
+        "Nombre": "JUAN DIEGO FERNANDEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "51840",
+        "Nombre": "AGUSTIN CABALLERO",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "54819",
+        "Nombre": "FACUNDO FERRARI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "50763",
+        "Nombre": "IGNACIO MORENO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "50934",
+        "Nombre": "JUAN IGNACIO MOLFINO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "53777",
+        "Nombre": "MARTIN PERALTA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "50765",
+        "Nombre": "IGNACIO KEMPLER",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "55385",
+        "Nombre": "FACUNDO MARTIN ORTIZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55385",
+        "Jug_Sale": "FACUNDO MARTIN ORTIZ",
+        "CarneEntra": "55130",
+        "Jug_Entra": "RENZO ECHAGUE",
+        "camiseta": "27",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "54819",
+        "Jug_Sale": "FACUNDO FERRARI",
+        "CarneEntra": "58457",
+        "Jug_Entra": "FACUNDO CIDADES",
+        "camiseta": "4",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "54820",
+        "Jug_Sale": "LEONARDO DANIEL VIDART",
+        "CarneEntra": "50863",
+        "Jug_Entra": "PAUL SILVEIRA",
+        "camiseta": "13",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "50765",
+        "Jug_Sale": "IGNACIO KEMPLER",
+        "CarneEntra": "55389",
+        "Jug_Entra": "RODRIGO NAHUEL RODRIGUEZ",
+        "camiseta": "38",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55385",
+        "Nombre": "FACUNDO MARTIN ORTIZ",
+        "minutos": "59",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "76",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52820",
+        "Jug_Sale": "SEBASTIAN CLEMENTE",
+        "CarneEntra": "50843",
+        "Jug_Entra": "FELIPE PATRICIO HAM",
+        "camiseta": "91",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56908",
+        "Jug_Sale": "GUILLERMO HOUNIE",
+        "CarneEntra": "59283",
+        "Jug_Entra": "MANUEL MOREIRA",
+        "camiseta": "92",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "52331",
+        "Jug_Entra": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "53219",
+        "Jug_Sale": "JOAQUIN LARRAECHA",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "7",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "52819",
+        "Jug_Sale": "IÑAKI LARRAECHEA",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "81"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "37",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

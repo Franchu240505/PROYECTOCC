@@ -1,0 +1,271 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "2",
+  "partido_id": "70599",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2021-07-17 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "GV": "2",
+    "ID": "70599"
+  },
+  "detalles": {
+    "nro_partido": "16",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-07-17 17:15:00",
+    "Fecha_fin": "2021-07-17 17:15:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "NACIONAL UNIVERSITARIO",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "46366",
+        "Nombre": "IGNACIO MESIAS",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51222",
+        "Nombre": "FRANCISCO JAVIER ARMAS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "50316",
+        "Nombre": "MANUEL IRULEGUY",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51219",
+        "Nombre": "ENRIQUE LARRAECHEA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "54878",
+        "Nombre": "SANTIAGO MOREIRA",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51222",
+        "Jug_Sale": "FRANCISCO JAVIER ARMAS",
+        "CarneEntra": "51843",
+        "Jug_Entra": "SANTIAGO MARIÑO",
+        "camiseta": "2",
+        "minutos": "49"
+      },
+      {
+        "CarneSale": "46366",
+        "Jug_Sale": "IGNACIO MESIAS",
+        "CarneEntra": "46842",
+        "Jug_Entra": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "minutos": "62"
+      },
+      {
+        "CarneSale": "51219",
+        "Jug_Sale": "ENRIQUE LARRAECHEA",
+        "CarneEntra": "52248",
+        "Jug_Entra": "SANTIAGO GUARCH",
+        "camiseta": "23",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46842",
+        "Nombre": "JUAN MANUEL HERMIDA",
+        "minutos": "75",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "HERNAN ALEGRESA"
+      },
+      {
+        "Nombre": "FRANCISCO JAVIER ARMAS"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "47070",
+        "Nombre": "JERONIMO CASTRO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "46910",
+        "Nombre": "FELIPE VERDUN",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "50727",
+        "Nombre": "RAFAEL MENDY",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "49167",
+        "Nombre": "GONZALO ALVEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "52718",
+        "Nombre": "AGUSTIN CHAIA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45732",
+        "Nombre": "JUAN PABLO AMILIVIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "46265",
+        "Nombre": "SANTIAGO FUENTES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "52719",
+        "Nombre": "AGUSTIN BRUNO ECHARTEA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "50717",
+        "Nombre": "SANTIAGO VEIGA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "48062",
+        "Nombre": "MATEO MIGUEL MANCINI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "44968",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49167",
+        "Jug_Sale": "GONZALO ALVEZ",
+        "CarneEntra": "52792",
+        "Jug_Entra": "PABLO TOMAS SILVA",
+        "camiseta": "33",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "52718",
+        "Jug_Sale": "AGUSTIN CHAIA",
+        "CarneEntra": "49393",
+        "Jug_Entra": "ATILIO SEBASTIAN ARBILLA",
+        "camiseta": "6",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "46910",
+        "Jug_Sale": "FELIPE VERDUN",
+        "CarneEntra": "46942",
+        "Jug_Entra": "IGNACIO REGUEIRO",
+        "camiseta": "10",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50727",
+        "Nombre": "RAFAEL MENDY",
+        "minutos": "35",
+        "EnContra": "1"
+      },
+      {
+        "carne": "50727",
+        "Nombre": "RAFAEL MENDY",
+        "minutos": "87",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATEO MIGUEL MANCINI"
+      },
+      {
+        "Nombre": "AGUSTIN BRUNO ECHARTEA"
+      }
+    ],
+    "expulsados": []
+  }
+}

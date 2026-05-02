@@ -1,0 +1,294 @@
+{
+  "temporada": "107",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "CLASIFICATORIO \"A\"",
+  "fecha": "15",
+  "partido_id": "69426",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2020-11-01 11:15:00",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Locatario": "INDEPENDIENTE",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "69426"
+  },
+  "detalles": {
+    "nro_partido": "120",
+    "temporada": "AÑO 2020",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"A\"",
+    "Cancha": "COMPLEJO INDEPENDIENTE UNIV.",
+    "Fecha_Inicio": "2020-11-01 12:45:00",
+    "Fecha_fin": "2020-11-01 12:45:00",
+    "Locatario": "INDEPENDIENTE",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "43310",
+        "Nombre": "LEANDRO TELECHEA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40010",
+        "Nombre": "NICOLAS GASTON CORREA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "22901",
+        "Nombre": "JUAN IGNACIO LOZANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "32123",
+        "Nombre": "AGUSTIN ANANIA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "53095",
+        "Nombre": "MARTIN PEZZATTI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "42626",
+        "Nombre": "FRANCISCO DOS SANTOS ALVEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "31869",
+        "Nombre": "JUAN ANDRES NIN",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "31037",
+        "Nombre": "JOHN CHRISTOPHER AYALA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41326",
+        "Nombre": "FRANCO POLACCHINI",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "31736",
+        "Nombre": "JOSE PEDRO LOZANO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "24833",
+        "Nombre": "PABLO SASIAIN",
+        "camiseta": "39",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "31736",
+        "Jug_Sale": "JOSE PEDRO LOZANO",
+        "CarneEntra": "33479",
+        "Jug_Entra": "GONZALO CURBELO",
+        "camiseta": "10",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "31869",
+        "Jug_Sale": "JUAN ANDRES NIN",
+        "CarneEntra": "53586",
+        "Jug_Entra": "JORGE AGUSTIN VARIETTI",
+        "camiseta": "27",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "22901",
+        "Jug_Sale": "JUAN IGNACIO LOZANO",
+        "CarneEntra": "34231",
+        "Jug_Entra": "SEBASTIAN NICOLAS RODRIGUEZ",
+        "camiseta": "26",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "42626",
+        "Jug_Sale": "FRANCISCO DOS SANTOS ALVEZ",
+        "CarneEntra": "43774",
+        "Jug_Entra": "FELIPE HEIN",
+        "camiseta": "51",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "24833",
+        "Jug_Sale": "PABLO SASIAIN",
+        "CarneEntra": "46974",
+        "Jug_Entra": "FACUNDO TEJERA",
+        "camiseta": "12",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24833",
+        "Nombre": "PABLO SASIAIN",
+        "minutos": "35",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31736",
+        "Nombre": "JOSE PEDRO LOZANO",
+        "minutos": "22",
+        "EnContra": "0"
+      },
+      {
+        "carne": "31736",
+        "Nombre": "JOSE PEDRO LOZANO",
+        "minutos": "26",
+        "EnContra": "0"
+      },
+      {
+        "carne": "41326",
+        "Nombre": "FRANCO POLACCHINI",
+        "minutos": "81",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "51504",
+        "Nombre": "JUAN PEDRO TITO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16336",
+        "Jug_Sale": "DIEGO SEBASTIAN SUAREZ",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "33856",
+        "Jug_Sale": "FEDERICO CHIANCONE",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "5",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "12",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "37170",
+        "Jug_Entra": "SEBASTIAN REGULES",
+        "camiseta": "2",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "37259",
+        "Jug_Sale": "IGNACIO MACHADO",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "17",
+        "minutos": "45"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

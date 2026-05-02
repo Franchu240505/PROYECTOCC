@@ -1,0 +1,254 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "Torneo de Honor Sub 20",
+  "fecha": "3",
+  "partido_id": "12108",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2006-11-29 22:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "RANGERS",
+    "GV": "1",
+    "ID": "12108"
+  },
+  "detalles": {
+    "nro_partido": "493",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "3",
+    "Divisional": "Torneo de Honor Sub 20",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2006-11-29 23:50:00",
+    "Fecha_fin": "2006-11-29 23:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "RANGERS",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "23759",
+        "Nombre": "HUGO MARTIN MARIZCURRENA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "24994",
+        "Nombre": "ALEJANDRO DEMARCO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "22018",
+        "Nombre": "JERONIMO GINZO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24993",
+        "Nombre": "CARLOS MARIA ALGORTA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "24947",
+        "Nombre": "GONZALO NAYA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "23398",
+        "Nombre": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "23981",
+        "Nombre": "NICOLAS NAYA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21636",
+        "Nombre": "NICOLAS HENDERSON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "0",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23398",
+        "Jug_Sale": "LUIS IGNACIO BORDABERRY",
+        "CarneEntra": "24317",
+        "Jug_Entra": "DIEGO IGNACIO PUPPO",
+        "camiseta": "9",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22164",
+        "Nombre": "JUAN PEDRO SANGUINETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27888",
+        "Nombre": "RODRIGO MONTAÑO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23621",
+        "Nombre": "MARIANO FERNANDEZ",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "23573",
+        "Nombre": "GASTON NICOLAS ROCHA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26573",
+        "Nombre": "GONZALO MARTIN SOTELO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21379",
+        "Nombre": "AGUSTIN FRAGA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "21575",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "25194",
+        "Nombre": "JORGE PABLO ALVAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27723",
+        "Nombre": "MAURO ANDRES RODRIGUEZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20559",
+        "Nombre": "FELIPE FERNANDEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "23564",
+        "Nombre": "FELIPE MARTINS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "23986",
+        "Nombre": "EMILIANO DELFINO",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23573",
+        "Jug_Sale": "GASTON NICOLAS ROCHA",
+        "CarneEntra": "27552",
+        "Jug_Entra": "ADRIAN ROSITO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23564",
+        "Jug_Sale": "FELIPE MARTINS",
+        "CarneEntra": "27006",
+        "Jug_Entra": "IGNACIO ROMEO CORBO",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26573",
+        "Jug_Sale": "GONZALO MARTIN SOTELO",
+        "CarneEntra": "22035",
+        "Jug_Entra": "SIMON TEXEIRA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21379",
+        "Jug_Sale": "AGUSTIN FRAGA",
+        "CarneEntra": "26369",
+        "Jug_Entra": "SANTIAGO ANDRES FLOCKEN",
+        "camiseta": "6",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "26369",
+        "Nombre": "SANTIAGO ANDRES FLOCKEN",
+        "minutos": "6",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MAURO ANDRES RODRIGUEZ",
+        "observaciones": ""
+      }
+    ]
+  }
+}

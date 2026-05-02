@@ -1,0 +1,249 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "13",
+  "partido_id": "44744",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2015-07-11 13:30:00",
+    "Cancha": "LA MENNAIS",
+    "Locatario": "J.M.L.M",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "44744"
+  },
+  "detalles": {
+    "nro_partido": "256",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "LA MENNAIS",
+    "Fecha_Inicio": "2015-07-11 15:20:00",
+    "Fecha_fin": "2015-07-11 15:20:00",
+    "Locatario": "J.M.L.M",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "34881",
+        "Nombre": "FEDERICO SUAYA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "34880",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "35093",
+        "Nombre": "JUAN MARTIN PALACIOS",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "34048",
+        "Nombre": "FELIPE VAZQUEZ",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41242",
+        "Nombre": "JUAN PABLO PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "38848",
+        "Nombre": "FEDERICO FERRO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42933",
+        "Nombre": "RODRIGO GONZALO SICA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35073",
+        "Nombre": "DIEGO VERDIER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "36861",
+        "Nombre": "AGUSTIN SUAYA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "43479",
+        "Nombre": "JOAQUIN NEGRO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "34933",
+        "Nombre": "DANIEL NICOLAS COZZO",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35073",
+        "Jug_Sale": "DIEGO VERDIER",
+        "CarneEntra": "35346",
+        "Jug_Entra": "MATIAS BERACOCHEA",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42933",
+        "Jug_Sale": "RODRIGO GONZALO SICA",
+        "CarneEntra": "41531",
+        "Jug_Entra": "JOAQUIN BELTRAN",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34933",
+        "Jug_Sale": "DANIEL NICOLAS COZZO",
+        "CarneEntra": "36860",
+        "Jug_Entra": "JUAN MARTIN GRASSI",
+        "camiseta": "29",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "34933",
+        "Nombre": "DANIEL NICOLAS COZZO",
+        "minutos": "1",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43479",
+        "Nombre": "JOAQUIN NEGRO",
+        "minutos": "1",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "41900",
+        "Nombre": "TOMAS RODRIGUEZ",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35673",
+        "Nombre": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37326",
+        "Nombre": "JUAN INCIARTE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39427",
+        "Nombre": "JUAN PEDRO CALANDRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "44",
+        "Capitan": ""
+      },
+      {
+        "carne": "42178",
+        "Nombre": "JUAN MIGUEL ALVAREZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42178",
+        "Jug_Sale": "JUAN MIGUEL ALVAREZ",
+        "CarneEntra": "43348",
+        "Jug_Entra": "MATIAS INCIARTE",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38310",
+        "Jug_Sale": "FEDERICO PONTE",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37326",
+        "Nombre": "JUAN INCIARTE",
+        "minutos": "1",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

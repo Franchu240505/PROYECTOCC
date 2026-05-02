@@ -1,0 +1,263 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM. Y DESC.",
+  "fecha": "7",
+  "partido_id": "3426",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2003-11-20 21:00:00",
+    "Cancha": "LANDIA",
+    "Locatario": "LA PALOMA",
+    "GL": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "3426"
+  },
+  "detalles": {
+    "nro_partido": "1315",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM. Y DESC.",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2003-11-20 23:50:00",
+    "Fecha_fin": "2003-11-20 23:50:00",
+    "Locatario": "LA PALOMA",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "19892",
+        "Nombre": "ULISES DANIEL VARELA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "14608",
+        "Nombre": "EDUARDO CASABO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "15127",
+        "Nombre": "JAVIER GUSTAVO FACELLO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "11025",
+        "Nombre": "RODRIGO MUZIO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "13923",
+        "Nombre": "FERMIN EDUARDO OTEGUI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20063",
+        "Nombre": "MARCOS ANDRES GIANARELLI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22201",
+        "Nombre": "ALEJANDRO CASABO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "11180",
+        "Nombre": "JUAN MIGUEL OTEGUI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17432",
+        "Nombre": "SEBASTIAN URRUTIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "11540",
+        "Nombre": "ANDRES GREGORIO PANTAZOGLU",
+        "camiseta": "13",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22239",
+        "Nombre": "RODRIGO LUIS CASTRO",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "17432",
+        "Jug_Sale": "SEBASTIAN URRUTIA",
+        "CarneEntra": "20973",
+        "Jug_Entra": "GONZALO MORALES",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22239",
+        "Jug_Sale": "RODRIGO LUIS CASTRO",
+        "CarneEntra": "22341",
+        "Jug_Entra": "JUAN PABLO ARRARTE",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "13923",
+        "Nombre": "FERMIN EDUARDO OTEGUI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20063",
+        "Nombre": "MARCOS ANDRES GIANARELLI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "22341",
+        "Nombre": "JUAN PABLO ARRARTE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "9066",
+        "Nombre": "FELIPE EDUARDO STIRLING",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16838",
+        "Nombre": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "14059",
+        "Nombre": "GERARDO DARIO ALVAREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "7555",
+        "Nombre": "PABLO LEONARDO BAGOT",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "7555",
+        "Jug_Sale": "PABLO LEONARDO BAGOT",
+        "CarneEntra": "14042",
+        "Jug_Entra": "NICOLAS ALBERTO DURAN",
+        "camiseta": "13",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "10800",
+        "Jug_Entra": "FEDERICO PINTOS",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14059",
+        "Jug_Sale": "GERARDO DARIO ALVAREZ",
+        "CarneEntra": "22987",
+        "Jug_Entra": "IGNACIO FONSECA",
+        "camiseta": "10",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

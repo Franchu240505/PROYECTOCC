@@ -1,0 +1,265 @@
+{
+  "temporada": "98",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "12",
+  "partido_id": "28208",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2011-09-18 10:00:00",
+    "Cancha": "CARRASCO POLO",
+    "Locatario": "CARRASCO POLO CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "28208"
+  },
+  "detalles": {
+    "nro_partido": "842",
+    "temporada": "AÑO 2011",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "CARRASCO POLO",
+    "Fecha_Inicio": "2011-09-18 11:50:00",
+    "Fecha_fin": "2011-09-18 11:50:00",
+    "Locatario": "CARRASCO POLO CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "31372",
+        "Nombre": "JUAN NICOLAS MOSCOSO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "20839",
+        "Nombre": "GABRIEL BUSCHIAZZO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "30244",
+        "Nombre": "PABLO ESTEBAN NUÑEZ",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "30318",
+        "Nombre": "VALENTIN CROSA",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "15233",
+        "Nombre": "JULIO FEDERICO DAVEREDE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "24978",
+        "Nombre": "ALEJANDRO BRUSONI",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "26392",
+        "Nombre": "BRUNO PABLO BRIOZZO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "26387",
+        "Nombre": "BERNARDO ALARCON",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "14973",
+        "Nombre": "MARTIN LOPEZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "31564",
+        "Nombre": "DIEGO MARTIN GONZALEZ",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33411",
+        "Nombre": "MARTIN ASADURIAN",
+        "camiseta": "23",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33411",
+        "Jug_Sale": "MARTIN ASADURIAN",
+        "CarneEntra": "36606",
+        "Jug_Entra": "MATIAS PADILLA",
+        "camiseta": "32",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "36606",
+        "Jug_Sale": "MATIAS PADILLA",
+        "CarneEntra": "31160",
+        "Jug_Entra": "GONZALO DANIEL DIAZ",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "31564",
+        "Jug_Sale": "DIEGO MARTIN GONZALEZ",
+        "CarneEntra": "25193",
+        "Jug_Entra": "NICOLAS SAPPIA",
+        "camiseta": "29",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "31564",
+        "Nombre": "DIEGO MARTIN GONZALEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GABRIEL BUSCHIAZZO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23399",
+        "Nombre": "FRANCISCO MARIA RUBIO",
+        "camiseta": "87",
+        "Capitan": ""
+      },
+      {
+        "carne": "28017",
+        "Nombre": "MATIAS ULISES PUIG",
+        "camiseta": "90",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "26729",
+        "Nombre": "LUIS IGNACIO CRISCI",
+        "camiseta": "35",
+        "Capitan": ""
+      },
+      {
+        "carne": "33837",
+        "Nombre": "MARTIN GUIDOBONO",
+        "camiseta": "68",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "28022",
+        "Nombre": "DANTE JUAN IOCCO",
+        "camiseta": "25",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23399",
+        "Jug_Sale": "FRANCISCO MARIA RUBIO",
+        "CarneEntra": "20807",
+        "Jug_Entra": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28022",
+        "Jug_Sale": "DANTE JUAN IOCCO",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "17889",
+        "Jug_Entra": "PABLO MARIA PALADINO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26729",
+        "Jug_Sale": "LUIS IGNACIO CRISCI",
+        "CarneEntra": "33361",
+        "Jug_Entra": "GERONIMO CASSONI",
+        "camiseta": "24",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

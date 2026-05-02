@@ -1,0 +1,289 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "15",
+  "partido_id": "88732",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2024-08-10 15:30:00",
+    "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "88732"
+  },
+  "detalles": {
+    "nro_partido": "114",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO DEPORTIVO ARRAYANES",
+    "Fecha_Inicio": "2024-08-10 17:20:00",
+    "Fecha_fin": "2024-08-10 17:20:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "58246",
+        "Nombre": "IGNACIO BARCELO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "55106",
+        "Nombre": "JOAQUIN PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "49150",
+        "Nombre": "GASTON SCHMIDT",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "51443",
+        "Nombre": "MATEO DAVID BONIFACIO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "50718",
+        "Nombre": "MATEO JOSE QUINTELA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "56963",
+        "Nombre": "LUCAS BERTIN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "54680",
+        "Nombre": "GUILLERMO GUERRICO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "62452",
+        "Nombre": "FRANCISCO ARRUA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "62976",
+        "Nombre": "SANTIAGO MEDINA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "51445",
+        "Nombre": "GUILLERMO MEYER",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "56667",
+        "Nombre": "JUAN DIEGO GODOY",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51445",
+        "Jug_Sale": "GUILLERMO MEYER",
+        "CarneEntra": "57413",
+        "Jug_Entra": "ENZO SEBASTIAN LAXAGUE",
+        "camiseta": "13",
+        "minutos": "29"
+      },
+      {
+        "CarneSale": "56963",
+        "Jug_Sale": "LUCAS BERTIN",
+        "CarneEntra": "61851",
+        "Jug_Entra": "FEDERICO IRRAZABAL",
+        "camiseta": "6",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "50718",
+        "Jug_Sale": "MATEO JOSE QUINTELA",
+        "CarneEntra": "62240",
+        "Jug_Entra": "FACUNDO DAMASCO",
+        "camiseta": "16",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "62976",
+        "Jug_Sale": "SANTIAGO MEDINA",
+        "CarneEntra": "63267",
+        "Jug_Entra": "MAURO AGUSTIN RIVAS",
+        "camiseta": "3",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "54680",
+        "Jug_Sale": "GUILLERMO GUERRICO",
+        "CarneEntra": "50718",
+        "Jug_Entra": "MATEO JOSE QUINTELA",
+        "camiseta": "14",
+        "minutos": "80"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "51445",
+        "Nombre": "GUILLERMO MEYER",
+        "minutos": "16",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "51135",
+        "Nombre": "JOAQUIN FABREGAT",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "52623",
+        "Nombre": "ALEJO PARODI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52602",
+        "Jug_Sale": "JUAN DIEGO DE CASTRO",
+        "CarneEntra": "56908",
+        "Jug_Entra": "GUILLERMO HOUNIE",
+        "camiseta": "80",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51135",
+        "Jug_Sale": "JOAQUIN FABREGAT",
+        "CarneEntra": "52606",
+        "Jug_Entra": "JUAN DIEGO CALABUIG",
+        "camiseta": "5",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "55216",
+        "Jug_Entra": "GASPAR HUGHES",
+        "camiseta": "3",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "52623",
+        "Jug_Sale": "ALEJO PARODI",
+        "CarneEntra": "54053",
+        "Jug_Entra": "FRANCO BUYSAN",
+        "camiseta": "12",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "19",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "50",
+        "EnContra": "1"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "71",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "2",
+  "partido_id": "15754",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2008-05-18 15:30:00",
+    "Cancha": "LANDIA",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "15754"
+  },
+  "detalles": {
+    "nro_partido": "78",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "LANDIA",
+    "Fecha_Inicio": "2008-05-18 17:15:00",
+    "Fecha_fin": "2008-05-18 17:15:00",
+    "Locatario": "FAMILIAR UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "14645",
+        "Nombre": "PABLO ALBERTO FERNANDEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "15321",
+        "Nombre": "SANTIAGO JOSE CABALLERO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "9604",
+        "Nombre": "ALBERTO LARROSA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20389",
+        "Nombre": "ANDRES ALEJANDRO CLARA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "14395",
+        "Nombre": "WASHINGTON MARTIN OGGIANI",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "29771",
+        "Nombre": "NICOLAS COUTINHO",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "17505",
+        "Nombre": "JUAN PABLO PIGNATARO",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15747",
+        "Nombre": "JORGE PABLO DOMINGUEZ",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "16681",
+        "Nombre": "DANIEL GUSTAVO CURES",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "29772",
+        "Nombre": "ESTEBAN EDUARDO GARCIA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "20723",
+        "Nombre": "SEBASTIAN SANCHEZ",
+        "camiseta": "25",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16681",
+        "Jug_Sale": "DANIEL GUSTAVO CURES",
+        "CarneEntra": "25620",
+        "Jug_Entra": "PAOLO PINOTTI",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17505",
+        "Jug_Sale": "JUAN PABLO PIGNATARO",
+        "CarneEntra": "17407",
+        "Jug_Entra": "GUILLERMO RAUL CURBELO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29772",
+        "Jug_Sale": "ESTEBAN EDUARDO GARCIA",
+        "CarneEntra": "12758",
+        "Jug_Entra": "GIANNI FILOSI",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "14395",
+        "Jug_Sale": "WASHINGTON MARTIN OGGIANI",
+        "CarneEntra": "30333",
+        "Jug_Entra": "GERMAN AYALA",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20723",
+        "Jug_Sale": "SEBASTIAN SANCHEZ",
+        "CarneEntra": "15759",
+        "Jug_Entra": "FERNANDO MARTIN GONCALVES",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20723",
+        "Nombre": "SEBASTIAN SANCHEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20723",
+        "Nombre": "SEBASTIAN SANCHEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "23398",
+        "Jug_Entra": "LUIS IGNACIO BORDABERRY",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23395",
+        "Jug_Sale": "PEDRO MAURO SARAVIA",
+        "CarneEntra": "22032",
+        "Jug_Entra": "MARTIN DE LEON",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "21639",
+        "Jug_Entra": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

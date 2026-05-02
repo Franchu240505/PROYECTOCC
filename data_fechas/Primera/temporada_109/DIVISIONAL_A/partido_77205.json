@@ -1,0 +1,249 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "77205",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2022-06-19 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "GV": "0",
+    "ID": "77205"
+  },
+  "detalles": {
+    "nro_partido": "72",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2022-06-19 13:10:00",
+    "Fecha_fin": "2022-06-19 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "ALEMAN UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "49655",
+        "Jug_Entra": "HERNAN ALEGRESA",
+        "camiseta": "10",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "32513",
+        "Jug_Entra": "FELIPE MARQUES",
+        "camiseta": "70",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "37735",
+        "Jug_Sale": "FRANCO MASCIA",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "13",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "minutos": "22",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOAQUIN BLANCO",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "28016",
+        "Nombre": "BRUNO GAETANO LONGOBARDO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40714",
+        "Nombre": "PIERRE WYAUX",
+        "camiseta": "39",
+        "Capitan": ""
+      },
+      {
+        "carne": "40629",
+        "Nombre": "GASTON WEIGEL",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "34883",
+        "Nombre": "SANTIAGO ANDRES GARELLI",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39853",
+        "Nombre": "MATEO MICHELIN SALOMON",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33877",
+        "Nombre": "AGUSTIN SOSA",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "26675",
+        "Nombre": "MATIAS ALONSO",
+        "camiseta": "37",
+        "Capitan": ""
+      },
+      {
+        "carne": "38064",
+        "Nombre": "TEOFILO SCHAICH",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "27399",
+        "Nombre": "JOAQUIN PASQUET",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "40900",
+        "Nombre": "NICOLAS SAGASTI",
+        "camiseta": "40",
+        "Capitan": ""
+      },
+      {
+        "carne": "39089",
+        "Nombre": "GONZALO PASQUET",
+        "camiseta": "29",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "26675",
+        "Jug_Sale": "MATIAS ALONSO",
+        "CarneEntra": "37377",
+        "Jug_Entra": "JOAQUIN GRASSO",
+        "camiseta": "5",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "27399",
+        "Jug_Sale": "JOAQUIN PASQUET",
+        "CarneEntra": "39836",
+        "Jug_Entra": "NICOLAS ALEJANDRO BORDAGORRI",
+        "camiseta": "7",
+        "minutos": "82"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

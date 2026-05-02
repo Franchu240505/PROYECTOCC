@@ -1,0 +1,268 @@
+{
+  "temporada": "110",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "MAYORES DIVISIONAL \"A\"",
+  "fecha": "13",
+  "partido_id": "83001",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2023-07-30 09:00:00",
+    "Cancha": "CARRASCO POLO",
+    "Locatario": "CARRASCO POLO CLUB",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "83001"
+  },
+  "detalles": {
+    "nro_partido": "99",
+    "temporada": "Temporada 110 \"Año 2023\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "MAYORES DIVISIONAL \"A\"",
+    "Cancha": "CARRASCO POLO",
+    "Fecha_Inicio": "2023-07-30 10:50:00",
+    "Fecha_fin": "2023-07-30 10:50:00",
+    "Locatario": "CARRASCO POLO CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "40866",
+        "Nombre": "FACUNDO ROMANELLI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39328",
+        "Nombre": "FEDERICO UCAR",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "53597",
+        "Nombre": "BAUTISTA DE LUCA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "44449",
+        "Nombre": "MARTIN PIANGELUA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "35870",
+        "Nombre": "LUCAS MACAGNO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35238",
+        "Nombre": "JUAN MANUEL AVE",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "44181",
+        "Nombre": "FRANCISCO LABAT",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "33960",
+        "Nombre": "JOAQUIN VIRSAUSKAS",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "39434",
+        "Nombre": "SANTIAGO QUIÑONES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35206",
+        "Nombre": "FEDERICO LACURCIA",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50879",
+        "Nombre": "JUAN IGNACIO RODRIGUEZ",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "35870",
+        "Jug_Sale": "LUCAS MACAGNO",
+        "CarneEntra": "47851",
+        "Jug_Entra": "JUAN IGNACIO URRISA",
+        "camiseta": "3",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "33960",
+        "Jug_Sale": "JOAQUIN VIRSAUSKAS",
+        "CarneEntra": "42058",
+        "Jug_Entra": "JUAN MATIAS URSU",
+        "camiseta": "9",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "44181",
+        "Jug_Sale": "FRANCISCO LABAT",
+        "CarneEntra": "48017",
+        "Jug_Entra": "JUAN MARTIN IRAOLA",
+        "camiseta": "8",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "47851",
+        "Jug_Sale": "JUAN IGNACIO URRISA",
+        "CarneEntra": "40176",
+        "Jug_Entra": "JUAN PABLO RICO",
+        "camiseta": "19",
+        "minutos": "93"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39434",
+        "Nombre": "SANTIAGO QUIÑONES",
+        "minutos": "6",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "50841",
+        "Nombre": "SANTOS JUAN HOUNIE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "44918",
+        "Nombre": "JOAQUIN BLANCO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "28143",
+        "Jug_Entra": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "50841",
+        "Jug_Sale": "SANTOS JUAN HOUNIE",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "40763",
+        "Jug_Entra": "MATEO VINCENT",
+        "camiseta": "51",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "44918",
+        "Jug_Sale": "JOAQUIN BLANCO",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "22",
+        "minutos": "80"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

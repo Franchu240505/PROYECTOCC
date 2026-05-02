@@ -1,0 +1,251 @@
+{
+  "temporada": "90",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB-20 ( DIV B)",
+  "fecha": "7",
+  "partido_id": "2086",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2003-07-19 15:30:00",
+    "Cancha": "ALBION",
+    "Locatario": "WANDERERS",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "2086"
+  },
+  "detalles": {
+    "nro_partido": "111",
+    "temporada": "AÑO 2003 - Leonel Jacobo",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB-20 ( DIV B)",
+    "Cancha": "ALBION",
+    "Fecha_Inicio": "2003-07-19 17:20:00",
+    "Fecha_fin": "2003-07-19 17:20:00",
+    "Locatario": "WANDERERS",
+    "goles_locatario": "1",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22947",
+        "Nombre": "MARTIN OTERO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22993",
+        "Nombre": "ALFREDO GIRIBALDI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "18204",
+        "Nombre": "DIEGO FACUNDO FORRISI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "21567",
+        "Nombre": "GUILLERMO DANIEL SEIJAS",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "18387",
+        "Nombre": "ALVARO BELISTRI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "22470",
+        "Nombre": "MARTIN JOSE MONTERO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "18805",
+        "Nombre": "ANDRES EUSTAQUIO MONTERO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "22661",
+        "Nombre": "NICOLAS LAURINO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22331",
+        "Nombre": "DIEGO ALBERTO FALCO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "17886",
+        "Nombre": "ENZO BOSSANO",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20616",
+        "Nombre": "JOSE NICOLAS MOMBELLI",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22661",
+        "Jug_Sale": "NICOLAS LAURINO",
+        "CarneEntra": "22471",
+        "Jug_Entra": "MARCOS METHOL",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22993",
+        "Jug_Sale": "ALFREDO GIRIBALDI",
+        "CarneEntra": "20327",
+        "Jug_Entra": "HERNAN MASOLLER",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20616",
+        "Jug_Sale": "JOSE NICOLAS MOMBELLI",
+        "CarneEntra": "22756",
+        "Jug_Entra": "LEONARDO SILVEIRA",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21567",
+        "Jug_Sale": "GUILLERMO DANIEL SEIJAS",
+        "CarneEntra": "22661",
+        "Jug_Entra": "NICOLAS LAURINO",
+        "camiseta": "11",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18387",
+        "Nombre": "ALVARO BELISTRI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22124",
+        "Nombre": "DOMINGO ZAFFARONI",
+        "camiseta": "55",
+        "Capitan": ""
+      },
+      {
+        "carne": "22921",
+        "Nombre": "NICOLAS PABLO VERDIER",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "18376",
+        "Nombre": "JUAN MARTIN RUBIO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "22622",
+        "Nombre": "LUCAS MANUEL MUÑOZ",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "17769",
+        "Nombre": "SEBASTIAN MARTURET",
+        "camiseta": "21",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22921",
+        "Jug_Sale": "NICOLAS PABLO VERDIER",
+        "CarneEntra": "22437",
+        "Jug_Entra": "EUGENIO BAVASTRO",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22437",
+        "Jug_Sale": "EUGENIO BAVASTRO",
+        "CarneEntra": "22651",
+        "Jug_Entra": "SEBASTIAN BENITEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

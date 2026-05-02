@@ -1,0 +1,297 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "97010",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2025-10-26 09:05:00",
+    "Cancha": "COM. DEP. CLUB TROUVILLE",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "2",
+    "ID": "97010"
+  },
+  "detalles": {
+    "nro_partido": "882",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"A\" TITULO",
+    "Cancha": "COM. DEP. CLUB TROUVILLE",
+    "Fecha_Inicio": "2025-10-26 11:00:00",
+    "Fecha_fin": "2025-10-26 11:00:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "48534",
+        "Nombre": "LEANDRO LOBELCHO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "58350",
+        "Nombre": "RAMIRO LEONCINI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40727",
+        "Nombre": "RODRIGO YAMANDU TISCORNIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28307",
+        "Nombre": "ALEJANDRO DA CUNHA",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "46942",
+        "Nombre": "IGNACIO REGUEIRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "35011",
+        "Nombre": "FEDERICO MANUEL ALFARO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "52667",
+        "Nombre": "ENZO GALEANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "62452",
+        "Nombre": "FRANCISCO ARRUA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "57413",
+        "Nombre": "ENZO SEBASTIAN LAXAGUE",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "44968",
+        "Nombre": "JOAQUIN GARCIA",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "56666",
+        "Nombre": "FACUNDO JAVIER GODOY",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "57413",
+        "Jug_Sale": "ENZO SEBASTIAN LAXAGUE",
+        "CarneEntra": "59048",
+        "Jug_Entra": "FACUNDO GARCIA",
+        "camiseta": "4",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "28307",
+        "Jug_Sale": "ALEJANDRO DA CUNHA",
+        "CarneEntra": "55500",
+        "Jug_Entra": "TOMAS KEUROGLIAN",
+        "camiseta": "2",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "35011",
+        "Jug_Sale": "FEDERICO MANUEL ALFARO",
+        "CarneEntra": "58009",
+        "Jug_Entra": "SEBASTIAN FARIAS",
+        "camiseta": "21",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "62452",
+        "Jug_Sale": "FRANCISCO ARRUA",
+        "CarneEntra": "50727",
+        "Jug_Entra": "RAFAEL MENDY",
+        "camiseta": "13",
+        "minutos": "85"
+      },
+      {
+        "CarneSale": "58350",
+        "Jug_Sale": "RAMIRO LEONCINI",
+        "CarneEntra": "60494",
+        "Jug_Entra": "PEDRO ALBERTO LISTA",
+        "camiseta": "7",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "56666",
+        "Nombre": "FACUNDO JAVIER GODOY",
+        "minutos": "16",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "53416",
+        "Nombre": "JUAN MUGUERZA",
+        "camiseta": "61",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "26432",
+        "Jug_Entra": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "48884",
+        "Jug_Entra": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "50902",
+        "Jug_Entra": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "71",
+        "minutos": "84"
+      },
+      {
+        "CarneSale": "53416",
+        "Jug_Sale": "JUAN MUGUERZA",
+        "CarneEntra": "52249",
+        "Jug_Entra": "JUAN GERVASIO ETCHEVERRY",
+        "camiseta": "19",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "52355",
+        "Jug_Entra": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "47",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "minutos": "71",
+        "EnContra": "1"
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "minutos": "53",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

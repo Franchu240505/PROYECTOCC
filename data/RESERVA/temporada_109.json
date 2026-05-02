@@ -1,0 +1,168 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "serie": "DIV_A",
+  "posiciones": [
+    {
+      "Institucion": "OLD WOODLANDS CLUB",
+      "PJ": "31",
+      "PG": "23",
+      "PE": "4",
+      "PP": "4",
+      "GF": "97",
+      "GC": "28",
+      "Puntos": "73"
+    },
+    {
+      "Institucion": "CITY PARK",
+      "PJ": "31",
+      "PG": "21",
+      "PE": "6",
+      "PP": "4",
+      "GF": "59",
+      "GC": "22",
+      "Puntos": "69"
+    },
+    {
+      "Institucion": "TENIS EL PINAR",
+      "PJ": "31",
+      "PG": "17",
+      "PE": "14",
+      "PP": "0",
+      "GF": "86",
+      "GC": "35",
+      "Puntos": "65"
+    },
+    {
+      "Institucion": "INDEPENDIENTE",
+      "PJ": "31",
+      "PG": "16",
+      "PE": "9",
+      "PP": "6",
+      "GF": "62",
+      "GC": "36",
+      "Puntos": "57"
+    },
+    {
+      "Institucion": "OLD BOYS CLUB",
+      "PJ": "31",
+      "PG": "14",
+      "PE": "9",
+      "PP": "8",
+      "GF": "62",
+      "GC": "38",
+      "Puntos": "51"
+    },
+    {
+      "Institucion": "NACIONAL UNIVERSITARIO",
+      "PJ": "31",
+      "PG": "13",
+      "PE": "10",
+      "PP": "8",
+      "GF": "47",
+      "GC": "41",
+      "Puntos": "49"
+    },
+    {
+      "Institucion": "OLD CHRISTIANS CLUB",
+      "PJ": "31",
+      "PG": "12",
+      "PE": "10",
+      "PP": "9",
+      "GF": "50",
+      "GC": "41",
+      "Puntos": "46"
+    },
+    {
+      "Institucion": "NAUTICO CARRASCO Y PUNTA GORDA",
+      "PJ": "31",
+      "PG": "13",
+      "PE": "6",
+      "PP": "12",
+      "GF": "48",
+      "GC": "52",
+      "Puntos": "45"
+    },
+    {
+      "Institucion": "A.E.B.U",
+      "PJ": "31",
+      "PG": "10",
+      "PE": "11",
+      "PP": "10",
+      "GF": "52",
+      "GC": "54",
+      "Puntos": "41"
+    },
+    {
+      "Institucion": "CLUB SEMINARIO",
+      "PJ": "31",
+      "PG": "10",
+      "PE": "8",
+      "PP": "13",
+      "GF": "26",
+      "GC": "32",
+      "Puntos": "38"
+    },
+    {
+      "Institucion": "J.M.L.M",
+      "PJ": "31",
+      "PG": "8",
+      "PE": "13",
+      "PP": "10",
+      "GF": "34",
+      "GC": "48",
+      "Puntos": "37"
+    },
+    {
+      "Institucion": "UT SERVIAM",
+      "PJ": "31",
+      "PG": "8",
+      "PE": "6",
+      "PP": "17",
+      "GF": "33",
+      "GC": "75",
+      "Puntos": "30"
+    },
+    {
+      "Institucion": "OLD IVY",
+      "PJ": "30",
+      "PG": "6",
+      "PE": "10",
+      "PP": "14",
+      "GF": "24",
+      "GC": "52",
+      "Puntos": "28"
+    },
+    {
+      "Institucion": "CIRCULO DE TENIS MONTEVIDEO",
+      "PJ": "31",
+      "PG": "4",
+      "PE": "8",
+      "PP": "19",
+      "GF": "27",
+      "GC": "78",
+      "Puntos": "20"
+    },
+    {
+      "Institucion": "CARRASCO POLO CLUB",
+      "PJ": "30",
+      "PG": "2",
+      "PE": "8",
+      "PP": "20",
+      "GF": "38",
+      "GC": "72",
+      "Puntos": "14"
+    },
+    {
+      "Institucion": "COLEGIO SANTA ELENA",
+      "PJ": "31",
+      "PG": "4",
+      "PE": "0",
+      "PP": "27",
+      "GF": "32",
+      "GC": "73",
+      "Puntos": "12"
+    }
+  ]
+}

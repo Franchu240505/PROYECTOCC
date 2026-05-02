@@ -1,0 +1,279 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20 DIVISIONAL \"A\"",
+  "fecha": "8",
+  "partido_id": "87409",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2024-06-01 13:30:00",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "87409"
+  },
+  "detalles": {
+    "nro_partido": "62",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "SUB20 DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO SCHIAFFINO (LAVALLEJA",
+    "Fecha_Inicio": "2024-06-01 15:30:00",
+    "Fecha_fin": "2024-06-01 15:30:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "53382",
+        "Nombre": "RODRIGO XAVIER BAVA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "52635",
+        "Nombre": "JULIAN ALFONSO SAFI",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "53624",
+        "Nombre": "MATEO OURTHE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "54739",
+        "Nombre": "IÑAKI LOPEZ",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "52811",
+        "Nombre": "FELIPE PERLA",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "54738",
+        "Nombre": "THIAGO MORLAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "52679",
+        "Nombre": "JUAN FRANCISCO GALLINAL",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55602",
+        "Nombre": "CAETANO MARRONE",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "54727",
+        "Nombre": "NICOLAS LUCA CALABOZO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "54737",
+        "Nombre": "LUCAS ALVAREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "53372",
+        "Nombre": "JUAN MANUEL FERNANDEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "55602",
+        "Jug_Sale": "CAETANO MARRONE",
+        "CarneEntra": "53375",
+        "Jug_Entra": "JUAN NICOLAS MARTINEZ",
+        "camiseta": "10",
+        "minutos": "53"
+      },
+      {
+        "CarneSale": "52635",
+        "Jug_Sale": "JULIAN ALFONSO SAFI",
+        "CarneEntra": "53612",
+        "Jug_Entra": "TOMAS BRANDO",
+        "camiseta": "8",
+        "minutos": "76"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "53372",
+        "Nombre": "JUAN MANUEL FERNANDEZ",
+        "minutos": "22",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "51657",
+        "Nombre": "FELIPE PEREYRA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52966",
+        "Nombre": "LUCAS FRANCISCO PRESSO",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52608",
+        "Nombre": "SANTIAGO MARCELO MACHADO",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "51050",
+        "Nombre": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "54053",
+        "Nombre": "FRANCO BUYSAN",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "53249",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "52966",
+        "Jug_Sale": "LUCAS FRANCISCO PRESSO",
+        "CarneEntra": "51135",
+        "Jug_Entra": "JOAQUIN FABREGAT",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "55214",
+        "Jug_Sale": "BAUTISTA RAFAEL LADOUX",
+        "CarneEntra": "56908",
+        "Jug_Entra": "GUILLERMO HOUNIE",
+        "camiseta": "80",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "54053",
+        "Jug_Sale": "FRANCO BUYSAN",
+        "CarneEntra": "52622",
+        "Jug_Entra": "NICOLAS CLEMENTE",
+        "camiseta": "77",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "53249",
+        "Jug_Sale": "JUAN FRANCISCO FERREIRA",
+        "CarneEntra": "52607",
+        "Jug_Entra": "GUZMAN ARECHAVALETA",
+        "camiseta": "18",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "52604",
+        "Jug_Entra": "FRANCISCO REYES",
+        "camiseta": "30",
+        "minutos": "89"
+      },
+      {
+        "CarneSale": "52608",
+        "Jug_Sale": "SANTIAGO MARCELO MACHADO",
+        "CarneEntra": "55223",
+        "Jug_Entra": "SANTINO LAVENTURE",
+        "camiseta": "3",
+        "minutos": "89"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52331",
+        "Nombre": "JOSE PEDRO PARODI",
+        "minutos": "23",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "minutos": "45",
+        "EnContra": "1"
+      },
+      {
+        "carne": "55214",
+        "Nombre": "BAUTISTA RAFAEL LADOUX",
+        "minutos": "37",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

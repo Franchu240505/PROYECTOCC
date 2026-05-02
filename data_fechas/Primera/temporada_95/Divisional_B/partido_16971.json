@@ -1,0 +1,255 @@
+{
+  "temporada": "95",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "Divisional \" B \"",
+  "fecha": "11",
+  "partido_id": "16971",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2008-08-03 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CRANDON UNIVERSITARIO",
+    "GV": "3",
+    "ID": "16971"
+  },
+  "detalles": {
+    "nro_partido": "699",
+    "temporada": "Año 2008",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "Divisional \" B \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2008-08-03 12:00:00",
+    "Fecha_fin": "2008-08-03 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "CRANDON UNIVERSITARIO",
+    "goles_visitante": "3",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "23297",
+        "Jug_Entra": "NICOLAS PLATERO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "22032",
+        "Jug_Entra": "MARTIN DE LEON",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "19267",
+        "Jug_Entra": "FEDERICO CALACHA",
+        "camiseta": "16",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "6950",
+        "Nombre": "ANIBAL MANUEL PAZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11269",
+        "Nombre": "MAURICIO MARTIN DELGADO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "14749",
+        "Nombre": "MARCELO FABIAN DE LEON",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20023",
+        "Nombre": "JUAN PABLO EIROA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "14724",
+        "Nombre": "JUAN IGNACIO DEL",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "21462",
+        "Nombre": "MATIAS BARRENECHEA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "21440",
+        "Nombre": "GONZALO RIENZI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "16179",
+        "Nombre": "MARTIN BARRENECHEA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "13275",
+        "Nombre": "FRANCISCO JAVIER MITRANO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "20022",
+        "Nombre": "ALFONSO PRADERIO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "19298",
+        "Nombre": "GERMAN FEDERICO MOTTOLA",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "21440",
+        "Jug_Sale": "GONZALO RIENZI",
+        "CarneEntra": "24104",
+        "Jug_Entra": "ALDO VITTORIO BACIGALUPO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20023",
+        "Jug_Sale": "JUAN PABLO EIROA",
+        "CarneEntra": "11221",
+        "Jug_Entra": "MARIO SERGIO BADANO",
+        "camiseta": "3",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "20022",
+        "Nombre": "ALFONSO PRADERIO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20022",
+        "Nombre": "ALFONSO PRADERIO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "21440",
+        "Nombre": "GONZALO RIENZI",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

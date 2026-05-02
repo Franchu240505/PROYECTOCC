@@ -1,0 +1,286 @@
+{
+  "temporada": "96",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \" C \"",
+  "fecha": "8",
+  "partido_id": "19796",
+  "resumen": {
+    "Fecha": "8",
+    "Fecha_Hora": "2009-07-26 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "CLUB JESUS MARIA",
+    "GV": "2",
+    "ID": "19796"
+  },
+  "detalles": {
+    "nro_partido": "516",
+    "temporada": "Año 2009",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \" C \"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2009-07-26 11:45:00",
+    "Fecha_fin": "2009-07-26 11:45:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "CLUB JESUS MARIA",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "24927",
+        "Nombre": "GONZALO TELLERIA",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "20767",
+        "Nombre": "MATEO COSTA",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "22202",
+        "Jug_Entra": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20767",
+        "Jug_Sale": "MATEO COSTA",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24927",
+        "Jug_Sale": "GONZALO TELLERIA",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "23165",
+        "Nombre": "SANTIAGO BAZZANI",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "18509",
+        "Nombre": "JAVIER ORMAECHEA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "19288",
+        "Nombre": "JUAN IGNACIO BAZZANI",
+        "camiseta": "20",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "25183",
+        "Nombre": "IGNACIO RAUL MORTEIRO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "25136",
+        "Nombre": "EDUARDO MARCELO FRANCO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20221",
+        "Nombre": "AGUSTIN BASSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "17173",
+        "Nombre": "SANTIAGO VERA",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "16831",
+        "Nombre": "MARTIN EDUARDO AMORELLI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "19289",
+        "Nombre": "ANDRES CABANO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "23357",
+        "Nombre": "MIGUEL IGNACIO FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "19268",
+        "Nombre": "ANDRES WALTER AIRALDI",
+        "camiseta": "13",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23357",
+        "Jug_Sale": "MIGUEL IGNACIO FERNANDEZ",
+        "CarneEntra": "16829",
+        "Jug_Entra": "MARTIN AIRALDI",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "25136",
+        "Jug_Sale": "EDUARDO MARCELO FRANCO",
+        "CarneEntra": "21866",
+        "Jug_Entra": "NICOLAS LOPEZ",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16831",
+        "Jug_Sale": "MARTIN EDUARDO AMORELLI",
+        "CarneEntra": "19287",
+        "Jug_Entra": "GABRIEL SOUTO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17173",
+        "Jug_Sale": "SANTIAGO VERA",
+        "CarneEntra": "20222",
+        "Jug_Entra": "ANDRES MARIA UGARTE",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19289",
+        "Nombre": "ANDRES CABANO",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "19289",
+        "Nombre": "ANDRES CABANO",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

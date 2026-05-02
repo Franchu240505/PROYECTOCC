@@ -1,0 +1,303 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA \"A\" TITULO",
+  "fecha": "3",
+  "partido_id": "96342",
+  "resumen": {
+    "Fecha": "3",
+    "Fecha_Hora": "2025-10-04 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "GV": "1",
+    "ID": "96342"
+  },
+  "detalles": {
+    "nro_partido": "491",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RESERVA \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-10-04 13:30:00",
+    "Fecha_fin": "2025-10-04 13:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD WOODLANDS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "55226",
+        "Nombre": "ALFONSO DEL CASTILLO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "46771",
+        "Nombre": "SANTIAGO HAM",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "49655",
+        "Nombre": "HERNAN ALEGRESA",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "30724",
+        "Nombre": "FEDERICO RICARDO MOLINS",
+        "camiseta": "93",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "55118",
+        "Nombre": "JUAN PABLO MOREIRA",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "40765",
+        "Jug_Entra": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "49655",
+        "Jug_Sale": "HERNAN ALEGRESA",
+        "CarneEntra": "56866",
+        "Jug_Entra": "MATEO AGUIRRE",
+        "camiseta": "96",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "46771",
+        "Jug_Sale": "SANTIAGO HAM",
+        "CarneEntra": "27137",
+        "Jug_Entra": "DIEGO PEDRO MARIÑO",
+        "camiseta": "91",
+        "minutos": "75"
+      },
+      {
+        "CarneSale": "55118",
+        "Jug_Sale": "JUAN PABLO MOREIRA",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "51",
+        "minutos": "90"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "9",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "15",
+        "EnContra": "0"
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "minutos": "52",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35217",
+        "Nombre": "GONZALO SILBERSTEIN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "48827",
+        "Nombre": "TOMAS HAZAN",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "31120",
+        "Nombre": "JUAN MANUEL DELUCCA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "53359",
+        "Nombre": "CARLOS FLEURQUIN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "54724",
+        "Nombre": "MAURICIO DI BELLO",
+        "camiseta": "67",
+        "Capitan": ""
+      },
+      {
+        "carne": "33370",
+        "Nombre": "SANTIAGO BZUROVSKI",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "48036",
+        "Nombre": "SANTIAGO IRULEGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49214",
+        "Nombre": "FELIPE HERNANDEZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "51145",
+        "Nombre": "ALEJANDRO VICTORICA",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "43462",
+        "Nombre": "JUAN IGNACIO GUADALUPE",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "51125",
+        "Nombre": "MATEO FALCO",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48036",
+        "Jug_Sale": "SANTIAGO IRULEGUY",
+        "CarneEntra": "48077",
+        "Jug_Entra": "AGUSTIN MARTINEZ",
+        "camiseta": "10",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "43462",
+        "Jug_Sale": "JUAN IGNACIO GUADALUPE",
+        "CarneEntra": "44965",
+        "Jug_Entra": "MAX ALEGRE",
+        "camiseta": "31",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "51145",
+        "Jug_Sale": "ALEJANDRO VICTORICA",
+        "CarneEntra": "58593",
+        "Jug_Entra": "ALVARO FACUNDO DEFAUT",
+        "camiseta": "36",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "54724",
+        "Jug_Sale": "MAURICIO DI BELLO",
+        "CarneEntra": "47403",
+        "Jug_Entra": "PATRICIO MARTINO",
+        "camiseta": "15",
+        "minutos": "52"
+      },
+      {
+        "CarneSale": "51125",
+        "Jug_Sale": "MATEO FALCO",
+        "CarneEntra": "52783",
+        "Jug_Entra": "DAAN TOMAS ELBERSE",
+        "camiseta": "14",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "53359",
+        "Jug_Sale": "CARLOS FLEURQUIN",
+        "CarneEntra": "35170",
+        "Jug_Entra": "LUIS ALBERTO ZEBALLOS",
+        "camiseta": "13",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "58593",
+        "Jug_Sale": "ALVARO FACUNDO DEFAUT",
+        "CarneEntra": "49153",
+        "Jug_Entra": "SANTIAGO MARTIN OCASO",
+        "camiseta": "7",
+        "minutos": "93"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "58593",
+        "Nombre": "ALVARO FACUNDO DEFAUT",
+        "minutos": "70",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

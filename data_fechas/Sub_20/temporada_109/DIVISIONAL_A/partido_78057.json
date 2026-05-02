@@ -1,0 +1,260 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "15",
+  "partido_id": "78057",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2022-07-23 15:30:00",
+    "Cancha": "OLD WOODLANDS",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "78057"
+  },
+  "detalles": {
+    "nro_partido": "114",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD WOODLANDS",
+    "Fecha_Inicio": "2022-07-23 17:40:00",
+    "Fecha_fin": "2022-07-23 17:40:00",
+    "Locatario": "OLD WOODLANDS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "53482",
+        "Nombre": "FELIPE BERGSTEIN",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "53488",
+        "Nombre": "FRANCO FONTANAROSSA",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "52840",
+        "Nombre": "BENJAMIN ALVAREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49281",
+        "Nombre": "JUAN JOSE PATRONE",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "35153",
+        "Nombre": "JUAN PEDRO FALCO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "48036",
+        "Nombre": "SANTIAGO IRULEGUY",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "49627",
+        "Nombre": "THEO FRANCO PIZZINI",
+        "camiseta": "72",
+        "Capitan": ""
+      },
+      {
+        "carne": "51146",
+        "Nombre": "JOSE IGNACIO PIZZINI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "49153",
+        "Nombre": "SANTIAGO MARTIN OCASO",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "53615",
+        "Nombre": "THIAGO BENITES",
+        "camiseta": "10",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "48036",
+        "Jug_Sale": "SANTIAGO IRULEGUY",
+        "CarneEntra": "48450",
+        "Jug_Entra": "MATEO CORREA",
+        "camiseta": "27",
+        "minutos": "57"
+      },
+      {
+        "CarneSale": "51146",
+        "Jug_Sale": "JOSE IGNACIO PIZZINI",
+        "CarneEntra": "49214",
+        "Jug_Entra": "FELIPE HERNANDEZ",
+        "camiseta": "14",
+        "minutos": "67"
+      },
+      {
+        "CarneSale": "49627",
+        "Jug_Sale": "THEO FRANCO PIZZINI",
+        "CarneEntra": "53647",
+        "Jug_Entra": "MATIAS PINTOS",
+        "camiseta": "9",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "49281",
+        "Jug_Sale": "JUAN JOSE PATRONE",
+        "CarneEntra": "48036",
+        "Jug_Entra": "SANTIAGO IRULEGUY",
+        "camiseta": "11",
+        "minutos": "69"
+      },
+      {
+        "CarneSale": "49153",
+        "Jug_Sale": "SANTIAGO MARTIN OCASO",
+        "CarneEntra": "56035",
+        "Jug_Entra": "LUIS CARLOS PADRON",
+        "camiseta": "13",
+        "minutos": "83"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "53219",
+        "Nombre": "JOAQUIN LARRAECHA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "55392",
+        "Nombre": "SANTIAGO COSTA",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "51886",
+        "Jug_Sale": "LUCAS ALONSO",
+        "CarneEntra": "56976",
+        "Jug_Entra": "JUAN MANUEL STRAUCH",
+        "camiseta": "24",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "52355",
+        "Jug_Sale": "SANTIAGO PAZ RODRIGUEZ",
+        "CarneEntra": "58110",
+        "Jug_Entra": "JOAQUIN CABANELAS",
+        "camiseta": "14",
+        "minutos": "73"
+      },
+      {
+        "CarneSale": "53219",
+        "Jug_Sale": "JOAQUIN LARRAECHA",
+        "CarneEntra": "46844",
+        "Jug_Entra": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "minutos": "81"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "46842",
+        "Jug_Entra": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "minutos": "86"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "temporada": "104",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "13",
+  "partido_id": "54934",
+  "resumen": {
+    "Fecha": "13",
+    "Fecha_Hora": "2017-09-15 20:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "OLD IVY",
+    "GV": "0",
+    "ID": "54934"
+  },
+  "detalles": {
+    "nro_partido": "282",
+    "temporada": "AÑO 2017",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2017-09-15 22:25:00",
+    "Fecha_fin": "2017-09-15 22:25:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "OLD IVY",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Se expulsó a un parcial de OLD IVY por provocar a los adversarios. \r\nTambién, es expulsado el técnico por protestas reiteradas e insultos.   "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "44029",
+        "Jug_Entra": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "6",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39600",
+        "Jug_Sale": "JAVIER ANDRES ZAFFARONI",
+        "CarneEntra": "42621",
+        "Jug_Entra": "LUCAS MARIA FERRES",
+        "camiseta": "3",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "44039",
+        "Jug_Entra": "ALEJANDRO FYNN",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "42263",
+        "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+        "CarneEntra": "37178",
+        "Jug_Entra": "FELIPE BUYSAN",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39526",
+        "Jug_Sale": "JUAN MARTIN BASIGALUZ",
+        "CarneEntra": "47979",
+        "Jug_Entra": "SANTIAGO PHILIPSTHAL",
+        "camiseta": "22",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "minutos": "23",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "minutos": "57",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "minutos": "54",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "JUAN MARTIN ROMANIELLO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "36436",
+        "Nombre": "AGUSTIN MATEO MAGARIÑOS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37327",
+        "Nombre": "FEDERICO DIEGO BAUZA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "42603",
+        "Nombre": "MATEO INGOLD",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "37887",
+        "Nombre": "IGNACIO LUCIANI",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "43264",
+        "Nombre": "TOMAS PAYOVICH",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "41439",
+        "Nombre": "MANUEL GALLINAL",
+        "camiseta": "77",
+        "Capitan": ""
+      },
+      {
+        "carne": "37289",
+        "Nombre": "JOAQUIN BALUGA",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37430",
+        "Nombre": "MARTIN VAZQUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41711",
+        "Nombre": "MANUEL BORGIA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "34996",
+        "Nombre": "GASTON VAREIKA",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "37300",
+        "Nombre": "ANDREW CHRISTOPHER TEUTEN",
+        "camiseta": "90",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41439",
+        "Jug_Sale": "MANUEL GALLINAL",
+        "CarneEntra": "47198",
+        "Jug_Entra": "IÑAKI LOPEZ",
+        "camiseta": "25",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34996",
+        "Jug_Sale": "GASTON VAREIKA",
+        "CarneEntra": "37264",
+        "Jug_Entra": "AGUSTIN ARTAGAVEYTIA",
+        "camiseta": "69",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "41711",
+        "Jug_Sale": "MANUEL BORGIA",
+        "CarneEntra": "42664",
+        "Jug_Entra": "LUIS EDUARDO TOPOLANSKY",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37430",
+        "Jug_Sale": "MARTIN VAZQUEZ",
+        "CarneEntra": "43561",
+        "Jug_Entra": "MARTIN JULIO DANERS",
+        "camiseta": "14",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34996",
+        "Jug_Sale": "GASTON VAREIKA",
+        "CarneEntra": "41143",
+        "Jug_Entra": "JUAN PABLO FOLONIER",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [
+      {
+        "Nombre": "MATEO INGOLD"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "JOAQUIN BALUGA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

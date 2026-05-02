@@ -1,0 +1,275 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "SEMIFINAL SUPERCOPA ORO",
+  "fecha": "1",
+  "partido_id": "61503",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2018-11-24 09:00:00",
+    "Cancha": "COM. DEP. CLUB TROUVILLE",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "1",
+    "ID": "61503"
+  },
+  "detalles": {
+    "nro_partido": "244",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "4",
+    "Divisional": "SEMIFINAL SUPERCOPA ORO",
+    "Cancha": "COM. DEP. CLUB TROUVILLE",
+    "Fecha_Inicio": "2018-11-24 10:55:00",
+    "Fecha_fin": "2018-11-24 10:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "3",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulsado parcial de OLD CHRISTIAN "
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "35368",
+        "Nombre": "NICOLAS SARAVIA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "21639",
+        "Nombre": "EDUARDO GABRIEL PEIRANO",
+        "camiseta": "6",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28410",
+        "Nombre": "FELIPE JUAN URIOSTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "32513",
+        "Nombre": "FELIPE MARQUES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "19",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "22",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22099",
+        "Jug_Sale": "IGNACIO MARIA PEREZ",
+        "CarneEntra": "37132",
+        "Jug_Entra": "GUILLERMO VAZQUEZ",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28410",
+        "Jug_Sale": "FELIPE JUAN URIOSTE",
+        "CarneEntra": "30724",
+        "Jug_Entra": "FEDERICO RICARDO MOLINS",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "35068",
+        "Jug_Sale": "MATEO DI LORENZO",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "30908",
+        "Jug_Entra": "DIEGO CLAVERA",
+        "camiseta": "12",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16336",
+        "Nombre": "DIEGO SEBASTIAN SUAREZ",
+        "minutos": "89",
+        "EnContra": "0"
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "minutos": "66",
+        "EnContra": "0"
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "EDUARDO GABRIEL PEIRANO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "24481",
+        "Nombre": "AGUSTIN LISORIO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35358",
+        "Nombre": "GONZALO MARTIN RUSSO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "25020",
+        "Nombre": "GASTON MARCOS BIANCHI",
+        "camiseta": "28",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "37468",
+        "Nombre": "FEDERICO VICENTE GALVAN",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "35041",
+        "Nombre": "JOAQUIN GUERRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37685",
+        "Nombre": "MATIAS LUIS IZQUIERDO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "33646",
+        "Nombre": "DIEGO MARTIN DEFEO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "42264",
+        "Nombre": "SEBASTIAN BARRETO",
+        "camiseta": "38",
+        "Capitan": ""
+      },
+      {
+        "carne": "39329",
+        "Nombre": "SANTIAGO ANTONINI",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "20774",
+        "Nombre": "DIEGO ALEMAN",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "40768",
+        "Nombre": "GERMAN PAZOS",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "24481",
+        "Jug_Sale": "AGUSTIN LISORIO",
+        "CarneEntra": "37988",
+        "Jug_Entra": "JOEL ISAAC LEW",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "40768",
+        "Jug_Sale": "GERMAN PAZOS",
+        "CarneEntra": "45771",
+        "Jug_Entra": "FACUNDO DARIO MEDEIROS",
+        "camiseta": "34",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "42264",
+        "Nombre": "SEBASTIAN BARRETO",
+        "minutos": "56",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

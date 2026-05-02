@@ -1,0 +1,249 @@
+{
+  "temporada": "109",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"A\"",
+  "fecha": "12",
+  "partido_id": "77595",
+  "resumen": {
+    "Fecha": "12",
+    "Fecha_Hora": "2022-07-02 13:30:00",
+    "Cancha": "COMPLEJO UNIVERSITARIO RUTA101",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "GL": "2",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "77595"
+  },
+  "detalles": {
+    "nro_partido": "96",
+    "temporada": "AÑO 2022",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"A\"",
+    "Cancha": "COMPLEJO UNIVERSITARIO RUTA101",
+    "Fecha_Inicio": "2022-07-02 15:20:00",
+    "Fecha_fin": "2022-07-02 15:20:00",
+    "Locatario": "NACIONAL UNIVERSITARIO",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "49179",
+        "Nombre": "FRANCO GODOY",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "49150",
+        "Nombre": "GASTON SCHMIDT",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "49167",
+        "Nombre": "GONZALO ALVEZ",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "57413",
+        "Nombre": "ENZO SEBASTIAN LAXAGUE",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "52718",
+        "Nombre": "AGUSTIN CHAIA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46265",
+        "Nombre": "SANTIAGO FUENTES",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "49285",
+        "Nombre": "EMILIANO MARSILI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49161",
+        "Nombre": "MATEO RODRIGUEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "57801",
+        "Nombre": "JULIAN ALONSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "51443",
+        "Nombre": "MATEO DAVID BONIFACIO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "55500",
+        "Nombre": "TOMAS KEUROGLIAN",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "57801",
+        "Jug_Sale": "JULIAN ALONSO",
+        "CarneEntra": "52973",
+        "Jug_Entra": "MATIAS LEONARDO ALVES",
+        "camiseta": "21",
+        "minutos": "16"
+      },
+      {
+        "CarneSale": "52973",
+        "Jug_Sale": "MATIAS LEONARDO ALVES",
+        "CarneEntra": "49166",
+        "Jug_Entra": "THIAGO MATEO HERNANDEZ",
+        "camiseta": "14",
+        "minutos": "25"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "49161",
+        "Nombre": "MATEO RODRIGUEZ",
+        "minutos": "60",
+        "EnContra": "0"
+      },
+      {
+        "carne": "52718",
+        "Nombre": "AGUSTIN CHAIA",
+        "minutos": "80",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "48037",
+        "Nombre": "MATEO FABREGAT",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "54058",
+        "Nombre": "JOAQUIN TUPAC ALGORTA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "52819",
+        "Nombre": "IÑAKI LARRAECHEA",
+        "camiseta": "47",
+        "Capitan": ""
+      },
+      {
+        "carne": "52820",
+        "Nombre": "SEBASTIAN CLEMENTE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "50843",
+        "Nombre": "FELIPE PATRICIO HAM",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "46844",
+        "Nombre": "JOSE ANTONIO GONZALEZ BERRO",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "51886",
+        "Nombre": "LUCAS ALONSO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "56976",
+        "Nombre": "JUAN MANUEL STRAUCH",
+        "camiseta": "24",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "46844",
+        "Jug_Sale": "JOSE ANTONIO GONZALEZ BERRO",
+        "CarneEntra": "51502",
+        "Jug_Entra": "DIEGO VIGORITO",
+        "camiseta": "80",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "52820",
+        "Jug_Sale": "SEBASTIAN CLEMENTE",
+        "CarneEntra": "58110",
+        "Jug_Entra": "JOAQUIN CABANELAS",
+        "camiseta": "14",
+        "minutos": "77"
+      },
+      {
+        "CarneSale": "56976",
+        "Jug_Sale": "JUAN MANUEL STRAUCH",
+        "CarneEntra": "46842",
+        "Jug_Entra": "JUAN MANUEL HERMIDA",
+        "camiseta": "16",
+        "minutos": "77"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "52355",
+        "Nombre": "SANTIAGO PAZ RODRIGUEZ",
+        "minutos": "62",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

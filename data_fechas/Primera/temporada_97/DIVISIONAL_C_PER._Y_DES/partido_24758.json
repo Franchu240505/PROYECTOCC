@@ -1,0 +1,273 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. Y DES",
+  "fecha": "1",
+  "partido_id": "24758",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2010-10-17 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "DEPORTIVO DURBAN",
+    "GV": "1",
+    "ID": "24758"
+  },
+  "detalles": {
+    "nro_partido": "1128",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. Y DES",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2010-10-17 11:45:00",
+    "Fecha_fin": "2010-10-17 11:45:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "DEPORTIVO DURBAN",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "6",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16695",
+        "Jug_Sale": "SANTIAGO PABLO LUSSICH",
+        "CarneEntra": "18062",
+        "Jug_Entra": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "11987",
+        "Jug_Entra": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24441",
+        "Jug_Sale": "NICOLAS GARCIA PINTOS",
+        "CarneEntra": "23400",
+        "Jug_Entra": "FERNANDO JOSE ALFONSO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "24993",
+        "Jug_Entra": "CARLOS MARIA ALGORTA",
+        "camiseta": "16",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20220",
+        "Jug_Sale": "SANTIAGO EDUARDO SUAREZ",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "28",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "19813",
+        "Nombre": "PABLO ALFREDO CASSARINO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21427",
+        "Nombre": "ANDRES TILVE",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "21425",
+        "Nombre": "JUAN IGNACIO FERNANDEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "17100",
+        "Nombre": "DIEGO ALVARO CARLUCCIO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "33619",
+        "Nombre": "VICTOR ANDRES FUICA",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "20183",
+        "Nombre": "PABLO BRUGNINI",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "34371",
+        "Nombre": "BRUNO CAETANO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "34436",
+        "Nombre": "IGNACIO CAETANO",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "22966",
+        "Nombre": "ANIBAL IGNACIO DURAN",
+        "camiseta": "30",
+        "Capitan": ""
+      },
+      {
+        "carne": "17180",
+        "Nombre": "JUAN PABLO DECIA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "17828",
+        "Nombre": "LUIS FERNANDO CANEPA",
+        "camiseta": "17",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "34371",
+        "Jug_Sale": "BRUNO CAETANO",
+        "CarneEntra": "33601",
+        "Jug_Entra": "ALEJANDRO GOSS",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "34436",
+        "Jug_Sale": "IGNACIO CAETANO",
+        "CarneEntra": "31656",
+        "Jug_Entra": "RODRIGO MATIAS FRATELLI",
+        "camiseta": "26",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20183",
+        "Jug_Sale": "PABLO BRUGNINI",
+        "CarneEntra": "34370",
+        "Jug_Entra": "GONZALO MARTIN SOLARI",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "17180",
+        "Nombre": "JUAN PABLO DECIA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

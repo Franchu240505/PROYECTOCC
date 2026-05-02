@@ -1,0 +1,260 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"A\" TITULO",
+  "fecha": "7",
+  "partido_id": "74756",
+  "resumen": {
+    "Fecha": "7",
+    "Fecha_Hora": "2021-12-02 22:00:00",
+    "Cancha": "MONTEVIDEO CITY TORQUE",
+    "Locatario": "OLD BOYS CLUB",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "1",
+    "ID": "74756"
+  },
+  "detalles": {
+    "nro_partido": "967",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"A\" TITULO",
+    "Cancha": "MONTEVIDEO CITY TORQUE",
+    "Fecha_Inicio": "2021-12-02 23:55:00",
+    "Fecha_fin": "2021-12-02 23:55:00",
+    "Locatario": "OLD BOYS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "22548",
+        "Nombre": "FRANCISCO MARIA BOSCH",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39220",
+        "Nombre": "RAFAEL JULIO MAILHOS",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "26390",
+        "Nombre": "ROBERTO MATIAS GIMENEZ",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "29671",
+        "Nombre": "MARTIN GUSTAVO GUERRA",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "36432",
+        "Nombre": "ALBERTO FELIZ INCIARTE",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "39036",
+        "Nombre": "MANUEL LEIVA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "34988",
+        "Nombre": "SEBASTIAN RAUL DE HAEDO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "42815",
+        "Nombre": "ALFONSO JOSE MARTINELLI",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "42305",
+        "Nombre": "KEONI EDWARD GURIDI",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "29955",
+        "Nombre": "NICOLAS CASAROTTI",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "37276",
+        "Nombre": "BERCH RUPENIAN",
+        "camiseta": "8",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39036",
+        "Jug_Sale": "MANUEL LEIVA",
+        "CarneEntra": "32272",
+        "Jug_Entra": "JUAN AROCENA",
+        "camiseta": "10",
+        "minutos": "26"
+      },
+      {
+        "CarneSale": "42305",
+        "Jug_Sale": "KEONI EDWARD GURIDI",
+        "CarneEntra": "37275",
+        "Jug_Entra": "JOSE MARIA MAÑE",
+        "camiseta": "3",
+        "minutos": "36"
+      },
+      {
+        "CarneSale": "39220",
+        "Jug_Sale": "RAFAEL JULIO MAILHOS",
+        "CarneEntra": "39045",
+        "Jug_Entra": "SANTIAGO ASTIGARRAGA",
+        "camiseta": "44",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "36432",
+        "Jug_Sale": "ALBERTO FELIZ INCIARTE",
+        "CarneEntra": "41063",
+        "Jug_Entra": "PHILLIP TATTON",
+        "camiseta": "94",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "37276",
+        "Jug_Sale": "BERCH RUPENIAN",
+        "CarneEntra": "43472",
+        "Jug_Entra": "JUAN PEDRO VARGAS",
+        "camiseta": "92",
+        "minutos": "85"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "12",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40060",
+        "Nombre": "MATEO LONG",
+        "camiseta": "22",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "33856",
+        "Nombre": "FEDERICO CHIANCONE",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "28143",
+        "Nombre": "EMILIANO GIOIA",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "37735",
+        "Nombre": "FRANCO MASCIA",
+        "camiseta": "7",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "39599",
+        "Jug_Entra": "MATIAS HAM",
+        "camiseta": "11",
+        "minutos": "59"
+      },
+      {
+        "CarneSale": "28143",
+        "Jug_Sale": "EMILIANO GIOIA",
+        "CarneEntra": "37187",
+        "Jug_Entra": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "32400",
+        "Jug_Entra": "MATIAS DANIEL RIOS",
+        "camiseta": "1",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "minutos": "75",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

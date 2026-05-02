@@ -1,0 +1,251 @@
+{
+  "temporada": "103",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "SUB20\"B\" COPA de ORO",
+  "fecha": "11",
+  "partido_id": "52155",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2016-12-03 14:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "GV": "0",
+    "ID": "52155"
+  },
+  "detalles": {
+    "nro_partido": "360",
+    "temporada": "AÑO 2016",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "2",
+    "Divisional": "SUB20\"B\" COPA de ORO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2016-12-03 16:20:00",
+    "Fecha_fin": "2016-12-03 16:20:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "SAGRADA FAMILIA UNIVERSITARIO",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39597",
+        "Nombre": "JUAN MANUEL VIGORITO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "37180",
+        "Nombre": "ROBERTO SEBASTIAN RAVASCHIO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "45068",
+        "Nombre": "JUAN JOSE POL",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "39529",
+        "Nombre": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "46235",
+        "Nombre": "JACINTO SANTANNA",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "37178",
+        "Nombre": "FELIPE BUYSAN",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "45416",
+        "Nombre": "HERNAN SOLARI",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39425",
+        "Jug_Sale": "SANTIAGO MARAFFI",
+        "CarneEntra": "39604",
+        "Jug_Entra": "ALFONSO ENRIQUE FAVARO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39529",
+        "Jug_Sale": "SANTIAGO NICOLAS NOGUERA",
+        "CarneEntra": "38559",
+        "Jug_Entra": "JUAN PABLO GARCIA",
+        "camiseta": "0",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37180",
+        "Jug_Sale": "ROBERTO SEBASTIAN RAVASCHIO",
+        "CarneEntra": "37171",
+        "Jug_Entra": "MATEO DIEGO BLENGIO",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45416",
+        "Jug_Sale": "HERNAN SOLARI",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "11",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "45068",
+        "Jug_Sale": "JUAN JOSE POL",
+        "CarneEntra": "40060",
+        "Jug_Entra": "MATEO LONG",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "80",
+        "EnContra": "0"
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "minutos": "85",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37178",
+        "Nombre": "FELIPE BUYSAN",
+        "minutos": "53",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39526",
+        "Nombre": "JUAN MARTIN BASIGALUZ",
+        "minutos": "49",
+        "EnContra": "0"
+      },
+      {
+        "carne": "45416",
+        "Nombre": "HERNAN SOLARI",
+        "minutos": "24",
+        "EnContra": "0"
+      },
+      {
+        "carne": "46235",
+        "Nombre": "JACINTO SANTANNA",
+        "minutos": "8",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "FELIPE BUYSAN"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "45424",
+        "Nombre": "ANDRES VALLARINO",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "45414",
+        "Nombre": "OSCAR MIGUEL TORRES",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "43137",
+        "Nombre": "BRUNO VALLARINO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "43915",
+        "Nombre": "ALFONSO MONDO",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "42354",
+        "Nombre": "JOAQUIN ROLDAN",
+        "camiseta": "11",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "45415",
+        "Nombre": "JUAN AGUSTIN SUAREZ",
+        "camiseta": "80",
+        "Capitan": ""
+      },
+      {
+        "carne": "45822",
+        "Nombre": "FRANCO SCARPONI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36380",
+        "Nombre": "IGNACIO DEVESA",
+        "camiseta": "1",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

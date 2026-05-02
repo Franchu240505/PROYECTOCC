@@ -1,0 +1,242 @@
+{
+  "temporada": "102",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "DIVISIONAL \"B\"",
+  "fecha": "1",
+  "partido_id": "42948",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2015-04-18 13:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "COLEGIO Y LICEO INGLES",
+    "GV": "0",
+    "ID": "42948"
+  },
+  "detalles": {
+    "nro_partido": "10",
+    "temporada": "Juan José \"Bomba\" Larrosa",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2015-04-18 15:30:00",
+    "Fecha_fin": "2015-04-18 15:30:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "COLEGIO Y LICEO INGLES",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "42045",
+        "Nombre": "JOAQUIN ADOLFO SOMMER",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "39425",
+        "Nombre": "SANTIAGO MARAFFI",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40577",
+        "Nombre": "JOAQUIN ARTAGAVEYTIA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "39424",
+        "Nombre": "JUAN MARTIN CALABUIG",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "43348",
+        "Nombre": "MATIAS INCIARTE",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "37170",
+        "Nombre": "SEBASTIAN REGULES",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "37171",
+        "Nombre": "MATEO DIEGO BLENGIO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "39600",
+        "Nombre": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "36002",
+        "Nombre": "SANTIAGO MANUEL NARANCIO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "39754",
+        "Nombre": "JOAQUIN FEDERICO SLINGER",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "43348",
+        "Jug_Sale": "MATIAS INCIARTE",
+        "CarneEntra": "41446",
+        "Jug_Entra": "FELIPE SANTIAGO LORENZO",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "39424",
+        "Jug_Sale": "JUAN MARTIN CALABUIG",
+        "CarneEntra": "35673",
+        "Jug_Entra": "ALBERTO JERONIMO NOGUERA",
+        "camiseta": "18",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "35012",
+        "Nombre": "FELIPE BRUSCO",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "38312",
+        "Nombre": "ILAN BARUCH",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "41149",
+        "Nombre": "FELIPE ABRAHAM",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "38528",
+        "Nombre": "MANUEL LUJAN",
+        "camiseta": "71",
+        "Capitan": ""
+      },
+      {
+        "carne": "39479",
+        "Nombre": "GASTON MUIÑO",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "37162",
+        "Nombre": "VALENTIN VAZQUEZ",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "40079",
+        "Nombre": "GUZMAN AMILIVIA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "35774",
+        "Nombre": "FRANCISCOA RENZO PASTOR",
+        "camiseta": "42",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "35133",
+        "Nombre": "NICOLAS ANTONIO EIRIS",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "37914",
+        "Nombre": "GUILLERMO ZIMMER",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "35031",
+        "Nombre": "FELIPE LAURINO",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40079",
+        "Jug_Sale": "GUZMAN AMILIVIA",
+        "CarneEntra": "36939",
+        "Jug_Entra": "SEBASTIAN AMOZA",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38528",
+        "Jug_Sale": "MANUEL LUJAN",
+        "CarneEntra": "36986",
+        "Jug_Entra": "JUAN CRUZ ESTEVEZ",
+        "camiseta": "23",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "38312",
+        "Jug_Sale": "ILAN BARUCH",
+        "CarneEntra": "37206",
+        "Jug_Entra": "LEONARDO GONZALEZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "37162",
+        "Jug_Sale": "VALENTIN VAZQUEZ",
+        "CarneEntra": "39480",
+        "Jug_Entra": "FEDERICO MARTEGANI",
+        "camiseta": "73",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FRANCISCOA RENZO PASTOR",
+        "observaciones": ""
+      }
+    ]
+  }
+}

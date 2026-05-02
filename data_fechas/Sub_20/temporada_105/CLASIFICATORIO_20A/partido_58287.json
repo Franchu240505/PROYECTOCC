@@ -1,0 +1,289 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "9",
+  "partido_id": "58287",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2018-06-09 15:30:00",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GL": "4",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "3",
+    "ID": "58287"
+  },
+  "detalles": {
+    "nro_partido": "69",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "COMP. DEVOTO (NAUT. PICHINCHA)",
+    "Fecha_Inicio": "2018-06-09 17:30:00",
+    "Fecha_fin": "2018-06-09 17:30:00",
+    "Locatario": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_locatario": "4",
+    "puntos_locatario": "3",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "3",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": "Expulsado DT de Náutico por protestas."
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "39637",
+        "Nombre": "JUAN ANDRES PREVE",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "42059",
+        "Nombre": "RODRIGO FERREIRO",
+        "camiseta": "2",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "46926",
+        "Nombre": "MATIAS ANDRES MUNIZ",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "43856",
+        "Nombre": "AGUSTIN NOVELLI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "44131",
+        "Nombre": "NAHUEL DE GIOBBI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "49922",
+        "Nombre": "ANDRES PIÑEIRO",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "48094",
+        "Nombre": "ANDRES AMEXEIRAS",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "37988",
+        "Nombre": "JOEL ISAAC LEW",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47961",
+        "Nombre": "AGUSTIN OLIVERA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "43334",
+        "Nombre": "JUAN IGANCIO IRURETA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "47672",
+        "Nombre": "SANTIAGO VIVAS",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "47961",
+        "Jug_Sale": "AGUSTIN OLIVERA",
+        "CarneEntra": "49012",
+        "Jug_Entra": "AGUSTIN SUPERVIELLE",
+        "camiseta": "19",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "46926",
+        "Jug_Sale": "MATIAS ANDRES MUNIZ",
+        "CarneEntra": "40755",
+        "Jug_Entra": "AGUSTIN JORGE LOPEZ",
+        "camiseta": "8",
+        "minutos": "55"
+      },
+      {
+        "CarneSale": "48094",
+        "Jug_Sale": "ANDRES AMEXEIRAS",
+        "CarneEntra": "41932",
+        "Jug_Entra": "SANTIAGO DONO",
+        "camiseta": "17",
+        "minutos": "65"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "37988",
+        "Nombre": "JOEL ISAAC LEW",
+        "minutos": "37",
+        "EnContra": "0"
+      },
+      {
+        "carne": "37988",
+        "Nombre": "JOEL ISAAC LEW",
+        "minutos": "39",
+        "EnContra": "0"
+      },
+      {
+        "carne": "43334",
+        "Nombre": "JUAN IGANCIO IRURETA",
+        "minutos": "88",
+        "EnContra": "0"
+      },
+      {
+        "carne": "49922",
+        "Nombre": "ANDRES PIÑEIRO",
+        "minutos": "66",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "RODRIGO FERREIRO"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "46346",
+        "Nombre": "FELIPE BARRERE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42263",
+        "Nombre": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "44039",
+        "Nombre": "ALEJANDRO FYNN",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "41000",
+        "Nombre": "NICOLAS ARIGON",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "44029",
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "44033",
+        "Jug_Entra": "FACUNDO ALONSO",
+        "camiseta": "19",
+        "minutos": "20"
+      },
+      {
+        "CarneSale": "42263",
+        "Jug_Sale": "JUAN MARTIN ROMANIELLO",
+        "CarneEntra": "43765",
+        "Jug_Entra": "GUILLERMO LUSSICH",
+        "camiseta": "15",
+        "minutos": "86"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "41000",
+        "Nombre": "NICOLAS ARIGON",
+        "minutos": "21",
+        "EnContra": "1"
+      },
+      {
+        "carne": "41000",
+        "Nombre": "NICOLAS ARIGON",
+        "minutos": "44",
+        "EnContra": "1"
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "minutos": "83",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "NICOLAS ARIGON"
+      },
+      {
+        "Nombre": "JUAN MARTIN FAVARO"
+      }
+    ],
+    "expulsados": [
+      {
+        "Nombre": "TOMAS SANTIAGO SLINGER",
+        "observaciones": ""
+      }
+    ]
+  }
+}

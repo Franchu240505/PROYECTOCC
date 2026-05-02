@@ -1,0 +1,251 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2006",
+  "fecha": "9",
+  "partido_id": "10243",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2006-07-23 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "OLD BOYS CLUB",
+    "GV": "1",
+    "ID": "10243"
+  },
+  "detalles": {
+    "nro_partido": "529",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2006",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-07-23 12:00:00",
+    "Fecha_fin": "2006-07-23 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "OLD BOYS CLUB",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "18570",
+        "Nombre": "SANTIAGO DE VITTA",
+        "camiseta": "25",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "11987",
+        "Jug_Sale": "JUAN MANUEL ARROSPIDE",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18059",
+        "Jug_Sale": "FEDERICO GREGORIO YOFFE",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "91",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MARTIN JOSE COMAS",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "16225",
+        "Nombre": "NICOLAS JUAN BRAUSE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "16223",
+        "Nombre": "ANTONIO RUPENIAN",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "9373",
+        "Nombre": "ALEJANDRO MIGUEL BRAUSE",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "15501",
+        "Nombre": "JOSE PEDRO ZUBILLAGA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "20192",
+        "Nombre": "MARTIN RAFAEL CARDOSO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "18545",
+        "Nombre": "DIEGO RODRIGUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "13142",
+        "Nombre": "LUIS IGNACIO HERBON",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "19652",
+        "Nombre": "NICOLAS VILASECA",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "21640",
+        "Nombre": "FEDERICO VILASECA",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "16224",
+        "Nombre": "OSCAR DIEGO PEÑA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "19571",
+        "Nombre": "GABRIEL PAYSSE",
+        "camiseta": "21",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16224",
+        "Jug_Sale": "OSCAR DIEGO PEÑA",
+        "CarneEntra": "18057",
+        "Jug_Entra": "GUSTAVO CHIARINO",
+        "camiseta": "0",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "19652",
+        "Nombre": "NICOLAS VILASECA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JOSE PEDRO ZUBILLAGA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

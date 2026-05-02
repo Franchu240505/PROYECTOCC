@@ -1,0 +1,344 @@
+{
+  "temporada": "112",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RESERVA DIVISIONAL \"A\"",
+  "fecha": "11",
+  "partido_id": "94112",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2025-06-28 11:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "5",
+    "Visitante": "INDEPENDIENTE",
+    "GV": "1",
+    "ID": "94112"
+  },
+  "detalles": {
+    "nro_partido": "85",
+    "temporada": "Temporada 112 \"Año 2025\"",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "1",
+    "Divisional": "RESERVA DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2025-06-28 13:10:00",
+    "Fecha_fin": "2025-06-28 13:10:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "5",
+    "puntos_locatario": "3",
+    "Visitante": "INDEPENDIENTE",
+    "goles_visitante": "1",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "52821",
+        "Nombre": "FACUNDO STORACE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "52602",
+        "Nombre": "JUAN DIEGO DE CASTRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "50902",
+        "Nombre": "SANTIAGO VINCENT",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "33107",
+        "Nombre": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "Capitan": ""
+      },
+      {
+        "carne": "39426",
+        "Nombre": "FRANCO CRISCI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "56908",
+        "Nombre": "GUILLERMO HOUNIE",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "53214",
+        "Nombre": "MANUEL PARODI",
+        "camiseta": "17",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "39426",
+        "Jug_Sale": "FRANCO CRISCI",
+        "CarneEntra": "39601",
+        "Jug_Entra": "NICOLAS OEHLER",
+        "camiseta": "14",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "51050",
+        "Jug_Entra": "IGNACIO PIRAS",
+        "camiseta": "4",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "56908",
+        "Jug_Sale": "GUILLERMO HOUNIE",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "21",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "46771",
+        "Jug_Entra": "SANTIAGO HAM",
+        "camiseta": "71",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "53214",
+        "Jug_Sale": "MANUEL PARODI",
+        "CarneEntra": "39426",
+        "Jug_Entra": "FRANCO CRISCI",
+        "camiseta": "5",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "33107",
+        "Jug_Sale": "DIEGO RAFAEL ZAFFARONI",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "96",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "27137",
+        "Jug_Sale": "DIEGO PEDRO MARIÑO",
+        "CarneEntra": "42070",
+        "Jug_Entra": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "minutos": "84"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "23",
+        "EnContra": "0"
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "27",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "78",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "85",
+        "EnContra": "0"
+      },
+      {
+        "carne": "32431",
+        "Nombre": "BENJAMIN BUNGE",
+        "minutos": "89",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "50503",
+        "Nombre": "AGUSTIN NADAL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "42394",
+        "Nombre": "MARTINHO GABRIEL DA COSTA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "42893",
+        "Nombre": "GABRIEL PEREYRA",
+        "camiseta": "43",
+        "Capitan": ""
+      },
+      {
+        "carne": "65734",
+        "Nombre": "SANTIAGO FLORETTA",
+        "camiseta": "78",
+        "Capitan": ""
+      },
+      {
+        "carne": "64766",
+        "Nombre": "GONZALO RAMIRO LEGUIZAMO",
+        "camiseta": "56",
+        "Capitan": ""
+      },
+      {
+        "carne": "62653",
+        "Nombre": "MATEO DIAZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "41598",
+        "Nombre": "AGUSTIN TESTA",
+        "camiseta": "49",
+        "Capitan": ""
+      },
+      {
+        "carne": "43314",
+        "Nombre": "CONRADO GAMBETTA",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "64255",
+        "Nombre": "GUILLERMO SANTIAGO ROSAS",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "65348",
+        "Nombre": "CARLOS SEBASTIAN BAUBETTA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "43439",
+        "Nombre": "FACUNDO GARCIA",
+        "camiseta": "79",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41598",
+        "Jug_Sale": "AGUSTIN TESTA",
+        "CarneEntra": "45742",
+        "Jug_Entra": "NEHUEN EZEQUIEL BONIFAZI",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "42394",
+        "Jug_Sale": "MARTINHO GABRIEL DA COSTA",
+        "CarneEntra": "46441",
+        "Jug_Entra": "MARTIN PABLO RIVAS",
+        "camiseta": "87",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "62653",
+        "Jug_Sale": "MATEO DIAZ",
+        "CarneEntra": "56972",
+        "Jug_Entra": "DIEGO RAMOS",
+        "camiseta": "72",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "43314",
+        "Jug_Sale": "CONRADO GAMBETTA",
+        "CarneEntra": "43774",
+        "Jug_Entra": "FELIPE HEIN",
+        "camiseta": "5",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "65348",
+        "Jug_Sale": "CARLOS SEBASTIAN BAUBETTA",
+        "CarneEntra": "45728",
+        "Jug_Entra": "DIEGO REY",
+        "camiseta": "44",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "64255",
+        "Jug_Sale": "GUILLERMO SANTIAGO ROSAS",
+        "CarneEntra": "48270",
+        "Jug_Entra": "FRANCO MARTIN SANTORO",
+        "camiseta": "16",
+        "minutos": "76"
+      },
+      {
+        "CarneSale": "65734",
+        "Jug_Sale": "SANTIAGO FLORETTA",
+        "CarneEntra": "43803",
+        "Jug_Entra": "AGUSTIN GOMEZ",
+        "camiseta": "41",
+        "minutos": "85"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "43774",
+        "Nombre": "FELIPE HEIN",
+        "minutos": "70",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "FACUNDO GARCIA",
+        "observaciones": ""
+      }
+    ]
+  }
+}

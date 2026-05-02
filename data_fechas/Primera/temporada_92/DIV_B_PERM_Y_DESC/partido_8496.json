@@ -1,0 +1,300 @@
+{
+  "temporada": "92",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV \"B\" PERM Y DESC",
+  "fecha": "2",
+  "partido_id": "8496",
+  "resumen": {
+    "Fecha": "2",
+    "Fecha_Hora": "2005-10-23 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "6",
+    "Visitante": "LA PALOMA",
+    "GV": "2",
+    "ID": "8496"
+  },
+  "detalles": {
+    "nro_partido": "1054",
+    "temporada": "AÑO 2005",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV \"B\" PERM Y DESC",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2005-10-23 11:45:00",
+    "Fecha_fin": "2005-10-23 11:45:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "6",
+    "puntos_locatario": "3",
+    "Visitante": "LA PALOMA",
+    "goles_visitante": "2",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "21676",
+        "Nombre": "GERMAN PELZEL",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "17889",
+        "Nombre": "PABLO MARIA PALADINO",
+        "camiseta": "83",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "22202",
+        "Jug_Sale": "GERARDO GARCIA PINTOS",
+        "CarneEntra": "10800",
+        "Jug_Entra": "FEDERICO PINTOS",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24746",
+        "Jug_Sale": "RODRIGO DANIEL FERNANDEZ",
+        "CarneEntra": "22124",
+        "Jug_Entra": "DOMINGO ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "9584",
+        "Jug_Sale": "IGNACIO EDUARDO PAZ",
+        "CarneEntra": "21675",
+        "Jug_Entra": "ALEJO AUGUSTO FERBER",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17889",
+        "Jug_Sale": "PABLO MARIA PALADINO",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20807",
+        "Jug_Sale": "AGUSTIN MANUEL RACHETTI",
+        "CarneEntra": "18059",
+        "Jug_Entra": "FEDERICO GREGORIO YOFFE",
+        "camiseta": "21",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "9584",
+        "Nombre": "IGNACIO EDUARDO PAZ",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18059",
+        "Nombre": "FEDERICO GREGORIO YOFFE",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "GERMAN PELZEL",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "17812",
+        "Nombre": "DANIEL HUGO GUTIERREZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22201",
+        "Nombre": "ALEJANDRO CASABO",
+        "camiseta": "9",
+        "Capitan": ""
+      },
+      {
+        "carne": "14185",
+        "Nombre": "NICOLAS ANDRES LOPEZ",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20063",
+        "Nombre": "MARCOS ANDRES GIANARELLI",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "25531",
+        "Nombre": "DIEGO GRAÑA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "11025",
+        "Nombre": "RODRIGO MUZIO",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "22341",
+        "Nombre": "JUAN PABLO ARRARTE",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "20973",
+        "Nombre": "GONZALO MORALES",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "11495",
+        "Nombre": "JUAN FRANCISCO FERREIRA",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "15128",
+        "Nombre": "FERNANDO RICARDO BARRANDEGUY",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "14608",
+        "Nombre": "EDUARDO CASABO",
+        "camiseta": "12",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "25531",
+        "Jug_Sale": "DIEGO GRAÑA",
+        "CarneEntra": "26151",
+        "Jug_Entra": "CARLOS ALBERTO FRANCO",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "22201",
+        "Jug_Sale": "ALEJANDRO CASABO",
+        "CarneEntra": "13221",
+        "Jug_Entra": "RAMIRO IGNACIO DAGUERRE",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "13221",
+        "Nombre": "RAMIRO IGNACIO DAGUERRE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "15128",
+        "Nombre": "FERNANDO RICARDO BARRANDEGUY",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

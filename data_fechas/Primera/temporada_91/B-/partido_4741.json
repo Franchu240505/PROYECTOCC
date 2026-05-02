@@ -1,0 +1,309 @@
+{
+  "temporada": "91",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "B-",
+  "fecha": "11",
+  "partido_id": "4741",
+  "resumen": {
+    "Fecha": "11",
+    "Fecha_Hora": "2004-07-25 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "3",
+    "Visitante": "ESTUDIANTES ESPAÑOLES",
+    "GV": "3",
+    "ID": "4741"
+  },
+  "detalles": {
+    "nro_partido": "666",
+    "temporada": "AÑO 2004",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "B-",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2004-07-25 11:50:00",
+    "Fecha_fin": "2004-07-25 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "3",
+    "puntos_locatario": "1",
+    "Visitante": "ESTUDIANTES ESPAÑOLES",
+    "goles_visitante": "3",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "4699",
+        "Nombre": "EDUARDO JORGE FAVARO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "22032",
+        "Nombre": "MARTIN DE LEON",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "18920",
+        "Nombre": "MARCELO FILIPPINI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "11147",
+        "Nombre": "DIEGO RODOLFO PEREZ",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16597",
+        "Nombre": "JUAN IGNACIO RACHETTI",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "27",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19964",
+        "Jug_Sale": "ANDRES MARIO AISHEMBERG",
+        "CarneEntra": "9584",
+        "Jug_Entra": "IGNACIO EDUARDO PAZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18920",
+        "Jug_Sale": "MARCELO FILIPPINI",
+        "CarneEntra": "14059",
+        "Jug_Entra": "GERARDO DARIO ALVAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "16597",
+        "Jug_Sale": "JUAN IGNACIO RACHETTI",
+        "CarneEntra": "20077",
+        "Jug_Entra": "ANDRES SUPERVIELLE",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "4699",
+        "Jug_Sale": "EDUARDO JORGE FAVARO",
+        "CarneEntra": "13864",
+        "Jug_Entra": "JUAN PABLO JUTGLA",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11147",
+        "Jug_Sale": "DIEGO RODOLFO PEREZ",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "19964",
+        "Nombre": "ANDRES MARIO AISHEMBERG",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12923",
+        "Nombre": "CLAUDIO CESAR CABRERA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "13665",
+        "Nombre": "PABLO HERIBERTO GADEA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "15713",
+        "Nombre": "MARCOS JAVIER ROSSI",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "23688",
+        "Nombre": "MARTIN DANIEL CEDRANI",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22315",
+        "Nombre": "GONZALO CESAR ROMERO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "12993",
+        "Nombre": "MARTIN SANTIAGO GEDANKE",
+        "camiseta": "15",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "24099",
+        "Nombre": "BRUNO GUGGERI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "17071",
+        "Nombre": "JAVIER FERRANDO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "15171",
+        "Nombre": "DIEGO PLADA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "19746",
+        "Nombre": "RODRIGO RISSO",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "12195",
+        "Nombre": "ALEJANDRO ANDRES GEDANKE",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "19746",
+        "Jug_Sale": "RODRIGO RISSO",
+        "CarneEntra": "23812",
+        "Jug_Entra": "YAMANDU DELGADO",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "13665",
+        "Jug_Sale": "PABLO HERIBERTO GADEA",
+        "CarneEntra": "13307",
+        "Jug_Entra": "EDUARDO ANDRES MEKINZ",
+        "camiseta": "10",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24099",
+        "Jug_Sale": "BRUNO GUGGERI",
+        "CarneEntra": "16963",
+        "Jug_Entra": "FABRIZIO DEMARCO",
+        "camiseta": "9",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "17071",
+        "Jug_Sale": "JAVIER FERRANDO",
+        "CarneEntra": "20673",
+        "Jug_Entra": "MARCELO ASUAGA",
+        "camiseta": "14",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "12195",
+        "Nombre": "ALEJANDRO ANDRES GEDANKE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "12195",
+        "Nombre": "ALEJANDRO ANDRES GEDANKE",
+        "minutos": "0",
+        "EnContra": "1"
+      },
+      {
+        "carne": "20673",
+        "Nombre": "MARCELO ASUAGA",
+        "minutos": "0",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MARTIN SANTIAGO GEDANKE",
+        "observaciones": ""
+      }
+    ]
+  }
+}

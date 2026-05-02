@@ -1,0 +1,319 @@
+{
+  "temporada": "105",
+  "deporte": "FÚTBOL",
+  "torneo": "SUB20",
+  "torneo_api": "Sub - 20",
+  "serie": "CLASIFICATORIO \"20A\"",
+  "fecha": "1",
+  "partido_id": "57367",
+  "resumen": {
+    "Fecha": "1",
+    "Fecha_Hora": "2018-04-14 15:30:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "E.L.F.",
+    "GL": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "5",
+    "ID": "57367"
+  },
+  "detalles": {
+    "nro_partido": "1",
+    "temporada": "AÑO 2018",
+    "deporte": "FÚTBOL",
+    "torneo": "Sub - 20",
+    "categoria": "SUB 20 MASCULINO",
+    "rueda": "1",
+    "Divisional": "CLASIFICATORIO \"20A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2018-04-14 17:15:00",
+    "Fecha_fin": "2018-04-14 17:15:00",
+    "Locatario": "E.L.F.",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "5",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "44339",
+        "Nombre": "MICHEL COSTA",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41367",
+        "Nombre": "FRANCISCO BARTESAGHI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "47715",
+        "Nombre": "PHILIPPE CHAPT",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "45411",
+        "Nombre": "MAXIMILIANO PARODI",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42787",
+        "Nombre": "MARTIN GRAU PEREZ",
+        "camiseta": "18",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "43958",
+        "Nombre": "JUAN MARTIN STARICCO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "43672",
+        "Nombre": "ALEJO CORRADI",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "43800",
+        "Nombre": "JUAN SEBASTIAN STELLA",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "41928",
+        "Nombre": "LUCAS MACHADO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "44457",
+        "Nombre": "BRUNO GIORDANO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "46858",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "41367",
+        "Jug_Sale": "FRANCISCO BARTESAGHI",
+        "CarneEntra": "49456",
+        "Jug_Entra": "IGNACIO ANTONIO CARNEIRO",
+        "camiseta": "8",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "43958",
+        "Jug_Sale": "JUAN MARTIN STARICCO",
+        "CarneEntra": "49253",
+        "Jug_Entra": "FELIPE GUSTAVO CASTELLANOS",
+        "camiseta": "14",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "47715",
+        "Jug_Sale": "PHILIPPE CHAPT",
+        "CarneEntra": "43963",
+        "Jug_Entra": "MANUEL WAS",
+        "camiseta": "16",
+        "minutos": "64"
+      },
+      {
+        "CarneSale": "44457",
+        "Jug_Sale": "BRUNO GIORDANO",
+        "CarneEntra": "44980",
+        "Jug_Entra": "JOSE PEDRO CHIFFLET",
+        "camiseta": "13",
+        "minutos": "79"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "46858",
+        "Nombre": "SANTIAGO RODRIGUEZ",
+        "minutos": "49",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MARTIN GRAU PEREZ"
+      },
+      {
+        "Nombre": "JUAN MARTIN STARICCO"
+      },
+      {
+        "Nombre": "MAXIMILIANO PARODI"
+      },
+      {
+        "Nombre": "SANTIAGO RODRIGUEZ"
+      },
+      {
+        "Nombre": "PHILIPPE CHAPT"
+      }
+    ],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "46346",
+        "Nombre": "FELIPE BARRERE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "camiseta": "66",
+        "Capitan": ""
+      },
+      {
+        "carne": "40992",
+        "Nombre": "JUAN PEDRO URRESTARAZU",
+        "camiseta": "0",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "41003",
+        "Nombre": "FEDERICO BARRIOS",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "camiseta": "19",
+        "Capitan": ""
+      },
+      {
+        "carne": "41000",
+        "Nombre": "NICOLAS ARIGON",
+        "camiseta": "51",
+        "Capitan": ""
+      },
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "42070",
+        "Nombre": "FRANCISCO GUADALUPE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "46266",
+        "Nombre": "FRANCISCO MUSSIO",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40992",
+        "Jug_Sale": "JUAN PEDRO URRESTARAZU",
+        "CarneEntra": "47292",
+        "Jug_Entra": "NICOLAS JOSE REGUSCI",
+        "camiseta": "15",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "41000",
+        "Jug_Sale": "NICOLAS ARIGON",
+        "CarneEntra": "42263",
+        "Jug_Entra": "JUAN MARTIN ROMANIELLO",
+        "camiseta": "4",
+        "minutos": "65"
+      },
+      {
+        "CarneSale": "46266",
+        "Jug_Sale": "FRANCISCO MUSSIO",
+        "CarneEntra": "44029",
+        "Jug_Entra": "TOMAS SANTIAGO SLINGER",
+        "camiseta": "33",
+        "minutos": "40"
+      },
+      {
+        "CarneSale": "42069",
+        "Jug_Sale": "MATEO GIOIA",
+        "CarneEntra": "42262",
+        "Jug_Entra": "FELIPE LOPEZ",
+        "camiseta": "17",
+        "minutos": "72"
+      },
+      {
+        "CarneSale": "42621",
+        "Jug_Sale": "LUCAS MARIA FERRES",
+        "CarneEntra": "46223",
+        "Jug_Entra": "JUAN IGNACIO FRAGA",
+        "camiseta": "14",
+        "minutos": "75"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "40763",
+        "Nombre": "MATEO VINCENT",
+        "minutos": "6",
+        "EnContra": "1"
+      },
+      {
+        "carne": "40765",
+        "Nombre": "JUAN DIEGO GONZALEZ",
+        "minutos": "55",
+        "EnContra": "1"
+      },
+      {
+        "carne": "42621",
+        "Nombre": "LUCAS MARIA FERRES",
+        "minutos": "58",
+        "EnContra": "1"
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "minutos": "43",
+        "EnContra": "1"
+      },
+      {
+        "carne": "48430",
+        "Nombre": "JUAN MARTIN FAVARO",
+        "minutos": "79",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [
+      {
+        "Nombre": "MATEO VINCENT"
+      }
+    ],
+    "expulsados": []
+  }
+}

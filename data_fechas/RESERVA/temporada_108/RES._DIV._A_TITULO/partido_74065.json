@@ -1,0 +1,308 @@
+{
+  "temporada": "108",
+  "deporte": "FÚTBOL",
+  "torneo": "RESERVA",
+  "torneo_api": "RESERVA",
+  "serie": "RES. DIV. \"A\" TITULO",
+  "fecha": "4",
+  "partido_id": "74065",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2021-11-11 20:15:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "GV": "2",
+    "ID": "74065"
+  },
+  "detalles": {
+    "nro_partido": "403",
+    "temporada": "ROBERTO \"TIFFI\" PORTA",
+    "deporte": "FÚTBOL",
+    "torneo": "RESERVA",
+    "categoria": "RESERVA MASCULINO",
+    "rueda": "2",
+    "Divisional": "RES. DIV. \"A\" TITULO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2021-11-11 22:05:00",
+    "Fecha_fin": "2021-11-11 22:05:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "1",
+    "Visitante": "NAUTICO CARRASCO Y PUNTA GORDA",
+    "goles_visitante": "2",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "14",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "38310",
+        "Nombre": "FEDERICO PONTE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "28835",
+        "Nombre": "JUAN IGNACIO GORBARAN",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35115",
+        "Nombre": "JUAN PEDRO BELO",
+        "camiseta": "20",
+        "Capitan": ""
+      },
+      {
+        "carne": "47292",
+        "Nombre": "NICOLAS JOSE REGUSCI",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "32400",
+        "Nombre": "MATIAS DANIEL RIOS",
+        "camiseta": "97",
+        "Capitan": ""
+      },
+      {
+        "carne": "42069",
+        "Nombre": "MATEO GIOIA",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "camiseta": "9",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28835",
+        "Jug_Sale": "JUAN IGNACIO GORBARAN",
+        "CarneEntra": "32417",
+        "Jug_Entra": "ALBERTO ANDRES LECUEDER",
+        "camiseta": "19",
+        "minutos": "51"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "24790",
+        "Jug_Entra": "IGNACIO NOGUEIRA",
+        "camiseta": "11",
+        "minutos": "66"
+      },
+      {
+        "CarneSale": "35115",
+        "Jug_Sale": "JUAN PEDRO BELO",
+        "CarneEntra": "32431",
+        "Jug_Entra": "BENJAMIN BUNGE",
+        "camiseta": "91",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "39601",
+        "Jug_Sale": "NICOLAS OEHLER",
+        "CarneEntra": "48430",
+        "Jug_Entra": "JUAN MARTIN FAVARO",
+        "camiseta": "7",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "47292",
+        "Jug_Sale": "NICOLAS JOSE REGUSCI",
+        "CarneEntra": "39529",
+        "Jug_Entra": "SANTIAGO NICOLAS NOGUERA",
+        "camiseta": "4",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "27137",
+        "Nombre": "DIEGO PEDRO MARIÑO",
+        "minutos": "66",
+        "EnContra": "0"
+      },
+      {
+        "carne": "39601",
+        "Nombre": "NICOLAS OEHLER",
+        "minutos": "3",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "MATIAS DANIEL RIOS",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "39637",
+        "Nombre": "JUAN ANDRES PREVE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "40591",
+        "Nombre": "FRANCO LAREO",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "35041",
+        "Nombre": "JOAQUIN GUERRA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "35358",
+        "Nombre": "GONZALO MARTIN RUSSO",
+        "camiseta": "4",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "48579",
+        "Nombre": "MATHIAS RICHINO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "36212",
+        "Nombre": "TOMAS VINCENT",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "40716",
+        "Nombre": "JOAQUIN NICOLAS LESSA",
+        "camiseta": "62",
+        "Capitan": ""
+      },
+      {
+        "carne": "42290",
+        "Nombre": "PABLO JOAQUIN PARADO",
+        "camiseta": "34",
+        "Capitan": ""
+      },
+      {
+        "carne": "43856",
+        "Nombre": "AGUSTIN NOVELLI",
+        "camiseta": "70",
+        "Capitan": ""
+      },
+      {
+        "carne": "24985",
+        "Nombre": "BERNARDO RAFAEL PALAUS",
+        "camiseta": "99",
+        "Capitan": ""
+      },
+      {
+        "carne": "43858",
+        "Nombre": "DIEGO OMAR MOREIRA",
+        "camiseta": "41",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "40716",
+        "Jug_Sale": "JOAQUIN NICOLAS LESSA",
+        "CarneEntra": "30849",
+        "Jug_Entra": "MANUEL BARBOZA",
+        "camiseta": "11",
+        "minutos": "56"
+      },
+      {
+        "CarneSale": "43858",
+        "Jug_Sale": "DIEGO OMAR MOREIRA",
+        "CarneEntra": "45433",
+        "Jug_Entra": "FELIPE BENZANO",
+        "camiseta": "23",
+        "minutos": "63"
+      },
+      {
+        "CarneSale": "36212",
+        "Jug_Sale": "TOMAS VINCENT",
+        "CarneEntra": "35841",
+        "Jug_Entra": "ADOLFO SAEZ",
+        "camiseta": "84",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "48579",
+        "Jug_Sale": "MATHIAS RICHINO",
+        "CarneEntra": "42191",
+        "Jug_Entra": "SANTIAGO ARIEL BELTRAME",
+        "camiseta": "53",
+        "minutos": "70"
+      },
+      {
+        "CarneSale": "42290",
+        "Jug_Sale": "PABLO JOAQUIN PARADO",
+        "CarneEntra": "44131",
+        "Jug_Entra": "NAHUEL DE GIOBBI",
+        "camiseta": "65",
+        "minutos": "78"
+      },
+      {
+        "CarneSale": "40591",
+        "Jug_Sale": "FRANCO LAREO",
+        "CarneEntra": "37108",
+        "Jug_Entra": "RODRIGO GUERRA",
+        "camiseta": "15",
+        "minutos": "45"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "24985",
+        "Nombre": "BERNARDO RAFAEL PALAUS",
+        "minutos": "50",
+        "EnContra": "1"
+      },
+      {
+        "carne": "24985",
+        "Nombre": "BERNARDO RAFAEL PALAUS",
+        "minutos": "79",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

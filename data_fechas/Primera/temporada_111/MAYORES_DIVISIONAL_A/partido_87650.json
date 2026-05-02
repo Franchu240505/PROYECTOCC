@@ -1,0 +1,313 @@
+{
+  "temporada": "111",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "MAYORES DIVISIONAL \"A\"",
+  "fecha": "9",
+  "partido_id": "87650",
+  "resumen": {
+    "Fecha": "9",
+    "Fecha_Hora": "2024-06-09 09:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "1",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "GV": "2",
+    "ID": "87650"
+  },
+  "detalles": {
+    "nro_partido": "67",
+    "temporada": "Temporada 111 \"Año 2024\"",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "MAYORES DIVISIONAL \"A\"",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2024-06-09 10:55:00",
+    "Fecha_fin": "2024-06-09 10:55:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "1",
+    "puntos_locatario": "0",
+    "Visitante": "SAN JUAN BAUTISTA",
+    "goles_visitante": "2",
+    "puntos_visitante": "3",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26015",
+        "Nombre": "GUILLERMO FEDERICO BRITOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "48884",
+        "Nombre": "JUAN GUILLERMO ARROSPIDE",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "35068",
+        "Nombre": "MATEO DI LORENZO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "33189",
+        "Nombre": "THOMAS SCHIMDT",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "50842",
+        "Nombre": "NICOLAS ARROSPIDE",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "39599",
+        "Nombre": "MATIAS HAM",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "37259",
+        "Nombre": "IGNACIO MACHADO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "37187",
+        "Nombre": "GUILLERMO DEAL",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "53416",
+        "Nombre": "JUAN MUGUERZA",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "camiseta": "97",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33189",
+        "Jug_Sale": "THOMAS SCHIMDT",
+        "CarneEntra": "44918",
+        "Jug_Entra": "JOAQUIN BLANCO",
+        "camiseta": "20",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "39599",
+        "Jug_Sale": "MATIAS HAM",
+        "CarneEntra": "53214",
+        "Jug_Entra": "MANUEL PARODI",
+        "camiseta": "17",
+        "minutos": "45"
+      },
+      {
+        "CarneSale": "53416",
+        "Jug_Sale": "JUAN MUGUERZA",
+        "CarneEntra": "50841",
+        "Jug_Entra": "SANTOS JUAN HOUNIE",
+        "camiseta": "3",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "37187",
+        "Jug_Sale": "GUILLERMO DEAL",
+        "CarneEntra": "39600",
+        "Jug_Entra": "JAVIER ANDRES ZAFFARONI",
+        "camiseta": "30",
+        "minutos": "60"
+      },
+      {
+        "CarneSale": "26432",
+        "Jug_Sale": "SANTIAGO LOPEZ",
+        "CarneEntra": "37735",
+        "Jug_Entra": "FRANCO MASCIA",
+        "camiseta": "7",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "50842",
+        "Jug_Sale": "NICOLAS ARROSPIDE",
+        "CarneEntra": "33107",
+        "Jug_Entra": "DIEGO RAFAEL ZAFFARONI",
+        "camiseta": "27",
+        "minutos": "74"
+      },
+      {
+        "CarneSale": "48884",
+        "Jug_Sale": "JUAN GUILLERMO ARROSPIDE",
+        "CarneEntra": "28835",
+        "Jug_Entra": "JUAN IGNACIO GORBARAN",
+        "camiseta": "25",
+        "minutos": "87"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "62462",
+        "Nombre": "JUAN GABRIEL ALVAREZ",
+        "minutos": "40",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "37797",
+        "Nombre": "NAHUEL MARFETAN",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "41550",
+        "Nombre": "SEBASTIAN EIRALDI",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "45761",
+        "Nombre": "FELIPE VIERA",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "53726",
+        "Nombre": "IVAN ANDRES GARCIA",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "49505",
+        "Nombre": "JUAN MANUEL SALA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "51511",
+        "Nombre": "AGUSTIN NICOLAS SANTANA",
+        "camiseta": "36",
+        "Capitan": ""
+      },
+      {
+        "carne": "49504",
+        "Nombre": "VALENTIN OPER",
+        "camiseta": "25",
+        "Capitan": ""
+      },
+      {
+        "carne": "35178",
+        "Nombre": "ANDRES GARCIA",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "54614",
+        "Nombre": "FRANCISCO NUÑEZ",
+        "camiseta": "60",
+        "Capitan": ""
+      },
+      {
+        "carne": "47801",
+        "Nombre": "FACUNDO GAMBETTA",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "54541",
+        "Nombre": "AGUSTIN NUÑEZ",
+        "camiseta": "80",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "49505",
+        "Jug_Sale": "JUAN MANUEL SALA",
+        "CarneEntra": "55158",
+        "Jug_Entra": "LAUTARO LUJAN",
+        "camiseta": "21",
+        "minutos": "58"
+      },
+      {
+        "CarneSale": "54614",
+        "Jug_Sale": "FRANCISCO NUÑEZ",
+        "CarneEntra": "50993",
+        "Jug_Entra": "SANTIAGO DURAN",
+        "camiseta": "30",
+        "minutos": "68"
+      },
+      {
+        "CarneSale": "54541",
+        "Jug_Sale": "AGUSTIN NUÑEZ",
+        "CarneEntra": "47495",
+        "Jug_Entra": "MATEO TONELLI",
+        "camiseta": "7",
+        "minutos": "80"
+      },
+      {
+        "CarneSale": "47801",
+        "Jug_Sale": "FACUNDO GAMBETTA",
+        "CarneEntra": "51497",
+        "Jug_Entra": "TOMAS SEBASTIAN VERA",
+        "camiseta": "38",
+        "minutos": "86"
+      },
+      {
+        "CarneSale": "49504",
+        "Jug_Sale": "VALENTIN OPER",
+        "CarneEntra": "58433",
+        "Jug_Entra": "RODRIGO MENDEZ",
+        "camiseta": "9",
+        "minutos": "95"
+      },
+      {
+        "CarneSale": "51511",
+        "Jug_Sale": "AGUSTIN NICOLAS SANTANA",
+        "CarneEntra": "37683",
+        "Jug_Entra": "PABLO GASTON OLIVERA",
+        "camiseta": "30",
+        "minutos": "95"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "54541",
+        "Nombre": "AGUSTIN NUÑEZ",
+        "minutos": "17",
+        "EnContra": "1"
+      },
+      {
+        "carne": "54541",
+        "Nombre": "AGUSTIN NUÑEZ",
+        "minutos": "47",
+        "EnContra": "1"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "temporada": "97",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"C\" PER. Y DES",
+  "fecha": "4",
+  "partido_id": "25400",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2010-11-14 10:00:00",
+    "Cancha": "PICHINCHA",
+    "Locatario": "OLIMAR",
+    "GL": "0",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "GV": "0",
+    "ID": "25400"
+  },
+  "detalles": {
+    "nro_partido": "1338",
+    "temporada": "AÑO 2010",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIVISIONAL \"C\" PER. Y DES",
+    "Cancha": "PICHINCHA",
+    "Fecha_Inicio": "2010-11-14 11:48:00",
+    "Fecha_fin": "2010-11-14 11:48:00",
+    "Locatario": "OLIMAR",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "OLD CHRISTIANS CLUB",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26563",
+        "Nombre": "EDGARDO NOVO",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "21799",
+        "Nombre": "MARTIN FERNANDEZ",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "20727",
+        "Nombre": "DIEGO SEBASTIAN BORBA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "10059",
+        "Nombre": "GONZALO FABIAN WELKER",
+        "camiseta": "9",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21063",
+        "Nombre": "MAURICIO MORSI",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "33249",
+        "Nombre": "DANIEL GUERRERO",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "19849",
+        "Nombre": "GASTON FERNANDEZ",
+        "camiseta": "22",
+        "Capitan": ""
+      },
+      {
+        "carne": "29959",
+        "Nombre": "JUAN MANUEL MACHADO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "21600",
+        "Nombre": "FEDERICO MORSI",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21414",
+        "Nombre": "GERMAN DEVITTA",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "26490",
+        "Nombre": "KEN JUNIOR COSTA",
+        "camiseta": "14",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "33249",
+        "Jug_Sale": "DANIEL GUERRERO",
+        "CarneEntra": "34449",
+        "Jug_Entra": "FEDERICO PEREZ",
+        "camiseta": "15",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19849",
+        "Jug_Sale": "GASTON FERNANDEZ",
+        "CarneEntra": "32418",
+        "Jug_Entra": "JOSE IGNACIO OLASCOAGA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21063",
+        "Jug_Sale": "MAURICIO MORSI",
+        "CarneEntra": "23561",
+        "Jug_Entra": "GERMAN NICOLAS CHEBATAROFF",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "24746",
+        "Nombre": "RODRIGO DANIEL FERNANDEZ",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "24790",
+        "Nombre": "IGNACIO NOGUEIRA",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "23400",
+        "Nombre": "FERNANDO JOSE ALFONSO",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": ""
+      },
+      {
+        "carne": "18061",
+        "Nombre": "JOSE MARIA PICERNO",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "16",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "23400",
+        "Jug_Sale": "FERNANDO JOSE ALFONSO",
+        "CarneEntra": "24927",
+        "Jug_Entra": "GONZALO TELLERIA",
+        "camiseta": "24",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "18062",
+        "Jug_Sale": "JOAQUIN LEANDRO MARQUEZ",
+        "CarneEntra": "19548",
+        "Jug_Entra": "FEDERICO NODAR",
+        "camiseta": "29",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "24993",
+        "Jug_Entra": "CARLOS MARIA ALGORTA",
+        "camiseta": "20",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "24790",
+        "Jug_Sale": "IGNACIO NOGUEIRA",
+        "CarneEntra": "18570",
+        "Jug_Entra": "SANTIAGO DE VITTA",
+        "camiseta": "28",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "11987",
+        "Jug_Sale": "JUAN MANUEL ARROSPIDE",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "8",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": []
+  }
+}

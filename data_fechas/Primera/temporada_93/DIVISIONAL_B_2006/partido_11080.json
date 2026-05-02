@@ -1,0 +1,234 @@
+{
+  "temporada": "93",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIVISIONAL \"B\" 2006",
+  "fecha": "15",
+  "partido_id": "11080",
+  "resumen": {
+    "Fecha": "15",
+    "Fecha_Hora": "2006-09-24 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "2",
+    "Visitante": "MOSSENS",
+    "GV": "0",
+    "ID": "11080"
+  },
+  "detalles": {
+    "nro_partido": "919",
+    "temporada": "Año 2006",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "1",
+    "Divisional": "DIVISIONAL \"B\" 2006",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2006-09-24 11:50:00",
+    "Fecha_fin": "2006-09-24 11:50:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "2",
+    "puntos_locatario": "3",
+    "Visitante": "MOSSENS",
+    "goles_visitante": "0",
+    "puntos_visitante": "0",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "26676",
+        "Nombre": "NICOLAS INCIARTE",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "11987",
+        "Nombre": "JUAN MANUEL ARROSPIDE",
+        "camiseta": "3",
+        "Capitan": ""
+      },
+      {
+        "carne": "20220",
+        "Nombre": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "2",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "16903",
+        "Nombre": "JORGE CARLOS RACHETTI",
+        "camiseta": "8",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "20807",
+        "Nombre": "AGUSTIN MANUEL RACHETTI",
+        "camiseta": "33",
+        "Capitan": ""
+      },
+      {
+        "carne": "16837",
+        "Nombre": "MARTIN JOSE COMAS",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "23395",
+        "Nombre": "PEDRO MAURO SARAVIA",
+        "camiseta": "32",
+        "Capitan": ""
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "camiseta": "10",
+        "Capitan": ""
+      },
+      {
+        "carne": "21675",
+        "Nombre": "ALEJO AUGUSTO FERBER",
+        "camiseta": "21",
+        "Capitan": ""
+      },
+      {
+        "carne": "21797",
+        "Nombre": "JUAN IGNACIO LUSSICH",
+        "camiseta": "15",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "16837",
+        "Jug_Sale": "MARTIN JOSE COMAS",
+        "CarneEntra": "16695",
+        "Jug_Entra": "SANTIAGO PABLO LUSSICH",
+        "camiseta": "5",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21675",
+        "Jug_Sale": "ALEJO AUGUSTO FERBER",
+        "CarneEntra": "20767",
+        "Jug_Entra": "MATEO COSTA",
+        "camiseta": "19",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21797",
+        "Jug_Sale": "JUAN IGNACIO LUSSICH",
+        "CarneEntra": "16838",
+        "Jug_Entra": "FERNANDO APARICIO RACHETTI",
+        "camiseta": "17",
+        "minutos": "0"
+      }
+    ],
+    "goles": [
+      {
+        "carne": "16695",
+        "Nombre": "SANTIAGO PABLO LUSSICH",
+        "minutos": "0",
+        "EnContra": "0"
+      },
+      {
+        "carne": "18062",
+        "Nombre": "JOAQUIN LEANDRO MARQUEZ",
+        "minutos": "0",
+        "EnContra": "0"
+      }
+    ],
+    "amonestados": [],
+    "expulsados": []
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "25669",
+        "Nombre": "MARCELO SEBASTIAN BENTOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "15860",
+        "Nombre": "RODRIGO JUANICO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "17917",
+        "Nombre": "MARTIN ANDRES CALDEIRO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "21194",
+        "Nombre": "MATIAS IZUIBEJERES",
+        "camiseta": "29",
+        "Capitan": ""
+      },
+      {
+        "carne": "17591",
+        "Nombre": "JUAN PELUFFO",
+        "camiseta": "31",
+        "Capitan": ""
+      },
+      {
+        "carne": "22702",
+        "Nombre": "FERNANDO TEXEIRA",
+        "camiseta": "13",
+        "Capitan": ""
+      },
+      {
+        "carne": "15056",
+        "Nombre": "DIEGO ANGEL DE LA",
+        "camiseta": "10",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "21997",
+        "Nombre": "ANGEL SEBASTIAN ARAUJO",
+        "camiseta": "26",
+        "Capitan": ""
+      },
+      {
+        "carne": "19595",
+        "Nombre": "MATEO D ALFONSO",
+        "camiseta": "16",
+        "Capitan": ""
+      },
+      {
+        "carne": "20658",
+        "Nombre": "IGNACIO CURIONI",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "27746",
+        "Nombre": "FABRICIO JOAQUIN OVIEDO",
+        "camiseta": "2",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "JUAN PELUFFO",
+        "observaciones": ""
+      },
+      {
+        "Nombre": "ANGEL SEBASTIAN ARAUJO",
+        "observaciones": ""
+      }
+    ]
+  }
+}

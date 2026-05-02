@@ -1,0 +1,255 @@
+{
+  "temporada": "100",
+  "deporte": "FÚTBOL",
+  "torneo": "PRIMERA",
+  "torneo_api": "Mayores Masculino",
+  "serie": "DIV.\"C\" TITULO y ASCENSO",
+  "fecha": "4",
+  "partido_id": "37705",
+  "resumen": {
+    "Fecha": "4",
+    "Fecha_Hora": "2013-10-27 10:00:00",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "GL": "0",
+    "Visitante": "JUAN XXIII",
+    "GV": "0",
+    "ID": "37705"
+  },
+  "detalles": {
+    "nro_partido": "1393",
+    "temporada": "100 Años de VIDA y DEPORT",
+    "deporte": "FÚTBOL",
+    "torneo": "Mayores Masculino",
+    "categoria": "MAYORES MASCULINO",
+    "rueda": "2",
+    "Divisional": "DIV.\"C\" TITULO y ASCENSO",
+    "Cancha": "OLD CHRISTIANS CLUB",
+    "Fecha_Inicio": "2013-10-27 12:00:00",
+    "Fecha_fin": "2013-10-27 12:00:00",
+    "Locatario": "OLD CHRISTIANS CLUB",
+    "goles_locatario": "0",
+    "puntos_locatario": "1",
+    "Visitante": "JUAN XXIII",
+    "goles_visitante": "0",
+    "puntos_visitante": "1",
+    "walk_over": "0",
+    "observaciones": null
+  },
+  "locatario": {
+    "titulares": [
+      {
+        "carne": "12361",
+        "Nombre": "FACUNDO MARQUEZ",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "22099",
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "camiseta": "4",
+        "Capitan": ""
+      },
+      {
+        "carne": "22202",
+        "Nombre": "GERARDO GARCIA PINTOS",
+        "camiseta": "5",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28042",
+        "Nombre": "ALFONSO ROBERTO PAULLIER",
+        "camiseta": "24",
+        "Capitan": ""
+      },
+      {
+        "carne": "29797",
+        "Nombre": "JAVIER SARTORI",
+        "camiseta": "81",
+        "Capitan": ""
+      },
+      {
+        "carne": "19548",
+        "Nombre": "FEDERICO NODAR",
+        "camiseta": "86",
+        "Capitan": ""
+      },
+      {
+        "carne": "26639",
+        "Nombre": "ANDRES TOMAS ALVAREZ",
+        "camiseta": "28",
+        "Capitan": ""
+      },
+      {
+        "carne": "20036",
+        "Nombre": "MATIAS CROSTA",
+        "camiseta": "11",
+        "Capitan": ""
+      },
+      {
+        "carne": "26433",
+        "Nombre": "FEDERICO DE LEON",
+        "camiseta": "18",
+        "Capitan": ""
+      },
+      {
+        "carne": "24441",
+        "Nombre": "NICOLAS GARCIA PINTOS",
+        "camiseta": "88",
+        "Capitan": ""
+      },
+      {
+        "carne": "26432",
+        "Nombre": "SANTIAGO LOPEZ",
+        "camiseta": "51",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "20036",
+        "Jug_Sale": "MATIAS CROSTA",
+        "CarneEntra": "26729",
+        "Jug_Entra": "LUIS IGNACIO CRISCI",
+        "camiseta": "8",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "19548",
+        "Jug_Sale": "FEDERICO NODAR",
+        "CarneEntra": "20220",
+        "Jug_Entra": "SANTIAGO EDUARDO SUAREZ",
+        "camiseta": "7",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "29797",
+        "Jug_Sale": "JAVIER SARTORI",
+        "CarneEntra": "28899",
+        "Jug_Entra": "IGNACIO MUÑOZ",
+        "camiseta": "33",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "IGNACIO MARIA PEREZ",
+        "observaciones": ""
+      }
+    ]
+  },
+  "visitante": {
+    "titulares": [
+      {
+        "carne": "27030",
+        "Nombre": "NICOLAS THEODOSOPOULOS",
+        "camiseta": "1",
+        "Capitan": ""
+      },
+      {
+        "carne": "21478",
+        "Nombre": "RENZO SEBASTIAN CHIMELIR",
+        "camiseta": "15",
+        "Capitan": ""
+      },
+      {
+        "carne": "26198",
+        "Nombre": "RODRIGO ANDRES FRANCO",
+        "camiseta": "23",
+        "Capitan": ""
+      },
+      {
+        "carne": "12658",
+        "Nombre": "LEONARDO PEIRANO",
+        "camiseta": "6",
+        "Capitan": ""
+      },
+      {
+        "carne": "23810",
+        "Nombre": "NICOLAS RAMOS",
+        "camiseta": "3",
+        "Capitan": "(C)"
+      },
+      {
+        "carne": "28709",
+        "Nombre": "IGNACIO MARTINO",
+        "camiseta": "17",
+        "Capitan": ""
+      },
+      {
+        "carne": "28086",
+        "Nombre": "GUZMAN PRESNO",
+        "camiseta": "8",
+        "Capitan": ""
+      },
+      {
+        "carne": "28887",
+        "Nombre": "JAVIER URRESTARAZU",
+        "camiseta": "50",
+        "Capitan": ""
+      },
+      {
+        "carne": "26194",
+        "Nombre": "ALFONSO ROSSO",
+        "camiseta": "7",
+        "Capitan": ""
+      },
+      {
+        "carne": "28805",
+        "Nombre": "FEDERICO ROSSO",
+        "camiseta": "14",
+        "Capitan": ""
+      },
+      {
+        "carne": "28172",
+        "Nombre": "AGUSTIN MACKINNON",
+        "camiseta": "32",
+        "Capitan": ""
+      }
+    ],
+    "cambios": [
+      {
+        "CarneSale": "28709",
+        "Jug_Sale": "IGNACIO MARTINO",
+        "CarneEntra": "31909",
+        "Jug_Entra": "JUAN PABLO LALUZ",
+        "camiseta": "21",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "21478",
+        "Jug_Sale": "RENZO SEBASTIAN CHIMELIR",
+        "CarneEntra": "24842",
+        "Jug_Entra": "ALEJANDRO ANDRES SOCA",
+        "camiseta": "4",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "28805",
+        "Jug_Sale": "FEDERICO ROSSO",
+        "CarneEntra": "32177",
+        "Jug_Entra": "IGNACIO GARCIA",
+        "camiseta": "18",
+        "minutos": "0"
+      },
+      {
+        "CarneSale": "26194",
+        "Jug_Sale": "ALFONSO ROSSO",
+        "CarneEntra": "23806",
+        "Jug_Entra": "LUIS IGNACIO DOBAL",
+        "camiseta": "5",
+        "minutos": "0"
+      }
+    ],
+    "goles": [],
+    "amonestados": [],
+    "expulsados": [
+      {
+        "Nombre": "RODRIGO ANDRES FRANCO",
+        "observaciones": ""
+      }
+    ]
+  }
+}
